@@ -163,7 +163,11 @@ def chat_with_provider(name: str, base: str, key: str, task: dict[str, Any],
             "POST", headers, payload, timeout=HTTP_TIMEOUT
         )
         if status in (401, 403):
-            raise WorkerError(name + " rejected its configured key (HTTP " + str(status) + ").")
+            # A provider catalog can be readable while a specific model is not
+            # enabled for this API surface (e.g. Zen's OpenCode-only free models).
+            # Try the next live catalog model before falling back to another provider.
+            last_error = name + " model " + model + " is not accessible from this API (HTTP " + str(status) + ")"
+            continue
         if status in (408, 409, 425, 429) or status >= 500:
             raise WorkerError(name + " temporarily unavailable (HTTP " + str(status) + ").")
         if status >= 400:
