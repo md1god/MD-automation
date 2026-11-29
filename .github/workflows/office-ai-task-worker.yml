@@ -2,7 +2,7 @@ name: MDM1 Office — AI task worker
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
     inputs:
       max_tasks:
