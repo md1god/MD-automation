@@ -34,6 +34,11 @@ class WorkerError(Exception):
     pass
 
 
+class TransientWorkerError(WorkerError):
+    """Provider/network issue that may recover on the next scheduled run."""
+    pass
+
+
 def http_json(url: str, method: str = "GET", headers: dict[str, str] | None = None,
               payload: dict[str, Any] | None = None, timeout: int = HTTP_TIMEOUT) -> tuple[int, Any]:
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8") if payload is not None else None
@@ -55,7 +60,7 @@ def http_json(url: str, method: str = "GET", headers: dict[str, str] | None = No
             data = {"error": raw[:1000]}
         return exc.code, data
     except Exception as exc:
-        raise WorkerError(type(exc).__name__ + ": " + str(exc)[:250]) from exc
+        raise TransientWorkerError(type(exc).__name__ + ": " + str(exc)[:250]) from exc
 
 
 def relay(action: str, extra: dict[str, Any]) -> dict[str, Any]:
@@ -105,6 +110,8 @@ def model_catalog(base: str, key: str, extra_headers: dict[str, str] | None = No
     )
     if status in (401, 403):
         raise WorkerError("Provider rejected its configured key (HTTP " + str(status) + ").")
+    if status in (408, 409, 425, 429) or status >= 500:
+        raise TransientWorkerError("Model catalog temporarily unavailable (HTTP " + str(status) + ").")
     if status >= 400:
         raise WorkerError("Model catalog unavailable (HTTP " + str(status) + ").")
     ids = model_ids(data)
@@ -169,7 +176,7 @@ def chat_with_provider(name: str, base: str, key: str, task: dict[str, Any],
             last_error = name + " model " + model + " is not accessible from this API (HTTP " + str(status) + ")"
             continue
         if status in (408, 409, 425, 429) or status >= 500:
-            raise WorkerError(name + " temporarily unavailable (HTTP " + str(status) + ").")
+            raise TransientWorkerError(name + " temporarily unavailable (HTTP " + str(status) + ").")
         if status >= 400:
             last_error = name + " model " + model + " returned HTTP " + str(status)
             continue
@@ -182,6 +189,7 @@ def chat_with_provider(name: str, base: str, key: str, task: dict[str, Any],
 
 def run_model(task: dict[str, Any]) -> tuple[str, str, str]:
     errors: list[str] = []
+    transient_errors: list[str] = []
     providers = [
         ("opencode-zen", "https://opencode.ai/zen/v1", ZEN_KEY, {}),
         ("groq", "https://api.groq.com/openai/v1", GROQ_KEY, {}),
@@ -196,11 +204,17 @@ def run_model(task: dict[str, Any]) -> tuple[str, str, str]:
         try:
             model, text = chat_with_provider(name, base, key, task, headers)
             return name, model, text
+        except TransientWorkerError as exc:
+            transient_errors.append(name + ": " + str(exc))
+            errors.append(name + ": " + str(exc))
         except WorkerError as exc:
             errors.append(name + ": " + str(exc))
     if not any((ZEN_KEY, GROQ_KEY, OPENROUTER_KEY)):
         raise WorkerError("No provider key configured in this repository (OpenCode, Groq, or OpenRouter).")
-    raise WorkerError("All configured providers failed. " + " | ".join(errors)[:900])
+    message = "All configured providers failed. " + " | ".join(errors)[:900]
+    if transient_errors:
+        raise TransientWorkerError(message)
+    raise WorkerError(message)
 
 
 def finish(task: dict[str, Any], status: str, result: dict[str, Any]) -> None:
@@ -248,6 +262,22 @@ def run() -> int:
             })
             succeeded += 1
             print("Task " + task_id + " produced a reviewable result via " + provider + "/" + model)
+        except TransientWorkerError as exc:
+            retryable = int(task.get("attempts") or 1) < MAX_ATTEMPTS
+            try:
+                finish(task, "pending" if retryable else "failed", {
+                    "taskStatus": "failed",
+                    "error": str(exc)[:900],
+                    "completedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
+                    "note": "سيعاد المحاولة في تشغيل مجدول لاحق." if retryable else "انتهت محاولات إعادة التشغيل.",
+                })
+            except Exception as finish_error:
+                print("Could not persist retry state for task " + task_id + ": " + str(finish_error)[:200])
+            if retryable:
+                print("Task " + task_id + " temporarily unavailable; returned to pending for retry.")
+            else:
+                failed += 1
+                print("Task " + task_id + " exhausted retry attempts.")
         except Exception as exc:
             try:
                 finish(task, "failed", {
