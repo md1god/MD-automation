@@ -1,0 +1,67 @@
+name: MDM1 Office — AI task worker
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+    inputs:
+      max_tasks:
+        description: Maximum AI tasks to process in this run
+        required: false
+        default: '3'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mdm1-office-ai-worker
+  cancel-in-progress: false
+
+jobs:
+  ai-worker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout this owner's automation repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+
+      - name: Validate owner-scoped worker configuration
+        env:
+          OFFICE_RELAY_URL: ${{ vars.OFFICE_RELAY_URL || secrets.OFFICE_RELAY_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_ANON_KEY }}
+          OFFICE_QUEUE_SECRET: ${{ secrets.OFFICE_QUEUE_SECRET }}
+          OFFICE_OWNER_USER_ID: ${{ secrets.OFFICE_OWNER_USER_ID }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          set -euo pipefail
+          for name in OFFICE_RELAY_URL SUPABASE_PUBLISHABLE_KEY OFFICE_QUEUE_SECRET OFFICE_OWNER_USER_ID; do
+            if [ -z "${!name:-}" ]; then
+              echo "::error::Missing required repository secret/variable: $name"
+              exit 1
+            fi
+          done
+          if [ -z "${OPENCODE_API_KEY}${GROQ_API_KEY}${OPENROUTER_API_KEY}" ]; then
+            echo "::error::Configure at least one provider key: OPENCODE_API_KEY (or OPENCODE), GROQ_API_KEY, or OPENROUTER_API_KEY."
+            exit 1
+          fi
+          echo "Owner-scoped relay and provider configuration is present."
+
+      - name: Process queued AI tasks
+        env:
+          OFFICE_RELAY_URL: ${{ vars.OFFICE_RELAY_URL || secrets.OFFICE_RELAY_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_ANON_KEY }}
+          OFFICE_QUEUE_SECRET: ${{ secrets.OFFICE_QUEUE_SECRET }}
+          OFFICE_OWNER_USER_ID: ${{ secrets.OFFICE_OWNER_USER_ID }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python office_ai_worker/run_worker.py
