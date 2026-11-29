@@ -157,6 +157,8 @@ def chat_with_provider(name: str, base: str, key: str, task: dict[str, Any],
         )
         if status in (401, 403):
             raise WorkerError(name + " rejected its configured key (HTTP " + str(status) + ").")
+        if status in (408, 409, 425, 429) or status >= 500:
+            raise WorkerError(name + " temporarily unavailable (HTTP " + str(status) + ").")
         if status >= 400:
             last_error = name + " model " + model + " returned HTTP " + str(status)
             continue
