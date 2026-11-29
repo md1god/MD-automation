@@ -1,0 +1,72 @@
+name: Auto merge ready pull requests
+# Merges an open PR by itself once EVERYTHING is green: not a draft, no merge conflict, every check finished and
+# successful (at least one check must exist), author is the owner or Dependabot, and no "hold" label / "[hold]" in the title.
+# Anything else is left alone. After merging, it starts the deploy workflow (merges made with GITHUB_TOKEN do not trigger push workflows).
+#ar: يدمج طلبات السحب الجاهزة تلقائياً بعد نجاح كل الفحوصات؛ ضع وسم hold لإيقاف الدمج.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+  actions: write
+concurrency:
+  group: auto-merge
+  cancel-in-progress: false
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Merge green pull requests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          TRUSTED: ${{ github.repository_owner }},dependabot[bot]
+          DEPLOY_WORKFLOW: ${{ vars.AUTO_MERGE_DEPLOY_WORKFLOW }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, time
+
+          repo = os.environ["REPO"]
+          trusted = {t.strip().lower() for t in os.environ["TRUSTED"].split(",") if t.strip()}
+          deploy = os.environ.get("DEPLOY_WORKFLOW", "").strip()
+
+          def gh(*args, check=True):
+              p = subprocess.run(["gh", "api", *args], capture_output=True, text=True)
+              if p.returncode != 0:
+                  if check:
+                      raise RuntimeError(p.stderr.strip()[:300])
+                  return None
+              return json.loads(p.stdout) if p.stdout.strip() else {}
+
+          merged = 0
+          for pr in gh(f"repos/{repo}/pulls?state=open&per_page=50"):
+              n, title = pr["number"], pr["title"]
+              if pr.get("draft"):
+                  continue
+              if pr["user"]["login"].lower() not in trusted:
+                  print(f"#{n} skipped: author {pr['user']['login']} is not trusted"); continue
+              if pr["head"]["repo"]["full_name"] != repo:
+                  print(f"#{n} skipped: fork"); continue
+              if "[hold]" in title.lower() or any(l["name"].lower() == "hold" for l in pr.get("labels", [])):
+                  print(f"#{n} skipped: on hold"); continue
+              full = gh(f"repos/{repo}/pulls/{n}")
+              if full.get("mergeable_state") != "clean" or full.get("mergeable") is not True:
+                  print(f"#{n} skipped: state={full.get('mergeable_state')}"); continue
+              runs = gh(f"repos/{repo}/commits/{full['head']['sha']}/check-runs?per_page=100").get("check_runs", [])
+              ok = bool(runs) and all(r["status"] == "completed" and r["conclusion"] in ("success", "neutral", "skipped") for r in runs)
+              if not ok:
+                  print(f"#{n} skipped: checks not all green ({len(runs)} runs)"); continue
+              try:
+                  gh("-X", "PUT", f"repos/{repo}/pulls/{n}/merge", "-f", "merge_method=squash", "-f", f"sha={full['head']['sha']}")
+                  print(f"#{n} merged: {title}"); merged += 1
+              except Exception as e:  # noqa: BLE001
+                  print(f"#{n} merge refused: {e}")
+              time.sleep(3)
+          if merged and deploy:
+              p = subprocess.run(["gh", "workflow", "run", deploy, "--repo", repo, "--ref", "main"], capture_output=True, text=True)
+              print("deploy:", "started" if p.returncode == 0 else "could not start")
+          PY
