@@ -74,11 +74,23 @@ Return ONLY JSON, no markdown fences:
 faq must have 3 to 5 items. At least 500 Arabic characters of visible text in body_html."""
 
 
-def pick_idea(ledger):
+def pick_idea(ledger, llm=None, deadline=None):
+    """Curated list first, then the demand-driven queue (refilled from real signals when empty)."""
     for slug, idea in IDEAS:
         if not ledger.is_known("tool:" + slug):
             return slug, idea
-    return None
+    from publish import idea_source
+    def next_queued():
+        for slug, idea in idea_source.load_queue():
+            if not ledger.is_known("tool:" + slug):
+                return slug, idea
+        return None
+    found = next_queued()
+    if not found and llm is not None:
+        taken = {s for s, _ in IDEAS} | {s for s, _ in idea_source.load_queue()}
+        if idea_source.refill(complete, llm, taken, deadline=deadline):
+            found = next_queued()
+    return found
 
 
 def _json(text: str):
