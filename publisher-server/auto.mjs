@@ -51,11 +51,31 @@ async function llmText(app, url) {
   return null;
 }
 
+export async function todaysPack(apps, fetchFn = fetch) {
+  try {
+    const r = await fetchFn(`${SITE}/data/daily-promo.json`, { headers: { 'User-Agent': 'md1-auto-promote' } });
+    if (!r.ok) return null;
+    const items = (await r.json()).items || [];
+    const today = new Date().toISOString().slice(0, 10);
+    const it = items.filter((i) => i.date === today).pop();
+    const text = String(it?.posts?.x || '').trim();
+    const m = String(it?.url || '').match(/\/apps\/([^/]+)\.html$/);
+    const app = m && apps.find((a) => a.slug === m[1]);
+    if (!it || !app || !text || glen(text) > 280 || !text.includes(it.url)) return null;
+    return { app, text };
+  } catch { return null; }
+}
+
 async function main() {
   const configured = listPlatforms(env).filter((p) => p.configured).map((p) => p.id);
   const wanted = (env.PROMO_PLATFORMS ? env.PROMO_PLATFORMS.split(',').map((s) => s.trim()) : SAFE_DEFAULT).filter(Boolean);
   const platforms = wanted.filter((p) => configured.includes(p));
-  if (!platforms.length) { note('No platform is configured yet. Add at least one secret (see publisher-server/README.md). Nothing to do.'); return 0; }
+  if (!platforms.length) {
+    const msg = 'No platform is configured, so NOTHING was posted. Add at least one set of secrets: DISCORD_WEBHOOK_URL, or BSKY_HANDLE + BSKY_APP_PASSWORD, or MASTODON_HOST + MASTODON_TOKEN, or TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (see publisher-server/README.md).';
+    note(`::warning::${msg}`);
+    if (env.GITHUB_STEP_SUMMARY) fs.appendFileSync(env.GITHUB_STEP_SUMMARY, `### Auto promote\n\n⚠️ ${msg}\n`);
+    return 0;
+  }
 
   const res = await fetch(`${SITE}/data/apps.json`, { headers: { 'User-Agent': 'md1-auto-promote' } });
   if (!res.ok) { note(`::error::could not read ${SITE}/data/apps.json (${res.status})`); return 1; }
@@ -63,9 +83,11 @@ async function main() {
   if (!apps.length) { note('::error::no apps found'); return 1; }
 
   const state = readState();
-  const app = pickNext(apps, state);
+  /* Prefer today's ready pack built by mdm1.org (data/daily-promo.json): same product and text as the Office app shows. */
+  const pack = await todaysPack(apps);
+  const app = pack ? pack.app : pickNext(apps, state);
   const url = `${SITE}/apps/${app.slug}.html`;
-  const text = (await llmText(app, url)) || fallbackText(app, url);
+  const text = (pack && pack.text) || (await llmText(app, url)) || fallbackText(app, url);
   note(`Picked: ${app.slug}\nPlatforms: ${platforms.join(', ')}\n---\n${text}\n---`);
 
   const out = await publish({ text, platforms, link: url, dry_run: String(env.DRY_RUN) === 'true' }, { env });

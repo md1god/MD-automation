@@ -21,3 +21,18 @@ test('fallback text fits the limit and ends with the link', () => {
   const t = fallbackText({ h1: 'أداة', description: 'كلمة '.repeat(200) }, 'https://mdm1.org/apps/x.html');
   assert.ok(glen(t) <= 270); assert.ok(t.endsWith('https://mdm1.org/apps/x.html'));
 });
+
+import { todaysPack } from '../auto.mjs';
+test('todaysPack uses the ready pack for today and rejects bad ones', async () => {
+  const today = new Date().toISOString().slice(0, 10);
+  const url = 'https://mdm1.org/apps/demo.html';
+  const apps = [{ slug: 'demo' }];
+  const ok = async () => ({ ok: true, json: async () => ({ items: [{ date: today, url, posts: { x: `نص تجريبي ${url}` } }] }) });
+  const got = await todaysPack(apps, ok);
+  assert.equal(got.app.slug, 'demo');
+  const noLink = async () => ({ ok: true, json: async () => ({ items: [{ date: today, url, posts: { x: 'no link' } }] }) });
+  assert.equal(await todaysPack(apps, noLink), null);
+  const old = async () => ({ ok: true, json: async () => ({ items: [{ date: '2000-01-01', url, posts: { x: url } }] }) });
+  assert.equal(await todaysPack(apps, old), null);
+  assert.equal(await todaysPack(apps, async () => { throw new Error('x'); }), null);
+});
