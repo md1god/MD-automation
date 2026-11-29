@@ -1,0 +1,38 @@
+name: Preview new tool ideas (no publishing)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  models: read
+jobs:
+  preview:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: pip install -r md1_global_agent/requirements.txt
+      - name: Install OpenCode CLI (free models only work from inside OpenCode)
+        run: npm install -g opencode-ai@1.19.4
+      - name: Fetch demand signals and ask the model for ideas (printed only)
+        working-directory: md1_global_agent
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, tempfile, yaml
+          from pathlib import Path
+          from publish import idea_source as s, tool_page
+          from builder.planner import complete
+          s.QUEUE = Path(tempfile.mkdtemp()) / "q.json"
+          sig = s.gather_signals()
+          print("signals:", len(sig)); [print(" -", t) for t in sig[:8]]
+          llm = yaml.safe_load(open("config.yaml", encoding="utf-8")).get("llm", {})
+          n = s.refill(complete, llm, {x for x, _ in tool_page.IDEAS})
+          print("ideas accepted:", n)
+          for slug, idea in s.load_queue(): print(" *", slug, "|", idea)
+          PY
