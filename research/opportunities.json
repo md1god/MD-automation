@@ -670,6 +670,25 @@
       "found_at": "2026-11-26T15:29:14.934097+00:00"
     },
     {
+      "name": "GaugeFit Pattern Printer",
+      "field": "crochet, knitting and sewing pattern utilities",
+      "summary": "A free web tool that turns a maker's swatch gauge and body measurements into a printable crochet/sewing pattern with row counts, increases, decreases, a test square and tiled PDF output.",
+      "why_now": "Alura's November 26 Etsy trend page shows 'crochet ornaments pattern pdf' at 28,346 searches/month (+231%) and 'crochet christmas decor pdf' at 32,358 (+206%); app estimates put YarnPal at $116.5K-$889.6K gross in-app spend in the last 30 days and Appto says the open angle is calculating patterns for the user's own measurements instead of reselling pattern libraries.",
+      "monetization": "Free one-pattern generator; charge $5-$12 per expanded pattern pack, $6-$12/month for unlimited patterns, project storage and print history.",
+      "evidence": [
+        "https://www.alura.io/tools/what-to-sell-on-etsy",
+        "https://appto.store/ideas/crochet-app",
+        "https://appgazers.com/reports/apps/ios-6738537088"
+      ],
+      "how_searched": [
+        "Etsy marketplace trend tool",
+        "App Store revenue estimation report",
+        "app niche teardown with launch-date and ranking data"
+      ],
+      "score": 86.0,
+      "found_at": "2026-11-29T08:54:26.603560+00:00"
+    },
+    {
       "name": "Glossa (live AI translation for church services)",
       "field": "event/live translation",
       "summary": "Live AI translation of sermons and Christian events into 100+ languages; listeners hear/read on their phones via QR code, no headsets.",
@@ -3465,6 +3484,25 @@
       "found_at": "2026-11-26T15:29:23.473904+00:00"
     },
     {
+      "name": "PlayRoute Guaranteed Plays",
+      "field": "indie browser-game discovery",
+      "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
+      "why_now": "Foundplay reported $755 from 38 sales in three weeks, sponsored spots sold out 15 days ahead and the price rose to $15 for 30 plays; its press page showed 3,888 games, 252,779 plays since October 8 and 517 new games in the prior seven days.",
+      "monetization": "Free creator listings; paid guaranteed-play packages, featured collections and weekly sponsor slots.",
+      "evidence": [
+        "https://1dea.io/traction/monthly/2026-11",
+        "https://smalloffice.space/case-755-in-sales-three-weeks-in",
+        "https://foundplay.io/press"
+      ],
+      "how_searched": [
+        "Reddit revenue aggregation",
+        "small-business operations case brief",
+        "product press and live statistics page"
+      ],
+      "score": 72.0,
+      "found_at": "2026-11-29T08:54:27.614685+00:00"
+    },
+    {
       "name": "AI niche-directory website builder: one sentence to a live, monetized directory",
       "field": "Web publishing / no-code builders",
       "summary": "A web tool that turns a one-sentence idea (like 'wedding vendors in Texas') into a live, SEO-ready directory with listings, categories and built-in payment collection, letting owners charge businesses for placement. Directify was acquired for $85K and keeps growing under its new owner.",
@@ -4085,6 +4123,26 @@
       ],
       "score": 68.0,
       "found_at": "2026-11-23T21:30:44.655439+00:00"
+    },
+    {
+      "name": "PID Checkout Guard",
+      "field": "EU customs compliance for e-commerce sellers",
+      "summary": "A free CSV and listing auditor that checks M-PID, NS-PID and S-PID/GTIN fields before carriers reject EU-bound shipments, with exception-code guidance for products without barcodes.",
+      "why_now": "EU product identifiers became mandatory on November 1, 2026; Spain described a transitional 'PID unavailable' allowance only until January 31, 2027, and eBay sellers were still asking how to enter NS-PIDs or custom item specifics in November 2026.",
+      "monetization": "Free single-file checker; €19 batch reports, €49/month seller dashboard and carrier-specific export templates.",
+      "evidence": [
+        "https://taxation-customs.ec.europa.eu/news/product-identifiers-e-commerce-imports-mandatory-1-november-2026-2026-11-03_en",
+        "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/novedades/2026/noviembre/13/enfoque-colaborativo-pragmatico-sobre-obligatoriedad-pid.html",
+        "https://community.ebay.com/forum/announcements-57928/topic/eu-customs-update-new-product-identifier-requirements-483242/",
+        "https://community.ebay.co.uk/forum/member-to-member-support-26/topic/how-do-i-add-eu-pid-ns-pid-codes-to-listings-57818/"
+      ],
+      "how_searched": [
+        "European Commission customs announcement",
+        "national tax authority guidance",
+        "eBay seller announcement and support forum"
+      ],
+      "score": 68.0,
+      "found_at": "2026-11-29T08:54:29.452986+00:00"
     },
     {
       "name": "Marketplace of skill packs and style kits for AI coding agents",
@@ -5548,6 +5606,24 @@
       "found_at": "2026-11-24T17:54:25.622316+00:00"
     },
     {
+      "name": "InboxClean Sender",
+      "field": "newsletter infrastructure and email deliverability",
+      "summary": "A free web tool that preflights lists, DKIM/SPF/DMARC, spam-trap risk and cold-email contamination before send, then offers clean low-cost sending for small newsletters.",
+      "why_now": "MailCheap reached $3,500 MRR in about six weeks while rejecting roughly half of senders to protect deliverability; beehiiv crossed $3M MRR and was adding about $100K every 2.5 weeks, while citing AI eating search traffic and weaker social feeds as reasons creators want owned audiences.",
+      "monetization": "Free list/domain preflight; $19/month clean sending tier, per-email overages and paid deliverability reports.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/marc-lou-says-his-newsletter-tool-grew-faster-than-his-analytics-tool-s9goWpov6eccRhIql46p",
+        "https://www.indiehackers.com/post/tech/beehiiv-took-nine-months-to-add-its-third-1m-in-mrr-AfyfAW3nLIaUPTpr856T"
+      ],
+      "how_searched": [
+        "Indie Hackers revenue reports",
+        "founder X-thread summaries",
+        "newsletter platform MRR milestone reporting"
+      ],
+      "score": 54.7,
+      "found_at": "2026-11-29T08:54:26.714321+00:00"
+    },
+    {
       "name": "Multiplayer browser edu-game: parkour courses gated by times-tables quizzes",
       "field": "EdTech / browser games",
       "summary": "A free browser-based multiplayer parkour game where multiplication quizzes gate progression — the Roblox 'obby' genre moved to the web for classrooms and homes. 3x3 Speed Escape is currently exploding in search demand.",
@@ -5814,75 +5890,6 @@
       ],
       "score": 52.7,
       "found_at": "2026-11-14T17:16:19.729991+00:00"
-    },
-    {
-      "name": "GeoSports / GeoGames",
-      "field": "Daily web games",
-      "summary": "Free daily geography game where players tap a map for sports clues, with shareable scores and niche spin-offs like GeoHistory and GeoFooty.",
-      "why_now": "Shareable daily games spread through group chats and social feeds; the founder reports about 700,000 monthly active users and roughly $40,000/month within months of launch.",
-      "monetization": "Programmatic ads (about $30,000-$35,000/month) plus a $4.99/month or $39.99/year Pro plan with about 1,800 subscribers and $0 marketing spend.",
-      "evidence": [
-        "https://www.sportico.com/business/tech/2026/geosports-trivia-game-creator-viral-wordle-1234901573/",
-        "https://finance.biggo.com/podcast/8741b4bfb38c2632"
-      ],
-      "how_searched": [
-        "sports business reporting",
-        "founder interview summary"
-      ],
-      "score": 52.7,
-      "found_at": "2026-11-17T13:40:06.461492+00:00"
-    },
-    {
-      "name": "Link-native event pages with built-in ticket payments",
-      "field": "Events / social planning",
-      "summary": "Build a free themed RSVP page and share-by-link event planner, then add paid host tools for tiered tickets, capacity limits, QR check-in, guest messaging and lightweight add-ons.",
-      "why_now": "Airbridge estimated Partiful at $542K/mo revenue and 600K monthly downloads as of October 2026, up 78.9% and 50% versus the prior period, with 270.9K 5-star ratings; WIRED reported in June 2026 that Partiful began taking in-app ticket payments and a cut of sales.",
-      "monetization": "Ticket-platform cut, Partiful Plus at $4.99/mo, add-ons at $1.99-$9.90, and optional host upgrades for pages, analytics and guest communication.",
-      "evidence": [
-        "https://www.airbridge.io/en/app-revenue/partiful",
-        "https://www.wired.com/story/partiful-is-putting-ticket-payments-on-its-platform/"
-      ],
-      "how_searched": [
-        "websearch: fast-growing event invitation apps monetizing tickets",
-        "webfetch: Airbridge revenue teardown and WIRED monetization report"
-      ],
-      "score": 52.7,
-      "found_at": "2026-11-19T21:41:39.055107+00:00"
-    },
-    {
-      "name": "Template render API and MCP layer for AI agents",
-      "field": "Developer tools / AI agent infrastructure",
-      "summary": "Build a free browser-based template renderer for agents that turns structured data into branded images, PDFs, carousels, and short videos through a simple API or MCP-style tool interface.",
-      "why_now": "Orshot's open dashboard shows 48,250 users, +18,405 this month, 1.76M lifetime renders, 682.9k renders in 91 days, $11,827 MRR with +$3,462 new this month, and 36% of renders coming from AI agents over MCP; RunsBy independently tracked MRR rising from $2,260 on Jan 7, 2026 to $12,154 on Nov 24, 2026.",
-      "monetization": "Free template editor and low-volume renders; paid API usage, team brand kits, storage, premium templates, and higher-rate agent tool calls.",
-      "evidence": [
-        "https://orshot.com/open",
-        "https://www.runsby.ai/b/orshot.html"
-      ],
-      "how_searched": [
-        "open startup API template image PDF video generation November 2026",
-        "RunsBy Orshot MRR history 2026",
-        "AI agent MCP render API revenue dashboard"
-      ],
-      "score": 52.7,
-      "found_at": "2026-11-28T11:49:17.881126+00:00"
-    },
-    {
-      "name": "Prompt-to-UI design generator (AI Designer model)",
-      "field": "Design tools / AI UI",
-      "summary": "Web tool that generates polished UI screens, logos, brand kits and images from short text prompts.",
-      "why_now": "Stripe-verified MRR reached $8.3K from 288 subscriptions; founder reports growth from under $1K to $9.5K MRR in about 30 days.",
-      "monetization": "Freemium subscriptions; reported $8.3K MRR and $85K+ all-time revenue.",
-      "evidence": [
-        "https://trustmrr.com/startup/ai-designer",
-        "https://theaireceipts.com/case-studies/ai-designer/"
-      ],
-      "how_searched": [
-        "Stripe-verified revenue directory",
-        "AI revenue case study"
-      ],
-      "score": 52.0,
-      "found_at": "2026-11-11T06:38:38.618206+00:00"
     }
   ]
 }
