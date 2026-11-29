@@ -9,7 +9,7 @@ This worker runs in the company's own `MD-automation` GitHub repository. It clai
 3. In this repository's Actions secrets/variables configure:
    - `OFFICE_RELAY_URL` — the deployed `office-relay` function URL.
    - `SUPABASE_PUBLISHABLE_KEY` (or `SUPABASE_ANON_KEY`) — the matching public key.
-   - `OFFICE_QUEUE_SECRET` — the same queue secret configured in Supabase Edge Function secrets and the existing deterministic queue runner.
+   - `OFFICE_AI_WORKER_SECRET` — the same queue secret configured in Supabase Edge Function secrets and the existing deterministic queue runner.
    - `OFFICE_OWNER_USER_ID` — the one Google-authenticated Supabase user UUID belonging to the company owner.
    - At least one provider key: `OPENCODE_API_KEY` (or existing `OPENCODE`), `GROQ_API_KEY`, or `OPENROUTER_API_KEY`.
 4. In Supabase Edge Function Secrets, also set `OFFICE_AI_OWNER_USER_ID` to the same owner UUID. The relay checks this value before it lets the worker claim or finish AI jobs.
