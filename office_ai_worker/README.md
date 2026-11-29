@@ -12,7 +12,9 @@ This worker runs in the company's own `MD-automation` GitHub repository. It clai
    - `OFFICE_QUEUE_SECRET` — the same queue secret configured in Supabase Edge Function secrets and the existing deterministic queue runner.
    - `OFFICE_OWNER_USER_ID` — the one Google-authenticated Supabase user UUID belonging to the company owner.
    - At least one provider key: `OPENCODE_API_KEY` (or existing `OPENCODE`), `GROQ_API_KEY`, or `OPENROUTER_API_KEY`.
-4. In Office, sign in with the same Google account on each device and configure the encrypted Sync Secret in the local vault on both devices. Keep it identical; it is not sent to GitHub.
+4. In Supabase Edge Function Secrets, also set `OFFICE_AI_OWNER_USER_ID` to the same owner UUID. The relay checks this value before it lets the worker claim or finish AI jobs.
+5. In this repo's Actions variables, set `OFFICE_AI_WORKER_ENABLED=true` only after steps 1–4 and the provider spending cap are configured.
+6. In Office, sign in with the same Google account on each device and configure the encrypted Sync Secret in the local vault on both devices. Keep it identical; it is not sent to GitHub.
 
 Never put provider keys in the browser's public config or Supabase Edge Function secrets. They are read only by this owner's GitHub Actions job.
 
@@ -30,4 +32,4 @@ The existing deterministic `office_task_queue` remains separate and is not modif
 
 ## Cost guard
 
-The worker handles at most one task per 30-minute run. OpenCode Zen is usage-based (not inherently free); set a spending cap in the provider account before enabling unattended jobs. The worker does not set or change billing limits.
+The scheduled worker is disabled until `OFFICE_AI_WORKER_ENABLED=true`; after enablement it handles at most one task per 30-minute run. OpenCode Zen is usage-based (not inherently free); set a spending cap in the provider account before enabling unattended jobs. The worker does not set or change billing limits.
