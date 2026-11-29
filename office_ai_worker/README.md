@@ -9,10 +9,10 @@ This worker runs in the company's own `MD-automation` GitHub repository. It clai
 3. In this repository's Actions secrets/variables configure:
    - `OFFICE_RELAY_URL` — the deployed `office-relay` function URL.
    - `SUPABASE_PUBLISHABLE_KEY` (or `SUPABASE_ANON_KEY`) — the matching public key.
-   - `OFFICE_AI_WORKER_SECRET` — the same queue secret configured in Supabase Edge Function secrets and the existing deterministic queue runner.
+   - `OFFICE_AI_WORKER_SECRET` — a new dedicated secret; keep it separate from `OFFICE_QUEUE_SECRET`.
    - `OFFICE_OWNER_USER_ID` — the one Google-authenticated Supabase user UUID belonging to the company owner.
    - At least one provider key: `OPENCODE_API_KEY` (or existing `OPENCODE`), `GROQ_API_KEY`, or `OPENROUTER_API_KEY`.
-4. In Supabase Edge Function Secrets, also set `OFFICE_AI_OWNER_USER_ID` to the same owner UUID. The relay checks this value before it lets the worker claim or finish AI jobs.
+4. In Supabase Edge Function Secrets, set `OFFICE_AI_WORKER_SECRET` to the same new secret from step 3, and set `OFFICE_AI_OWNER_USER_ID` to the same owner UUID. Keep `OFFICE_AI_WORKER_SECRET` separate from the deterministic queue's `OFFICE_QUEUE_SECRET`.
 5. In this repo's Actions variables, set `OFFICE_AI_WORKER_ENABLED=true` only after steps 1–4 and the provider spending cap are configured.
 6. In Office, sign in with the same Google account on each device and configure the encrypted Sync Secret in the local vault on both devices. Keep it identical; it is not sent to GitHub.
 
