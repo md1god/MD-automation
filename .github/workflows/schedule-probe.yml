@@ -4,10 +4,17 @@ on:
     - cron: '*/5 * * * *'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
+  checks: read
+  actions: write
+concurrency:
+  group: schedule-probe
+  cancel-in-progress: false
 jobs:
   probe:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Probe
         run: echo "schedule probe $(date -u +%FT%TZ)"
