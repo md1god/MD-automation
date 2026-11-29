@@ -17,7 +17,7 @@ from typing import Any
 
 RELAY_URL = os.environ.get("OFFICE_RELAY_URL", "").rstrip("/")
 PUBLIC_KEY = os.environ.get("SUPABASE_PUBLISHABLE_KEY", "")
-QUEUE_SECRET = os.environ.get("OFFICE_QUEUE_SECRET", "")
+QUEUE_SECRET = os.environ.get("OFFICE_AI_WORKER_SECRET", "")
 OWNER_ID = os.environ.get("OFFICE_OWNER_USER_ID", "")
 ZEN_KEY = os.environ.get("OPENCODE_API_KEY", "")
 GROQ_KEY = os.environ.get("GROQ_API_KEY", "")
