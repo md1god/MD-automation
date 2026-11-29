@@ -65,7 +65,7 @@ def relay(action: str, extra: dict[str, Any]) -> dict[str, Any]:
         RELAY_URL, "POST",
         {
             "apikey": PUBLIC_KEY,
-            "x-office-queue-secret": QUEUE_SECRET,
+            "x-office-ai-worker-secret": QUEUE_SECRET,
         },
         {"action": action, **extra},
         timeout=30,
