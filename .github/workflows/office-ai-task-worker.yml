@@ -55,6 +55,9 @@ jobs:
           fi
           echo "Owner-scoped relay and provider configuration is present."
 
+      - name: Test worker response parsing
+        run: python -m unittest discover -s office_ai_worker -p 'test_*.py'
+
       - name: Process queued AI tasks
         env:
           OFFICE_RELAY_URL: ${{ vars.OFFICE_RELAY_URL || secrets.OFFICE_RELAY_URL }}
