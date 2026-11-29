@@ -241,6 +241,28 @@
       "found_at": "2026-10-25T06:14:01.064343+00:00"
     },
     {
+      "name": "Apple Business free place card on Apple Maps",
+      "url": "https://business.apple.com/support/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Claim or create an Apple Business place card, add the website, category, contact details, photos, and location/service information, then verify and improve the card using Apple's Maps promotion guide.",
+      "rules_and_risks": "Best for real businesses and virtual businesses that can accurately represent themselves; check country availability; no public place-card API was found in the opened docs; paid ads are separate.",
+      "why_it_works": "Apple's Newsroom says Apple Business launched April 14, 2026, is free, and helps businesses reach customers across Apple Maps, Mail, Wallet, Siri, and other Apple services; the FAQ says virtual businesses are eligible.",
+      "evidence": [
+        "https://business.apple.com/support/",
+        "https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/",
+        "https://support.apple.com/guide/business/promote-your-business-on-apple-maps-axm0ea9f3f95/web"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for new 2026 free Apple business discovery surfaces",
+        "webfetch of Apple Newsroom, Apple Business FAQ, and Apple Maps guide"
+      ],
+      "score": 85.0,
+      "found_at": "2026-11-29T18:17:55.201730+00:00"
+    },
+    {
       "name": "Google Search Console: sitemap submission, URL inspection & Search generative-AI inclusion control",
       "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
       "kind": "search",
@@ -810,6 +832,28 @@
       ],
       "score": 74.0,
       "found_at": "2026-11-24T06:15:13.490631+00:00"
+    },
+    {
+      "name": "Lemmy federated community posts with official API",
+      "url": "https://join-lemmy.org/docs/users/01-getting-started.html",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Choose an active Lemmy instance, create an account manually, find relevant communities, submit useful posts with a clear title and canonical URL, and optionally use the official API v4 for compliant posting.",
+      "rules_and_risks": "Community-specific moderation applies; avoid spam and drive-by link drops; v4 is in open beta with renamed endpoints; account creation is per-instance and manual.",
+      "why_it_works": "Lemmy is federated, so posts and votes can surface across instances; the official docs describe community participation and an official API, and 2026 release notes cover the 1.0 open beta.",
+      "evidence": [
+        "https://join-lemmy.org/docs/users/01-getting-started.html",
+        "https://join-lemmy.org/docs/contributors/09-api-v4.html",
+        "https://join-lemmy.org/news/2026-05-19_-_Open_beta_testing_for_Lemmy_1.0.0"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for federated community platforms with open APIs",
+        "webfetch of official Lemmy user, API, and release docs"
+      ],
+      "score": 74.0,
+      "found_at": "2026-11-29T18:18:01.640863+00:00"
     },
     {
       "name": "Reddit: niche subreddits where your users already gather",
@@ -1921,6 +1965,27 @@
       "found_at": "2026-11-24T06:15:11.369284+00:00"
     },
     {
+      "name": "Google Business Profile free Maps and Search listing",
+      "url": "https://support.google.com/business/answer/7039811?hl=en",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create or claim a Business Profile with a Google Account, verify the business, add website/booking/social links, photos, hours, services, and collect real reviews.",
+      "rules_and_risks": "Only for storefront or service-area businesses with in-person contact; online-only businesses and rental/sale properties are not eligible; no public creation API was found in the opened docs; avoid false hours, keyword stuffing, and fake reviews.",
+      "why_it_works": "Official help says a Business Profile lets a business manage how it appears on Maps and Search at no charge, display a website and contact details, interact with customers, and direct users to website or booking links.",
+      "evidence": [
+        "https://support.google.com/business/answer/7039811?hl=en",
+        "https://support.google.com/business/answer/3038177?hl=en"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for official Google local free listing rules",
+        "webfetch of Google Business Profile help pages"
+      ],
+      "score": 56.0,
+      "found_at": "2026-11-29T18:17:55.598879+00:00"
+    },
+    {
       "name": "Opera add-ons",
       "url": "https://help.opera.com/en/extensions/publishing-guidelines/",
       "kind": "platform",
@@ -2172,6 +2237,27 @@
       ],
       "score": 52.0,
       "found_at": "2026-11-24T06:15:12.170468+00:00"
+    },
+    {
+      "name": "Microsoft Edge Add-ons extension publishing",
+      "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Register as a Microsoft Edge extension developer in Partner Center, create a Microsoft account, enroll in the Edge program, then publish a real browser extension that links back to the site.",
+      "rules_and_risks": "Extension-only; individual or company registration is manual and verified; publisher display name must be available and rights-cleared; follow Microsoft Edge review and developer agreement rules.",
+      "why_it_works": "Microsoft's docs say there is no registration fee for submitting extensions to the Microsoft Edge program and that publishing goes to the Microsoft Edge Add-ons website.",
+      "evidence": [
+        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
+        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/publish-extension"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for browser extension stores with no registration fee",
+        "webfetch of Microsoft Edge developer registration and publishing docs"
+      ],
+      "score": 51.3,
+      "found_at": "2026-11-29T18:17:56.360280+00:00"
     },
     {
       "name": "Apple Business (formerly Business Connect)",
@@ -2549,6 +2635,27 @@
       ],
       "score": 42.7,
       "found_at": "2026-11-13T00:30:53.365704+00:00"
+    },
+    {
+      "name": "Stack Exchange answer-first presence with official API",
+      "url": "https://api.stackexchange.com/docs",
+      "kind": "tactic",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Use the official API to find high-intent unanswered questions by tag, then answer manually with a complete solution and include a website link only when it directly supports the answer.",
+      "rules_and_risks": "Disclose affiliation; do not talk about the product or site too much; links must support the answer; posting only where you can sell will be treated as spam; API clients must respect throttles.",
+      "why_it_works": "Stack Overflow's help page says good relevant answers with limited links are acceptable, and the API docs provide official free read/write endpoints plus authentication for Stack Exchange sites.",
+      "evidence": [
+        "https://api.stackexchange.com/docs",
+        "https://stackoverflow.com/help/promotion"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for official Q&A APIs and anti-spam rules",
+        "webfetch of Stack Exchange API docs and Stack Overflow promotion help"
+      ],
+      "score": 42.7,
+      "found_at": "2026-11-29T18:18:02.516815+00:00"
     },
     {
       "name": "Mastodon (fediverse, fully documented free API)",
@@ -3139,6 +3246,26 @@
       "found_at": "2026-11-10T18:18:15.777251+00:00"
     },
     {
+      "name": "Google News automatic web discovery for eligible news pages",
+      "url": "https://support.google.com/news/publisher-center/answer/9606634?hl=en",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Publish eligible news content on a crawlable public URL and let Google discover it algorithmically; do not create a Publisher Center account or submit the site just for basic inclusion.",
+      "rules_and_risks": "News-only tactic; articles must meet Google News content policies and site quality expectations; inclusion is not guaranteed; avoid republishing thin, deceptive, or syndicated spam.",
+      "why_it_works": "Official Google help says publishers do not need to submit their site to be eligible and that Google algorithmically discovers eligible news content through Search technologies.",
+      "evidence": [
+        "https://support.google.com/news/publisher-center/answer/9606634?hl=en"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for current Google News submission rules",
+        "webfetch of official Google News Publisher Help"
+      ],
+      "score": 29.3,
+      "found_at": "2026-11-29T18:17:53.787613+00:00"
+    },
+    {
       "name": "Telegram public channels via official Bot API",
       "url": "https://core.telegram.org/bots/api/",
       "kind": "platform",
@@ -3155,6 +3282,26 @@
       ],
       "score": 28.7,
       "found_at": "2026-10-16T13:02:17.091203+00:00"
+    },
+    {
+      "name": "Amazon Kindle Direct Publishing free ebook listing",
+      "url": "https://kdp.amazon.com/en_US/earn",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free KDP account, publish a useful ebook or web companion tied to the site's topic, then use accurate book metadata and description links to route readers to the canonical website.",
+      "rules_and_risks": "Only upload content you have rights to; metadata, cover, and description must be accurate; books pass review; sales and traffic are not guaranteed; account creation is manual.",
+      "why_it_works": "The official KDP page says Kindle Direct Publishing is free to use and reports $71.1 million in KDP Kindle+ author earnings for October, showing real marketplace scale.",
+      "evidence": [
+        "https://kdp.amazon.com/en_US/earn"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for free book publishing marketplaces",
+        "webfetch of official KDP earnings and program page"
+      ],
+      "score": 28.7,
+      "found_at": "2026-11-29T18:17:53.920041+00:00"
     },
     {
       "name": "Gumroad Discover",
@@ -3268,6 +3415,26 @@
       "found_at": "2026-10-24T06:13:20.807723+00:00"
     },
     {
+      "name": "SSRN free working-paper submission",
+      "url": "https://blog.ssrn.com/2025/11/20/welcome-to-ssrn/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Submit a genuine working paper or research note to the relevant SSRN series, link the canonical website from author/profile metadata where allowed, and use the SSRN paper page as a discovery surface.",
+      "rules_and_risks": "SSRN is not a journal; do not upload marketing copy disguised as research; claims, authorship, and rights must be accurate; academic review norms and moderation apply.",
+      "why_it_works": "SSRN's 2025 update says the service is free for early-stage research and that tens of thousands of researchers, educators, policymakers, and professionals use SSRN daily.",
+      "evidence": [
+        "https://blog.ssrn.com/2025/11/20/welcome-to-ssrn/"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for free scholarly preprint repositories with real readers",
+        "webfetch of official SSRN 2025 platform update"
+      ],
+      "score": 27.0,
+      "found_at": "2026-11-29T18:17:55.704652+00:00"
+    },
+    {
       "name": "BetaList",
       "url": "https://betalist.com/submit",
       "kind": "directory",
@@ -3303,6 +3470,26 @@
       ],
       "score": 26.7,
       "found_at": "2026-11-10T18:18:16.556220+00:00"
+    },
+    {
+      "name": "Google Play Books Partner Center free ebook distribution",
+      "url": "https://support.google.com/books/partner/answer/1079107?hl=en",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Join Google Play Books Partner Center, upload valid book files and metadata, set distribution countries and pricing, then use the book detail page to support the website's topic and brand.",
+      "rules_and_risks": "Book-focused, not a generic landing page; eBook availability is limited to certain countries and audiobooks to select partners; rights, metadata, and content policies apply.",
+      "why_it_works": "Official help says there is no cost to sell books on Google Play and that partners gain access to Google Play's base of users plus sales/tracking tools.",
+      "evidence": [
+        "https://support.google.com/books/partner/answer/1079107?hl=en"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for official free ebook distribution channels",
+        "webfetch of Google Play Books Partner Center help"
+      ],
+      "score": 26.7,
+      "found_at": "2026-11-29T18:17:55.874015+00:00"
     },
     {
       "name": "Firefox Add-ons (AMO)",
@@ -3380,6 +3567,26 @@
       "found_at": "2026-10-18T06:24:24.627195+00:00"
     },
     {
+      "name": "JetBrains Marketplace plugin listing",
+      "url": "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a JetBrains Marketplace vendor profile, accept the developer agreement, upload a useful plugin under 400 MB, provide an EULA, choose accurate tags, and link the plugin listing to the website.",
+      "rules_and_risks": "Only for genuine JetBrains-compatible plugins; approval criteria apply; tags and metadata must be accurate; spam or low-quality extensions will be ignored or rejected.",
+      "why_it_works": "Official upload docs describe the marketplace submission flow and explicitly say correct tags help users discover the plugin in a developer-focused ecosystem.",
+      "evidence": [
+        "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for official free developer marketplace publishing routes",
+        "webfetch of JetBrains Marketplace upload docs"
+      ],
+      "score": 26.0,
+      "found_at": "2026-11-29T18:17:55.954692+00:00"
+    },
+    {
       "name": "WordPress.org Theme Directory",
       "url": "https://wordpress.org/themes/getting-started/",
       "kind": "directory",
@@ -3451,6 +3658,26 @@
       ],
       "score": 25.0,
       "found_at": "2026-10-24T18:20:29.626267+00:00"
+    },
+    {
+      "name": "Baidu Ziyuan search resource platform URL push",
+      "url": "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Verify the site in Baidu Ziyuan, submit important URLs through 普通收录 or the official push API, use 快速抓取 for new pages, and monitor 索引量 and keyword data.",
+      "rules_and_risks": "Mainly useful for Chinese-language or China-facing pages; site verification and real-name/rate limits apply; do not push spammy, duplicate, or deceptive URLs.",
+      "why_it_works": "The official platform page documents crawl and index tools including 快速抓取, 普通收录, 移动适配, 死链提交, 索引量, 流量与关键词, 抓取频次, and Robots controls.",
+      "evidence": [
+        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for non-Western search engines with free URL submission",
+        "webfetch of official Baidu Ziyuan platform documentation"
+      ],
+      "score": 25.0,
+      "found_at": "2026-11-29T18:17:59.705751+00:00"
     },
     {
       "name": "daily.dev (Squads + Direct Posting + source feeds)",
@@ -3529,23 +3756,24 @@
       "found_at": "2026-11-10T18:18:16.861225+00:00"
     },
     {
-      "name": "JetBrains Marketplace plugin listing",
-      "url": "https://plugins.jetbrains.com/docs/intellij/publishing-plugin.html",
-      "kind": "directory",
+      "name": "Open VSX extension publishing",
+      "url": "https://raw.githubusercontent.com/wiki/eclipse/openvsx/Publishing-Extensions.md",
+      "kind": "platform",
       "requires_account": true,
       "official_free_api": true,
-      "how_to_use": "Create a JetBrains account, sign the plugin, log in to plugins.jetbrains.com > Profile > Add new plugin and upload the ZIP (first upload is manual). Afterwards generate a Personal Access Token and automate new versions with the Gradle publishPlugin task; put your site/docs link in the marketplace description.",
-      "rules_and_risks": "Manual account and first upload required; automated checks, Plugin Verifier compatibility checks and human review with no guaranteed timeframe (~3-4 working days per reviewer report); name ≤30 chars and must not contain 'Plugin'/'IntelliJ'/'JetBrains', custom 40x40 SVG logo, English description, working links, EULA and privacy policy if collecting data. Only relevant if you ship an IDE plugin.",
-      "why_it_works": "The plugin appears in a searchable marketplace inside IntelliJ-family IDEs, reaching developers at the moment they look for tooling; free publishing plus Gradle token automation makes repeat distribution cheap.",
+      "how_to_use": "Create an Eclipse account, link GitHub authorization, sign the Publisher Agreement, verify namespace ownership, and publish a real editor extension with the ovsx CLI.",
+      "rules_and_risks": "Do not publish extensions you do not own or maintain; namespace/ownership checks apply; account and agreement steps are manual.",
+      "why_it_works": "The official publishing guide describes Open VSX as a public registry managed by the Eclipse Foundation and documents a free CLI/API-based publishing flow.",
       "evidence": [
-        "https://plugins.jetbrains.com/docs/intellij/publishing-plugin.html"
+        "https://raw.githubusercontent.com/wiki/eclipse/openvsx/Publishing-Extensions.md"
       ],
       "how_searched": [
-        "websearch: JetBrains Marketplace publish plugin official documentation free account upload",
-        "webfetch: opened official publishing docs and marketplace approval guidelines (page dated 25 Nov 2026)"
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for open VS Code-compatible extension registries",
+        "webfetch of official Open VSX publishing guide"
       ],
-      "score": 24.7,
-      "found_at": "2026-11-27T00:46:32.296309+00:00"
+      "score": 24.3,
+      "found_at": "2026-11-29T18:18:01.722453+00:00"
     },
     {
       "name": "Hacker News: Show HN and story submissions",
@@ -3716,6 +3944,26 @@
       ],
       "score": 23.7,
       "found_at": "2026-10-07T18:25:24.946569+00:00"
+    },
+    {
+      "name": "Google Dataset Search structured data",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Add valid Dataset or DataCatalog structured data to real dataset pages, include DataDownload distributions, name, description, identifier, license, and test with Google's structured-data tooling.",
+      "rules_and_risks": "Only mark up actual datasets or data catalogs; do not label ordinary articles as datasets; eligibility and ranking are not guaranteed.",
+      "why_it_works": "Official Google docs say Dataset, DataCatalog, and DataDownload structured data helps Google better understand dataset pages and makes datasets easier to find in Google Dataset Search.",
+      "evidence": [
+        "https://developers.google.com/search/docs/appearance/structured-data/dataset"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for official free search surfaces using structured data",
+        "webfetch of Google Search Central dataset structured-data docs"
+      ],
+      "score": 23.7,
+      "found_at": "2026-11-29T18:18:02.123127+00:00"
     },
     {
       "name": "Dev.to (Forem) cross-publishing via the official Forem API",
@@ -3938,6 +4186,26 @@
       ],
       "score": 23.3,
       "found_at": "2026-11-13T00:30:52.134631+00:00"
+    },
+    {
+      "name": "Figshare free research repository item",
+      "url": "https://info.figshare.com/researchers/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free researcher account, upload a genuine dataset, figure, code package, report, or other research output, add precise metadata, and link the item to the website.",
+      "rules_and_risks": "Use for research outputs, not generic advertising; respect rights, ethics, licenses, and embargo rules; poor metadata reduces discovery.",
+      "why_it_works": "Figshare's official researcher page says Figshare.com is a free generalist repository platform and has provided individual researchers a free place to share, showcase, and manage research outputs for over a decade.",
+      "evidence": [
+        "https://info.figshare.com/researchers/"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for free generalist research repositories",
+        "webfetch of official Figshare researcher page"
+      ],
+      "score": 23.3,
+      "found_at": "2026-11-29T18:18:02.236016+00:00"
     },
     {
       "name": "Bluesky starter packs + custom feeds for your niche",
@@ -4492,6 +4760,26 @@
       ],
       "score": 20.7,
       "found_at": "2026-11-10T18:18:18.231213+00:00"
+    },
+    {
+      "name": "Internet Archive public item upload",
+      "url": "https://help.archive.org/help/first-time-using-the-internet-archive-start-here/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free account, upload a legitimate public artifact such as a document, video, audio, dataset, or software package, add metadata and a canonical website URL, and use the stable item page for discovery.",
+      "rules_and_risks": "Only upload material you can legally publish; avoid spam, malware, private data, and misleading metadata; uploads require manual account creation.",
+      "why_it_works": "The Internet Archive describes itself as a nonprofit digital library where everything is free and lists media collections including books, music, video, and research papers.",
+      "evidence": [
+        "https://help.archive.org/help/first-time-using-the-internet-archive-start-here/"
+      ],
+      "how_searched": [
+        "gap analysis against the provided ALREADY KNOWN list",
+        "websearch for free public digital-library hosting",
+        "webfetch of official Internet Archive getting-started help"
+      ],
+      "score": 20.7,
+      "found_at": "2026-11-29T18:18:03.810252+00:00"
     },
     {
       "name": "Yandex Webmaster",

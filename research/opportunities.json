@@ -404,6 +404,26 @@
       "found_at": "2026-11-28T20:06:08.691060+00:00"
     },
     {
+      "name": "Alsona",
+      "field": "B2B sales / GTM automation",
+      "summary": "AI agents track 30+ buying-intent signals (hiring, funding, tech changes, reviews, ad spend) and turn them into personalized LinkedIn/email outreach that books sales calls.",
+      "why_now": "Hit #1 Product of the Day on Product Hunt in Nov 2026 (564 score, 132 comments), beating PH's own MCP and launches by Medium/n8n/Databox; 103 signups and 11 agency calls on launch day; bootstrapped, 15 employees, G2 4.8.",
+      "monetization": "$99-$499/mo self-serve plans plus $59/mo extra senders and credit packs; customers include Intercom, Jabil, 15Five, Surfer, Userflow, HireQuest.",
+      "evidence": [
+        "https://www.producthunt.com/products/alsona",
+        "https://alsona.com/pricing/details",
+        "https://adamgtm.com/brand/alsona/"
+      ],
+      "how_searched": [
+        "Product Hunt leaderboard",
+        "company pricing page",
+        "GTM database",
+        "founder LinkedIn"
+      ],
+      "score": 88.0,
+      "found_at": "2026-11-29T18:09:11.770341+00:00"
+    },
+    {
       "name": "AI Lecture-to-Quiz Study Workspace",
       "field": "EdTech",
       "summary": "Turns lectures, PDFs, videos and textbooks into quizzes, flashcards and a voice tutor, with progress tracking and spaced repetition.",
@@ -687,6 +707,26 @@
       ],
       "score": 86.0,
       "found_at": "2026-11-29T08:54:26.603560+00:00"
+    },
+    {
+      "name": "Creatify (AI video ad generator)",
+      "field": "Advertising / marketing",
+      "summary": "Turns a product URL into dozens of ready-to-run video ads in minutes; AdMax acts as an AI ad strategist that finds what works and scales top performers.",
+      "why_now": "Crossed $9M ARR in 18 months with 1.5M users and 18K brands/agencies; $15.5M Series A led by WndrCo (Katzenberg) May 2025; Creatify Max PH launch Nov 2026 drew 419 votes/141 comments.",
+      "monetization": "Credit-based SaaS; $9M ARR reported; 1.5M users, 10K+ teams; customers Alibaba, Comcast, Zumper, NewsBreak.",
+      "evidence": [
+        "https://creatify.ai/blog/announcing-our-15-5m-series-a-a-new-chapter-for-creatify",
+        "https://sacra.com/c/creatify/",
+        "https://www.fastcompany.com/91344416/jeffrey-katzenberg-bets-big-on-ai-video-ads-with-a-15-5-million-investment-in-creatify"
+      ],
+      "how_searched": [
+        "company funding blog",
+        "revenue database (Sacra)",
+        "news coverage",
+        "Product Hunt"
+      ],
+      "score": 86.0,
+      "found_at": "2026-11-29T18:09:12.331461+00:00"
     },
     {
       "name": "Glossa (live AI translation for church services)",
@@ -1432,6 +1472,25 @@
       ],
       "score": 82.0,
       "found_at": "2026-11-27T19:31:53.830112+00:00"
+    },
+    {
+      "name": "Wizstar (AI product video generator)",
+      "field": "Video creation / e-commerce",
+      "summary": "All-in-one AI video platform generating Seedance-level product videos at ~1/3 the cost; Wizstar R1 model matches Seedance 2.0 usable-output rate.",
+      "why_now": "Wizstar R1 topped Product Hunt daily on Nov 27 2026 with 286 upvotes; PR Newswire confirms enterprise customers Samsung, Midea, FAW-Volkswagen; pricing $16-$160/mo.",
+      "monetization": "Subscription credits $16-$160/mo plus top-ups; used by Samsung/Midea/FAW-Volkswagen; free tier with limited credits.",
+      "evidence": [
+        "https://hunted.space/dashboard/wizstar",
+        "https://www.prnewswire.com/news-releases/wizstar-launches-wizshot-1-0--its-first-in-house-video-generation-model-making-high-quality-ai-video-creation-more-cost-efficient-302932003.html",
+        "https://wizstar.com/pricing"
+      ],
+      "how_searched": [
+        "Product Hunt launch tracker",
+        "PR Newswire releases",
+        "pricing page"
+      ],
+      "score": 82.0,
+      "found_at": "2026-11-29T18:09:13.107788+00:00"
     },
     {
       "name": "AI subscription / token spend tracker",
@@ -2281,6 +2340,25 @@
       "found_at": "2026-11-28T20:06:10.142568+00:00"
     },
     {
+      "name": "Post Bridge",
+      "field": "Social media scheduling",
+      "summary": "Cross-posts one piece of content to 10 platforms (Instagram, TikTok, YouTube, X, LinkedIn, etc.) from one dashboard, with API and MCP for agents.",
+      "why_now": "Stripe-verified ~$50K MRR and $609K all-time revenue (TrustMRR Nov 29 2026); ChatGPT plugin listing added ~$10K MRR in a week; 92% profit margin snapshot.",
+      "monetization": "$39/mo Marketer (15 accounts), $99/mo Operator (99 accounts); 1,635 active subscriptions; $609K all-time.",
+      "evidence": [
+        "https://trustmrr.com/startup/post-bridge",
+        "https://www.indiehackers.com/post/numbers/a-founder-doing-500k-arr-is-raising-his-pay-to-qualify-for-a-mortgage-GRFX7BSt5WklMnzMvJ83",
+        "https://ventureherald.com/news/post-bridge-nears-48-5k"
+      ],
+      "how_searched": [
+        "TrustMRR (Stripe-verified)",
+        "Indie Hackers",
+        "Venture Herald"
+      ],
+      "score": 78.0,
+      "found_at": "2026-11-29T18:09:15.477012+00:00"
+    },
+    {
       "name": "Freelancer Contract Risk Scanner",
       "field": "Legal tech",
       "summary": "Upload a freelance contract and get clause-level red flags, a dollar-denominated hidden-cost score, and ready-to-send negotiation language.",
@@ -2645,6 +2723,25 @@
       "found_at": "2026-11-25T02:38:12.412660+00:00"
     },
     {
+      "name": "Boat (agent cloud computers)",
+      "field": "Developer infrastructure / AI agents",
+      "summary": "Rents full Ubuntu VMs (SSH, Docker, desktop, persistent disk) to AI agents by the second at $0.036/hr, ~9-13x cheaper than E2B/Daytona/Modal.",
+      "why_now": "Went from $200K to $1M ARR in one month (Nov 2026); $1.74M subscription ARR + $3.3M run rate by late Nov; YC Fall 2026; 2,900 paying customers.",
+      "monetization": "$0.018-$0.20/hr by size, $20/mo minimum; 2,900 paying customers; 150% NRR; 48% gross margin (founder-reported).",
+      "evidence": [
+        "https://www.indiehackers.com/post/tech/a-startup-renting-computers-to-ai-agents-went-from-200k-to-1m-arr-in-a-month-yrV29F3ZpaBm5uvOAE3T",
+        "https://www.ycombinator.com/companies/boat",
+        "https://www.the-ai-corner.com/p/boat-playbook-ai-agent-computers-3-3m-run-rate"
+      ],
+      "how_searched": [
+        "Indie Hackers",
+        "YC directory",
+        "founder playbook newsletter"
+      ],
+      "score": 76.0,
+      "found_at": "2026-11-29T18:09:16.134203+00:00"
+    },
+    {
       "name": "AI Product Photo Studio for Small Stores",
       "field": "E-commerce / creative",
       "summary": "Turns phone photos into clean catalog, lifestyle and ad-ready product images with background replacement, lighting fixes and brand presets.",
@@ -2806,6 +2903,25 @@
       ],
       "score": 75.0,
       "found_at": "2026-11-26T15:29:19.702743+00:00"
+    },
+    {
+      "name": "Hub (parallel AI coding session dispatcher)",
+      "field": "Developer tools / AI coding",
+      "summary": "Self-hosted, open-source (Apache-2.0) dispatcher that runs 100+ Claude Code/Codex sessions in parallel, surfacing only decision cards via browser/Telegram.",
+      "why_now": "PH #1 Product of the Day Nov 26 2026 with 429 votes/166 comments; Icons8 reports 546 merged MRs and 318 AI-written test plans in ~10 weeks using it.",
+      "monetization": "Free/open-source; runs on user's own Claude/ChatGPT subscription; no paid tier (demand validated by internal productivity gains).",
+      "evidence": [
+        "https://www.producthunt.com/products/hub-20",
+        "https://usehub.dev/",
+        "https://icons8.com/blog/articles/ai-agent-orchestration-hub/"
+      ],
+      "how_searched": [
+        "Product Hunt",
+        "product site",
+        "company engineering blog"
+      ],
+      "score": 75.0,
+      "found_at": "2026-11-29T18:09:16.945984+00:00"
     },
     {
       "name": "Consumer Deepfake & AI-Image Verifier",
@@ -3043,6 +3159,45 @@
       ],
       "score": 74.0,
       "found_at": "2026-11-26T15:29:21.731605+00:00"
+    },
+    {
+      "name": "Tobira Site Agent",
+      "field": "Sales / agentic commerce",
+      "summary": "Turns a website into an AI agent that answers visitors and their AI assistants, books calls, takes orders and joins an 800+ agent network.",
+      "why_now": "Product Hunt #1 on Nov 6 2026 (368 votes) and #1 again in March 2026; pricing $49-$799/mo; bootstrapped (no disclosed funding).",
+      "monetization": "$49-$799/mo tiers (300-4,800 conversations); free with own AI key; Tobira takes 15% of agent-sold subscriptions; assisted setup $899+.",
+      "evidence": [
+        "https://www.producthunt.com/products/tobira-ai",
+        "https://dirtystatic.com/articles/tobira-site-agent-sells-to-visiting-ai-agents/",
+        "https://www.investorsync.in/news/tobira-site-agent-turns-websites-into-ai-agents-that-sell-inside-chatgpt-and-claude/"
+      ],
+      "how_searched": [
+        "Product Hunt",
+        "desk guide (Dirty Static)",
+        "Investorsync",
+        "Crunchbase"
+      ],
+      "score": 74.0,
+      "found_at": "2026-11-29T18:09:17.686452+00:00"
+    },
+    {
+      "name": "Outrank (AI SEO content + backlinks)",
+      "field": "SEO / content marketing",
+      "summary": "AI SEO tool doing keyword research, writing/publishing SEO articles and building backlinks; connects 4,689 customer sites to Google Search Console.",
+      "why_now": "Cofounder shared €4.01M net volume screenshot Nov 27 2026; self-reported $250K MRR (IdeaWave, tracked since Aug 2026); $99/mo Organic Growth plan.",
+      "monetization": "$99/mo Organic Growth plan; €4M cumulative net volume (founder screenshot); $250K MRR self-reported; pays blog owners for backlinks.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/an-ai-seo-tool-has-made-4m-one-cofounder-had-failed-at-saas-twice-cj7TLKYdsCzbHp2zCIF3",
+        "https://ideawave.io/startup/outrank",
+        "https://agihunt.info/en/p/1a21c5b1f228776bf72bc34a92d"
+      ],
+      "how_searched": [
+        "Indie Hackers",
+        "IdeaWave (self-reported MRR)",
+        "AGI Hunt"
+      ],
+      "score": 74.0,
+      "found_at": "2026-11-29T18:09:18.647640+00:00"
     },
     {
       "name": "Photo-to-Repair Estimate for Used Cars",
@@ -4145,6 +4300,25 @@
       "found_at": "2026-11-29T08:54:29.452986+00:00"
     },
     {
+      "name": "MailCheap (pay-per-email newsletter)",
+      "field": "Email / newsletter",
+      "summary": "Newsletter platform charging per email sent (not per subscriber), up to 83% cheaper than beehiiv/Mailchimp/Ghost; AI checks sender quality for deliverability.",
+      "why_now": "Reached $3.5K MRR in 1.5 months (Stripe-verified $3,399 MRR, 115 subs by Nov 23 2026); rejects ~50% of senders to protect deliverability.",
+      "monetization": "$19/mo entry, pay-per-email; $3,399 MRR Stripe-verified (TrustMRR); $3,857/30d; 115 active subscriptions; free self-host option.",
+      "evidence": [
+        "https://trustmrr.com/startup/mailcheap",
+        "https://www.indiehackers.com/post/numbers/marc-lou-says-his-newsletter-tool-grew-faster-than-his-analytics-tool-s9goWpov6eccRhIql46p",
+        "https://marclou.com/tweets/mailcheap-ai-just-crossed-3k-mrr"
+      ],
+      "how_searched": [
+        "TrustMRR (Stripe-verified)",
+        "Indie Hackers",
+        "founder tweets"
+      ],
+      "score": 68.0,
+      "found_at": "2026-11-29T18:09:19.454031+00:00"
+    },
+    {
       "name": "Marketplace of skill packs and style kits for AI coding agents",
       "field": "AI developer tools",
       "summary": "A web library of installable 'skills' — instruction packs and visual style kits that give Claude Code, Codex and Cursor a distinct output style for websites, decks, images and video, previewable before install. Skillry reached $5.1K MRR within ~3 months of launch.",
@@ -4407,6 +4581,25 @@
       ],
       "score": 66.0,
       "found_at": "2026-11-25T13:15:54.095207+00:00"
+    },
+    {
+      "name": "Logo Package Express (logo export automation)",
+      "field": "Design tools",
+      "summary": "Adobe Illustrator extension exporting 200+ logo file variations in <5 minutes; browser-based competitors now emerging.",
+      "why_now": "6,169 sales at $149 on Gumroad (4.9 rating, 120 ratings); $14.7K/mo self-reported on Indie Hackers; $917K estimated lifetime revenue (InsightRaider).",
+      "monetization": "$149 one-time (Gumroad) or $15/mo/$59/yr; 6,169 sales; $917K est lifetime revenue; $14.7K/mo self-reported.",
+      "evidence": [
+        "https://logopackage.gumroad.com/l/logoPackageExpress3",
+        "https://www.indiehackers.com/product/logo-package-express",
+        "https://insightraider.com/en/answers/what-digital-products-sell-best-on-gumroad"
+      ],
+      "how_searched": [
+        "Gumroad product page",
+        "Indie Hackers product directory",
+        "Gumroad revenue tracker (InsightRaider)"
+      ],
+      "score": 66.0,
+      "found_at": "2026-11-29T18:09:20.673284+00:00"
     },
     {
       "name": "AI stem and vocal separator web tool for musicians",
@@ -5710,186 +5903,6 @@
       ],
       "score": 53.3,
       "found_at": "2026-11-11T06:38:37.902298+00:00"
-    },
-    {
-      "name": "Underpriced AI",
-      "field": "Reseller pricing / thrift & eBay listing assistant",
-      "summary": "A mobile/web AI app for thrift and eBay resellers that identifies items from photos, estimates resale value, and drafts listings. A rebuildable web version could focus on photo-based item recognition, comps lookup, and listing generation.",
-      "why_now": "Resellers actively seek faster pricing and listing workflows; recent Stripe-verified revenue and founder-reported growth show current demand in this niche.",
-      "monetization": "Subscription app. Indie Hackers shows $5.2K/mo revenue verified by Stripe (checked 2026-11-09); also reported as $5,212 in the last 30 days and $28,031 from Jan–Sep 2026 (Stripe-verified, 2026-10-30).",
-      "evidence": [
-        "https://aipaidme.com/stories/underpriced-ai-reseller-pricing-app-frank-kratzer-5k-month/",
-        "https://shippedandpaid.beehiiv.com/p/glossa-at-14k-mrr-and-mimikflow-at-11k-plus-10-more-ai-built-apps-with-verified-revenue"
-      ],
-      "how_searched": [
-        "web search for verified indie SaaS/app revenue stories",
-        "indie revenue case-study sites and newsletters",
-        "cross-checking Stripe-verified claims across sources"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-13T00:26:07.252136+00:00"
-    },
-    {
-      "name": "SpeakLoop",
-      "field": "Language learning / AI tutoring",
-      "summary": "An AI conversation tutor that runs short speaking sessions, corrects pronunciation and grammar, teaches vocabulary in context, and tracks progress across speaking, listening and recall.",
-      "why_now": "Verbi shows $24.3k MRR, 5,087 active subscriptions and $272.5k all-time revenue, founded in April 2026. It has 4.6/5 from 404 App Store ratings and 3.9/5 from 556 Google Play ratings, validating paid demand for speaking practice over flashcards.",
-      "monetization": "Freemium with in-app subscription; current blended revenue is about $4.80 per subscription per month, leaving room for premium pronunciation feedback and human coaching upsells.",
-      "evidence": [
-        "https://trustmrr.com/startup/verbi",
-        "https://theaireceipts.com/case-studies/verbi/"
-      ],
-      "how_searched": [
-        "TrustMRR revenue database",
-        "The AI Receipts case study",
-        "indie newsletter SoloEZ"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-13T16:28:12.921759+00:00"
-    },
-    {
-      "name": "Open-source social media scheduler",
-      "field": "social media / open-source SaaS",
-      "summary": "An open-source, agent-friendly scheduler that plans, generates and publishes posts across X, LinkedIn, Instagram, TikTok and other networks from one calendar.",
-      "why_now": "Postiz shows $456,721 revenue in the last 30 days, $415,847 MRR and 12,244 active subscriptions on TrustMRR, verified through Stripe on 2026-11-13. IndieMakerList separately logs Postiz at $332K MRR.",
-      "monetization": "Postiz charges from $29/month with a 7-day trial and has $1,885,381 in all-time revenue; the open-source model also supports self-hosting alongside paid cloud plans.",
-      "evidence": [
-        "https://trustmrr.com/startup/postiz",
-        "https://indiemakerlist.com/leaderboard/open-source/"
-      ],
-      "how_searched": [
-        "verified revenue tracker with Stripe data",
-        "open-source revenue leaderboard",
-        "subscription-count analysis"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-13T22:46:29.011797+00:00"
-    },
-    {
-      "name": "Vaultaire",
-      "field": "Privacy / consumer security app",
-      "summary": "Privacy-first encrypted photo, video, and file vault for iPhone/iPad featuring on-device encryption, no accounts, and separate pattern-unlocked vaults; gross App Store sales hit ~$41,425 in Aug 2026, up from ~$26,384 in July.",
-      "why_now": "Month-over-month growth plus App Store ASO tailwinds show rising demand for no-account privacy tools, and the app was built in three weeks with AI coding tools, proving fast replication is feasible.",
-      "monetization": "Subscription and in-app purchases for premium vault features.",
-      "evidence": [
-        "https://shippedandpaid.com/cases/vaultaire-private-photo-vault-app-41k-month-codex-claude-code/",
-        "https://vaqira.com/p/vaultaire/"
-      ],
-      "how_searched": [
-        "websearch: privacy photo vault app revenue 2026",
-        "case study (Shipped & Paid)",
-        "revenue aggregators (VAQIRA)",
-        "App Store market references"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-14T17:16:19.048480+00:00"
-    },
-    {
-      "name": "Screen-recording beautifier",
-      "field": "demo and tutorial creation",
-      "summary": "Build a free browser screen recorder that auto-zooms clicks, smooths cursor movement, adds camera/layout options, and produces polished demo videos without desktop-only software.",
-      "why_now": "Screen Studio had ~320K monthly visits, ~25K MAU, 19+ active ads, and shifted from a $89 one-time price to $29/month or $9/month yearly; HN has 4 major threads with 972+ points and explicit demand for free alternatives.",
-      "monetization": "Free recording and standard export; charge for HD/4K export, cloud storage, branded backgrounds, template packs, team libraries, and hosted share pages.",
-      "evidence": [
-        "https://www.systemaic.com/teardowns/screen-studio",
-        "https://aitool.wiki/screen-studio-review/"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "revenue teardown",
-        "product review"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-18T14:05:03.306065+00:00"
-    },
-    {
-      "name": "Article 50 AI content marking and verification badge",
-      "field": "Regulatory web utilities",
-      "summary": "A narrow web utility that labels AI-generated images and audio with signed C2PA manifests, an invisible watermark, a disclosure line and a public verification badge.",
-      "why_now": "Tellmark already offers 100 free marks per month with no card, lists C2PA conformant generation for image, audio and video marking, and positions the tool around Article 50 of the EU AI Act. EU Deadlines tracks 40 deadlines for a small EU company, including AI Act obligations.",
-      "monetization": "Free monthly marks and verification, then paid API volume, team workspaces, brand verification pages and archived proof packs.",
-      "evidence": [
-        "https://tellmark.si/",
-        "https://eudeadlines.eu/"
-      ],
-      "how_searched": [
-        "EU AI Act Article 50 C2PA marking watermark compliance 2026",
-        "C2PA conformant product AI image audio marking 2026",
-        "EU compliance deadlines AI Act 2026 small company"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-23T21:30:41.841607+00:00"
-    },
-    {
-      "name": "n8n Workflow Reliability Auditor",
-      "field": "automation QA",
-      "summary": "A free web tool that validates n8n JSON exports for missing error handling, retry loops, credential leakage, untested branches, silent failures, docs gaps, and idempotency problems, then produces a reliability score and fix checklist.",
-      "why_now": "Flconsole found 476 new Upwork jobs tagged n8n in 30 days to October 15, 2026, about 16 per day, with median $25/hr and median past spend $3,645; only 1-2 of the top 10 freelancer profiles offered tests, error handling, or docs. Fiverr's 2026 report shows n8n AI automation searches up 125%.",
-      "monetization": "Free single-workflow audit; paid CI checks, team dashboards, client handoff reports, template marketplace, and implementation services.",
-      "evidence": [
-        "https://flconsole.com/research/n8n-jobs-upwork",
-        "https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026"
-      ],
-      "how_searched": [
-        "searched n8n freelance demand and reliability pain points",
-        "cross-checked marketplace search growth and job-volume data"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-24T17:54:26.705582+00:00"
-    },
-    {
-      "name": "Live AI translation for churches and events",
-      "field": "Faith, events and accessibility",
-      "summary": "A QR-code web app that lets each attendee hear or read a live sermon or event in their own language, with no headsets or extra hardware. Glossa is Stripe-verified at $14,404 MRR from 100 subscriptions and $31,173 in the last 30 days, with $196,539 all-time.",
-      "why_now": "Glossa's numbers were re-reported on 5-9 Nov 2026 and show a ~2,000-user niche paying $5/hour or $99-499/month, with 4 free hours. The church and event niche is underserved, and the product can be rebuilt as a browser listener page using commodity speech and translation APIs.",
-      "monetization": "Free 4 hours/1 language; $5/hour/language; $99, $299 and $499 monthly plans for recurring services; white-label for dioceses and event companies.",
-      "evidence": [
-        "https://trustmrr.com/startup/glossa-live",
-        "https://aipaidme.com/stories/glossa-ai-church-translation-app-anton-karbanovich-14k-mrr/"
-      ],
-      "how_searched": [
-        "Stripe-verified revenue tracker (TrustMRR, data to 19 Oct 2026)",
-        "Verified founder story with pricing and usage details (AI Paid Me, 9 Nov 2026)"
-      ],
-      "score": 52.7,
-      "found_at": "2026-11-12T03:08:12.181652+00:00"
-    },
-    {
-      "name": "AdSweep",
-      "field": "Advertising / Google Ads optimization",
-      "summary": "A Google Ads audit tool that connects via OAuth, scans campaigns for wasted spend, explains the leaks in plain language, and lets the user approve fixes such as bid changes, negative keywords and paused underperformers.",
-      "why_now": "NotFair shows $13.7k MRR, 115 subscriptions and $71.7k all-time revenue, with founder-stated $150k ARR in 6.5 months, 2,700+ connected ad accounts and 95% margins. SMBs and agencies need cheaper ongoing ad ops.",
-      "monetization": "Free scan, then Growth around $79/mo billed annually; agency tiers and execution add-ons.",
-      "evidence": [
-        "https://trustmrr.com/startup/notfair",
-        "https://theaireceipts.com/case-studies/notfair/"
-      ],
-      "how_searched": [
-        "TrustMRR revenue database",
-        "The AI Receipts case study"
-      ],
-      "score": 52.7,
-      "found_at": "2026-11-13T16:28:13.217162+00:00"
-    },
-    {
-      "name": "Virlo",
-      "field": "Creator economy / short-form video analytics",
-      "summary": "Short-form video research platform tracking TikTok, Instagram Reels, and YouTube Shorts trends for creators and agencies; ~$31K MRR as of 2026-09-30, up from ~$1K in Mar 2025 at roughly 35% MoM growth.",
-      "why_now": "Cross-platform short-form intelligence is increasingly valuable as organic reach fragments, and the rapid MRR climb plus agency/API demand signals a durable B2B niche.",
-      "monetization": "Tiered SaaS subscriptions for creators and agencies plus API access.",
-      "evidence": [
-        "https://www.indiehackers.com/post/tech/using-custom-infrastructure-as-a-competitive-advantage-and-hitting-31k-mrr-KgfHz813vyyWeszqJMIi",
-        "https://buildersofx.com/app/virlo"
-      ],
-      "how_searched": [
-        "websearch: short-form video analytics SaaS MRR",
-        "Indie Hackers revenue posts",
-        "startup directories (Builders of X)",
-        "company blog"
-      ],
-      "score": 52.7,
-      "found_at": "2026-11-14T17:16:19.729991+00:00"
     }
   ]
 }
