@@ -86,8 +86,15 @@ def model_ids(data: Any) -> list[str]:
             model_id = item.get("id") or item.get("name")
             if isinstance(model_id, str) and model_id.strip():
                 found.append(model_id.strip().removeprefix("opencode/"))
-    # Preserve catalog order while removing duplicates.
-    return list(dict.fromkeys(found))
+    # The legacy Zen /models catalog is OpenAI-style and does not expose each
+    # model's protocol family. Prefer families currently documented for the
+    # Chat Completions endpoint, then retain other live IDs as fallbacks.
+    unique = list(dict.fromkeys(found))
+    chat_hints = ("qwen", "glm", "minimax", "kimi", "deepseek", "big-pickle",
+                  "nemotron", "hy3", "ling", "mimo", "grok")
+    preferred = [model for model in unique if model.lower().startswith(chat_hints)]
+    remaining = [model for model in unique if model not in preferred]
+    return preferred + remaining
 
 
 def model_catalog(base: str, key: str, extra_headers: dict[str, str] | None = None) -> list[str]:
