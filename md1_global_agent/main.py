@@ -124,9 +124,9 @@ def build_tool(config: dict, ledger: Ledger):
     """One real free tool per call -> mdm1.org/tools (search traffic + ads). Returns a report block or ''."""
     if not config.get("publish_tools", True):
         return ""
-    idea = tool_page.pick_idea(ledger)
+    idea = tool_page.pick_idea(ledger, config.get("llm", {}), time.time() + 300)
     if not idea:
-        return "🛠️ الأدوات: انتهت قائمة الأفكار الجاهزة — أضف أفكارًا جديدة."
+        return "🛠️ الأدوات: لا أفكار جديدة الآن (تعذّر جلب إشارات الطلب أو ردّ النموذج)؛ ستُعاد المحاولة في التشغيل القادم."
     slug, text = idea
     deadline = time.time() + config.get("tool_budget_seconds", 600)
     spec, provider, why = tool_page.build(config.get("llm", {}), slug, text, deadline=deadline)
