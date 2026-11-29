@@ -28,6 +28,7 @@ def test_refill_then_round_robin_categories():
     s.gather_signals = lambda limit=60: ["How do I split rent fairly %d?" % i for i in range(10)]
     mk = lambda slug, cat: {"slug": slug, "category": cat, "idea": "وصف أداة مفيدة للجميع يشرح المدخلات والنتيجة والميزات الأساسية بوضوح"}
     ans = json.dumps({"ideas": [mk("rent-split-tool", "money"), mk("budget-split-tool", "money"), mk("kids-reward-chart", "family-kids"), mk("job-interview-timer", "work-career")]})
+    old_ideas, old_complete = tool_page.IDEAS, tool_page.complete
     tool_page.IDEAS = []
     tool_page.complete = lambda p, llm, deadline=None: ans
     assert s.refill(lambda p, llm, deadline=None: ans, {}, set()) == 4
@@ -39,6 +40,7 @@ def test_refill_then_round_robin_categories():
     assert order[0] == "rent-split-tool" and order[1] == "kids-reward-chart" and order[2] == "job-interview-timer"   # money, family, work before the 2nd money
     assert order[3] == "budget-split-tool"
     assert tool_page.pick_idea(L(known), None) is None
+    tool_page.IDEAS, tool_page.complete = old_ideas, old_complete
 
 
 def test_no_signals_means_no_refill():

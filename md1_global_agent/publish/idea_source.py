@@ -12,6 +12,8 @@ import re
 import time
 from pathlib import Path
 
+from publish import naming
+
 import requests
 
 QUEUE = Path(__file__).resolve().parent.parent / "memory" / "tool_ideas.json"
@@ -31,7 +33,8 @@ Hard rules:
 - solves one concrete everyday problem people search for; a normal non-technical person should be able to use it
 - works 100% in the browser as ONE page (no server, no accounts, no API calls, no uploads to a server)
 - genuinely useful, not a toy; clear input -> clear result
-Return ONLY JSON: {{"ideas":[{{"slug":"english-kebab-case-2-to-5-words","category":"one of the categories","idea":"Arabic description of the tool's function: inputs, what it computes/produces, key features (40-300 chars)"}}]}}"""
+- NAMES: the slug is 2-4 plain English words saying exactly what the tool does (e.g. rent-split-calculator, pdf-page-organizer). Never use invented brand words (studio, lab, lens, forge, desk, hub, atlas, canvas, pro), never 'arabic/local/offline/browser', never transliterated Arabic. Never a second version of something already built.
+Return ONLY JSON: {{"ideas":[{{"slug":"english-kebab-case-2-to-4-plain-words-that-say-what-it-does","category":"one of the categories","idea":"Arabic description of the tool's function: inputs, what it computes/produces, key features (40-300 chars)"}}]}}"""
 
 
 def _get(url, params=None):
@@ -72,7 +75,7 @@ def valid_idea(item, taken):
     cat = str(item.get("category", "")).strip().lower()
     if cat not in CATEGORIES:
         cat = "other"
-    if not SLUG.match(slug) or slug in taken or not 40 <= len(idea) <= 400:
+    if not SLUG.match(slug) or slug in taken or not 40 <= len(idea) <= 400 or naming.slug_problem(slug, list(taken) + sorted(naming.existing_slugs())):
         return None
     return slug, idea, cat
 
