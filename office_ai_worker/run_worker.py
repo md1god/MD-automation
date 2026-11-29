@@ -217,7 +217,7 @@ def run() -> int:
         if not task_id:
             failed += 1
             continue
-        if int(task.get("attempts") or 1) >= MAX_ATTEMPTS:
+        if int(task.get("attempts") or 1) > MAX_ATTEMPTS:
             finish(task, "failed", {
                 "taskStatus": "failed",
                 "error": "تجاوزت المهمة عدد محاولات التشغيل المسموح بها.",
