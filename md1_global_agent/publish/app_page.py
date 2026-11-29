@@ -15,7 +15,7 @@ import requests
 import privacy
 from discovery import study as study_mod
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
-from publish import site_gates, js_repair
+from publish import site_gates, js_repair, naming
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
 APP_WORKFLOW = "add-app.yml"
@@ -45,7 +45,7 @@ The page already provides: the site's header/navigation, global CSS and a dark/g
 - CSS variables: --gold, --gold-bright, --gold-dim, --light, --dark. Dark background, light text.
 Write ONLY these parts, in exactly this format, nothing else, no markdown fences:
 TITLE: Arabic SEO title, at most 70 characters
-H1: Arabic heading
+H1: any short English name (it is replaced automatically by the initials of the slug)
 DESCRIPTION: Arabic meta description, 110 to 160 characters
 ===BODY===
 HTML fragment only. Allowed tags ONLY: div span p h2 h3 h4 ul ol li label input select option optgroup textarea button canvas table thead tbody tfoot tr th td caption br hr strong em b i u small code pre section article fieldset legend output details summary progress meter kbd sub sup mark a. NOT allowed: <img>, <svg>, <form>, <meta>, <link>, <style>, <script>, <iframe>, <video>, <audio>, HTML comments. No inline on* handlers. The only allowed href is an in-page "#anchor" on <a>. Use <canvas> or JS-created Image/Audio objects instead of <img>. Start with an introductory paragraph of at least 80 words that starts with a quick answer, then the app UI. Every interactive element has an id. Clear Arabic labels, no ambiguous button names.
@@ -82,7 +82,7 @@ IDEA_PROMPT = """A market scan found this product/project (category: {category})
 Propose ONE original web app that serves the same USER NEED for people anywhere in the world, buildable as a fully client-side tool in a browser (HTML/JS/canvas; no server, no accounts, no network, no browser storage, no AI model calls). Reproduce the product's most useful FUNCTIONS as far as a browser can (use the observed features above), with original design, code and naming. The page text is written in Arabic (the site translates it for other languages). Never use the product's name.
 Always find the closest useful browser-only version of the idea; answer exactly SKIP only if no part of it can work without a server.
 Otherwise answer in exactly two lines:
-SLUG: english-kebab-case-name (2 to 4 words)
+SLUG: english-kebab-case-name (2 to 4 plain words that say what it does, e.g. pdf-page-organizer; NO coined words like studio/lab/lens/forge/desk/hub/atlas/canvas, no 'arabic/local/offline/browser', no transliterated Arabic)
 IDEA: Arabic description of the app and its concrete features (2 to 3 sentences)"""
 
 
@@ -103,12 +103,14 @@ def idea_from_opportunity(llm: dict, opp: dict, terms: list, deadline: float = N
         return None
     if privacy.leaks(slug.group(1) + " " + idea.group(1), terms):
         return None
+    if naming.slug_problem(slug.group(1)):
+        return None            # coined/duplicate name: skip this opportunity rather than add another near-copy
     return slug.group(1), idea.group(1).strip()
 
 
 def pick_idea(ledger):
     for slug, idea in IDEAS:
-        if not ledger.is_known("app:" + slug):
+        if not ledger.is_known("app:" + slug) and not naming.slug_problem(slug):
             return slug, idea
     return None
 
@@ -175,6 +177,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 4, deadline: float = 
         except Exception as exc:
             feedback = f"invalid answer ({str(exc)[:120]})"
             continue
+        spec["h1"] = naming.unique_short_name(spec["slug"], naming.existing_names())     # visible name = initials of the plain-English slug
         feedback = check(spec)
         if feedback:
             continue

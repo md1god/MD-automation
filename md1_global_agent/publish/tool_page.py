@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
-from publish import js_repair
+from publish import js_repair, naming
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
 TOOL_WORKFLOW = "trend-pages.yml"
@@ -68,7 +68,7 @@ PROMPT = """You are building ONE original, genuinely useful, single-page Arabic 
 Tool to build: {idea}
 Rules: NEVER label the tool, app or page as Arabic: the words Arabic / عربي / عربية / بالعربية / العربية must not appear in the title, h1, description, FAQ, body text or slug (unless the product is truly about the Arabic language itself). It is a global product for every visitor in the world, and the page is auto-translated, so write it like a normal international product page. Fully working CLIENT-SIDE tool (HTML form + vanilla JS; no server, no network, no external libs); everything written from scratch; Arabic UI text; correct logic and sensible validation of inputs.
 Return ONLY JSON, no markdown fences:
-{{"slug":"{slug}","title":"Arabic SEO title <=70 chars","h1":"Arabic heading","description":"Arabic meta description 110-160 chars",
+{{"slug":"{slug}","title":"Arabic SEO title <=70 chars","h1":"short English name (it is replaced automatically by the initials of the slug)","description":"Arabic meta description 110-160 chars",
 "body_html":"intro paragraph (>=80 words, starts with a quick answer) + form/inputs/button/output. Every element needs an id; wrap the result in <div class=\\"out\\" id=\\"out\\" style=\\"display:none\\">; use only <p>,<b>,<label>,<input>,<select>,<option>,<textarea>,<button>,<div>,<br>,<small>; NO <script>, NO <style>, NO inline on* handlers, NO external src/href",
 "script_js":"vanilla JS wiring those ids (no fetch/XMLHttpRequest/eval/URLs)","faq":[{{"q":"..","a":".."}}]}}
 faq must have 3 to 5 items. At least 500 Arabic characters of visible text in body_html."""
@@ -77,7 +77,7 @@ faq must have 3 to 5 items. At least 500 Arabic characters of visible text in bo
 def pick_idea(ledger, llm=None, deadline=None):
     """Curated list first, then the demand-driven queue (refilled from real signals when empty)."""
     for slug, idea in IDEAS:
-        if not ledger.is_known("tool:" + slug):
+        if not ledger.is_known("tool:" + slug) and not naming.slug_problem(slug):
             return slug, idea
     from publish import idea_source
     def next_queued():
@@ -150,6 +150,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 3, deadline: float = 
             feedback = f"invalid answer ({str(exc)[:120]})"
             continue
         spec["slug"] = slug
+        spec["h1"] = naming.unique_short_name(slug, naming.existing_names())     # visible name = initials of the plain-English slug
         feedback = check(spec)
         if not feedback:
             return spec, provider, ""
