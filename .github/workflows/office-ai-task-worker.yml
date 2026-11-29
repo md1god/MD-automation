@@ -33,7 +33,7 @@ jobs:
           OFFICE_RELAY_URL: ${{ vars.OFFICE_RELAY_URL || secrets.OFFICE_RELAY_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_ANON_KEY }}
           OFFICE_AI_WORKER_SECRET: ${{ secrets.OFFICE_AI_WORKER_SECRET }}
-          OFFICE_OWNER_USER_ID: ${{ secrets.OFFICE_OWNER_USER_ID }}
+          OFFICE_OWNER_USER_ID: ${{ vars.OFFICE_OWNER_USER_ID || secrets.OFFICE_OWNER_USER_ID }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -59,7 +59,7 @@ jobs:
           OFFICE_RELAY_URL: ${{ vars.OFFICE_RELAY_URL || secrets.OFFICE_RELAY_URL }}
           SUPABASE_PUBLISHABLE_KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_PUBLISHABLE_KEY || secrets.SUPABASE_ANON_KEY }}
           OFFICE_AI_WORKER_SECRET: ${{ secrets.OFFICE_AI_WORKER_SECRET }}
-          OFFICE_OWNER_USER_ID: ${{ secrets.OFFICE_OWNER_USER_ID }}
+          OFFICE_OWNER_USER_ID: ${{ vars.OFFICE_OWNER_USER_ID || secrets.OFFICE_OWNER_USER_ID }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
