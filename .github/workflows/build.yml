@@ -6,3 +6,17 @@ jobs:
   build:
     uses: ./.github/workflows/reusable-build.yml
     with: { build-command: npm run build }
+
+  office-ai-worker-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Compile AI worker
+        run: python -m py_compile office_ai_worker/run_worker.py office_ai_worker/test_worker.py
+      - name: Run AI worker unit tests
+        run: python -m unittest discover -s office_ai_worker -p 'test_*.py'
