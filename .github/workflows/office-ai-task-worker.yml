@@ -4,11 +4,6 @@ on:
   schedule:
     - cron: '*/30 * * * *'
   workflow_dispatch:
-    inputs:
-      max_tasks:
-        description: Maximum AI tasks to process in this run
-        required: false
-        default: '3'
 
 permissions:
   contents: read
