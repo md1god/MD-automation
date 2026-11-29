@@ -1,0 +1,13 @@
+name: Schedule probe
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Probe
+        run: echo "schedule probe $(date -u +%FT%TZ)"
