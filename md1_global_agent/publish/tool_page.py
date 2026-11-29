@@ -81,10 +81,7 @@ def pick_idea(ledger, llm=None, deadline=None):
             return slug, idea
     from publish import idea_source
     def next_queued():
-        for slug, idea in idea_source.load_queue():
-            if not ledger.is_known("tool:" + slug):
-                return slug, idea
-        return None
+        return idea_source.pick_diverse(lambda slug: ledger.is_known("tool:" + slug))
     found = next_queued()
     if not found and llm is not None:
         taken = {s for s, _ in IDEAS} | {s for s, _ in idea_source.load_queue()}
