@@ -5079,6 +5079,23 @@
       "found_at": "2026-11-22T03:32:30.720404+00:00"
     },
     {
+      "name": "Form backend for static sites (Web3Forms-style)",
+      "field": "Developer tools / web forms",
+      "summary": "A hosted form-to-email/API backend that lets static and no-code sites collect submissions with no server code, freemium with paid upgrades.",
+      "why_now": "Verified $44,757/mo from 3,249 paying subscriptions and 412,000+ people; 13.2M emails delivered, showing sustained demand for frictionless static-site forms.",
+      "monetization": "Free plan with 250 submissions/month; paid plans add higher limits, file uploads, autoresponders, webhooks and team features. $44,757 MRR, 3,249 subs.",
+      "evidence": [
+        "https://whyitearns.com/answers/ai-developer-tools-revenue",
+        "https://web3forms.com"
+      ],
+      "how_searched": [
+        "TrustMRR indie revenue tracker",
+        "product website"
+      ],
+      "score": 60.0,
+      "found_at": "2026-11-30T00:34:46.491443+00:00"
+    },
+    {
       "name": "AEO Engine",
       "field": "AI search / answer engine optimization (AEO)",
       "summary": "A tool focused on improving visibility in AI answers/search experiences. A rebuildable version could be an original web app that audits content, tracks answer presence, and suggests optimization actions for AI-driven discovery.",
@@ -5164,6 +5181,23 @@
       ],
       "score": 58.7,
       "found_at": "2026-11-24T17:54:21.700221+00:00"
+    },
+    {
+      "name": "Revenue-first web analytics (DataFast-style)",
+      "field": "Analytics / marketing attribution",
+      "summary": "Web analytics that attributes revenue to traffic sources and shows which channels bring paying customers, not just visitors.",
+      "why_now": "Verified $26,556/mo from 1,234 subscriptions; product site cites 28,711 users and testimonials about doubling conversion rates.",
+      "monetization": "Traffic-based SaaS plans starting around $9-$19/mo plus higher tiers; $26,556 MRR, 1,234 subs.",
+      "evidence": [
+        "https://whyitearns.com/answers/ai-developer-tools-revenue",
+        "https://datafa.st"
+      ],
+      "how_searched": [
+        "TrustMRR indie revenue tracker",
+        "product website"
+      ],
+      "score": 58.7,
+      "found_at": "2026-11-30T00:34:47.461333+00:00"
     },
     {
       "name": "Persistent Memory Layer for AI Coding Agents",
@@ -5319,6 +5353,23 @@
       "how_searched": "Compared verified revenue-tracker data with the live product page and recent milestone pages.",
       "score": 57.3,
       "found_at": "2026-11-25T02:38:08.164148+00:00"
+    },
+    {
+      "name": "eBay sold-listings price research API (SoldComps-style)",
+      "field": "E-commerce data / reseller tools",
+      "summary": "An API that returns real completed eBay sales for a keyword, giving resellers and analysts sold prices, conditions and dates.",
+      "why_now": "Verified $28,541 MRR from 581 active subscriptions; solves eBay's restricted sold-listing access for resellers and researchers.",
+      "monetization": "Free tier plus Starter $9/mo, Growth $29/mo, Scale $79/mo and high-volume plans. $28,541 MRR, 581 subs.",
+      "evidence": [
+        "https://whyitearns.com/answers/ai-developer-tools-revenue",
+        "https://www.trustmrr.com/startup/soldcomps"
+      ],
+      "how_searched": [
+        "TrustMRR indie revenue tracker",
+        "TrustMRR startup page"
+      ],
+      "score": 57.3,
+      "found_at": "2026-11-30T00:34:48.340496+00:00"
     },
     {
       "name": "ParakeetAI",
@@ -5499,6 +5550,23 @@
       "found_at": "2026-11-24T17:54:23.077013+00:00"
     },
     {
+      "name": "AI answer / citation visibility auditor (AEO Engine-style)",
+      "field": "SEO / AI search optimization",
+      "summary": "A web tool that audits how often ChatGPT, Perplexity, Gemini and Google AI Overviews name or cite a brand, plus gaps versus competitors.",
+      "why_now": "Verified $192,516 MRR from 62 subscriptions; leaderboard and case studies show 9x AI-traffic lifts and 472 AI citations for clients.",
+      "monetization": "Managed service plans from $1,597 to $10,000+/mo; $192,516 MRR, 62 subs.",
+      "evidence": [
+        "https://theaireceipts.com/leaderboard/",
+        "https://aeoengine.ai"
+      ],
+      "how_searched": [
+        "AI revenue leaderboard",
+        "product website"
+      ],
+      "score": 56.0,
+      "found_at": "2026-11-30T00:34:48.555335+00:00"
+    },
+    {
       "name": "Voice-to-text writing assistant (Letterly model)",
       "field": "Productivity / voice AI",
       "summary": "Converts spoken voice notes into polished notes, emails, posts and meeting summaries across web and mobile.",
@@ -5566,6 +5634,23 @@
       ],
       "score": 55.3,
       "found_at": "2026-11-28T11:49:12.849249+00:00"
+    },
+    {
+      "name": "AI resume builder and ATS optimizer (Rezi-style)",
+      "field": "Career tools / job search",
+      "summary": "A web app that builds ATS-friendly resumes, scores them, targets job-description keywords and generates cover letters.",
+      "why_now": "Verified $229,000 MRR from about 9,500 subscribers; product cites 4.8M users and a 62% interview rate.",
+      "monetization": "Free tier, $29/mo Pro, $149 lifetime; $229,000 MRR, 9,500 subs.",
+      "evidence": [
+        "https://theaireceipts.com/leaderboard/",
+        "https://rezi.ai"
+      ],
+      "how_searched": [
+        "AI revenue leaderboard",
+        "product website"
+      ],
+      "score": 55.3,
+      "found_at": "2026-11-30T00:34:48.672305+00:00"
     },
     {
       "name": "SMS waitlist and queue manager",
@@ -5815,94 +5900,6 @@
       ],
       "score": 54.7,
       "found_at": "2026-11-29T08:54:26.714321+00:00"
-    },
-    {
-      "name": "Multiplayer browser edu-game: parkour courses gated by times-tables quizzes",
-      "field": "EdTech / browser games",
-      "summary": "A free browser-based multiplayer parkour game where multiplication quizzes gate progression — the Roblox 'obby' genre moved to the web for classrooms and homes. 3x3 Speed Escape is currently exploding in search demand.",
-      "why_now": "'3x3 speed escape' grew more than 999% to ~7,300 searches (Ahrefs trending topics) and received fresh coverage on Nov 6 2026; it ranks #3 among 39 games on its hosting network, showing strong organic pull from kids, parents and teachers.",
-      "monetization": null,
-      "evidence": [
-        "https://ahrefs.com/blog/trending-topics/",
-        "https://www.3x3games.net/",
-        "https://www.timestables.com/3x3-speed-escape.html",
-        "https://thestrategicpost.com/information/3x3-speed-escape-multiplayer-math-parkour-guide/"
-      ],
-      "how_searched": [
-        "webfetch ahrefs trending topics (3x3 speed escape, >999% growth)",
-        "websearch '3x3 speed escape', then read hosting sites and November 2026 coverage"
-      ],
-      "score": 54.0,
-      "found_at": "2026-11-10T23:31:03.766515+00:00"
-    },
-    {
-      "name": "AI product-photo studio for small sellers",
-      "field": "E-commerce creative",
-      "summary": "A free web tool that turns a phone photo into a clean catalog, on-model or ghost-mannequin shot, then exports channel-ready images. Photta logged 41,558 sellers producing 243,509 images from Nov 2025 to Oct 2026, and the market is forecast to grow from about $450M in 2024 to roughly $5B by 2035.",
-      "why_now": "ABOUT YOU's SCAYLE STUDIOS launched 20 Jul 2026, passed EUR 1M ARR within 2.5 months, and now has 100+ paying brands generating 80,000 outfits in 30 days. It reports ~90% lower production cost and a 9.2% GMV uplift, validating paid demand beyond early adopters.",
-      "monetization": "3 free images/month; $9-49/month credit packs; white-label or API for agencies and marketplaces; GPU inference per image is the main cost.",
-      "evidence": [
-        "https://www.photta.app/blog/state-of-ai-product-photography-2026",
-        "https://corporate.aboutyou.de/en/newsroom/press-releases/in-minutes-instead-of-weeks-about-you-group-launches-ai-powered-photo-studio-with-scayle-studios"
-      ],
-      "how_searched": [
-        "First-party platform data report (Photta, updated 19 Oct 2026)",
-        "Corporate launch press release with ARR and customer metrics (ABOUT YOU/SCAYLE, 20 Jul 2026)"
-      ],
-      "score": 54.0,
-      "found_at": "2026-11-12T03:08:11.884957+00:00"
-    },
-    {
-      "name": "AI ebook and low-content book generator",
-      "field": "Creator tools / publishing",
-      "summary": "Turns a topic, audience and tone into a structured outline, full chapters, cover art and store-ready PDF/EPUB/DOCX. TrustMRR shows GETebook.ai at $11,717 MRR, 245 active subscriptions and $168,402 all-time revenue, with about 12,000 users and plans from $29/mo; the product site confirms KDP, Etsy and Apple Books export plus a print-ready coloring-book studio.",
-      "why_now": "Solo bootstrapped AI publishing tools are converting creator demand into five-figure MRR; GETebook's TrustMRR data was last updated Nov 14, 2026, and the site now markets both ebooks and low-content coloring books.",
-      "monetization": "Monthly subscription from $29/mo with credit tiers up to $99/mo and a commercial-use licence.",
-      "evidence": [
-        "https://trustmrr.com/startup/getebook-ai",
-        "https://getebook.ai/"
-      ],
-      "how_searched": [
-        "TrustMRR AI and content-creation startup browse",
-        "Web search: fastest growing AI tools November 2026",
-        "Direct review of product pricing and export features"
-      ],
-      "score": 54.0,
-      "found_at": "2026-11-14T10:41:15.863735+00:00"
-    },
-    {
-      "name": "AI freight and 3PL invoice discrepancy auditor",
-      "field": "Logistics / finance ops",
-      "summary": "A web tool that ingests carrier or warehouse invoices, matches each line to tariff and shipment records, flags duplicate billing and service/weight/surcharge mismatches, and builds a dispute evidence pack. Original wedge: a lightweight importer for PDFs, CSVs, EDI, and XML before enterprise TMS integration.",
-      "why_now": "nShift launched nShift Audit on Aug 27, 2026, using AI to structure invoice formats and fixed checks against tariffs and shipment records; it cites recoveries of 3% to 7% of freight spend and says about three in four of 120+ surveyed companies still check invoices manually or not at all. FreightOptics separately sells a 3PL audit product for warehouse invoices.",
-      "monetization": "B2B subscription, per-invoice pricing, or a percentage of recovered overcharges; recovered-savings rate is unknown (null).",
-      "evidence": [
-        "https://nshift.com/newsroom/nshift-announces-nshift-audit-ai-powered-freight-invoice-audit",
-        "https://www.freightoptics.com/platform/3pl-audit/"
-      ],
-      "how_searched": [
-        "vendor press release",
-        "vendor product page"
-      ],
-      "score": 54.0,
-      "found_at": "2026-11-22T11:43:07.090157+00:00"
-    },
-    {
-      "name": "Website screenshot API and web tool (ScreenshotOne model)",
-      "field": "Developer tools / screenshot API",
-      "summary": "Hosted API that renders web pages into screenshots, PDFs and videos with ad/cookie blocking.",
-      "why_now": "Founder reports growth from $10K MRR in Sept 2024 to $33K+ MRR and 1,000+ paying customers by May 2026.",
-      "monetization": "Free allowance plus subscriptions from $17/month and usage overage; reported $33K+ MRR.",
-      "evidence": [
-        "https://dmytrokrasun.com/posts/screenshotone-4-years/",
-        "https://indiefounder.me/stories/dmytro-krasun-screenshotone/"
-      ],
-      "how_searched": [
-        "founder blog",
-        "indie founder profile"
-      ],
-      "score": 53.3,
-      "found_at": "2026-11-11T06:38:37.902298+00:00"
     }
   ]
 }

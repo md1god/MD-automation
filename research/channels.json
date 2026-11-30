@@ -567,6 +567,27 @@
       "found_at": "2026-11-27T00:46:30.711982+00:00"
     },
     {
+      "name": "Stack Exchange answers via write API",
+      "url": "https://api.stackexchange.com/docs/create-answer",
+      "kind": "tactic",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a registered OAuth app, get a write_access token, find existing questions matching the site's real problem, POST /questions/{id}/answers/add with a complete answer and one directly relevant link; disclose affiliation in the answer.",
+      "rules_and_risks": "Account required: yes, manual signup/OAuth only; automatic account creation: no. Disclose affiliation, solve the asker's problem, avoid link-only or sales-only answers; API write calls fail low-quality/CAPTCHA checks.",
+      "why_it_works": "Existing questions already attract targeted readers; the official write API allows programmatic drafting and publishing once a user authorizes it.",
+      "evidence": [
+        "https://stackoverflow.com/help/promotion",
+        "https://api.stackexchange.com/docs/create-answer",
+        "https://api.stackexchange.com/docs/authentication"
+      ],
+      "how_searched": [
+        "websearch: Stack Exchange API create answer and promotion rules",
+        "webfetch: opened official help and API docs"
+      ],
+      "score": 80.0,
+      "found_at": "2026-11-30T00:41:04.042946+00:00"
+    },
+    {
       "name": "Apple Podcasts catalog + podcast databases (Podchaser, Listen Notes)",
       "url": "https://podcasters.apple.com/support/897-submit-a-show",
       "kind": "platform",
@@ -630,6 +651,26 @@
       ],
       "score": 78.0,
       "found_at": "2026-11-27T00:46:31.302685+00:00"
+    },
+    {
+      "name": "Dzen channel with RSS import",
+      "url": "https://dzen.ru/help/ru/channel/channel-management.html",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Authorize with VK ID or Yandex ID, open Studio, create a channel, add title/description, confirm contact data if prompted, add the public site link and RSS feed in settings, then publish original posts or import site materials via RSS.",
+      "rules_and_risks": "Account required: yes; automatic account creation: no. One channel per VK ID or Yandex ID. Avoid clickbait, spam, artificial metrics, non-original content, hate, illegal content and shocking content; noncompliant posts are shown only to subscribers or blocked.",
+      "why_it_works": "Dzen says compliant content is recommended in the feed without restrictions, with reach driven by subscribers, topic interest, audience reactions and topic popularity.",
+      "evidence": [
+        "https://dzen.ru/help/ru/channel/channel-management.html",
+        "https://dzen.ru/help/ru/models.html",
+        "https://dzen.ru/help/ru/requirements/rules.html"
+      ],
+      "how_searched": [
+        "webfetch: opened official Dzen channel setup, content models and requirements pages"
+      ],
+      "score": 78.0,
+      "found_at": "2026-11-30T00:41:05.327022+00:00"
     },
     {
       "name": "IndexNow: instant URL notifications to Bing, Naver, Seznam, Yandex & Yep",
@@ -1010,6 +1051,27 @@
       ],
       "score": 72.0,
       "found_at": "2026-11-24T06:15:14.269264+00:00"
+    },
+    {
+      "name": "Hatena Bookmark REST API",
+      "url": "https://developer.hatena.ne.jp/ja/documents/bookmark/apis/rest/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Hatena account, register an OAuth client, obtain a user token, then POST /rest/1/my/bookmark for each genuinely useful page with accurate Japanese tags and a short comment; bookmarking your own site from your own account is permitted.",
+      "rules_and_risks": "Account required: yes; automatic account creation: no. Do not use multiple accounts, coordinated bookmarking, mass bookmarking of one site, ad/SEO bookmarks, paid bookmarks, irrelevant tags/comments or unfair high-frequency automation; comment-page outbound links can be nofollow.",
+      "why_it_works": "Hatena Bookmark has new-entry and popular-entry surfaces, and its official spam policy explicitly permits normal self-bookmarking, giving legitimate pages a Japanese discovery path.",
+      "evidence": [
+        "https://developer.hatena.ne.jp/ja/documents/bookmark/apis/rest/",
+        "https://b.hatena.ne.jp/help/entry/spam",
+        "https://b.hatena.ne.jp/help/entry/abuse"
+      ],
+      "how_searched": [
+        "websearch: Hatena Bookmark REST API and spam rules",
+        "webfetch: opened official REST and help pages"
+      ],
+      "score": 72.0,
+      "found_at": "2026-11-30T00:41:06.603221+00:00"
     },
     {
       "name": "Medium (free publishing + import tool with canonical links)",
@@ -1624,6 +1686,27 @@
       "found_at": "2026-11-24T06:15:19.999167+00:00"
     },
     {
+      "name": "Kaggle public datasets via CLI",
+      "url": "https://www.kaggle.com/datasets?sortBy=hotness",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Kaggle account and API token, place legally shareable data files in a directory, run kaggle datasets init, edit dataset-metadata.json, then run kaggle datasets create -p . --public and verify it under Your Work Datasets.",
+      "rules_and_risks": "Account and API credentials required: yes; automatic account creation: no. Use data you are allowed to publish, add accurate metadata and licenses, and follow Kaggle login/rule acceptance steps where applicable.",
+      "why_it_works": "Kaggle exposes public datasets for AI and research discovery, and its official CLI tutorial documents creating public datasets and verifying them in Your Work.",
+      "evidence": [
+        "https://raw.githubusercontent.com/Kaggle/kaggle-api/main/docs/tutorials.md",
+        "https://www.kaggle.com/datasets?sortBy=hotness",
+        "https://www.kaggle.com/docs/api"
+      ],
+      "how_searched": [
+        "websearch: Kaggle datasets discovery and API docs",
+        "webfetch: opened Kaggle datasets page, API docs and Kaggle CLI tutorial"
+      ],
+      "score": 61.0,
+      "found_at": "2026-11-30T00:41:07.995158+00:00"
+    },
+    {
       "name": "GitHub as a discovery channel (GitHub SEO)",
       "url": "https://www.trylyra.ai/blog/github-repo-seo/",
       "kind": "tactic",
@@ -1918,23 +2001,24 @@
     },
     {
       "name": "Google Business Profile",
-      "url": "https://business.google.com/us/business-profile/",
-      "kind": "platform",
+      "url": "https://support.google.com/business/answer/2911778?hl=en",
+      "kind": "search",
       "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create/sign in with a Google Account, add your business (name, category, location or service area, website, hours, phone), complete verification (postcard, phone, email or video), then post updates/photos and collect reviews. Your profile surfaces in Google Search and Maps with a link to your site.",
-      "rules_and_risks": "Only for businesses with a real physical location or a defined service area — online-only businesses are not eligible, and fake/PO-box addresses or keyword-stuffed names get suspended. Verification can take days (postcard). One profile per real location; duplicates and misrepresentation lead to removal.",
-      "why_it_works": "Google is the default local discovery surface; a verified profile shows your site to people actively searching for your category in your area, at zero cost.",
+      "official_free_api": true,
+      "how_to_use": "For an eligible storefront or service-area business, sign in with a Google Account, go to business.google.com/add, add the business, verify it, complete hours/website/photos, respond to reviews, and add a website link; API access is free but gated.",
+      "rules_and_risks": "Account required: yes; automatic account creation: no. Online-only businesses and rentals are not eligible, verification is required, and Google says there is no way to request or pay for better local ranking; the API is free but approval is needed.",
+      "why_it_works": "A verified Business Profile controls how a business appears on Google Maps and Search at no charge and can direct customers to the website.",
       "evidence": [
-        "https://business.google.com/us/business-profile/",
-        "https://support.google.com/business/answer/7039811"
+        "https://support.google.com/business/answer/7039811?hl=en",
+        "https://support.google.com/business/answer/2911778?hl=en",
+        "https://developers.google.com/my-business/content/pricing"
       ],
       "how_searched": [
-        "websearch: free ways to list a business online 2026",
-        "webfetch: Google Business Profile official page and eligibility help doc"
+        "websearch: official Google Business Profile setup docs",
+        "webfetch: opened Google setup, add-business and pricing docs"
       ],
       "score": 56.0,
-      "found_at": "2026-11-13T00:30:47.588108+00:00"
+      "found_at": "2026-11-30T00:41:12.099179+00:00"
     },
     {
       "name": "OS package-manager distribution via winget, Flathub, and Chocolatey",
@@ -2390,6 +2474,26 @@
       "found_at": "2026-10-18T06:24:25.363427+00:00"
     },
     {
+      "name": "Threads API link posts",
+      "url": "https://developers.facebook.com/documentation/threads/overview",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Threads app and user token with threads_basic and threads_content_publish, POST a media container to /{threads-user-id}/threads, wait about 30 seconds, then POST the container id to /{threads-user-id}/threads_publish; use link_attachment or the first URL for a link preview.",
+      "rules_and_risks": "Account and app approval required: yes; automatic account creation: no. Advanced access is needed to publish for any user; text posts are 500 characters, links are limited to 5 per post, and profiles are limited to 250 API-published posts per rolling 24 hours.",
+      "why_it_works": "API posts support public link preview cards, topic tags and scheduled publishing, making each post a crawlable public entry point back to the site.",
+      "evidence": [
+        "https://developers.facebook.com/documentation/threads/overview",
+        "https://developers.facebook.com/documentation/threads/posts"
+      ],
+      "how_searched": [
+        "websearch: official Threads API publishing docs",
+        "webfetch: opened official Threads overview and posts docs"
+      ],
+      "score": 50.0,
+      "found_at": "2026-11-30T00:41:06.044188+00:00"
+    },
+    {
       "name": "HackerNoon open story submission",
       "url": "https://help.hackernoon.com/submit-a-story-checklist",
       "kind": "platform",
@@ -2597,6 +2701,26 @@
       "found_at": "2026-10-13T18:47:31.163620+00:00"
     },
     {
+      "name": "Feedly RSS discovery and 10-follower threshold",
+      "url": "https://docs.feedly.com/article/557-can-someone-search-for-my-site-on-feedly-by-name",
+      "kind": "feed",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Make the RSS URL public, confirm it can be added on Feedly Discover by URL, then promote the feed to real readers until it has at least 10 followers so it becomes searchable by name.",
+      "rules_and_risks": "Publisher account required: no; automatic account creation: no. Feedly caches added RSS, any valid feed can be found by URL, but name search requires at least 10 human followers; do not create fake followers.",
+      "why_it_works": "Feedly's own docs say any RSS can be added and cached, and that 10 followers unlocks name-based discovery.",
+      "evidence": [
+        "https://docs.feedly.com/article/557-can-someone-search-for-my-site-on-feedly-by-name",
+        "https://docs.feedly.com/article/288-how-to-follow-a-feed-in-your-feedly-account"
+      ],
+      "how_searched": [
+        "websearch: official Feedly docs for site search and following feeds",
+        "webfetch: opened both Feedly help articles"
+      ],
+      "score": 43.3,
+      "found_at": "2026-11-30T00:41:07.426779+00:00"
+    },
+    {
       "name": "DZone",
       "url": "https://dzone.com/",
       "kind": "platform",
@@ -2696,6 +2820,26 @@
       ],
       "score": 42.0,
       "found_at": "2026-10-09T06:45:25.067708+00:00"
+    },
+    {
+      "name": "Zenn Public API and Scrap CLI",
+      "url": "https://info.zenn.dev/2026-10-20-scrap-public-api-and-cli",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Zenn account, issue an API key in Zenn API key settings, set ZENN_API_KEY, then use npx zenn-cli@latest scrap create and scrap post from an MCP client; for durable articles, write Markdown under articles/*.md and push to the linked GitHub repository.",
+      "rules_and_risks": "Account and API key required: yes; automatic account creation: no. Public API is unstable v0, requires Zenn CLI 0.5.7 or newer, API-posted content is labeled as API-created, and community rules still apply; Zenn asks that articles and books remain human-led.",
+      "why_it_works": "Zenn released a Public API and CLI updates on 2026-10-20 specifically to let AI coding agents post Scraps, while its CLI publishes articles from GitHub-synced Markdown.",
+      "evidence": [
+        "https://info.zenn.dev/2026-10-20-scrap-public-api-and-cli",
+        "https://zenn.dev/zenn/articles/zenn-cli-guide"
+      ],
+      "how_searched": [
+        "websearch: official Zenn API CLI release notes",
+        "webfetch: opened official release note and Zenn CLI guide"
+      ],
+      "score": 42.0,
+      "found_at": "2026-11-30T00:41:07.808602+00:00"
     },
     {
       "name": "Original research, benchmarks and downloadable content upgrades",
@@ -3946,26 +4090,6 @@
       "found_at": "2026-10-07T18:25:24.946569+00:00"
     },
     {
-      "name": "Google Dataset Search structured data",
-      "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
-      "kind": "search",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Add valid Dataset or DataCatalog structured data to real dataset pages, include DataDownload distributions, name, description, identifier, license, and test with Google's structured-data tooling.",
-      "rules_and_risks": "Only mark up actual datasets or data catalogs; do not label ordinary articles as datasets; eligibility and ranking are not guaranteed.",
-      "why_it_works": "Official Google docs say Dataset, DataCatalog, and DataDownload structured data helps Google better understand dataset pages and makes datasets easier to find in Google Dataset Search.",
-      "evidence": [
-        "https://developers.google.com/search/docs/appearance/structured-data/dataset"
-      ],
-      "how_searched": [
-        "gap analysis against the provided ALREADY KNOWN list",
-        "websearch for official free search surfaces using structured data",
-        "webfetch of Google Search Central dataset structured-data docs"
-      ],
-      "score": 23.7,
-      "found_at": "2026-11-29T18:18:02.123127+00:00"
-    },
-    {
       "name": "Dev.to (Forem) cross-publishing via the official Forem API",
       "url": "https://developers.forem.com/api/v1",
       "kind": "platform",
@@ -4208,6 +4332,25 @@
       "found_at": "2026-11-29T18:18:02.236016+00:00"
     },
     {
+      "name": "SmartNews publisher partnership",
+      "url": "https://about.smartnews.com/en/press/publishers.html",
+      "kind": "partnership",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Build a SmartFormat RSS feed that passes the SmartFormat validator, fill the publisher application with detailed brand and content information, and wait for editorial review; accepted publishers surface in SmartView.",
+      "rules_and_risks": "Account/partnership required: yes; automatic account or approval creation: no. Applications are reviewed against current product content needs, and SmartNews says it cannot respond personally to every applicant.",
+      "why_it_works": "SmartNews says it partners with more than 300 media companies and over 3,000 brands through its publisher-friendly SmartView native reading experience.",
+      "evidence": [
+        "https://about.smartnews.com/en/press/publishers.html"
+      ],
+      "how_searched": [
+        "websearch: SmartNews publisher application official page",
+        "webfetch: opened official publisher page"
+      ],
+      "score": 23.3,
+      "found_at": "2026-11-30T00:41:06.758539+00:00"
+    },
+    {
       "name": "Bluesky starter packs + custom feeds for your niche",
       "url": "https://bsky.social/about/blog/06-26-2024-starter-packs",
       "kind": "feed",
@@ -4319,6 +4462,25 @@
       ],
       "score": 22.7,
       "found_at": "2026-11-10T18:18:17.482783+00:00"
+    },
+    {
+      "name": "Google Dataset Search structured data",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Publish a crawlable dataset landing page, add schema.org Dataset JSON-LD with name, 50-5000 character description, creator, license and distribution.contentUrl, validate it with the Rich Results Test, and optionally submit a sitemap.",
+      "rules_and_risks": "Account required: no; automatic account creation: not applicable. Markup must follow Google's structured-data guidelines, pages must be crawlable and not blocked by robots, noindex or login, and Google does not guarantee display in results.",
+      "why_it_works": "Google states that datasets are easier to find in Dataset Search when name, description, creator and distribution formats are provided as structured data.",
+      "evidence": [
+        "https://developers.google.com/search/docs/appearance/structured-data/dataset"
+      ],
+      "how_searched": [
+        "websearch: official Google Dataset Search structured data docs",
+        "webfetch: opened official Google developer doc"
+      ],
+      "score": 22.3,
+      "found_at": "2026-11-30T00:41:07.307532+00:00"
     },
     {
       "name": "Unlinked brand-mention reclamation + resource-page outreach",
@@ -4668,25 +4830,6 @@
       "found_at": "2026-10-16T13:02:19.866519+00:00"
     },
     {
-      "name": "Baidu Search Resource Platform API push",
-      "url": "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a Baidu account, add and verify your site, obtain the 16-character token, put one URL per line in urls.txt and POST with Content-Type:text/plain to http://data.zz.baidu.com/urls?site=www.example.com&token=<token>; check success/remain/not_same_site/not_valid in the JSON response and submit new pages immediately on publication.",
-      "rules_and_risks": "Account and site verification are manual; max 2,000 URLs per request; duplicate old URLs waste quota and repeated reuse can lower or revoke API permission; sitemap text files max 50,000 URLs and <10 MB; Baidu does not guarantee crawl or indexation. Worth the effort only if Chinese search matters.",
-      "why_it_works": "Official docs say API push is the fastest submission method and shortens the time for Baidu's crawler to discover new links — useful because a Google-only workflow misses Baidu's separate index.",
-      "evidence": [
-        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2"
-      ],
-      "how_searched": [
-        "websearch: site:ziyuan.baidu.com Baidu webmaster 普通收录 API push official docs",
-        "webfetch: opened official platform manual (©2026 footer)"
-      ],
-      "score": 21.0,
-      "found_at": "2026-11-27T00:46:36.469727+00:00"
-    },
-    {
       "name": "Naver Search Advisor",
       "url": "https://searchadvisor.naver.com/start",
       "kind": "search",
@@ -4987,6 +5130,24 @@
       "found_at": "2026-10-16T13:02:21.433022+00:00"
     },
     {
+      "name": "Baidu Search Resource Platform API push",
+      "url": "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Verify the site in Baidu Search Resource Platform, obtain the API token, POST one URL per line to the data.zz.baidu.com/urls endpoint with site and token parameters, or submit a txt/xml sitemap for periodic discovery.",
+      "rules_and_risks": "Account and site verification required: yes; automatic account creation: no. API push allows at most 2000 URLs per request, daily quota depends on newly valuable links, repeated old links waste quota and can reduce it, and sitemap files are limited to 50,000 URLs and 10MB with no sitemap-index support.",
+      "why_it_works": "Baidu says API push is the fastest submission method and shortens crawler discovery time for newly published pages.",
+      "evidence": [
+        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2"
+      ],
+      "how_searched": [
+        "webfetch: opened Baidu official 普通收录 documentation"
+      ],
+      "score": 19.3,
+      "found_at": "2026-11-30T00:41:11.183544+00:00"
+    },
+    {
       "name": "LibHunt",
       "url": "https://www.libhunt.com/site/project_submit",
       "kind": "directory",
@@ -5230,6 +5391,24 @@
       ],
       "score": 17.7,
       "found_at": "2026-11-13T00:30:56.892825+00:00"
+    },
+    {
+      "name": "Speaker Deck public slide decks",
+      "url": "https://speakerdeck.com/llms.txt",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Sign up free, export a presentation to PDF, upload it at /new, add a descriptive title and tags, then share the public deck URL and embed code from relevant site pages.",
+      "rules_and_risks": "Account required: yes; automatic account creation: no. Signup is free with no credit card, uploads are PDF-only, free accounts have a 150MB file limit, 10 decks per day and 100 decks total, and there is no official publishing API.",
+      "why_it_works": "Public decks are embeddable via oEmbed and are discoverable through categories, Atom feeds and a sitemap index.",
+      "evidence": [
+        "https://speakerdeck.com/llms.txt"
+      ],
+      "how_searched": [
+        "webfetch: opened official Speaker Deck llms.txt"
+      ],
+      "score": 17.7,
+      "found_at": "2026-11-30T00:41:12.142671+00:00"
     },
     {
       "name": "Lobsters: invite-tree link aggregator for computing topics",
