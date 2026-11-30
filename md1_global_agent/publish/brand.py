@@ -24,6 +24,8 @@ def problem(name, taken=()):
     name = (name or "").strip()
     if re.search(r"[؀-ۿ]", name):
         return "Arabic letters are not allowed"
+    if re.fullmatch(r"[A-Z0-9]{2,6}", name):
+        return "initials are not a name: use real words (GaugeGrid, not GG)"
     if not SHAPE.match(name) or len(name) > 18:
         return "must be 1-2 words, Latin letters, each starting with a capital, at most 18 characters"
     words = {w.lower() for w in re.findall(r"[A-Z][a-z0-9]*", name)} | {name.lower()}
