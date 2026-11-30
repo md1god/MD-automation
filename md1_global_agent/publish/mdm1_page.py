@@ -17,6 +17,7 @@ from pathlib import Path
 import requests
 
 import privacy
+from publish import brand, naming
 
 SITE_REPO = "md1god/mdm1.org"
 WORKFLOW = "generate-pages.yml"
@@ -79,8 +80,10 @@ def build_payload(plan_md: str, pub_id: str, terms: list, ledger_key: str = "") 
     name, pitch = extract_name_and_pitch(text)
     name = "" if privacy.HIDDEN in name else name
     pitch = "" if privacy.HIDDEN in pitch else pitch
-    if name and re.search(r"[؀-ۿ]", name):          # Arabic brand names are not allowed: short English only
-        raise PageRejected("اسم المشروع عربي — المطلوب اسم إنجليزي قصير يعبّر عن الوظيفة")
+    if name:
+        why = brand.problem(name, _taken_names(name))
+        if why:
+            raise PageRejected(f"اسم المشروع غير صالح ({why}) — المطلوب اسم إنجليزي قصير من كلمة أو كلمتين")
     title = f"{name} — خطة مشروع كاملة" if name else f"خطة مشروع جديد · {pub_id}"
     description = (pitch or "خطة أصلية لمشروع رقمي جديد: الجمهور، الفكرة، النموذج الربحي وخطة الانتشار.")[:160]
     body = f"{NOTICE}\n\n{text}"[:MAX_BODY]
@@ -287,3 +290,25 @@ def publish(payload: dict, token: str, run_timeout: int = 600, live_timeout: int
 
 def env_token() -> str:
     return os.getenv("SITES_PAT", "").strip()
+
+
+def _taken_names(own=""):
+    taken = set(naming.existing_names())
+    taken.discard(own)            # the page may already be listed under its own name when it is retried
+    return taken
+
+
+def apply_brand(plan_md: str, pub_id: str, complete=None, llm=None, deadline=None) -> str:
+    """Review the model's proposed name BEFORE publishing: a second pass approves it or replaces it with a better,
+    unique English name, and the new name is substituted everywhere in the plan text."""
+    text = md_to_text(plan_md)
+    name, pitch = extract_name_and_pitch(text)
+    if not name:
+        return plan_md
+    taken = _taken_names(name)
+    new = brand.name_one(f"plan-{pub_id}", pitch or name, taken, complete, llm, deadline,
+                         proposal=name if not brand.problem(name, taken) else None)
+    if new == name:
+        return plan_md
+    out = plan_md.replace(name, new)
+    return out if new in out else plan_md

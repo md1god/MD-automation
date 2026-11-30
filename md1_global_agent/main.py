@@ -24,7 +24,7 @@ from publish.translate import translate_all
 
 LEGACY_PLANNED = Path("memory/planned.json")
 MAX_PLAN_FIXES = 2                                  # rewrites allowed for a plan the page gate rejected
-FIXABLE_REJECTIONS = ("قصير جدًا", "بلا اسم مقترح", "اسم المشروع عربي")  # gate reasons a rewrite can cure
+FIXABLE_REJECTIONS = ("قصير جدًا", "بلا اسم مقترح", "اسم المشروع غير صالح")  # gate reasons a rewrite can cure
 
 
 def migrate_legacy(ledger: Ledger) -> None:
@@ -74,6 +74,10 @@ def plan_and_publish(best: dict, config: dict, ledger: Ledger):
     provider = make_plan.used
     terms = identity_terms(best["repo"])
     payload = None
+    try:   # name review before publishing: approve or replace the proposed name with a short unique English one
+        plan_md = mdm1_page.apply_brand(plan_md, pub_id, planner.complete, llm)
+    except Exception as exc:
+        print(f"Plan {pub_id}: name review skipped ({str(exc)[:100]})")
     for fix in range(MAX_PLAN_FIXES + 1):
         try:
             payload = mdm1_page.build_payload(plan_md, pub_id, terms, key_for(name))

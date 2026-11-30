@@ -149,10 +149,13 @@ class ToolBuilderTests(unittest.TestCase):
             return next(answers)
         fake.used = "m"
         tool_page.complete = fake
+        orig_brand = tool_page.brand.chosen
+        tool_page.brand.chosen = lambda *a, **k: "AgeCalc"
         try:
             spec, provider, why = tool_page.build({}, "age-calculator", "idea")
         finally:
             tool_page.complete = orig
+            tool_page.brand.chosen = orig_brand
         self.assertEqual((spec["slug"], why), ("age-calculator", ""))
         self.assertIn("rejected", prompts[-1])
         lg = Ledger(Path(tempfile.mkdtemp()) / "l.json")
