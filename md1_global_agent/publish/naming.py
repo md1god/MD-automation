@@ -135,3 +135,11 @@ def unique_short_name(slug, taken):
     while f"{base}{i}" in taken:
         i += 1
     return f"{base}{i}"
+
+
+_STOP = {"to", "for", "of", "the", "in", "and", "with", "a", "an"}
+
+
+def expansion(slug):
+    """'outreach-message-generator' -> 'Outreach Message Generator' (what the short name stands for)."""
+    return " ".join(w.capitalize() for w in str(slug).split("-") if w not in _STOP)

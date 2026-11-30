@@ -19,12 +19,12 @@ from builder.planner import LLM_DOWN, LLMUnavailable, make_plan
 from memory.ledger import Ledger, key_for, public_id
 from notify import indexnow, social, stats, telegram
 from privacy import identity_terms
-from publish import app_page, mdm1_page, tool_page
+from publish import app_page, mdm1_page, naming, tool_page
 from publish.translate import translate_all
 
 LEGACY_PLANNED = Path("memory/planned.json")
 MAX_PLAN_FIXES = 2                                  # rewrites allowed for a plan the page gate rejected
-FIXABLE_REJECTIONS = ("قصير جدًا", "بلا اسم مقترح")  # gate reasons a rewrite can cure
+FIXABLE_REJECTIONS = ("قصير جدًا", "بلا اسم مقترح", "اسم المشروع عربي")  # gate reasons a rewrite can cure
 
 
 def migrate_legacy(ledger: Ledger) -> None:
@@ -138,7 +138,7 @@ def build_tool(config: dict, ledger: Ledger):
     if outcome["state"] != "published":
         return f"🛠️ أداة اليوم ({spec['h1']}) لم تُنشر: {outcome['reason']}"
     ledger.mark_examined("tool:" + slug, "tool-published")
-    promo = (f"🛠️ أداة مجانية جديدة: {telegram._no_lang_label(spec['h1'])}\n{telegram._no_lang_label(spec['description'])}\n\n🔗 {outcome['url']}\n\n" + indexnow.hashtags(spec["h1"], extra=("أدوات_مجانية",)))
+    promo = (f"🛠️ أداة مجانية جديدة: {telegram._no_lang_label(spec['h1'])} — {naming.expansion(spec['slug'])}\n{telegram._no_lang_label(spec['description'])}\n\n🔗 {outcome['url']}\n\n" + indexnow.hashtags(spec["h1"], extra=("أدوات_مجانية",)))
     indexnow.submit([outcome["url"]])
     sent = telegram.send_channel(promo, config.get("telegram_report_channel", ""))
     telegram.send(f"✅ نُشرت الآن: {spec['h1']}\n{outcome['url']}", config.get("telegram_report_channel", ""))
@@ -165,7 +165,7 @@ def _one_app(config, ledger, slug, text, source):
     if outcome["state"] != "published":
         return f"📱 {spec['h1'][:40]} لم يُنشر: {outcome['reason']}", False
     ledger.mark_examined("app:" + slug, "app-published")
-    promo = f"📱 تطبيق مجاني جديد: {spec['h1']}\n{spec['description']}\n\n🔗 {outcome['url']}\n\n" + indexnow.hashtags(spec["h1"], extra=("تطبيقات_مجانية",))
+    promo = f"📱 تطبيق مجاني جديد: {spec['h1']} — {naming.expansion(spec['slug'])}\n{spec['description']}\n\n🔗 {outcome['url']}\n\n" + indexnow.hashtags(spec["h1"], extra=("تطبيقات_مجانية",))
     indexnow.submit([outcome["url"]])
     sent = telegram.send_channel(promo, config.get("telegram_report_channel", ""))
     telegram.send(f"✅ نُشر الآن: {spec['h1']}\n{outcome['url']}", config.get("telegram_report_channel", ""))

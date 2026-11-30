@@ -17,7 +17,7 @@ from agent import _unique_new                                  # noqa: E402
 REPO = {"full_name": "acme-labs/super-tracker", "url": "https://github.com/acme-labs/super-tracker",
         "category": "productivity", "description": "d", "stars": 500}
 PLAN = ("1) الجمهور المستهدف\nالمستقلون الذين يحتاجون تتبع الوقت وإصدار فواتير بسهولة. " * 40 +
-        "\n7) الاسم المقترح والجملة التسويقية\nالاسم المقترح: ساعاتي\nالجملة التسويقية: خطط يومك وحوّل ساعاتك إلى فاتورة\n"
+        "\n7) الاسم المقترح والجملة التسويقية\nالاسم المقترح: DayPlan\nالجملة التسويقية: خطط يومك وحوّل ساعاتك إلى فاتورة\n"
         "هذا الملف مبني على super-tracker من acme-labs https://github.com/acme-labs/super-tracker")
 
 
@@ -60,7 +60,7 @@ class PrivacyAndPayloadTests(unittest.TestCase):
         payload = mdm1_page.build_payload(PLAN, public_id(REPO["full_name"]), terms, key_for(REPO["full_name"]))
         whole = payload["title"] + payload["description"] + payload["body"]
         self.assertEqual(privacy.leaks(whole, terms), [])
-        self.assertIn("ساعاتي", payload["title"])
+        self.assertIn("DayPlan", payload["title"])
 
     def test_gate_rejects_leak_short_and_non_arabic(self):
         terms = privacy.identity_terms(REPO)

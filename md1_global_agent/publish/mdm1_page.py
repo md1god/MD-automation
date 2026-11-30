@@ -79,6 +79,8 @@ def build_payload(plan_md: str, pub_id: str, terms: list, ledger_key: str = "") 
     name, pitch = extract_name_and_pitch(text)
     name = "" if privacy.HIDDEN in name else name
     pitch = "" if privacy.HIDDEN in pitch else pitch
+    if name and re.search(r"[؀-ۿ]", name):          # Arabic brand names are not allowed: short English only
+        raise PageRejected("اسم المشروع عربي — المطلوب اسم إنجليزي قصير يعبّر عن الوظيفة")
     title = f"{name} — خطة مشروع كاملة" if name else f"خطة مشروع جديد · {pub_id}"
     description = (pitch or "خطة أصلية لمشروع رقمي جديد: الجمهور، الفكرة، النموذج الربحي وخطة الانتشار.")[:160]
     body = f"{NOTICE}\n\n{text}"[:MAX_BODY]

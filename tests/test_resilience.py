@@ -27,8 +27,8 @@ os.environ["STATS_FORCE"] = "0"
 REPO = {"full_name": "acme-labs/super-tracker", "url": "https://github.com/acme-labs/super-tracker",
         "category": "productivity", "description": "d", "stars": 500}
 LONG_PLAN = ("1) الجمهور المستهدف\nالمستقلون الذين يحتاجون تتبع الوقت وإصدار فواتير بسهولة. " * 40 +
-             "\n7) الاسم المقترح والجملة التسويقية\nالاسم المقترح: ساعاتي\nالجملة التسويقية: خطط يومك وحوّل ساعاتك إلى فاتورة\n")
-SHORT_PLAN = "الاسم المقترح: ساعاتي\nالجملة التسويقية: خطط يومك\n" + "نص عربي قصير عن الفكرة. " * 15
+             "\n7) الاسم المقترح والجملة التسويقية\nالاسم المقترح: DayPlan\nالجملة التسويقية: خطط يومك وحوّل ساعاتك إلى فاتورة\n")
+SHORT_PLAN = "الاسم المقترح: DayPlan\nالجملة التسويقية: خطط يومك\n" + "نص عربي قصير عن الفكرة. " * 15
 
 
 class PlannerHealthTests(unittest.TestCase):
@@ -225,7 +225,7 @@ class PlanRewriteTests(unittest.TestCase):
         self.assertIn("قصير", outcome["reason"])
 
     def test_uncurable_rejection_is_not_rewritten(self):
-        self.main.make_plan = lambda o, llm=None: "plain english only " * 300 + "\nالاسم المقترح: س\n"
+        self.main.make_plan = lambda o, llm=None: "plain english only " * 300 + "\nالاسم المقترح: Plan\n"
         self.main.make_plan.used = "m"
         calls = []
         planner.expand_plan = lambda *a, **k: calls.append(1) or LONG_PLAN
