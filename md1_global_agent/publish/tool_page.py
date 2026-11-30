@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
-from publish import js_repair, naming
+from publish import brand, js_repair, naming
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
 TOOL_WORKFLOW = "trend-pages.yml"
@@ -150,7 +150,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 3, deadline: float = 
             feedback = f"invalid answer ({str(exc)[:120]})"
             continue
         spec["slug"] = slug
-        spec["h1"] = naming.unique_short_name(slug, naming.existing_names())     # visible name = initials of the plain-English slug
+        spec["h1"] = brand.chosen(slug, spec.get("description") or idea, complete, llm, deadline)     # short expressive English name, reviewed + unique
         feedback = check(spec)
         if not feedback:
             return spec, provider, ""

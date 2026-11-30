@@ -225,7 +225,7 @@ class PlanRewriteTests(unittest.TestCase):
         self.assertIn("قصير", outcome["reason"])
 
     def test_uncurable_rejection_is_not_rewritten(self):
-        self.main.make_plan = lambda o, llm=None: "plain english only " * 300 + "\nالاسم المقترح: Plan\n"
+        self.main.make_plan = lambda o, llm=None: "plain english only " * 300 + "\n7) الاسم المقترح\nالاسم المقترح: DayPlan\nالجملة التسويقية: plan your day\n"
         self.main.make_plan.used = "m"
         calls = []
         planner.expand_plan = lambda *a, **k: calls.append(1) or LONG_PLAN

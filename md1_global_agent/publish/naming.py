@@ -69,6 +69,29 @@ def _load_site():
         rows = (data or {}).get(key, data if isinstance(data, list) else []) if isinstance(data, (dict, list)) else []
         out |= {r.get("slug") for r in rows if isinstance(r, dict) and r.get("slug")}
         names |= {r.get("h1") for r in rows if isinstance(r, dict) and r.get("h1")}
+    # names already used by project-plan pages and by the retrofit map count as taken too
+    for fname in ("pages-registry.json", "data/names.json"):
+        data = None
+        for p in (Path("site") / fname, Path(__file__).resolve().parents[2] / "site" / fname):
+            try:
+                data = json.loads(p.read_text(encoding="utf-8"))
+                break
+            except (OSError, ValueError):
+                continue
+        if data is None:
+            try:
+                r = requests.get(f"{SITE}/{fname}", timeout=20)
+                data = r.json() if r.status_code == 200 else None
+            except (requests.RequestException, ValueError):
+                data = None
+        if fname == "data/names.json" and isinstance(data, dict):
+            names |= {str(v) for v in data.values() if v}
+        elif isinstance(data, (list, dict)):
+            rows = data if isinstance(data, list) else list(data.values())
+            for r in rows:
+                t = r.get("title", "") if isinstance(r, dict) else ""
+                if "— خطة مشروع كاملة" in t:
+                    names.add(t.split(" — ")[0].strip())
     _cache["slugs"], _cache["names"] = out, names
 
 

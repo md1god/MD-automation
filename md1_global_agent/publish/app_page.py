@@ -15,7 +15,7 @@ import requests
 import privacy
 from discovery import study as study_mod
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
-from publish import site_gates, js_repair, naming
+from publish import brand, site_gates, js_repair, naming
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
 APP_WORKFLOW = "add-app.yml"
@@ -177,7 +177,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 4, deadline: float = 
         except Exception as exc:
             feedback = f"invalid answer ({str(exc)[:120]})"
             continue
-        spec["h1"] = naming.unique_short_name(spec["slug"], naming.existing_names())     # visible name = initials of the plain-English slug
+        spec["h1"] = brand.chosen(spec["slug"], spec.get("description") or idea, complete, llm, deadline)     # short expressive English name, reviewed + unique
         feedback = check(spec)
         if feedback:
             continue
