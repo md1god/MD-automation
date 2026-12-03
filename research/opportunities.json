@@ -106,25 +106,6 @@
       "found_at": "2026-11-13T08:04:51.876183+00:00"
     },
     {
-      "name": "EU AI Act SME Compliance Copilot",
-      "field": "RegTech / compliance",
-      "summary": "A guided web tool that inventories AI systems, generates Article 4 AI-literacy records, flags Article 50 transparency duties, and exports an audit-ready compliance pack for SMEs.",
-      "why_now": "Most EU AI Act obligations became applicable and enforceable on 2 Aug 2026, and SMEs are deployers too. Guides now tell SMEs to keep AI inventories, dated training records and transparency checks; paid compliance tools start at €9.99–$19/mo.",
-      "monetization": "Freemium: free inventory and checker; paid audit-pack exports, monitoring and team seats. Comparable SME tools price from €9.99/mo to $19/mo for basic plans, with higher compliance tiers.",
-      "evidence": [
-        "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
-        "https://unadhi.com/guides/eu-ai-act-compliance-tools-small-business-2026.html",
-        "https://www.themio.ai/en/blog/best-ai-act-compliance-tools-sme-2026"
-      ],
-      "how_searched": [
-        "official EU implementation timeline",
-        "search engine for SME compliance guides",
-        "vendor pricing comparison"
-      ],
-      "score": 90.0,
-      "found_at": "2026-11-11T22:04:49.734824+00:00"
-    },
-    {
       "name": "Laper",
       "field": "AI screenwriting and pre-production software",
       "summary": "Screenplay editor with AI continuation, structure diagnosis, character sheets and storyboard generation for writers and directors.",
@@ -424,25 +405,6 @@
       "found_at": "2026-11-29T18:09:11.770341+00:00"
     },
     {
-      "name": "AI Lecture-to-Quiz Study Workspace",
-      "field": "EdTech",
-      "summary": "Turns lectures, PDFs, videos and textbooks into quizzes, flashcards and a voice tutor, with progress tracking and spaced repetition.",
-      "why_now": "A listed AI study SaaS has ~$434K ARR, 6,400+ paying subs, 18.2K MAU and ~1.06M questions answered in Sept 2026; Studyflash is estimated at ~$100K MRR and ~50K downloads/mo. Another study-assistant due-diligence report shows $142.6K average gross MRR over the last 30 days.",
-      "monetization": "Monthly/annual subscriptions plus AI-credit top-ups; the Acquire listing shows ~$63.6K last-month revenue and 6,400+ paying subscribers.",
-      "evidence": [
-        "https://app.acquire.com/public/2n3dqsi8x9-ai-study-saas-quizzes-flashcards-ai-voice-tutor-6-4k-paying-subs-434k-arr-61k-sde",
-        "https://peekly.app/apps/1d7497fb-8508-423c-8046-af8a98c22516",
-        "https://approck.com/blog/due-diligence-ai-study-assistant"
-      ],
-      "how_searched": [
-        "acquisition marketplace",
-        "app revenue estimator",
-        "due-diligence report"
-      ],
-      "score": 87.0,
-      "found_at": "2026-11-11T22:04:51.839189+00:00"
-    },
-    {
       "name": "EU battery Digital Product Passport builder and supplier evidence vault",
       "field": "RegTech / EU product compliance",
       "summary": "A self-serve web workspace that turns supplier documents into battery passport drafts, checks Annex XIII-style completeness, hosts QR passport pages, and tracks evidence confidence and version history. Original wedge: a small-importer-friendly builder with gap narratives and registry-ready exports.",
@@ -480,25 +442,6 @@
       ],
       "score": 87.0,
       "found_at": "2026-11-22T19:45:06.246054+00:00"
-    },
-    {
-      "name": "AI Scam Link & Message Checker",
-      "field": "Cybersecurity / consumer protection",
-      "summary": "Paste a suspicious URL, SMS or chat message and get a plain-language safety verdict, screenshot preview, red flags and next steps.",
-      "why_now": "GASA estimates $442B lost to scams across 42 countries, with 23% of 46,000 respondents losing money in the past year. Malwarebytes found 85% of people can no longer reliably tell a scam from the real thing and launched a free link checker on 5 Oct 2026; Serus reports ~1.1B scam checks/month.",
-      "monetization": "Free consumer checker funneling to paid family/team protection, API or white-label checks for banks and marketplaces, and affiliate security subscriptions.",
-      "evidence": [
-        "https://www.serus.ai/research/scams-exposure-erasure/",
-        "https://www.malwarebytes.com/press/2026/10/05/malwarebytes-launches-free-scam-link-check-so-anyone-can-verify-a-link-is-safe-before-they-click",
-        "https://gasa.org/knowledge-base/blog/gasa-policy-agenda-2026"
-      ],
-      "how_searched": [
-        "consumer security research",
-        "product launch press release",
-        "anti-scam policy/research report"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-11T22:04:52.284823+00:00"
     },
     {
       "name": "Invalid-traffic and click-fraud audit for small advertisers",
@@ -1053,25 +996,6 @@
       "found_at": "2026-11-25T13:15:39.195465+00:00"
     },
     {
-      "name": "Interview Rehearsal & Live Answer Coach",
-      "field": "HR tech / career",
-      "summary": "A practice-first interview coach that generates role-specific questions, scores answers against a résumé and job description, and gives live structure prompts with an explicit consent mode.",
-      "why_now": "A stealth AI interview copilot is at $23.5K MRR with 700 subscriptions and $1.03M all-time revenue; another founder reports 6-figure MRR. Employer bans and concealment risk make a consent-first practice product the safer wedge.",
-      "monetization": "Subscription at ~$34/user/mo (derived from $23.5K MRR / 700 subs), annual plans, and B2B outplacement or career-services seats.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/ai-interview-copilot/",
-        "https://www.reddit.com/r/BootstrappedSaaS/comments/1rf0j3w/a_friend_built_an_ai_interview_copilot_from_his/",
-        "https://www.sofarbot.com/stories/interviewcopilot-vegard-1335-mrr"
-      ],
-      "how_searched": [
-        "verified revenue case study",
-        "founder community thread",
-        "product teardown and ethics analysis"
-      ],
-      "score": 83.0,
-      "found_at": "2026-11-11T22:04:52.534034+00:00"
-    },
-    {
       "name": "Prompt-to-Gift Finder",
       "field": "AI shopping and gifting",
       "summary": "A free holiday gift discovery tool that turns a natural-language brief such as recipient, interests and budget into a short, explainable shopping list with live prices and alternatives. It is a consumer-facing site, not another brand-side AEO dashboard.",
@@ -1152,25 +1076,6 @@
       ],
       "score": 83.0,
       "found_at": "2026-11-23T09:13:31.582532+00:00"
-    },
-    {
-      "name": "EAA Web Accessibility Fixer",
-      "field": "Accessibility / compliance",
-      "summary": "Scans an EU-facing website for EAA and EN 301 549 issues, explains each failure, and generates developer-ready fixes and an accessibility statement.",
-      "why_now": "EAA enforcement started 28 June 2025; the 2026 Digital Trust Index found 91.45% of 326,250 European homepages still fail accessibility checks, and French courts plus Dutch and German regulators began enforcement activity in 2026.",
-      "monetization": "Free single-page scan; paid monitoring, multi-page audits, PDF reports and agency white-label. National fines range from €60K to ~€900K.",
-      "evidence": [
-        "https://www.digitaltrustindex.eu/",
-        "https://www.levelaccess.com/blog/eaa-compliance-in-2026-how-enforcement-has-evolved-and-what-to-expect-next/",
-        "https://abilitynet.org.uk/news-blogs/eaa-monitoring-story-so-far"
-      ],
-      "how_searched": [
-        "accessibility benchmark dataset",
-        "law-firm enforcement tracker",
-        "disability-org monitoring report"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-11T22:04:53.736324+00:00"
     },
     {
       "name": "Week-grid meal planner with one aggregated shopping list",
@@ -1780,25 +1685,6 @@
       "found_at": "2026-11-27T19:31:54.747895+00:00"
     },
     {
-      "name": "Ad Spend Refund & Invalid-Traffic Auditor",
-      "field": "Adtech / fintech",
-      "summary": "Connects to ad accounts, audits invoices for invalid traffic, billing errors and missed credits, then generates platform-ready refund claims.",
-      "why_now": "Vaudit audited >$1B in ad spend in 2025 and identified >$100M in refunds; its 2026 benchmark of 105 clients found 13.2% of spend was invalid on average. fraud0 markets AI-driven ad refunds recovering up to 10% of spend.",
-      "monetization": "Fixed monthly audit fee or success fee; Vaudit reports 8–15% recovery, e.g. ~$120K/year back on a $100K/month budget. Enterprise and mid-market contracts.",
-      "evidence": [
-        "https://www.fraud0.com/",
-        "https://www.vaudit.com/post/vaudit-surpasses-1-billion-in-digital-ads-audited-in-2025-and-100-million-in-refunds-processed-for-global-brands-including-accenture-hp-panasonic-and-volkswagen",
-        "https://kalkine.com.au/stock-analysis/technology/adveritas-asxav1-builds-a-scalable-growth-story-around-digital-ad-fraud-prevention"
-      ],
-      "how_searched": [
-        "vendor product page",
-        "refund-engine press release",
-        "public-company market analysis"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-11T22:04:53.980547+00:00"
-    },
-    {
       "name": "AI Travel Itinerary Planner with Maps and Booking Links",
       "field": "Travel planning / consumer web",
       "summary": "A free web tool that turns a destination, dates, budget, and preferences into a day-by-day itinerary with maps, activities, and hotel or tour links. Output can be exported as PDF or shared.",
@@ -2282,25 +2168,6 @@
       "found_at": "2026-11-29T18:09:15.477012+00:00"
     },
     {
-      "name": "Freelancer Contract Risk Scanner",
-      "field": "Legal tech",
-      "summary": "Upload a freelance contract and get clause-level red flags, a dollar-denominated hidden-cost score, and ready-to-send negotiation language.",
-      "why_now": "72.9M US freelancers in 2025, projected 90M by 2028; only 28% use a written contract and 58% hit non-payment or delays. Existing consumer tools charge $3–$30 per contract or $13–$99/month, leaving a dollar-translation wedge.",
-      "monetization": "Pay-per-scan at $19, $29/mo Solo and $79/mo Pro; Startup Heist models $10K–$60K MRR, with human-attorney referral upsell.",
-      "evidence": [
-        "https://beforeyou-sign.com/blog/best-ai-contract-review-tools",
-        "https://www.startupheist.com/the-freelancers-contract-engine-19-scan-60k-mrr-ceiling/",
-        "https://stackranked.co/posts/ai-contract-review-for-freelancers"
-      ],
-      "how_searched": [
-        "pricing comparison guide",
-        "startup opportunity teardown",
-        "freelancer pricing comparison"
-      ],
-      "score": 77.0,
-      "found_at": "2026-11-11T22:04:54.259261+00:00"
-    },
-    {
       "name": "Retro Digicam Web Studio",
       "field": "Consumer AI photography",
       "summary": "A narrow browser-based retro camera simulator: upload a selfie or photo, choose Canon G7X, Kodak Gold, photobooth or night-flash looks, and export a share-ready image. Free local filters drive acquisition; AI re-rendering is the paid upgrade.",
@@ -2646,25 +2513,6 @@
       "found_at": "2026-11-29T18:09:16.134203+00:00"
     },
     {
-      "name": "AI Product Photo Studio for Small Stores",
-      "field": "E-commerce / creative",
-      "summary": "Turns phone photos into clean catalog, lifestyle and ad-ready product images with background replacement, lighting fixes and brand presets.",
-      "why_now": "Photta estimates the AI product-photography market at ~$450M in 2024 growing to ~$5B by 2035 (24.5% CAGR); ~67% of leading e-commerce operators already budget for AI imaging. QYResearch sizes the narrower tool market at $915M in 2026.",
-      "monetization": "Credit packs and subscriptions; free watermark preview. High gross margin, but image-API costs require credits.",
-      "evidence": [
-        "https://www.photta.app/blog/state-of-ai-product-photography-2026",
-        "https://www.qyresearch.com/reports/5681103/ai-product-photography-tool",
-        "https://lumepixa.app/blog/ai-product-photography-statistics"
-      ],
-      "how_searched": [
-        "industry data report",
-        "market research report",
-        "statistics roundup"
-      ],
-      "score": 75.0,
-      "found_at": "2026-11-11T22:04:55.105338+00:00"
-    },
-    {
       "name": "Open-source Social Media Scheduler with AI Assist",
       "field": "Marketing / creator tools",
       "summary": "A free web scheduler that lets solopreneurs create once and publish to many social platforms, with an AI assistant for captions and repurposing. Paid tiers add volume, teams, and analytics.",
@@ -2826,25 +2674,6 @@
       ],
       "score": 75.0,
       "found_at": "2026-11-29T18:09:16.945984+00:00"
-    },
-    {
-      "name": "Consumer Deepfake & AI-Image Verifier",
-      "field": "Cybersecurity / media forensics",
-      "summary": "Upload an image, video or link and get a deepfake or AI-generation likelihood score, tamper signals and plain-language next steps.",
-      "why_now": "F-Secure launched a free deepfake detector in Sept 2026 after finding 84% of consumers worry AI makes real content impossible to distinguish; Malwarebytes reports 85% of people can no longer reliably tell a scam from the real thing, and 50% have encountered an AI-driven scam.",
-      "monetization": "Free consumer checks; paid API and enterprise verification, plus bulk media monitoring for newsrooms, insurers and marketplaces.",
-      "evidence": [
-        "https://company.f-secure.com/en/newsroom/f-secure-launches-free-deepfake-detector-to-help-consumers-verify-suspicious-content",
-        "https://www.malwarebytes.com/press/2026/10/05/malwarebytes-launches-free-scam-link-check-so-anyone-can-verify-a-link-is-safe-before-they-click",
-        "https://www.malwarebytes.com/ai-scams"
-      ],
-      "how_searched": [
-        "security vendor press release",
-        "consumer scam research/press",
-        "AI-scam survey report"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-11T22:04:56.204360+00:00"
     },
     {
       "name": "Cross-agent session memory layer for coding agents",
@@ -3104,25 +2933,6 @@
       "found_at": "2026-11-29T18:09:18.647640+00:00"
     },
     {
-      "name": "Photo-to-Repair Estimate for Used Cars",
-      "field": "Insurtech / automotive",
-      "summary": "Consumers upload photos of car damage and get a likely repair-cost range, damage severity and a shareable inspection report before buying or claiming.",
-      "why_now": "AI damage assessment is forecast to grow from $1.25B in 2025 to $5.83B by 2034 (18.7% CAGR); AI vehicle damage assessment is $1.77B in 2026 at 12.9% CAGR. A consumer Repair+ app is estimated at ~$5K/mo from <5K downloads/mo.",
-      "monetization": "Freemium app; paid detailed reports, dealer and fleet bulk inspections, and insurer/claims API.",
-      "evidence": [
-        "https://peekly.app/apps/4cc0e6b5-eaa1-4f09-acf0-192aca6523cd",
-        "https://www.qyresearch.com/reports/6133511/ai-powered-vehicle-damage-assessment-solution",
-        "https://trendxinsights.com/syndicated-market-research-reports/ai-damage-assessment-market/"
-      ],
-      "how_searched": [
-        "app revenue estimator",
-        "market research report",
-        "market forecast report"
-      ],
-      "score": 73.0,
-      "found_at": "2026-11-11T22:04:57.107078+00:00"
-    },
-    {
       "name": "Agentic Social Scheduler for Small Teams",
       "field": "Social media scheduling",
       "summary": "A narrow social-media scheduler that lets a solo operator or small team plan a week of posts, generate platform-specific variants and approve an agent's schedule from one calendar. It connects through official OAuth APIs and avoids scraping or auto-DM behavior.",
@@ -3285,25 +3095,6 @@
       ],
       "score": 73.0,
       "found_at": "2026-11-27T19:31:56.955047+00:00"
-    },
-    {
-      "name": "Virtual Try-On for Small Fashion Stores",
-      "field": "Fashion / e-commerce",
-      "summary": "Shoppers upload a photo and preview garments on their body shape; merchants embed the widget and get size and fit signals.",
-      "why_now": "Virtual try-on technology grew from $12.09B in 2025 to ~$15.29B in 2026 (26.5% CAGR); AI-in-fashion is ~$2.47B in 2026 at 40.8% CAGR. OTB and Google Cloud launched it for Diesel and Jil Sander in May 2026, while indie try-on apps report revenue from ~$33K to ~$965K.",
-      "monetization": "Shopify/widget subscription, per-render credits, and affiliate conversion fees; indie apps show reported revenue from ~$33K to ~$965K.",
-      "evidence": [
-        "https://trends.vc/opportunities/ai-clothes-try-on-apps",
-        "https://floradress.com/news/otb-google-ai-virtual-try-on-2026/",
-        "https://www.thebusinessresearchcompany.com/report/virtual-try-on-technology-global-market-report"
-      ],
-      "how_searched": [
-        "opportunity database",
-        "fashion-industry news",
-        "market research report"
-      ],
-      "score": 72.0,
-      "found_at": "2026-11-11T22:04:58.006472+00:00"
     },
     {
       "name": "AI Property Photo and ARV Analyzer",
@@ -3600,25 +3391,6 @@
       ],
       "score": 71.0,
       "found_at": "2026-11-28T11:49:18.358324+00:00"
-    },
-    {
-      "name": "AI Receipt-to-Tax-Deduction Scanner",
-      "field": "Fintech / productivity",
-      "summary": "Scan receipts, auto-categorize expenses, flag likely tax deductions and export IRS-friendly reports for freelancers and small businesses.",
-      "why_now": "SimplyWise has 2M installs, 325K MAU, 39K ratings and ~$10K+/mo estimated revenue; Smart Receipts is forecast at ~$13.6K/mo and ranks in the top 2% of finance apps. Both are old incumbents, leaving room for a modern free-first web tool.",
-      "monetization": "Freemium with paid unlimited scans, tax-pack exports and accountant seats; incumbents use $6.99–$99.99 IAP tiers.",
-      "evidence": [
-        "https://appgoblin.info/apps/1538521095",
-        "https://bumetric.com/revenue/smart-receipts-expenses-tax",
-        "https://appgazers.com/reports/apps/ios-905698613"
-      ],
-      "how_searched": [
-        "app-store analytics",
-        "revenue estimator",
-        "app listing and pricing"
-      ],
-      "score": 70.0,
-      "found_at": "2026-11-11T22:05:00.102703+00:00"
     },
     {
       "name": "AI Receipt and Invoice to Spreadsheet",
@@ -4810,23 +4582,6 @@
       "found_at": "2026-11-13T00:26:03.042794+00:00"
     },
     {
-      "name": "Photo-to-resale listing assistant",
-      "field": "E-commerce / resale tools",
-      "summary": "A free web tool where a reseller uploads a phone photo, gets an item identification, recent sold comps, a price range and a ready-to-edit listing. The model is proven: Underpriced AI is Stripe-verified at about $5.2K/month, reports 6,000+ resellers and $2.8M+ of items priced, and starts at $5/month with the first scan free.",
-      "why_now": "On 11 Nov 2026 eBay launched its enhanced camera-first listing flow in the US, UK, DE, FR, IT and AU; it says 10M+ unique sellers have used its AI features and 800,000+ new AI-assisted listings are created daily. That normalizes photo-first selling and leaves room for an independent, cross-marketplace comps tool.",
-      "monetization": "3-5 free scans/day; $5-15/month or scan packs for bulk pricing and listing drafts; eBay Partner Network affiliate revenue; paid sold-comps/proxy APIs are the main cost.",
-      "evidence": [
-        "https://aipaidme.com/stories/underpriced-ai-reseller-pricing-app-frank-kratzer-5k-month/",
-        "https://www.ebayinc.com/stories/news/ebay-makes-selling-easier-with-a-new-camera-first-experience/"
-      ],
-      "how_searched": [
-        "Stripe-verified indie revenue story (AI Paid Me, 9 Nov 2026)",
-        "Marketplace press release (eBay Newsroom, 11 Nov 2026)"
-      ],
-      "score": 58.7,
-      "found_at": "2026-11-12T03:08:09.301225+00:00"
-    },
-    {
       "name": "GLP-1 companion tracker",
       "field": "health / GLP-1 medication tracking",
       "summary": "A non-medical tracking web app for people on GLP-1 shots or pills: log doses, injection sites, side effects, protein, water and weight, and show an estimated medication-level curve between doses.",
@@ -4896,6 +4651,24 @@
       "found_at": "2026-11-30T00:34:47.461333+00:00"
     },
     {
+      "name": "Patient bill-rights appeal workspace",
+      "field": "Consumer health finance",
+      "summary": "Free upload of itemized bills, EOBs and denial letters; cross-checks CPT codes, dates and plan rules, then drafts charity-care applications and appeal packets with cited evidence. Targets the 100M US adults with medical debt and the under-1% of denied ACA claims that get appealed.",
+      "why_now": "Unbill launched a free charity-care screener and $15/$30 membership; Yourside opened a 200-person waitlist with a 20% success fee and $0 upfront. About 44% of appealed denials are reversed, so the gap is packaging and follow-through, not legal theory.",
+      "monetization": "Flat $15-30/month household subscription, 20% success fee, or employer/benefits distribution; free charity-care screening as acquisition.",
+      "evidence": [
+        "https://unbill.ai/",
+        "https://getyourside.com/"
+      ],
+      "how_searched": [
+        "web search for new AI health-finance tools",
+        "opened company pricing and waitlist pages",
+        "cross-checked consumer medical-debt statistics cited on product sites"
+      ],
+      "score": 58.7,
+      "found_at": "2026-12-03T13:33:13.907706+00:00"
+    },
+    {
       "name": "Persistent Memory Layer for AI Coding Agents",
       "field": "AI developer tools",
       "summary": "An open-source, self-improving memory layer that lets AI coding agents (Claude Code, Cursor, Codex, and others) remember and reuse prior sessions.",
@@ -4913,23 +4686,6 @@
       ],
       "score": 58.0,
       "found_at": "2026-11-14T21:32:55.183373+00:00"
-    },
-    {
-      "name": "Browser screen recorder with auto-zoom",
-      "field": "Creator tools / video",
-      "summary": "A browser-based recorder that turns raw screen captures into polished demos by auto-applying smooth cursor motion, zoom, framing, captions and motion blur, processed locally. Demand is unusually visible: ~320K monthly visits and 25,000 MAU for Screen Studio, and 25+ separate 'free Screen Studio alternative' Show HN launches since 2023.",
-      "why_now": "Screen Studio 4.0 added Glass Loupe, Camera Cutout and Edit by Transcript, and the product remains macOS-only. 'Screen recorder' still draws ~217,000 monthly searches, while the wave of free-alternative launches proves users are actively hunting for a web option.",
-      "monetization": "Free 1080p export with watermark; $9-29/month or one-time $99 for 4K, local AI captions and share links; team and education plans.",
-      "evidence": [
-        "https://www.systemaic.com/teardowns/screen-studio",
-        "https://screen.studio/"
-      ],
-      "how_searched": [
-        "SaaS teardown with traffic, MAU and clone analysis (Systemaic, 14 Jul 2026)",
-        "Vendor pricing and feature page (screen.studio)"
-      ],
-      "score": 57.3,
-      "found_at": "2026-11-12T03:08:09.695028+00:00"
     },
     {
       "name": "Audn.AI",
@@ -5264,21 +5020,22 @@
       "found_at": "2026-12-02T11:02:54.341219+00:00"
     },
     {
-      "name": "Invalid-traffic audit for ad campaigns",
-      "field": "Adtech / marketing security",
-      "summary": "A free web audit that ingests a placement/source report and flags invalid clicks, bot-like patterns, geo-spoofing and MFA inventory, then outputs a blocklist and savings estimate. The problem is large and worsening: Spider AF measured a 5.58% paid-click fraud rate in H1 2026, up from 4.32% in 2025, and estimates $25.3B exposed in six months.",
-      "why_now": "Spider AF's H1 2026 report (2 Sep 2026) shows bot-driven invalid clicks up ~2.2x and human-mimicking bots at 64.4% of bot traffic. A Lunio survey of 131 marketers cited the same month found 75.6% estimate losing more than 5% of performance budget, yet only 5.3% use a dedicated prevention tool.",
-      "monetization": "Free one-off CSV audit; $49-299/month for continuous monitoring, alerts and agency white-label; affiliate fees for verification vendors.",
+      "name": "Pickle-style everyday task agent",
+      "field": "Consumer AI agents",
+      "summary": "Mobile-first agent that executes everyday tasks across apps and the web with minimal prompting, including bookings, forms and local actions. A free web/mobile wrapper can start with a narrow task set and expand.",
+      "why_now": "Pickle added 548,327 Korean installs in Nov 2026, 19x month over month, and grew MAU from 34K to 577K. It ranked third behind ChatGPT (758,565) and Claude (556,811) and ahead of Gemini (141,082) in Korea.",
+      "monetization": "Freemium with usage caps; subscription for parallel tasks; affiliate or lead fees on bookings and purchases.",
       "evidence": [
-        "https://spideraf.com/adfraud-report-whitepaper-2026-firsthalf",
-        "https://youtarget.com/blog/ad-fraud/"
+        "https://www.koreaherald.com/article/10958329",
+        "https://www.chosun.com/english/industry-en/2026/12/03/X52NIEVXBJCFHDSDGEGABAJMBE/"
       ],
       "how_searched": [
-        "Vendor fraud benchmark report (Spider AF H1 2026)",
-        "Independent 2026 statistics roundup with methodology comparison (Youtarget, 22 Oct 2026)"
+        "web search for fastest-growing AI apps in November 2026",
+        "opened Korean tech-press coverage",
+        "checked monthly active-user and install figures"
       ],
-      "score": 55.3,
-      "found_at": "2026-11-12T03:08:10.382500+00:00"
+      "score": 56.0,
+      "found_at": "2026-12-03T13:33:16.392530+00:00"
     },
     {
       "name": "Local Ad Lead-to-Job ROAS Reconciler",
@@ -5369,23 +5126,6 @@
       ],
       "score": 54.7,
       "found_at": "2026-11-16T20:37:39.637679+00:00"
-    },
-    {
-      "name": "AI screenplay editor for film/TV writers",
-      "field": "Film and TV writing",
-      "summary": "A professional screenplay editor that adds AI continuation, whole-script diagnosis, character/storyboard extraction and production entities without overwriting the writer's voice. Laper reached $54,825 in Stripe-verified 30-day revenue, $51,541 MRR and 1,585 subscriptions by 5 Nov 2026.",
-      "why_now": "Laper's revenue grew sharply after May 2026 and its TrustMRR sync on 11 Nov 2026 shows $55,802/30 days, $53,917 MRR and 1,644 subscriptions. It sells five tiers up to $400/month, showing writers will pay well for domain-specific AI rather than generic chat.",
-      "monetization": "Free trial/watermarked exports; $9-50/month writer tiers, credit packs for AI runs, and $200-400/month team/production tiers; model inference is the main cost.",
-      "evidence": [
-        "https://horizontal.one/cases/zhao-chunxiang-laper-claude-code-screenwriting/",
-        "https://trustmrr.com/startup/laper"
-      ],
-      "how_searched": [
-        "Founder case study with Stripe-verified metrics (Horizontal, 5 Nov 2026)",
-        "Revenue tracker sync (TrustMRR, 11 Nov 2026)"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-12T03:08:11.412048+00:00"
     },
     {
       "name": "AI ecommerce product photography",
@@ -5547,6 +5287,42 @@
       "found_at": "2026-11-29T08:54:26.714321+00:00"
     },
     {
+      "name": "Perimenopause symptom and care navigator",
+      "field": "Women's health",
+      "summary": "Free hormone-symptom tracker that turns logged symptoms into patterns, doctor-visit prep and treatment questions. A lightweight web version can start with tracking plus a clinician-ready summary.",
+      "why_now": "Balance reports 500K+ women across 239 countries and 135M symptom logs. AppGazers estimates $6.7K-$17.1K/month Google Play revenue, 4.1K-12.4K downloads in the latest 30 days and 100K+ lifetime installs, with IAP priced from $5.19 to $117.16.",
+      "monetization": "Premium subscription, clinic/employer partnerships, anonymized research panels; affiliate for telehealth and supplements.",
+      "evidence": [
+        "https://techround.co.uk/techround-100/92-balance-app/",
+        "https://appgazers.com/reports/apps/android-com.balance_app.app"
+      ],
+      "how_searched": [
+        "web search for fast-growing women's health apps",
+        "read TechRound 100 profile",
+        "pulled Google Play revenue and download estimates"
+      ],
+      "score": 53.3,
+      "found_at": "2026-12-03T13:33:17.643617+00:00"
+    },
+    {
+      "name": "Pet vet-or-wait triage",
+      "field": "Pet health",
+      "summary": "Free symptom checker that tells owners whether to wait, book a vet or go to emergency care, with photo/video intake and a shareable summary for the clinic. Monetizes when it hands off to a paid vet.",
+      "why_now": "The pet teletriage market is $1.56B in 2025 and forecast to $3.54B by 2030 at 17.8% CAGR; 2026 alone is estimated at $1.84B. Vetster charges from $102 per appointment, reports a 97% resolution rate and 4.9/4.8 ratings, while reviewers describe three-week waits for local vets.",
+      "monetization": "Per-consult fee, marketplace lead fee to vets, subscription for unlimited triage, pet-insurer partnerships.",
+      "evidence": [
+        "https://www.thebusinessresearchcompany.com/report/pet-teletriage-services-market-report",
+        "https://www.vetster.com/"
+      ],
+      "how_searched": [
+        "web search for pet telehealth market growth",
+        "opened market report and pricing page",
+        "checked customer reviews for wait-time pain"
+      ],
+      "score": 51.3,
+      "found_at": "2026-12-03T13:33:19.151203+00:00"
+    },
+    {
       "name": "Secret Santa and White Elephant group organizer",
       "field": "Seasonal group coordination and gifting",
       "summary": "Free web tool that draws names, enforces exclusions such as couples or housemates, emails private matches, and attaches wishlists for offices, families and schools. HintDrop reports more than 4,500 draws this season, while Drawnames shows 521.2K to 2.1M App Store downloads in the Nov 2 to Dec 2 2026 window with 237,272 ratings at 4.9 stars.",
@@ -5583,6 +5359,24 @@
       "found_at": "2026-12-02T11:02:55.363081+00:00"
     },
     {
+      "name": "Synthetic-persona usability tester",
+      "field": "UX research / developer tools",
+      "summary": "Free URL-based usability test where AI personas use the live site in real browsers, record screenshots and reasoning, then produce prioritized findings with suggested fixes. Open-source MIT code allows a self-hosted free clone.",
+      "why_now": "Phanera ships a live free tier of five tests with up to three personas and a £25/month Startup plan, and the full MIT code is on GitHub. Browser agents are now reliable enough to click, scroll and judge real pages, collapsing a weeks-long research cycle into minutes.",
+      "monetization": "Free five-test tier; £25/month subscription; enterprise/self-host support; agency white-label reports.",
+      "evidence": [
+        "https://www.phanera.com/",
+        "https://github.com/charmxyz/phanera-ux"
+      ],
+      "how_searched": [
+        "web search for new AI usability-testing tools",
+        "opened live product and pricing",
+        "opened GitHub repo and license"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-03T13:33:19.706457+00:00"
+    },
+    {
       "name": "AI film and digicam photo editor",
       "field": "Consumer photo editing",
       "summary": "Browser-first or lightweight app that turns selfies and camera-roll photos into retro digicam, flash, glow and film-style images with one-tap presets. Boothie is at $65,927 MRR from 3,025 subscribers with a solo builder in about five months, while AppInsider shows 1,000 plus downloads per day, a number two Photo and Video free rank in Turkey and 50,000 plus lifetime installs.",
@@ -5599,6 +5393,42 @@
       ],
       "score": 48.7,
       "found_at": "2026-12-02T11:02:55.484455+00:00"
+    },
+    {
+      "name": "App rebuild-feasibility database",
+      "field": "Market intelligence / indie SaaS",
+      "summary": "Searchable database that rates popular apps on whether AI can rebuild them, with effort, stack and monetization notes. Free public index plus paid reports and sponsorship.",
+      "why_now": "The founder reports $41,794.82 in November revenue, a 95% margin on the free site versus 35% on SuperX, 1,093 apps rated, 1,084,038 visits since July 29, 97,247 page views in 30 days and $1,000/month sponsor slots.",
+      "monetization": "Sponsorships, affiliate links to builders and tools, paid deep-dive reports, API access.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/a-founder-says-his-free-site-netted-him-over-twice-what-his-saas-did-h7URZ0SJ2aIh2UZ5AZ47",
+        "https://canivibecodeit.com/"
+      ],
+      "how_searched": [
+        "web search for indie-hacker revenue reports",
+        "opened Indie Hackers numbers post",
+        "opened live site for traffic and sponsor data"
+      ],
+      "score": 48.7,
+      "found_at": "2026-12-03T13:33:20.249664+00:00"
+    },
+    {
+      "name": "Family caregiver coordination hub",
+      "field": "Eldercare",
+      "summary": "Free shared workspace for siblings and caregivers: one calendar, task list, medication log, document vault and care-team handoff. Starts consumer-free and sells to employers and health plans.",
+      "why_now": "The digital caregiver platform market is $547.5M in 2025, $640M in 2026 and $3.05B by 2036 at 16.9% CAGR; older adults/dementia is 37.4% of demand and employers 45% of end users. In a 272-caregiver survey, 59% tried or use AI and 95% want a dedicated trusted online space.",
+      "monetization": "Employer/health-plan contracts, premium family plan, service-directory referral fees, respite-care lead generation.",
+      "evidence": [
+        "https://www.factmr.com/report/digital-caregiver-platforms-market",
+        "https://www.caregiveraction.org/wp-content/uploads/2026/05/CIC-Survey-2026.pdf"
+      ],
+      "how_searched": [
+        "web search for caregiver-platform market data",
+        "opened market forecast",
+        "read caregiver survey PDF"
+      ],
+      "score": 48.0,
+      "found_at": "2026-12-03T13:33:20.504416+00:00"
     },
     {
       "name": "Curated Claude-skill and MCP directory with install pages",
@@ -5707,6 +5537,24 @@
       ],
       "score": 41.3,
       "found_at": "2026-12-02T11:02:59.010398+00:00"
+    },
+    {
+      "name": "Audio Twin finder",
+      "field": "Social / music",
+      "summary": "Free, no-signup screenshot matcher for Spotify Wrapped Audio Twin: users upload up to five screenshots, opt in, and get connected only on mutual consent. Privacy-first with one-tap delete.",
+      "why_now": "Spotify Wrapped 2026 introduced anonymous cross-country Audio Twins with no messaging. Find My Audio Twin drew 546,884 users searching, while audiotwin.net reports 82 exact and 938 close matches and 995,793 projected community activity; the site is only days old and monetization is still donations.",
+      "monetization": "Donations now; later premium boosts, verified profiles, ad-free subscription, or event/merch partnerships. No percentage or ad model proven yet.",
+      "evidence": [
+        "https://audiotwin.net/",
+        "https://www.techradar.com/audio/spotify/people-are-so-desperate-to-find-their-spotify-wrapped-2026-audio-twin-theyre-making-lonely-hearts-sites-across-the-web-and-its-getting-weird"
+      ],
+      "how_searched": [
+        "web search for viral Spotify Wrapped 2026 tools",
+        "opened matching site and privacy details",
+        "read TechRadar trend coverage"
+      ],
+      "score": 38.7,
+      "found_at": "2026-12-03T13:33:20.888329+00:00"
     }
   ]
 }
