@@ -107,6 +107,7 @@ def plan_and_publish(best: dict, config: dict, ledger: Ledger):
     promo_sent = False
     if outcome["state"] == "published":
         ledger.mark_published(name, outcome["url"])
+        ledger.save()
         promo_sent = announce(payload, outcome, config)
     else:
         mdm1_page.save_pending(payload)          # sanitized text only; retried next run
@@ -142,6 +143,7 @@ def build_tool(config: dict, ledger: Ledger):
     if outcome["state"] != "published":
         return f"🛠️ أداة اليوم ({spec['h1']}) لم تُنشر: {outcome['reason']}"
     ledger.mark_examined("tool:" + slug, "tool-published")
+    ledger.save()
     promo = (f"🛠️ أداة مجانية جديدة: {telegram._no_lang_label(spec['h1'])} — {naming.expansion(spec['slug'])}\n{telegram._no_lang_label(spec['description'])}\n\n🔗 {outcome['url']}\n\n" + indexnow.hashtags(spec["h1"], extra=("أدوات_مجانية",)))
     indexnow.submit([outcome["url"]])
     sent = telegram.send_channel(promo, config.get("telegram_report_channel", ""))
@@ -160,7 +162,7 @@ def _one_app(config, ledger, slug, text, source):
         reviewer = lambda spec, idea: visual.review(spec, idea, os.environ["SITE_DIR"])
     spec, provider, why = app_page.build(config.get("llm", {}), slug, text, deadline=deadline, reviewer=reviewer)
     if not spec:
-        print(f"App {slug}: build failed ({why[:120]})")
+        print(f"App {slug}: build failed ({why[:120]}) [model: {provider}]")
         if why.startswith(LLM_DOWN):          # providers were down: nothing wrong with the idea itself
             return f"📱 {slug} لم يُبنَ: مزودو الـLLM غير متاحين الآن — ستُعاد المحاولة في التشغيل القادم", None
         return f"📱 {slug} لم يُبنَ: {why[:120]}", False
@@ -169,6 +171,7 @@ def _one_app(config, ledger, slug, text, source):
     if outcome["state"] != "published":
         return f"📱 {spec['h1'][:40]} لم يُنشر: {outcome['reason']}", False
     ledger.mark_examined("app:" + slug, "app-published")
+    ledger.save()
     promo = f"📱 تطبيق مجاني جديد: {spec['h1']} — {naming.expansion(spec['slug'])}\n{spec['description']}\n\n🔗 {outcome['url']}\n\n" + indexnow.hashtags(spec["h1"], extra=("تطبيقات_مجانية",))
     indexnow.submit([outcome["url"]])
     sent = telegram.send_channel(promo, config.get("telegram_report_channel", ""))
@@ -192,7 +195,7 @@ def build_apps(config: dict, ledger: Ledger, opportunities: list):
         slug = text = None
         source = "فكرة جاهزة"
         for pslug, ptext in app_page.IDEAS[:2]:       # the two plan-derived projects go first, once each
-            if not ledger.is_known("app:" + pslug):
+            if pslug not in naming.existing_slugs() and not ledger.is_known("app:" + pslug):
                 slug, text, source = pslug, ptext, "مشروع من خططك"
                 break
         while not slug and pool and tried_opps < config.get("app_idea_attempts", 8) and not slug:

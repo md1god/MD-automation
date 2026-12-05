@@ -38,7 +38,7 @@ IDEAS = [
     ("flashcards-spaced-repetition", "بطاقات تعليمية بالتكرار المتباعد: مجموعات، مراجعة يومية بخوارزمية SM-2 مبسطة، إحصاءات، استيراد وتصدير"),
 ]
 
-PROMPT = """You are an expert front-end engineer building ONE complete, genuinely useful Arabic (RTL) web app that will be embedded INSIDE an existing website page.
+PROMPT = """You are an expert front-end engineer building ONE complete, genuinely useful web app (visible text in Arabic, RTL layout) that will be embedded INSIDE an existing website page of a global site.
 App: {idea}
 The page already provides: the site's header/navigation, global CSS and a dark/gold theme. Use its classes and variables instead of inventing a design:
 - classes: .card, .row (flex row of controls), button (gold primary), button.sec (secondary), label, input, select, textarea, .out (result box), .big (large result number), .badge, .divider
@@ -65,12 +65,63 @@ def _section(text, name, nxt):
     return m.group(1).strip() if m else ""
 
 
+_QA = re.compile(r"^[ \t>#*\-]*(?:\d+[.)][ \t*]*)?(Q|A|س|ج|السؤال|الإجابة|الجواب)[ \t]*\d*[ \t*]*[:：\-.)][ \t*]*", re.M | re.I)
+
+
+def parse_faq(section: str) -> list:
+    """Q/A pairs from 'Q:', 'Q1:', '**Q:**', '- Q.', 'س:' / 'ج:' style lines."""
+    parts = _QA.split(section or "")
+    pairs, question = [], None
+    for mark, body in zip(parts[1::2], parts[2::2]):
+        body = body.strip().strip("*").strip()
+        if mark.upper() == "Q" or mark in ("س", "السؤال"):
+            question = body
+        elif question and body:
+            pairs.append({"q": question, "a": body})
+            question = None
+    return pairs
+
+
+FAQ_PROMPT = """Write 4 frequently asked questions with short answers, in Arabic, for this web app. Do not use the word Arabic in any form.
+App: {title}
+{description}
+Answer in exactly this format and nothing else:
+Q: question
+A: answer"""
+
+
+def repair_faq(spec: dict, llm: dict, deadline: float = None) -> None:
+    """The FAQ is the last section of the answer and the cheapest to redo: do not throw a whole app away for it."""
+    if len(spec.get("faq") or []) >= 3 or not spec.get("body_html") or not spec.get("script_js"):
+        return
+    try:
+        faq = parse_faq(complete(FAQ_PROMPT.format(title=spec.get("title", ""), description=spec.get("description", "")), llm, deadline))
+    except Exception:
+        return
+    if len(faq) >= 3:
+        spec["faq"] = faq[:5]
+
+
+# "the Arabic app / interface", "in Arabic": filler the site rejects. Removed here instead of losing the whole app.
+_FILLER = re.compile(r"[ \t]*(?:باللغة العربية|بالعربية)(?![\u0621-\u064A])")
+_ADJ = re.compile(r"(?<![\u0621-\u064A])((?:ال|بال|وال|لل)?(?:أداة|تطبيق|واجهة|صفحة|موقع))[ \t]+(?:العربية|العربي|عربية|عربي)(?![\u0621-\u064A])")
+
+
+def strip_lang_label(spec: dict) -> None:
+    clean = lambda s: _ADJ.sub(r"\1", _FILLER.sub("", s))
+    for k in ("title", "h1", "description", "body_html"):
+        if isinstance(spec.get(k), str):
+            spec[k] = clean(spec[k])
+    for x in spec.get("faq") or []:
+        x["q"], x["a"] = clean(x["q"]), clean(x["a"])
+
+
 def _extract(text: str, slug: str) -> dict:
     text = re.sub(r"```[a-z]*", "", text or "")
     def head(key):
         m = re.search(rf"^{key}:\s*(.+)$", text, re.M)
         return m.group(1).strip() if m else ""
-    faq = [{"q": q.strip(), "a": a.strip()} for q, a in re.findall(r"^Q:\s*(.+?)\s*^A:\s*(.+?)(?=^Q:|\Z)", _section(text, "FAQ", "END"), re.S | re.M)]
+    faq = parse_faq(_section(text, "FAQ", "END"))
     return {"slug": slug, "title": head("TITLE")[:90], "h1": head("H1")[:80], "description": head("DESCRIPTION")[:200],
             "body_html": _section(text, "BODY", "CSS"), "css": _section(text, "CSS", "JS"),
             "script_js": _section(text, "JS", "FAQ"), "faq": faq[:5]}
@@ -178,6 +229,8 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 4, deadline: float = 
             feedback = f"invalid answer ({str(exc)[:120]})"
             continue
         spec["h1"] = brand.chosen(spec["slug"], spec.get("description") or idea, complete, llm, deadline)     # short expressive English name, reviewed + unique
+        repair_faq(spec, llm, deadline)
+        strip_lang_label(spec)
         feedback = check(spec)
         if feedback:
             continue
