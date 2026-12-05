@@ -716,6 +716,27 @@
       "found_at": "2026-10-10T12:39:54.044586+00:00"
     },
     {
+      "name": "Bluesky starter packs and custom feeds",
+      "url": "https://bsky.social/about/blog/06-26-2024-starter-packs",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Bluesky account, publish posts through the free AT Protocol XRPC API, create topic-focused custom feeds, and assemble genuine starter packs that help users follow relevant accounts in one tap.",
+      "rules_and_risks": "Starter packs and feeds must be genuine curation, not fake-account inflation or follow-for-follow schemes. Follow Bluesky community guidelines and rate limits; label sensitive content appropriately.",
+      "why_it_works": "Starter packs have been shown to drive rapid follower growth on Bluesky, and custom feeds give new accounts topic-level distribution beyond the main timeline.",
+      "evidence": [
+        "https://bsky.social/about/blog/06-26-2024-starter-packs",
+        "https://www.lancaster.ac.uk/scc/about-us/news/starter-packs-have-played-a-central-role-in-blueskys-rapid-growth-new-study-shows",
+        "https://arxiv.org/html/2501.11605"
+      ],
+      "how_searched": [
+        "web search: Bluesky starter packs growth study",
+        "opened Bluesky official starter-pack announcement and academic study coverage"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-05T18:11:09.657488+00:00"
+    },
+    {
       "name": "ChatGPT search visibility: Bing Webmaster Tools + allowing OAI-SearchBot",
       "url": "https://blogs.bing.com/webmaster/2025/6/Start-Using-Bing-Webmaster-Tools-to-Improve-Your-Site-Visibility/",
       "kind": "search",
@@ -1919,26 +1940,6 @@
       "found_at": "2026-11-27T00:46:38.226169+00:00"
     },
     {
-      "name": "Microsoft Edge Add-ons",
-      "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Register a free Microsoft Edge program developer account at Partner Center (Microsoft says there is no registration fee), then upload a Chromium extension package via the Partner Center dashboard and submit for certification.",
-      "rules_and_risks": "You must register with a Microsoft account (MSA) or personal GitHub sign-in; account creation is manual. Extensions go through a certification process (up to about seven business days) and must meet policy requirements.",
-      "why_it_works": "Edge Add-ons is the official searchable store for Edge extensions, distributing Chromium extensions at no cost to a broad Windows user base.",
-      "evidence": [
-        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
-        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/publish-extension",
-        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/github"
-      ],
-      "how_searched": [
-        "Microsoft Edge Add-ons store free publish extension developer account 2026"
-      ],
-      "score": 57.0,
-      "found_at": "2026-10-13T18:47:37.560005+00:00"
-    },
-    {
       "name": "Free micro-tools/calculators as a distribution engine",
       "url": "https://dev.to/alberto_miller_f44a8880a3/i-built-300-free-web-tools-at-18-heres-what-actually-drove-traffic-hint-not-google-5gei",
       "kind": "tactic",
@@ -1998,27 +1999,6 @@
       ],
       "score": 56.0,
       "found_at": "2026-10-14T18:47:55.761628+00:00"
-    },
-    {
-      "name": "Google Business Profile",
-      "url": "https://support.google.com/business/answer/2911778?hl=en",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "For an eligible storefront or service-area business, sign in with a Google Account, go to business.google.com/add, add the business, verify it, complete hours/website/photos, respond to reviews, and add a website link; API access is free but gated.",
-      "rules_and_risks": "Account required: yes; automatic account creation: no. Online-only businesses and rentals are not eligible, verification is required, and Google says there is no way to request or pay for better local ranking; the API is free but approval is needed.",
-      "why_it_works": "A verified Business Profile controls how a business appears on Google Maps and Search at no charge and can direct customers to the website.",
-      "evidence": [
-        "https://support.google.com/business/answer/7039811?hl=en",
-        "https://support.google.com/business/answer/2911778?hl=en",
-        "https://developers.google.com/my-business/content/pricing"
-      ],
-      "how_searched": [
-        "websearch: official Google Business Profile setup docs",
-        "webfetch: opened Google setup, add-business and pricing docs"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-30T00:41:12.099179+00:00"
     },
     {
       "name": "OS package-manager distribution via winget, Flathub, and Chocolatey",
@@ -2699,6 +2679,26 @@
       ],
       "score": 44.0,
       "found_at": "2026-10-13T18:47:31.163620+00:00"
+    },
+    {
+      "name": "SmartNews publisher partnership",
+      "url": "https://about.smartnews.com/en/press/publishers.html",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Apply to SmartNews as a publisher, provide a SmartFormat-compatible RSS feed, validate the feed, and submit it for editorial review. Approved publishers get distribution inside SmartNews channels.",
+      "rules_and_risks": "Acceptance is curated and not guaranteed; content must meet SmartNews editorial standards. The feed must validate and update properly, and publisher terms apply.",
+      "why_it_works": "SmartNews aggregates news for a large mobile audience and can send substantial referral traffic to approved publishers.",
+      "evidence": [
+        "https://about.smartnews.com/en/press/publishers.html",
+        "https://publishers.smartnews.com/hc/ja/articles/360053529993-"
+      ],
+      "how_searched": [
+        "web search: SmartNews publisher program RSS",
+        "opened SmartNews official publisher page and publisher help article"
+      ],
+      "score": 44.0,
+      "found_at": "2026-12-05T18:11:10.490170+00:00"
     },
     {
       "name": "Feedly RSS discovery and 10-follower threshold",
@@ -3504,6 +3504,45 @@
       "found_at": "2026-10-11T19:02:38.298118+00:00"
     },
     {
+      "name": "ooh.directory",
+      "url": "https://ooh.directory/suggest/",
+      "kind": "directory",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Submit the blog's front-page URL through the suggestion form, choose a category, and provide author/country details. This is a free suggestion form, not a guaranteed listing.",
+      "rules_and_risks": "The site requires an RSS or Atom feed, accepts only English-language blogs at present, prefers recently updated blogs, and explicitly calls entries 'suggestions' rather than submissions. Review is manual and can take a long time; newsletters are excluded.",
+      "why_it_works": "ooh.directory is a curated directory of independent blogs, so inclusion can expose a site to readers specifically seeking personal and small-web content.",
+      "evidence": [
+        "https://ooh.directory/suggest/",
+        "https://ooh.directory/about/faq/"
+      ],
+      "how_searched": [
+        "web search: ooh.directory suggest blog",
+        "opened ooh.directory suggestion page and FAQ"
+      ],
+      "score": 28.0,
+      "found_at": "2026-12-05T18:11:13.804840+00:00"
+    },
+    {
+      "name": "Google Business Profile",
+      "url": "https://support.google.com/business/answer/2911778?hl=en",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free Business Profile for the site's real-world business/location, verify ownership, then publish hours, services, photos, and posts. Use the official Google Business Profile Manager; no paid placement is required for the free listing.",
+      "rules_and_risks": "Eligibility is the main constraint: Google generally requires some in-person interaction with customers (or local-service delivery), so purely online businesses may be rejected. Verification can require postcard, phone, video, or documents. One listing per real location; fake addresses or keyword-stuffed names risk suspension.",
+      "why_it_works": "Puts the business in Google Search local results and Google Maps for high-intent 'near me' and branded queries at zero cost.",
+      "evidence": [
+        "https://support.google.com/business/answer/2911778?hl=en"
+      ],
+      "how_searched": [
+        "web search: add website to Google Business Profile free listing",
+        "opened Google Business Profile official eligibility documentation"
+      ],
+      "score": 27.3,
+      "found_at": "2026-12-05T18:11:07.790392+00:00"
+    },
+    {
       "name": "Substack Recommendations Network",
       "url": "https://on.substack.com/p/substacks-recommendations-network",
       "kind": "partnership",
@@ -3731,6 +3770,25 @@
       "found_at": "2026-11-29T18:17:55.954692+00:00"
     },
     {
+      "name": "Threads API publishing",
+      "url": "https://developers.facebook.com/documentation/threads/overview",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Threads account and a Meta developer app, request the Threads publishing permissions after app review, then publish text/media posts through the official Threads API.",
+      "rules_and_risks": "Account and app review are required; the documented API limit is 250 API-published posts per 24 hours per user. Automated posting must follow Meta platform terms and anti-spam rules; engagement automation is not allowed.",
+      "why_it_works": "A free official API lets a publishing site distribute fresh posts to a large text-social audience without manual posting.",
+      "evidence": [
+        "https://developers.facebook.com/documentation/threads/overview"
+      ],
+      "how_searched": [
+        "web search: Threads API publishing rate limit official",
+        "opened Meta Threads API documentation"
+      ],
+      "score": 26.0,
+      "found_at": "2026-12-05T18:11:08.154863+00:00"
+    },
+    {
       "name": "WordPress.org Theme Directory",
       "url": "https://wordpress.org/themes/getting-started/",
       "kind": "directory",
@@ -3900,6 +3958,25 @@
       "found_at": "2026-11-10T18:18:16.861225+00:00"
     },
     {
+      "name": "Luma event pages",
+      "url": "https://help.luma.com/p/creating-an-event",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free Luma account, publish a public event page for a webinar, launch, workshop, or meetup, and share the event link. Luma's public event pages and Discover surface provide organic discovery.",
+      "rules_and_risks": "Event creation is free, but Luma's developer API is not a free open submission mechanism; use the web UI. Events must be real and accurately described, and attendees should not be spammed.",
+      "why_it_works": "Event pages rank and spread through Luma's calendar/Discover ecosystem and are highly shareable, giving a site a reason to be discovered by an engaged audience.",
+      "evidence": [
+        "https://help.luma.com/p/creating-an-event"
+      ],
+      "how_searched": [
+        "web search: Luma create event free public page",
+        "opened Luma official event-creation help page"
+      ],
+      "score": 24.7,
+      "found_at": "2026-12-05T18:11:10.048412+00:00"
+    },
+    {
       "name": "Open VSX extension publishing",
       "url": "https://raw.githubusercontent.com/wiki/eclipse/openvsx/Publishing-Extensions.md",
       "kind": "platform",
@@ -4031,25 +4108,6 @@
       ],
       "score": 24.0,
       "found_at": "2026-11-10T18:18:16.876341+00:00"
-    },
-    {
-      "name": "Google Web Stories",
-      "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
-      "kind": "tactic",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Publish AMP-valid Web Stories on your own domain, add required metadata (publisher logo, poster image, canonical), and include them in your sitemap. They can then appear as a single-story carousel in Google Search and Discover. No submission account needed beyond normal Search Console.",
-      "rules_and_risks": "Must be valid AMP with the required structured data or they are ignored. Discover surfacing is not guaranteed and is strongest in the US, India and Brazil. Thin/clickbait stories are demoted or dropped.",
-      "why_it_works": "Discover is a massive passive-traffic surface; a well-made story can be shown to users who never searched for you, driving clicks to your site.",
-      "evidence": [
-        "https://developers.google.com/search/docs/appearance/enable-web-stories"
-      ],
-      "how_searched": [
-        "websearch: Google Web Stories Discover requirements 2026",
-        "webfetch: Google Search Central Web Stories documentation"
-      ],
-      "score": 24.0,
-      "found_at": "2026-11-13T00:30:51.652997+00:00"
     },
     {
       "name": "SchemaStore.org catalog (JSON schema PR)",
@@ -4332,25 +4390,6 @@
       "found_at": "2026-11-29T18:18:02.236016+00:00"
     },
     {
-      "name": "SmartNews publisher partnership",
-      "url": "https://about.smartnews.com/en/press/publishers.html",
-      "kind": "partnership",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Build a SmartFormat RSS feed that passes the SmartFormat validator, fill the publisher application with detailed brand and content information, and wait for editorial review; accepted publishers surface in SmartView.",
-      "rules_and_risks": "Account/partnership required: yes; automatic account or approval creation: no. Applications are reviewed against current product content needs, and SmartNews says it cannot respond personally to every applicant.",
-      "why_it_works": "SmartNews says it partners with more than 300 media companies and over 3,000 brands through its publisher-friendly SmartView native reading experience.",
-      "evidence": [
-        "https://about.smartnews.com/en/press/publishers.html"
-      ],
-      "how_searched": [
-        "websearch: SmartNews publisher application official page",
-        "webfetch: opened official publisher page"
-      ],
-      "score": 23.3,
-      "found_at": "2026-11-30T00:41:06.758539+00:00"
-    },
-    {
       "name": "Bluesky starter packs + custom feeds for your niche",
       "url": "https://bsky.social/about/blog/06-26-2024-starter-packs",
       "kind": "feed",
@@ -4368,6 +4407,25 @@
       ],
       "score": 23.0,
       "found_at": "2026-10-07T18:25:25.247399+00:00"
+    },
+    {
+      "name": "Google Web Stories",
+      "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
+      "kind": "tactic",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Publish valid Web Stories on the site using the Web Stories format, ensure each story is crawlable and indexable, add the required metadata, and submit the site normally through Google Search Console.",
+      "rules_and_risks": "Stories must follow Google's Web Stories content and technical guidelines; misleading, duplicated, or spammy stories can be ignored or penalized. This is a discovery format, not a guaranteed ranking channel.",
+      "why_it_works": "Web Stories can surface on Google Discover and the Web Stories surfaces, adding a visual discovery path for a publishing site at no cost.",
+      "evidence": [
+        "https://developers.google.com/search/docs/appearance/enable-web-stories"
+      ],
+      "how_searched": [
+        "web search: Google Web Stories publisher guidelines",
+        "opened Google Search Central Web Stories documentation"
+      ],
+      "score": 22.7,
+      "found_at": "2026-12-05T18:11:10.278164+00:00"
     },
     {
       "name": "Telegram channel + official Bot API",
@@ -4793,6 +4851,25 @@
       "found_at": "2026-11-27T00:46:35.640629+00:00"
     },
     {
+      "name": "Nextdoor Business Page",
+      "url": "https://business.nextdoor.com/en-us/getting-started/business-page",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free Nextdoor Business Page, complete business verification, and post locally relevant updates to nearby neighborhoods. Use the page as a hyperlocal publishing and announcement channel.",
+      "rules_and_risks": "Designed for real local businesses and neighborhood relevance; verification and local presence matter. Older materials cited a small monthly free-post limit, while the current page advertises unlimited free posts, so confirm limits in the target market. Avoid repetitive/spammy posting.",
+      "why_it_works": "Reaches verified neighbors in specific geographic areas, which is valuable for local services and community-facing sites.",
+      "evidence": [
+        "https://business.nextdoor.com/en-us/getting-started/business-page"
+      ],
+      "how_searched": [
+        "web search: Nextdoor business page free posts",
+        "opened Nextdoor official business getting-started page"
+      ],
+      "score": 21.3,
+      "found_at": "2026-12-05T18:11:10.578005+00:00"
+    },
+    {
       "name": "Yandex Webmaster (free indexing for Russian-speaking search)",
       "url": "https://webmaster.yandex.com/",
       "kind": "search",
@@ -5112,6 +5189,44 @@
       "found_at": "2026-11-10T18:18:19.082694+00:00"
     },
     {
+      "name": "Figma Community",
+      "url": "https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free Figma account, publish an original design file, plugin, or widget to the Figma Community, and tag it clearly so designers can find it through Community search and profiles.",
+      "rules_and_risks": "Publishing is done through the Figma UI, not a free public submission API. Content must be original and comply with Community guidelines; plugins/widgets may be reviewed. Do not republish others' work.",
+      "why_it_works": "Figma Community is a large design audience with search and profile discovery, and free resources can attract durable referral traffic.",
+      "evidence": [
+        "https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community"
+      ],
+      "how_searched": [
+        "web search: publish to Figma Community free",
+        "opened Figma official publish help article"
+      ],
+      "score": 20.0,
+      "found_at": "2026-12-05T18:11:11.026486+00:00"
+    },
+    {
+      "name": "Zenn",
+      "url": "https://zenn.dev/zenn/articles/connect-to-github",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a Zenn account, connect it to GitHub, and publish articles by syncing a GitHub repository. Write technical/original articles in Japanese and use Zenn's topic/feed discovery.",
+      "rules_and_risks": "Publishing is via GitHub sync rather than a standalone article API. Content must follow Zenn's guidelines; spam, low-quality, or unrelated articles can be removed. Japanese-language technical content performs best.",
+      "why_it_works": "Zenn is a well-known Japanese developer community with topic feeds and strong organic discovery among engineers.",
+      "evidence": [
+        "https://zenn.dev/zenn/articles/connect-to-github"
+      ],
+      "how_searched": [
+        "web search: Zenn publish articles GitHub sync official",
+        "opened Zenn official GitHub integration article"
+      ],
+      "score": 20.0,
+      "found_at": "2026-12-05T18:11:10.901575+00:00"
+    },
+    {
       "name": "Yandex Webmaster (search reach in RU/CIS)",
       "url": "https://webmaster.yandex.com/welcome/",
       "kind": "search",
@@ -5167,25 +5282,6 @@
       "found_at": "2026-11-10T18:18:19.196461+00:00"
     },
     {
-      "name": "Figma Community",
-      "url": "https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free Figma account, build a file/plugin/widget/resource, and use the Publish dialog to share it publicly to the Figma Community, where it becomes searchable and duplicable by others.",
-      "rules_and_risks": "Account creation is manual. Publishing requires content that meets Figma's community guidelines; free tier allows community publishing. Only useful if you produce design assets, plugins, or widgets.",
-      "why_it_works": "The Figma Community is a high-traffic, searchable marketplace where free resources get discovered and reused, often with attribution links back to the creator.",
-      "evidence": [
-        "https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community"
-      ],
-      "how_searched": [
-        "Figma community publish files free",
-        "publish plugin Figma community guidelines"
-      ],
-      "score": 19.3,
-      "found_at": "2026-10-13T18:47:34.788200+00:00"
-    },
-    {
       "name": "Quora: durable answers on questions your audience already asks",
       "url": "https://factors.ai/blog/increase-blog-traffic",
       "kind": "community",
@@ -5222,6 +5318,25 @@
       ],
       "score": 18.7,
       "found_at": "2026-10-10T00:17:36.097591+00:00"
+    },
+    {
+      "name": "Perplexity Publishers Program",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program",
+      "kind": "partnership",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Apply to the Perplexity Publishers Program as a content publisher. If accepted, Perplexity can surface and cite the site's content in its answer engine according to program terms.",
+      "rules_and_risks": "It is an application/partnership program, not an open self-serve submission API. Acceptance, revenue terms, and content requirements are controlled by Perplexity; no fee is stated, but participation is not guaranteed.",
+      "why_it_works": "AI answer engines increasingly mediate discovery, and an official publisher relationship can improve citation and referral opportunities.",
+      "evidence": [
+        "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program"
+      ],
+      "how_searched": [
+        "web search: Perplexity Publishers Program official",
+        "opened Perplexity official publishers-program announcement"
+      ],
+      "score": 18.7,
+      "found_at": "2026-12-05T18:11:11.047990+00:00"
     },
     {
       "name": "Kagi Small Web",
@@ -5374,6 +5489,25 @@
       "found_at": "2026-10-10T00:17:39.481134+00:00"
     },
     {
+      "name": "Baidu Search Resource Platform",
+      "url": "https://ziyuan.baidu.com/college/articleinfo?id=3329",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Register a Baidu account, verify site ownership in Baidu Search Resource Platform, then submit URLs via manual submission, sitemap, or the free link-submission API. Keep content accessible to Baidu's crawler.",
+      "rules_and_risks": "Requires site verification and compliance with Chinese content/search regulations; submission quotas and API limits apply. Content must be relevant to Chinese-language users and legally permitted.",
+      "why_it_works": "Baidu is the dominant search engine in China, and the official platform provides free indexing-acceleration mechanisms.",
+      "evidence": [
+        "https://ziyuan.baidu.com/college/articleinfo?id=3329"
+      ],
+      "how_searched": [
+        "web search: Baidu search resource platform URL submission API",
+        "opened Baidu official submission documentation"
+      ],
+      "score": 18.0,
+      "found_at": "2026-12-05T18:11:12.327127+00:00"
+    },
+    {
       "name": "Telegram public channels",
       "url": "https://telegram.org/faq",
       "kind": "feed",
@@ -5409,6 +5543,25 @@
       ],
       "score": 17.7,
       "found_at": "2026-11-30T00:41:12.142671+00:00"
+    },
+    {
+      "name": "Microsoft Edge Add-ons",
+      "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Register a free Microsoft Edge developer account through Partner Center using a Microsoft account, then submit an extension through the Edge Add-ons dashboard after building it.",
+      "rules_and_risks": "There is no registration fee. Individual verification is shorter; company accounts require business verification. Extensions must comply with store policies and pass review, and submissions are manual rather than via a free publishing API.",
+      "why_it_works": "The Edge Add-ons store gives an extension durable discovery to Edge users at zero registration cost.",
+      "evidence": [
+        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account"
+      ],
+      "how_searched": [
+        "web search: Microsoft Edge extension developer account fee",
+        "opened Microsoft Learn Edge publishing documentation"
+      ],
+      "score": 17.3,
+      "found_at": "2026-12-05T18:11:12.437030+00:00"
     },
     {
       "name": "Lobsters: invite-tree link aggregator for computing topics",
@@ -5587,6 +5740,25 @@
       ],
       "score": 16.3,
       "found_at": "2026-10-11T19:02:34.358866+00:00"
+    },
+    {
+      "name": "Raycast Store",
+      "url": "https://developers.raycast.com/basics/publish-an-extension",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Build a Raycast extension, run `npm run build`, then run `npm run publish` to authenticate with GitHub and open a pull request against the official `raycast/extensions` repository. After review and merge, it is published to the Raycast Store.",
+      "rules_and_risks": "Publishing is via a GitHub pull request, not a formal free API. Extensions must follow Raycast store guidelines and pass review; maintain the extension and merge upstream contributions.",
+      "why_it_works": "The Raycast Store reaches a concentrated audience of productivity-focused Mac users and developers, with searchable listings.",
+      "evidence": [
+        "https://developers.raycast.com/basics/publish-an-extension"
+      ],
+      "how_searched": [
+        "web search: Raycast publish extension store",
+        "opened Raycast official publish-an-extension documentation"
+      ],
+      "score": 16.0,
+      "found_at": "2026-12-05T18:11:12.671977+00:00"
     },
     {
       "name": "Apple Podcasts (submit/claim show in Podcasts Connect)",
