@@ -64,3 +64,13 @@ def test_live_tool_is_not_picked_again(monkeypatch):
         def is_known(self, k): return False
 
     assert tool_page.pick_idea(L()) is None
+
+
+def test_cli_timeout_returns_even_when_a_helper_keeps_the_pipe_open(tmp_path):
+    import subprocess
+    import time
+    import pytest
+    start = time.time()
+    with pytest.raises(subprocess.TimeoutExpired):
+        planner._run_group(["sh", "-c", "sleep 60 & sleep 60"], 1, str(tmp_path))
+    assert time.time() - start < 10
