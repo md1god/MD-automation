@@ -87,17 +87,17 @@ class PlannerHealthTests(unittest.TestCase):
         self.assertEqual(seen[1], 240)
 
     def test_cli_timeout_message_does_not_contain_the_prompt(self):
-        orig_run, orig_which = subprocess.run, planner.shutil.which
+        orig_run, orig_which = planner._run_group, planner.shutil.which
 
-        def boom(cmd, **kw):
-            raise subprocess.TimeoutExpired(cmd, kw.get("timeout"))
+        def boom(cmd, *a, **kw):
+            raise subprocess.TimeoutExpired(cmd, a[0])
 
-        subprocess.run, planner.shutil.which = boom, lambda n: "/usr/bin/opencode"
+        planner._run_group, planner.shutil.which = boom, lambda n: "/usr/bin/opencode"
         try:
             with self.assertRaises(RuntimeError) as ctx:
                 planner._call_cli("m", "SECRET-SOURCE-NAME", 5)
         finally:
-            subprocess.run, planner.shutil.which = orig_run, orig_which
+            planner._run_group, planner.shutil.which = orig_run, orig_which
         self.assertNotIn("SECRET", str(ctx.exception))
         self.assertIn("timeout", str(ctx.exception))
 

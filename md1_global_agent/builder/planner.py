@@ -15,6 +15,7 @@ import json
 import os
 import re
 import shutil
+import signal
 import subprocess
 import tempfile
 import time
@@ -224,14 +225,35 @@ def _models_for(name: str, llm: dict, key):
 
 # ---------------------------------------------------------------- calls
 
+def _run_group(cmd: list, timeout: float, cwd: str) -> subprocess.CompletedProcess:
+    """Like subprocess.run, but a timeout kills the WHOLE process group.
+
+    subprocess.run only kills the direct child; helpers spawned by the CLI keep the output pipes open,
+    so it blocks forever and the whole job is cancelled at its time limit.
+    """
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                            cwd=cwd, start_new_session=True)
+    try:
+        out, err = proc.communicate(timeout=timeout)
+    except BaseException:
+        try:
+            os.killpg(proc.pid, signal.SIGKILL)
+        except (ProcessLookupError, PermissionError):
+            proc.kill()
+        try:
+            proc.communicate(timeout=10)
+        except subprocess.TimeoutExpired:      # a helper escaped the group and still holds a pipe: abandon it
+            pass
+        raise
+    return subprocess.CompletedProcess(cmd, proc.returncode, out, err)
+
+
 def _call_cli(model: str, prompt: str, timeout: int = 240) -> str:
     if not shutil.which("opencode"):
         raise RuntimeError("opencode CLI not installed (npm i -g opencode-ai)")
     with tempfile.TemporaryDirectory() as empty:        # no repo files for the agent to touch
         try:
-            done = subprocess.run(
-                ["opencode", "run", "--model", f"opencode/{model}", prompt],
-                capture_output=True, text=True, timeout=timeout, cwd=empty)
+            done = _run_group(["opencode", "run", "--model", f"opencode/{model}", prompt], timeout, empty)
         except subprocess.TimeoutExpired:
             # never str() the exception: it contains the whole command line, i.e. the prompt
             raise RuntimeError(f"cli timeout after {timeout}s") from None
