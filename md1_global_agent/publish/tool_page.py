@@ -81,7 +81,8 @@ def pick_idea(ledger, llm=None, deadline=None):
             return slug, idea
     from publish import idea_source
     def next_queued():
-        return idea_source.pick_diverse(lambda slug: ledger.is_known("tool:" + slug))
+        live = naming.existing_slugs()             # a run cut short may have published without saving the ledger
+        return idea_source.pick_diverse(lambda slug: slug in live or ledger.is_known("tool:" + slug))
     found = next_queued()
     if not found and llm is not None:
         taken = {s for s, _ in IDEAS} | {s for s, _ in idea_source.load_queue()}

@@ -278,7 +278,8 @@ def complete(prompt: str, llm: dict = None, deadline: float = None) -> str:
     llm = llm or {}
     errors = []
     complete.used = None
-    for name in llm.get("providers", ["opencode_cli", "groq", "github"]):
+    queue = [(n, None) for n in llm.get("providers", ["opencode_cli", "groq", "github"])]
+    for name, only in queue:                       # the list may grow: deferred CLI models are appended
         spec = PROVIDERS.get(name)
         if not spec:
             errors.append(f"{name}: unsupported provider")
@@ -287,11 +288,11 @@ def complete(prompt: str, llm: dict = None, deadline: float = None) -> str:
         if spec["style"] != "cli" and not key:
             errors.append(f"{name}: no key")
             continue
-        models = _models_for(name, llm, key)
+        models = only or _models_for(name, llm, key)
         if not models:
             errors.append(f"{name}: no usable model")
             continue
-        for model in models:
+        for i, model in enumerate(models):
             if deadline and time.time() > deadline:
                 errors.append("deadline reached")
                 raise LLMUnavailable("no LLM provider succeeded -> " + " | ".join(errors))
@@ -309,6 +310,10 @@ def complete(prompt: str, llm: dict = None, deadline: float = None) -> str:
             except Exception as exc:
                 _record(name, model, False)
                 errors.append(f"{name}/{model}: {str(exc)[:200]}")
+                rest = models[i + 1:]
+                if only is None and rest and str(exc).startswith("cli timeout"):
+                    queue.append((name, rest))     # try the other providers first, come back if there is time
+                    break
     raise LLMUnavailable("no LLM provider succeeded -> " + " | ".join(errors))
 
 
