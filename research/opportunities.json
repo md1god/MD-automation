@@ -87,25 +87,6 @@
       "found_at": "2026-11-26T15:29:13.887249+00:00"
     },
     {
-      "name": "Vibe App Security Scanner",
-      "field": "AI app security",
-      "summary": "A free URL scanner for apps built with Lovable, Bolt, v0 and Supabase that detects public database tables, leaked keys, missing auth checks and exposed PII, then sells continuous monitoring and fix guidance. It targets the fast-growing vibe-coding market rather than generic websites.",
-      "why_now": "Crissy Field found 24,664 of 34,545 Lovable/Supabase sites returned database records without login and 7,403 had tables with emails; UpGuard identified 16,326 databases with readable tables, while a review of 1,029 AI-built apps found 40% had at least one high or critical issue.",
-      "monetization": "Free one-page scan; $19-49/month monitoring, PDF reports and remediation guidance; $99-299 one-off deep scans.",
-      "evidence": [
-        "https://www.upguard.com/blog/everything-everywhere-systemic-data-exposure-in-supabase-apps",
-        "https://pulore.com/blog/lovable-supabase-security-checklist",
-        "https://justinmckelvey.com/blog/best-security-scanners-for-vibe-coded-apps"
-      ],
-      "how_searched": [
-        "Scanned launch communities for security-tool spikes",
-        "Read 2026 vibe-coding exposure research and scanner reviews",
-        "Compared incident counts across UpGuard, The Register and Pulore"
-      ],
-      "score": 91.0,
-      "found_at": "2026-11-13T08:04:51.876183+00:00"
-    },
-    {
       "name": "Laper",
       "field": "AI screenwriting and pre-production software",
       "summary": "Screenplay editor with AI continuation, structure diagnosis, character sheets and storyboard generation for writers and directors.",
@@ -168,25 +149,6 @@
       "found_at": "2026-11-28T11:49:11.597442+00:00"
     },
     {
-      "name": "AI Accessibility Fixer",
-      "field": "Digital accessibility",
-      "summary": "A free WCAG scanner plus AI code-fix assistant for AI-generated and no-code sites. Paste a URL, get prioritized fixes for alt text, labels, contrast, focus order and button names, then subscribe for monitoring and developer-ready patches.",
-      "why_now": "AudioEye found 46% of organizations using AI for code or content received an accessibility complaint or lawsuit in 24 months and 71% said AI was involved; EcomBack counted 2,805 ADA website suits in Jan-Sep 2026, with 24% against sites already using accessibility widgets.",
-      "monetization": "Free scan; $29-99/month monitoring and fix reports; $199+ audits; agency white-label.",
-      "evidence": [
-        "https://www.audioeye.com/ai-accessibility-survey/",
-        "https://www.ecomback.com/ada-website-lawsuits-recap-report/q3-2026",
-        "https://accessibility.build/guides/ai-accessibility-lawsuits"
-      ],
-      "how_searched": [
-        "Reviewed 2026 accessibility litigation reports",
-        "Read AI-generated code accessibility studies",
-        "Compared ADA filing data from EcomBack and Accessibility.build"
-      ],
-      "score": 89.0,
-      "found_at": "2026-11-13T08:04:52.480209+00:00"
-    },
-    {
       "name": "AI-Written PR Risk Triage and Auto-Merge Gate",
       "field": "Developer tools / code review / DevOps",
       "summary": "A free web app that ingests a GitHub PR or pasted diff, ranks regression, auth, data-loss, and rollback risk, recommends which files need human review, and produces an auto-approve eligibility report; paid plans add GitHub App checks and team policy controls.",
@@ -206,65 +168,6 @@
       ],
       "score": 89.0,
       "found_at": "2026-11-21T02:20:53.178783+00:00"
-    },
-    {
-      "name": "Privacy-first PDF bank statement converter",
-      "field": "Fintech / document automation",
-      "summary": "Browser-local tool that turns PDF bank statements into clean Excel/CSV with separate date, description, deposit, withdrawal and balance columns. Starter Story's 2025 profile of Bank Statement Converter reports $40K/mo MRR from about 1,000 paying users out of 75,000 total users and about 40K monthly traffic; TrustMRR shows newer paid entrants including SimpleBankExcel ($15,076 all-time since Jan 2026) and Bankstatemently ($375 MRR, 14 subscriptions).",
-      "why_now": "New paid micro-SaaS entrants kept appearing through 2026 despite incumbents, and the privacy angle (files never leave the device) is a clear wedge against upload-based converters; TrustMRR's SimpleBankExcel profile was updated Nov 14, 2026.",
-      "monetization": "Freemium with per-file credits plus $9-$49/mo subscriptions and accounting-firm team plans.",
-      "evidence": [
-        "https://www.starterstory.com/angus",
-        "https://trustmrr.com/startup/simplebankexcel",
-        "https://trustmrr.com/startup/bankstatemently"
-      ],
-      "how_searched": [
-        "Starter Story idea database and founder case studies",
-        "TrustMRR fintech and productivity startup browse",
-        "Web search: bank statement converter PDF to Excel users revenue 2026"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-14T10:41:15.522885+00:00"
-    },
-    {
-      "name": "Dealsourcr",
-      "field": "PropTech / UK property deal sourcing SaaS",
-      "summary": "UK property deal-sourcing and analysis platform that surfaces below-market investment deals with scoring and alerts; subscription priced around £84.99–£89.99/mo, with ~1,157 paying subscribers and reported MRR up to ~$158K.",
-      "why_now": "The product has crossed seven-figure cumulative revenue since 2019 and continued to grow MRR through 2026, showing durable, repeatable willingness to pay in a niche that mainstream property portals do not serve well.",
-      "monetization": "Tiered monthly subscriptions (~£85–£90/mo) with annual discounts and upsells for alerts and analysis.",
-      "evidence": [
-        "https://dealsourcr.com/pricing",
-        "https://ashleyrudland.com/",
-        "https://www.profitsearcher.com/en/reports/report-dealsourcr-ltd-1773898003"
-      ],
-      "how_searched": [
-        "websearch: UK property deal sourcing SaaS revenue",
-        "Google Trends: property deal sourcing",
-        "revenue databases (ProfitSearcher, TrustMRR aggregators)",
-        "direct pricing page"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-14T17:16:13.279136+00:00"
-    },
-    {
-      "name": "Prompt-to-Company Builder (AI builds & runs your business)",
-      "field": "Autonomous AI company / agent-run business",
-      "summary": "Free web tool where a prompt instantly generates a landing page, product, payments inbox and daily agent to-do reports — an original rebuild of the 'AI runs a company for you' wedge (new code, name, design).",
-      "why_now": "Polsia went from ~$1.5M to $20M+ run rate in 7 months with ~50,000 paying customers and one human (Solo Founders podcast, Nov 12 2026); NanoCorp reported ~$9M annual run-rate and 15,000+ AI companies created on HN. $30M raised at $250M valuation.",
-      "monetization": "Subscriptions $20–$1,000/mo per company plus credit packs, ad-spend fee (20%) and payment cut (3% as of Sep 2026); Polsia run rate $20M+ (founder-reported Oct 2026), ~$11M of $18.7M headline recurring (Sep 2026).",
-      "evidence": [
-        "https://solofounders.beehiiv.com/p/1-5m-to-20m-run-rate-in-7-months-solo",
-        "https://agent-built.vercel.app/biz/polsia",
-        "https://horizontal.one/cases/polsia-ai-agents-run-companies/"
-      ],
-      "how_searched": [
-        "open-startup/revenue case-study sites",
-        "founder podcast & newsletter coverage",
-        "Hacker News Launch/Show HN threads",
-        "funding news aggregators"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-15T02:13:33.226628+00:00"
     },
     {
       "name": "AI Meeting Notes / Transcription (Granola alternative)",
@@ -444,68 +347,6 @@
       "found_at": "2026-11-22T19:45:06.246054+00:00"
     },
     {
-      "name": "Invalid-traffic and click-fraud audit for small advertisers",
-      "field": "Ad tech / marketing",
-      "summary": "A free web tool where a small advertiser pastes a landing page or connects a lead form and gets a plain-English invalid-traffic report: bot hits, duplicate and fake leads, suspicious geography/device patterns, estimated wasted spend, and a prioritized fix list.",
-      "why_now": "On 2026-11-12 Google began rolling out an Invalid Traffic Overview Card in Google Ads and said it cut advertiser exposure to invalid leads by an average of 30% in 2026. Search Engine Land, Search Engine Roundtable and PPC News Feed all covered it the same day, while most SMB advertisers still have no independent audit of wasted spend.",
-      "monetization": "Free scan; paid deep report/PDF; monthly monitoring subscription; lead referrals to vetted PPC and lead-gen agencies; affiliate deals with click-fraud and consent tools.",
-      "evidence": [
-        "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/",
-        "https://searchengineland.com/google-ads-launches-invalid-traffic-overview-card-501498",
-        "https://ppcnewsfeed.com/ppc-news/2026-11/invalid-traffic-card-added-overview-page/",
-        "https://www.seroundtable.com/google-ads-invalid-traffic-ivt-overview-card-42513.html"
-      ],
-      "how_searched": [
-        "Searched Google and web news for 'Google Ads invalid traffic overview card November 2026'",
-        "Read the Google Ads ads-privacy announcement and Google Ads help page",
-        "Cross-checked same-day coverage on Search Engine Land, Search Engine Roundtable and PPC News Feed"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-12T19:04:51.838138+00:00"
-    },
-    {
-      "name": "TAXX",
-      "field": "FinTech / tax filing SaaS",
-      "summary": "Luxembourg personal income-tax filing web app that turns a complex national return into a guided online flow; Stripe-verified revenue reached ~$166,537/mo by 2026-11-11, up from ~$140,775 ten days earlier.",
-      "why_now": "Revenue rose roughly 18% in ten days during filing season, demonstrating high-intent, recurring demand in a small market that large international tax suites largely ignore.",
-      "monetization": "Per-return and tiered filing fees with seasonal pricing.",
-      "evidence": [
-        "https://vaqira.com/p/taxx/",
-        "https://www.taxx.lu/en/pricing",
-        "https://getlatka.com/companies/taxxlu",
-        "https://buildin30.com/en/fikirler/taxx-lu"
-      ],
-      "how_searched": [
-        "websearch: Luxembourg tax filing startup revenue",
-        "Indie Hackers revenue timeline",
-        "GetLatka revenue estimates",
-        "direct pricing page"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-14T17:16:16.911207+00:00"
-    },
-    {
-      "name": "Prompt-to-Game Studio (free browser game maker)",
-      "field": "AI game creation / no-code game engine",
-      "summary": "Free web tool that turns a text description into a playable browser game (code + assets) with one-click share links — the idea behind the current AI game-making wave.",
-      "why_now": "Roblox's Q3 2026 shareholder letter: 500k+ users published 70k+ games in 5 months via prompt-to-game 'Build', 80% of top-100 games used AI tools; itch.io game-page creations doubled in 2 months. Wanaka Studio (AI 3D game engine) was Product Hunt #3 for Nov 2026 (495 score); Google launched free Playground, Unity shipped Spark.",
-      "monetization": "Freemium AI credits: Rosebud $15/mo, GDevelop $7.99/mo, Summer Engine $20/mo; Roblox Build free (ads inside top games); marketplace/take-rate upside on shared games.",
-      "evidence": [
-        "https://gamer2go.com/news/roblox-says-ai-tools-helped-publish-70000-games-in-five-months/",
-        "https://www.producthunt.com/leaderboard/monthly/2026/11",
-        "https://maccus.fr/en/roblox-ai-built-games/",
-        "https://rosebud.ai/ai-game-creator"
-      ],
-      "how_searched": [
-        "public company shareholder filings / news",
-        "Product Hunt monthly leaderboard",
-        "game-industry news",
-        "competitor pricing pages"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-15T02:13:35.223383+00:00"
-    },
-    {
       "name": "Always-On AI Bot Team Workspace (own-computer agents, bring-your-own subscriptions)",
       "field": "AI agents / prosumer productivity",
       "summary": "A browser workspace where you create named bots that each get a sandboxed computer, memory, scheduled routines and approval gates, then delegate tasks between them; original code/name/design, BYO model keys.",
@@ -670,46 +511,6 @@
       ],
       "score": 86.0,
       "found_at": "2026-11-29T18:09:12.331461+00:00"
-    },
-    {
-      "name": "Resale Listing Copilot",
-      "field": "Resale marketplace tools",
-      "summary": "A browser-based assistant for Vinted, Depop and Poshmark sellers: upload phone photos, get a title, description, brand, size, category and price suggestion, then export a copy-ready listing. It deliberately does not scrape or auto-post to marketplaces.",
-      "why_now": "The Guardian reports secondhand clothing sales will reach $289B in 2026, up 12%, with 9% annual growth to $393B; Fleek found 28% of resellers now sell full-time, 65% say Vinted earns them the most, and one-third call photographing and listing items the hardest part.",
-      "monetization": "Free 10 listings/month; $9-19/month for unlimited listings, bulk export and price alerts; affiliate deals with resale tools.",
-      "evidence": [
-        "https://www.theguardian.com/business/2026/apr/02/secondhand-clothes-sales-forecast-to-hit-289bn-as-ai-helps-shoppers-find-deals",
-        "https://retailtechinnovationhub.com/home/2026/9/23/secondhand-clothes-selling-becomes-a-full-time-gig-for-many-with-vinted-the-most-popular-platform",
-        "https://www.vogue.com/article/how-to-crack-resales-ai-algorithms"
-      ],
-      "how_searched": [
-        "Tracked November 2026 resale-market and seller surveys",
-        "Reviewed AI listing tools and marketplace policies",
-        "Compared secondhand growth forecasts with seller workflow pain"
-      ],
-      "score": 85.0,
-      "found_at": "2026-11-13T08:04:53.271646+00:00"
-    },
-    {
-      "name": "Manuscript-to-Published-Book Pipeline (agentic publishing)",
-      "field": "AI book publishing / self-publishing",
-      "summary": "Free web tool that takes a finished manuscript and runs it through agents for formatting, cover, EPUB/PDF export, metadata and distribution checklists — original rebuild of the agentic publishing idea.",
-      "why_now": "Spines hit $50M revenue run rate, +400% YoY, 8,000 authors / 12,000 titles, ~400 new authors/month, and raised $64M (Nov 9 2026) — covered independently by Fortune, Publishers Weekly and Sacra. Revenue went from ~$5M (end 2024) to $50M in under two years.",
-      "monetization": "Production packages $3,000–$20,000 (most authors pick $5k–$7k) plus ongoing royalty share (authors keep 70–80% of net); Sacra estimates $50M annualized at end of Oct 2026.",
-      "evidence": [
-        "https://fortune.com/2026/11/09/publisher-spines-raises-64-million-in-new-funding-to-accelerate-effort-to-automate-book-publishing-with-ai-agents/",
-        "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101729-self-pub-platform-spines-raises-64-million-recasts-its-ai-pitch.html",
-        "https://sacra.com/c/spines/",
-        "https://www.prnewswire.com/news-releases/spines-secures-64m-to-help-more-authors-publish-and-reach-readers-worldwide-302933315.html"
-      ],
-      "how_searched": [
-        "funding news (PR wire)",
-        "trade press (Publishers Weekly)",
-        "revenue research sites (Sacra)",
-        "business press (Fortune)"
-      ],
-      "score": 85.0,
-      "found_at": "2026-11-15T02:13:36.329981+00:00"
     },
     {
       "name": "AutoDub YouTube AI Dubbing",
@@ -996,26 +797,6 @@
       "found_at": "2026-11-25T13:15:39.195465+00:00"
     },
     {
-      "name": "Prompt-to-Gift Finder",
-      "field": "AI shopping and gifting",
-      "summary": "A free holiday gift discovery tool that turns a natural-language brief such as recipient, interests and budget into a short, explainable shopping list with live prices and alternatives. It is a consumer-facing site, not another brand-side AEO dashboard.",
-      "why_now": "EMarketer reports 4 in 10 US shoppers will use generative AI this holiday season and Adobe expects $275.1B in online spend; Minty found gifts were the top AI shopping theme at 23% of prompts, while 55% of shoppers would let AI build a gift list within budget.",
-      "monetization": "Affiliate commissions on outbound clicks; clearly labeled sponsored slots; free with a $5/month ad-free and price-alert tier.",
-      "evidence": [
-        "https://www.emarketer.com/content/gift-ideas--now-by-prompt--inside-2026-s-ai-holiday-shift",
-        "https://blog.minty.com/blog/ai-shopping-trends-luxury-dupes-holiday-gifts",
-        "https://www.harrisquest.com/blog/where-holiday-shoppers-draw-the-line-on-ai",
-        "https://tinuiti.com/blog/ecommerce/holiday-shopping-statistics/"
-      ],
-      "how_searched": [
-        "Read November 2026 holiday AI-shopping surveys",
-        "Compared AI gift-prompt trend reports",
-        "Checked affiliate and conversion benchmarks"
-      ],
-      "score": 83.0,
-      "found_at": "2026-11-13T08:04:54.194708+00:00"
-    },
-    {
       "rank": 2,
       "name": "Postiz",
       "category": "Agentic social-media scheduling",
@@ -1076,65 +857,6 @@
       ],
       "score": 83.0,
       "found_at": "2026-11-23T09:13:31.582532+00:00"
-    },
-    {
-      "name": "Week-grid meal planner with one aggregated shopping list",
-      "field": "Consumer / food",
-      "summary": "A free browser app: drag home dishes onto a 7-day grid; ingredients from different meals add up into one aisle-sorted shopping list that works offline, with no recipe scraping and no account required for the core.",
-      "why_now": "Appto's 2026-11-07 analysis found four of the top six US Food & Drink grossing apps on 2026-09-26 were under a year old: mise (launched 2026-06-10) at an estimated $519K-$2.08M per month and TapCook (2026-07-17) at $380K-$1.52M per month. Business Research Insights sizes meal-planning apps at about $2.71B in 2026, and Research and Markets puts AI meal-planning at about $1.03B in 2026 growing 24.6%.",
-      "monetization": "Free core; paid one-time unlock or cheap annual plan for unlimited dishes, sync and AI menu suggestions; grocery-affiliate links and printable-list upsells.",
-      "evidence": [
-        "https://appto.store/blog/meal-planner-app-niche",
-        "https://www.businessresearchinsights.com/market-reports/meal-planning-app-market-113013",
-        "https://www.researchandmarkets.com/reports/6227056/ai-driven-meal-planning-apps-market-report",
-        "https://growthmarketreports.com/report/meal-planning-app-market"
-      ],
-      "how_searched": [
-        "Searched App Store revenue blogs for meal-planner niches",
-        "Read Appto's meal-planner niche breakdown and newcomer revenue estimates",
-        "Cross-checked market-size reports from Business Research Insights, Research and Markets and Growth Market Reports"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-12T19:04:53.255023+00:00"
-    },
-    {
-      "name": "StencilForge",
-      "field": "Tattoo workflow / image conversion",
-      "summary": "A web tool that turns a client reference photo into a print-ready tattoo stencil with line-weight, shading and skin-tone controls, plus artist review, editing and true-to-size export.",
-      "why_now": "Stencil AI shows $48.9k MRR and 1,746 active subscriptions, with 4.7/5 from 302 App Store ratings. Growth has flattened near $45k-$50k, so the opening is better localization, studio workflows and line-quality control.",
-      "monetization": "No free tier; Hobby $13.99/mo, Pro $29.99/mo, Studio $69.99/mo for two artists plus $25 per extra seat; yearly plans and credit top-ups.",
-      "evidence": [
-        "https://trustmrr.com/startup/stencil-ai",
-        "https://theaireceipts.com/case-studies/stencil-ai/",
-        "https://liststartup.in/business/stencil-ai"
-      ],
-      "how_searched": [
-        "TrustMRR revenue database",
-        "The AI Receipts case study",
-        "ListStartup revenue profile"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-13T16:28:12.696212+00:00"
-    },
-    {
-      "name": "Kiku",
-      "field": "EdTech / language learning mobile app",
-      "summary": "iOS app that teaches Japanese through anime and TV-drama clips with tap-to-translate flashcards; ~$30,005 revenue in 28 days (Oct 2026), ~$7,151 MRR, 9,000+ downloads, and a $49.99/yr Pro plan.",
-      "why_now": "Anime-driven language learning is rising, and the founder's daily short-form video posting produced a repeatable low-cost acquisition loop that a web-first competitor could replicate.",
-      "monetization": "Freemium with a $49.99/yr Pro subscription.",
-      "evidence": [
-        "https://thenewspaperdaily.com/his-first-app-hit-30k-a-month-in-9-months/",
-        "https://peekly.app/apps/40ed97e4-d4e1-4af4-be19-d23f4569a000",
-        "https://vaqira.com/p/kiku/"
-      ],
-      "how_searched": [
-        "websearch: app hit 30k month anime language learning",
-        "app store analytics (Peekly)",
-        "revenue aggregators (VAQIRA)",
-        "TikTok/Instagram growth references"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-14T17:16:18.674561+00:00"
     },
     {
       "name": "Photo-to-Calorie Web Tracker",
@@ -1417,69 +1139,6 @@
       "found_at": "2026-11-28T20:06:09.264746+00:00"
     },
     {
-      "name": "Budget-first AI gift finder with shareable recipient profiles",
-      "field": "E-commerce / consumer",
-      "summary": "A free web tool that asks for the recipient's interests, relationship, budget and deadline, then returns a short, explainable gift shortlist with live price and availability links plus a shareable list; no login and no stored personal data.",
-      "why_now": "A November 2026 survey wave shows mainstream demand: Gartner (2026-10-07) found 34% of US consumers very or extremely willing to use GenAI for gift recommendations; Visa (2026-10-30) found 54% had used AI for at least one shopping task; Savings.com (2026-10-08) found 77% expect to use AI for Black Friday or Cyber Monday; Harris Poll (2026-11-10) found 51% would let AI choose a gift for someone close. Holiday peak is now.",
-      "monetization": "Affiliate and referral links to retailers; clearly labelled sponsored placement; premium concierge gift plan; white-label for retailers.",
-      "evidence": [
-        "https://www.gartner.com/en/newsroom/press-releases/2026-10-07-gartner-marketing-survey-finds-thirty-four-percent-of-us-consumers-are-willing-to-use-genai-for-holiday-gift-recommendations",
-        "https://corporate.visa.com/en/sites/visa-perspectives/press-releases/secret-santai-visa-survey-finds-americans-turning-to-ai-for-holiday-help.html",
-        "https://www.savings.com/insights/ai-holiday-shopping-study",
-        "https://www.harrisquest.com/blog/where-holiday-shoppers-draw-the-line-on-ai"
-      ],
-      "how_searched": [
-        "Searched holiday 2026 consumer surveys on AI gift shopping",
-        "Compared Gartner, Visa/Morning Consult, Savings.com and Harris Poll samples and question wording",
-        "Checked comfort levels by task: price comparison versus gift choice versus purchase"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-12T19:04:53.847176+00:00"
-    },
-    {
-      "name": "Narrated SOP Generator from Screen Recording",
-      "field": "SMB operations / process documentation",
-      "summary": "A free web tool that records your screen and voice, then converts the session into a written SOP with screenshots, captions, and an optional narrated video. It removes the manual writing that makes small teams skip documentation.",
-      "why_now": "Glitter AI, which does exactly this, reports about $18.2K MRR and 11,000+ teams; Scribe already has 2M Chrome users for click-capture guides, and the screen-recording software market is estimated at $2.95B in 2026 growing about 18.5% a year. Narration-aware SOPs are the current differentiator.",
-      "monetization": "Paid SaaS seats, roughly $16-20 per creator per month on entry plans and higher for team tiers; Glitter AI reported about $18.2K MRR. Exact profit is not public.",
-      "evidence": [
-        "https://1dea.io/traction/monthly/2026-11",
-        "https://www.einpresswire.com/article/905721918/glitter-ai-turns-screen-recordings-into-sops-automatically-used-by-11-000-teams",
-        "https://any2.video/resources/ai-sop-generators/",
-        "https://glitter.io/blog/process-documentation/ai-sop-generator-tools",
-        "https://extwatch.com/blog/fastest-growing-chrome-extensions"
-      ],
-      "how_searched": [
-        "revenue and traction aggregator",
-        "PR and news release",
-        "AI-tool comparison site",
-        "Chrome Web Store trend tracker"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-14T03:21:57.640219+00:00"
-    },
-    {
-      "name": "AI Agent Simulation & Reliability Testing",
-      "field": "AI developer tools / agent infrastructure",
-      "summary": "A free web tool that builds a 'digital twin' sandbox of an AI agent and its tools, then runs thousands of synthetic and adversarial users against it to catch failures before customers do.",
-      "why_now": "Plurai launched general availability plus a $13M seed on Nov 11, 2026 with a free tier and hit #1 on Product Hunt (402 upvotes); Raindrop opened its Simulations public beta Nov 5, 2026 after 33,000+ simulations across 1,700+ pull requests. Launch Index shows the AI Agents category's top-3 vote threshold is now 321+, versus 91+ in Productivity, and the top Product Hunt launches were agent-reliability tools.",
-      "monetization": "Plurai: free tier then paid/enterprise (post-trained SLMs, guardrails); Raindrop prices by PRs and compute after a $50M total raise; adjacent launches (three.dev, Seldon, Dex Semantics) sell monitoring/eval.",
-      "evidence": [
-        "https://techcrunch.com/2026/11/11/plurai-wants-to-help-ai-agents-work-better-using-the-same-approach-that-helped-get-self-driving-cars-to-roads/",
-        "https://www.prnewswire.com/news-releases/plurai-raises-13m-to-build-the-simulation-infrastructure-for-trustworthy-self-improving-ai-agents-302936422.html",
-        "https://www.raindrop.ai/blog/introducing-simulations/",
-        "https://launchindex.ai/week/2026-11-09"
-      ],
-      "how_searched": [
-        "launch/review sites",
-        "startup funding news",
-        "company blogs",
-        "launch benchmark trackers"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-14T21:32:44.390575+00:00"
-    },
-    {
       "name": "Cross-Harness AI Coding-Agent Memory",
       "field": "Developer tools / AI agents",
       "summary": "Local-first memory layer that captures Claude Code, Cursor, Codex, OpenCode etc. sessions and turns corrections into reusable skills retrievable via MCP — free web dashboard + optional cloud sync.",
@@ -1685,27 +1344,6 @@
       "found_at": "2026-11-27T19:31:54.747895+00:00"
     },
     {
-      "name": "AI Travel Itinerary Planner with Maps and Booking Links",
-      "field": "Travel planning / consumer web",
-      "summary": "A free web tool that turns a destination, dates, budget, and preferences into a day-by-day itinerary with maps, activities, and hotel or tour links. Output can be exported as PDF or shared.",
-      "why_now": "The 22 tracked AI travel planners got 47.2M Google visits in October 2026, up 24% year over year; Wanderboat reached 20.1M visits (+53.6%) and Hark 1.7M (+3,381%). Adobe says AI traffic to travel sites rose 119% year over year in July 2026, though actual AI-attributed bookings are still under 1% at major OTAs.",
-      "monetization": "Affiliate and booking commissions plus optional premium itinerary exports; revenue is not disclosed for the free planners, so verified revenue is null.",
-      "evidence": [
-        "https://rankdude.ai/statistics/ai-travel-planner/demand",
-        "https://seektool.ai/ranking/categories/ai_trip_planner",
-        "https://www.forbes.com/sites/joanverdon/2026/08/19/ai-is-becoming-a-travelers-best-friend-driving-engagement-and-bookings/",
-        "https://www.phocuswire.com/news/technology/big-prospects-few-bookings-travel-execs-weigh-in-on-personal-ai-assistants"
-      ],
-      "how_searched": [
-        "search-demand statistics",
-        "traffic estimator",
-        "business news",
-        "travel-industry news"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-14T03:21:59.120478+00:00"
-    },
-    {
       "rank": 5,
       "name": "Zigpoll",
       "category": "Shopify post-purchase surveys",
@@ -1842,107 +1480,6 @@
       ],
       "score": 78.0,
       "found_at": "2026-11-16T02:25:39.300599+00:00"
-    },
-    {
-      "name": "Privacy-first subscription tracker with manual entry and cancel guides",
-      "field": "Personal finance",
-      "summary": "A free web app where users manually add recurring charges without bank scraping, see monthly and annual totals plus renewal dates, and get step-by-step cancellation links; optional reminders and shared-household views.",
-      "why_now": "TGGET's 2026-09-27 niche research measured 1,600 US monthly searches for 'subscription tracker app', up 49% year over year, with 50 competing apps and a median of only 55 ratings, and rated the niche 'Worth building'. Dataintelo reports Rocket Money alone earned $390M in 2025 with 4.583M paying subscribers, proving mainstream willingness to pay for subscription cancellation.",
-      "monetization": "Free manual tracker; paid reminders, sync and household tier; affiliate commissions on bill negotiation or switching offers; disclosed sponsored comparisons.",
-      "evidence": [
-        "https://tgget.io/niches/subscription-tracker-app",
-        "https://dataintelo.com/report/budgeting-app-market",
-        "https://techbullion.com/personal-finance-apps-in-the-us-in-2026-how-budgeting-saving-and-credit-building-tools-are-actually-used/"
-      ],
-      "how_searched": [
-        "Searched niche-research databases for subscription-tracker demand",
-        "Read TGGET's demand, competitor and CPC breakdown",
-        "Cross-checked budgeting-app market data and Rocket Money subscriber counts"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-12T19:04:54.637140+00:00"
-    },
-    {
-      "name": "Browser Embroidery Studio",
-      "field": "Machine embroidery software",
-      "summary": "A browser-based embroidery editor and format converter that imports SVG or PNG, previews stitches and exports PES/DST, with guided AI digitizing. It differentiates from the new free desktop ZigZag by being browser and mobile-first and easier for beginners.",
-      "why_now": "The free ZigZag embroidery editor hit 481 points and 176 comments on Show HN on Nov 12, 2026 after its author refused a $300 machine subscription; Brother still charges $12.99/month or $119.99/year for Artspira+, has no PC or Mac app, and Reddit users call the subscription poor value.",
-      "monetization": "Free basic editor and exports; paid AI digitizing credit packs, $8/month cloud projects and batch export, plus a one-time export license.",
-      "evidence": [
-        "https://stitchtested.com/brother-artspira-app-guide/",
-        "https://www.reddit.com/r/MachineEmbroidery/comments/1q7jk1g/do_i_need_artspira_app/",
-        "https://embroiderymachinescout.com/embroidery-software-for-home-machines/"
-      ],
-      "how_searched": [
-        "Monitored Show HN launch velocity",
-        "Read machine-embroidery forums and vendor pricing",
-        "Compared desktop, mobile and browser software gaps"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-13T08:04:54.950453+00:00"
-    },
-    {
-      "name": "Free AI Manga and Webtoon Translator",
-      "field": "Localization / consumer content tool",
-      "summary": "A free web tool that uploads manga, manhwa, or webtoon pages, performs OCR, translates the text, and re-typesets it into the original speech bubbles while preserving the page layout.",
-      "why_now": "Free Manga Translator ranked #10 among the most-searched AI tools in November 2026; mangatranslator.ai had 104.5K visits in September 2026, ai-manga-translator.com 84.8K visits with +26% month-over-month growth, and aimangatranslate.com 22.6K visits with +29%. A Chrome extension in the same niche passed 3,000 users.",
-      "monetization": "Free daily credits, then paid credit packs and subscriptions; one competitor sells a $6.90 starter pack. Formal revenue is not disclosed, so verified revenue is null.",
-      "evidence": [
-        "https://www.trendingaitools.com/trending-ai-tools-november-2026/",
-        "https://www.semrush.com/website/mangatranslator.ai/overview/",
-        "https://probedex.ai/compare/ai-manga-translator.com-vs-mangatranslate.com",
-        "https://chrome-stats.com/d/mfdoonmafafnaenmmjlanmonmldijbcl"
-      ],
-      "how_searched": [
-        "search-trend list",
-        "traffic estimator",
-        "site-growth radar",
-        "Chrome store analytics"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-14T03:22:01.000661+00:00"
-    },
-    {
-      "name": "AI Size & Fit Recommender for Apparel",
-      "field": "e-commerce / fashion retail",
-      "summary": "A free embeddable web widget that asks shoppers a few body questions and recommends the correct size per garment, cutting costly apparel returns.",
-      "why_now": "Roughly 93% of apparel returns are sizing/fit related and AI fit tools cut returns 10-40% (Retenzy, Jul 2026); a new 'AI Size Finder' app (Vonili Fit) launched Nov 13, 2026, and a crowded paid field of Shopify size apps has appeared, from $9.99/mo to $1,000/mo.",
-      "monetization": "Paid Shopify apps: AI Fit Finder from $9.99/mo, Measmerize $49/mo, WAIR $125/mo, True Fit $1,000/mo, DerFit from $29/mo, plus per-order/per-scan usage fees.",
-      "evidence": [
-        "https://retenzy.com/shopify-app/shopify-size-fit-apps-to-help-reduce-returns-in-2026/",
-        "https://apps.shopify.com/ai-size-chart-app",
-        "https://apps.shopify.com/measmerize",
-        "https://shoplist.co/shopify-apps/new-apps-2026/november"
-      ],
-      "how_searched": [
-        "app stores",
-        "marketplace analysis blog",
-        "product-launch trackers",
-        "industry reports"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-14T21:32:46.442358+00:00"
-    },
-    {
-      "name": "MSP AI Control Plane (AI toolkit for IT service providers)",
-      "field": "MSP / IT services software",
-      "summary": "Free web tool that audits an MSP's client base for 'shadow AI' risk and generates a ready-to-sell AI service package — aimed at the managed-service-provider channel that is buying AI fastest.",
-      "why_now": "Hatz AI raised $24M Series A (Nov 12 2026): active MSP partners tripled YoY, revenue grew faster, ~1,000 MSP partners, 15,000+ AI certifications. Informa 2026 MSP 501: 57% of MSPs expect AI among their largest revenue-growth areas (vs 37% prior year). 'it crm software' search +26% in 3 months, ~+57K/month (NextBig, week of Nov 9 2026).",
-      "monetization": "Multi-tenant SaaS sold through MSPs to SMBs (Hatz revenue undisclosed but growing faster than 3x partner growth); MSP software market $600M/quarter, +15.6% YoY (Omdia Q2 2026).",
-      "evidence": [
-        "https://www.prnewswire.com/news-releases/hatz-ai-raises-24m-series-a-to-solidify-position-as-the-ai-platform-for-managed-service-providers-and-small-and-medium-sized-businesses-302936133.html",
-        "https://www.crn.com/news/ai/2026/hatz-ai-s-tripled-growth-driven-by-ai-adoption-and-our-team-s-speed-to-ship",
-        "https://nextbig.io/weekly/2026-11-09",
-        "https://www.channelinsider.com/channel-business/hatz-ai-24m-series-a-msp-growth/"
-      ],
-      "how_searched": [
-        "funding press releases",
-        "IT channel trade press",
-        "search-trend aggregators",
-        "industry analyst coverage"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-15T02:13:37.023566+00:00"
     },
     {
       "name": "SQL → Sheets/Slack Scheduled Query Workspace",
@@ -2168,25 +1705,6 @@
       "found_at": "2026-11-29T18:09:15.477012+00:00"
     },
     {
-      "name": "Retro Digicam Web Studio",
-      "field": "Consumer AI photography",
-      "summary": "A narrow browser-based retro camera simulator: upload a selfie or photo, choose Canon G7X, Kodak Gold, photobooth or night-flash looks, and export a share-ready image. Free local filters drive acquisition; AI re-rendering is the paid upgrade.",
-      "why_now": "TrustMRR shows Boothie at $52,909 MRR with 2,275 active subscriptions and $197,872 all-time revenue, verified through RevenueCat on Nov 13, 2026; Dazz Cam is estimated at about $900K monthly revenue, but Boothie's own analysis flags a crowded, low-moat category where speed and a web-first wedge matter.",
-      "monetization": "Free basic filters; $4.99/week or $19.99/month for AI looks, HD export and credit packs; seasonal brand packs.",
-      "evidence": [
-        "https://trustmrr.com/startup/boothie",
-        "https://www.startupheist.com/the-anti-4k-saas-period-camcorder-looks-at-40k-mrr/",
-        "https://www.buzzincontent.com/news/from-diwali-photo-dumps-to-editing-tutorials-dazz-cam-rides-indias-retro-camera-wave-12802543"
-      ],
-      "how_searched": [
-        "Screened verified-revenue marketplaces",
-        "Checked retro-camera app trend coverage",
-        "Compared consumer photo-app pricing and churn analyses"
-      ],
-      "score": 77.0,
-      "found_at": "2026-11-13T08:04:55.389971+00:00"
-    },
-    {
       "name": "Agent Skills & MCP Discovery + Security Scanner",
       "field": "AI developer ecosystem",
       "summary": "Free searchable directory of Claude Code skills, plugins and MCP servers with license, typosquat, prompt-injection and shell-permission checks — the quality/trust layer the raw catalog explosion lacks.",
@@ -2331,26 +1849,6 @@
       ],
       "score": 77.0,
       "found_at": "2026-11-26T15:29:18.608085+00:00"
-    },
-    {
-      "name": "Speaking-First Language Tutor",
-      "field": "AI language learning",
-      "summary": "A browser-based AI conversation tutor that runs short role-plays for travel, exams and work, corrects pronunciation and tracks vocabulary without flashcard drilling. It can start with one language pair and a narrow scenario set.",
-      "why_now": "TrustMRR shows Verbi at $24,229 MRR, 5,083 active subscriptions and $272,421 all-time revenue, with a 4.6/5 rating from 404 App Store reviews; a survey of 1,408 English learners found 41.3% want 20 minutes of speaking practice daily, and Duolingo is pushing unlimited AI video calls into its main subscription tier.",
-      "monetization": "Free 10 minutes/day; $9-19/month unlimited scenarios and pronunciation feedback; annual plans and exam-specific packs.",
-      "evidence": [
-        "https://trustmrr.com/startup/verbi",
-        "https://elispeak.com/blog/what-1408-english-learners-want-from-an-ai-tutor/",
-        "https://observer.com/2026/11/luis-von-ahn-duolingo-max-super-ai-subscriptions/",
-        "https://xiazishuo.com/en/stories/2026-11-08/verbi-ai-speaking-tutor-revenue/"
-      ],
-      "how_searched": [
-        "Screened education-app revenue trackers",
-        "Read learner surveys and Duolingo earnings coverage",
-        "Compared AI speaking-tutor case studies"
-      ],
-      "score": 76.0,
-      "found_at": "2026-11-13T08:04:58.039673+00:00"
     },
     {
       "rank": 7,
@@ -2513,23 +2011,23 @@
       "found_at": "2026-11-29T18:09:16.134203+00:00"
     },
     {
-      "name": "Open-source Social Media Scheduler with AI Assist",
-      "field": "Marketing / creator tools",
-      "summary": "A free web scheduler that lets solopreneurs create once and publish to many social platforms, with an AI assistant for captions and repurposing. Paid tiers add volume, teams, and analytics.",
-      "why_now": "Postiz, an open-source social scheduler, is at $413K verified MRR with 12,200 paying subscriptions and +52.9% 30-day growth as of Nov 13, 2026; its repository has 40K+ GitHub stars. That proves both demand and a working open-source distribution model.",
-      "monetization": "Hosted subscriptions from $29 per month plus higher team tiers; verified MRR is $350K-$413K across independent trackers.",
+      "name": "Taskforce.sh",
+      "field": "Developer tools / queue monitoring",
+      "summary": "A professional dashboard for Bull and BullMQ job queues with monitoring, alerts, retries, metrics, and AI-agent access. It reports $64.4k/month verified revenue and $65.8k collected in November 2026.",
+      "why_now": "November revenue jumped from $40.3k in October to $65.8k, and the Money Sheet lists it among products climbing 25% or more month over month. Job queues remain core infrastructure for AI and backend teams.",
+      "monetization": "Free or trial single-connection dashboard, then $19.95 to $99.95/month tiers plus on-premises and enterprise plans.",
       "evidence": [
-        "https://indiefounder.me/stories/nevo-david-postiz/",
-        "https://wouldit.work/case-studies/postiz",
-        "https://theaireceipts.com/ai-agent-startups-making-money/"
+        "https://www.indiehackers.com/product/taskforce-sh",
+        "https://taskforce.sh/",
+        "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK"
       ],
       "how_searched": [
-        "founder case study",
-        "independent case study",
-        "verified revenue leaderboard"
+        "Indie Hackers product database",
+        "Indie Hackers Money Sheet",
+        "Taskforce.sh pricing and feature page"
       ],
-      "score": 75.0,
-      "found_at": "2026-11-14T03:22:01.668690+00:00"
+      "score": 76.0,
+      "found_at": "2026-12-06T07:40:41.826247+00:00"
     },
     {
       "name": "Gmail Read Receipts Web Tool",
@@ -2674,46 +2172,6 @@
       ],
       "score": 75.0,
       "found_at": "2026-11-29T18:09:16.945984+00:00"
-    },
-    {
-      "name": "Cross-agent session memory layer for coding agents",
-      "field": "Developer tools",
-      "summary": "A free, local-first web dashboard plus CLI that ingests session traces from Claude Code, Cursor, Codex, OpenCode and other harnesses, extracts reusable fixes and conventions, and serves them back through MCP or skills, with an open-source core.",
-      "why_now": "beacon.sh ranked number one on Product Hunt's weekly leaderboard for the week of 2026-11-02 with a score of 510 and 127 comments. Its GitHub repository has about 3,425 stars under the MIT license, and independent coverage reports a $5.5M seed round, validating demand while leaving room for a simpler free local alternative.",
-      "monetization": "Open-source core; paid hosted sync and team knowledge base; enterprise audit and secret-redaction features; usage-based cloud storage.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/weekly/2026/45",
-        "https://github.com/Asymptote-Labs/agent-beacon",
-        "https://ai.lounge.ai/news/beacon-sh-open-source-self-improving-memory-for-ai-coding-agents"
-      ],
-      "how_searched": [
-        "Read the Product Hunt weekly leaderboard for November 2026",
-        "Checked the GitHub repository, license, star count and feature list",
-        "Read independent launch coverage and funding reporting"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-12T19:04:55.311715+00:00"
-    },
-    {
-      "name": "ChatGPT Business Hub Claim & Visibility Toolkit",
-      "field": "AI search visibility / local & e-commerce marketing",
-      "summary": "A free web tool to help businesses claim and verify their listing in ChatGPT, generate product feeds, and monitor how often ChatGPT mentions them versus competitors.",
-      "why_now": "OpenAI launched 'Businesses in ChatGPT' beta on Nov 10, 2026, aimed at 1.2B weekly users, adding a Business Hub for claims plus a Business Agent; it reached #3 on Product Hunt on Nov 14, 2026 (147 upvotes) and its top comment asks for direct quote-request handling, showing immediate demand from service businesses.",
-      "monetization": "Third-party GEO/visibility tools charge $20-$295+/mo (Beamtrace $20, Otterly $29, Peec $95, Profound $99+, Semrush $199); a free claim/onboarding wedge can upsell monitoring, matching OpenAI's move toward paid sponsored placements.",
-      "evidence": [
-        "https://openai.com/index/introducing-businesses-chatgpt/",
-        "https://digiday.com/marketing/chatgpt-is-about-to-show-brands-their-mention-count/",
-        "https://thesearchpost.com/chatgpt-business-hub",
-        "https://hunted.space/product/openai"
-      ],
-      "how_searched": [
-        "official product announcements",
-        "marketing trade press",
-        "launch sites",
-        "AI-search tool comparisons"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-14T21:32:47.397037+00:00"
     },
     {
       "name": "AI Food-Label Decoder (Free Web Tool)",
@@ -2933,66 +2391,6 @@
       "found_at": "2026-11-29T18:09:18.647640+00:00"
     },
     {
-      "name": "Agentic Social Scheduler for Small Teams",
-      "field": "Social media scheduling",
-      "summary": "A narrow social-media scheduler that lets a solo operator or small team plan a week of posts, generate platform-specific variants and approve an agent's schedule from one calendar. It connects through official OAuth APIs and avoids scraping or auto-DM behavior.",
-      "why_now": "Postiz has 41,471 GitHub stars and 7,913 forks and reports $407,672 MRR from 12,000 subscribers, up 53.8% on The AI Receipts fastest-growing list; its open-source traction proves demand but leaves room for a simpler, niche-specific hosted product.",
-      "monetization": "Free 3 channels; $12-29/month for more channels, approvals and AI credits; white-label for agencies.",
-      "evidence": [
-        "https://github.com/gitroomhq/postiz-app/",
-        "https://theaireceipts.com/case-studies/postiz/",
-        "https://theaireceipts.com/fastest-growing-ai-startups/"
-      ],
-      "how_searched": [
-        "Compared GitHub traction with verified revenue case studies",
-        "Reviewed social-scheduler compliance and pricing",
-        "Tracked open-source growth signals"
-      ],
-      "score": 73.0,
-      "found_at": "2026-11-13T08:04:58.728605+00:00"
-    },
-    {
-      "name": "Listadum",
-      "field": "E-commerce / seller analytics SaaS",
-      "summary": "Etsy seller analytics and profit-tracking tool covering listing performance, conversion, keyword context, COGS/profit, and category leaderboards; listed at ~$23.5K/mo revenue in a Nov 2026 roundup.",
-      "why_now": "Etsy sellers increasingly need margin-level insight as fees and competition rise, and niche analytics tools command recurring revenue with modest build complexity.",
-      "monetization": "Monthly subscription tiers.",
-      "evidence": [
-        "https://vaqira.com/d/2026-11-14/",
-        "https://www.listadum.com/pricing",
-        "https://www.listadum.com/solutions/shop-performance"
-      ],
-      "how_searched": [
-        "websearch: Etsy seller analytics tool revenue",
-        "daily revenue roundups (VAQIRA)",
-        "direct pricing and feature pages",
-        "marketplace seller forums"
-      ],
-      "score": 73.0,
-      "found_at": "2026-11-14T17:16:22.653129+00:00"
-    },
-    {
-      "name": "Cross-Agent Memory Layer (persistent context for your AI)",
-      "field": "AI agent memory / developer tools",
-      "summary": "Free web tool that captures what your AI assistants do across sessions, compresses it, and lets you search/replay it from one dashboard — the rebuildable idea behind the agent-memory wave.",
-      "why_now": "claude-mem hit ~117k GitHub stars (+~382 stars/day, 75k npm weekly downloads) in Nov 2026; whole category (Mem0 69k, MemPalace 60k, Hindsight 61k stars) is accelerating. beacon.sh (open-source agent memory) was Product Hunt #1 of Nov 2026 with score 516.",
-      "monetization": "Open core: free local install, paid hosted sync/team workspace (claude-mem ships optional cloud sync); hosted memory API tiers (Mem0/Supermemory pattern).",
-      "evidence": [
-        "https://agentdataco.com/repo/thedotmack/claude-mem",
-        "https://followagents.com/en/compare/agent-memory",
-        "https://www.producthunt.com/leaderboard/monthly/2026/11",
-        "https://www.npmjs.com/package/claude-mem"
-      ],
-      "how_searched": [
-        "GitHub star-tracking services",
-        "Product Hunt monthly leaderboard",
-        "package registry download stats",
-        "category comparison roundups"
-      ],
-      "score": 73.0,
-      "found_at": "2026-11-15T02:13:37.588962+00:00"
-    },
-    {
       "name": "AI Screenplay Studio for Writers",
       "field": "Creative software",
       "summary": "Collaborative screenplay editor with structure-aware AI (beats, dialogue polish, script doctor) plus auto-generated pitch visuals — an original free-tier writing workspace positioned without 'AI slop' aesthetics.",
@@ -3095,67 +2493,6 @@
       ],
       "score": 73.0,
       "found_at": "2026-11-27T19:31:56.955047+00:00"
-    },
-    {
-      "name": "AI Property Photo and ARV Analyzer",
-      "field": "Real estate / investor tools",
-      "summary": "A free web tool for small investors and agents that reads listing or walkthrough photos, estimates condition and repair scope, and returns an ARV range with comparable sales. It can export a simple property brief.",
-      "why_now": "PropGPT reached $109K verified MRR with 2,700 paying subscriptions and +32.6% growth in 30 days by combining property data, photo condition reads, comps, and ARV estimates. The underlying data moat is real, but the photo-and-ARV workflow is now cheap to rebuild with vision models plus public sold data.",
-      "monetization": "Usage-credit subscriptions from $49 to $250 per month; PropGPT shows $109K verified MRR. A free tool can monetize through lead generation to agents, lenders, or investors.",
-      "evidence": [
-        "https://theaireceipts.com/fastest-growing-ai-startups/",
-        "https://www.propgpt.com/",
-        "https://www.doesithaveamoat.com/propgpt.com"
-      ],
-      "how_searched": [
-        "verified revenue leaderboard",
-        "product site and pricing",
-        "competitive moat analysis"
-      ],
-      "score": 72.0,
-      "found_at": "2026-11-14T03:22:02.350747+00:00"
-    },
-    {
-      "name": "Agent-Native Social Media Scheduler (MCP/CLI)",
-      "field": "social media management / creator tools",
-      "summary": "An open-source social scheduler with an MCP server and CLI so AI agents can plan and publish posts, sold as a hosted convenience layer over free self-hosting.",
-      "why_now": "Postiz grew from ~$17K MRR in January 2026 to ~$326K-$400K MRR by autumn after repositioning around AI agents (OpenClaw/MCP); TrustMRR showed ~$413K MRR, +53.8% in 30 days with 12,200 subscriptions as of Nov 13, 2026.",
-      "monetization": "Open-core: free AGPL self-hosted version drives adoption, paid cloud $29-$99/mo; 8,000+ customers and roughly $2.7M-$4M annualized, Stripe-verified.",
-      "evidence": [
-        "https://podcast.trends.vc/episodes/this-free-scheduler-earns-326k-month-from-ai-agents/transcript",
-        "https://theaireceipts.com/fastest-growing-ai-startups/",
-        "https://webtribunal.net/postiz-growth/",
-        "https://www.indiehackers.com/post/tech/growing-an-open-source-product-to-1-3m-arr-in-two-years-hbMiXIoZsueV9D3L58DP"
-      ],
-      "how_searched": [
-        "founder podcast/interviews",
-        "open revenue trackers",
-        "indie community case studies",
-        "open-source growth analyses"
-      ],
-      "score": 72.0,
-      "found_at": "2026-11-14T21:32:48.236480+00:00"
-    },
-    {
-      "name": "ADHD / Neurodivergent Planner Generator",
-      "field": "Digital planners / consumer printables",
-      "summary": "Free web tool that generates hyperlinked, low-friction ADHD-style planners (task breakdown, brain-dump, energy planning) ready to export or sell — original build in the hottest planner sub-niche.",
-      "why_now": "'adhd planner' averages 14,800 monthly searches (US 55%) with seasonal Dec–Jan peaks; ADHD planner search grew ~340% Q1 2025→Q1 2026; top Etsy digital-planner listing shows ~$2.9M estimated lifetime revenue and an ADHD planner ~$1.3M (Alura, Oct 2026). Workbooks outsell generic planners ~2:1 in revenue per listing.",
-      "monetization": "Freemium generator; export packs sold $8–$24 (ADHD workbooks $14–$24, planners $7–$12); Etsy digital downloads run ~95% margin; bundle conversion 2.7x singles.",
-      "evidence": [
-        "https://www.rankhero.com/keywords/adhd-planner",
-        "https://www.insightagent.app/guides/etsy-printables-best-sellers",
-        "https://www.alura.io/best-selling-etsy-items/paper-party-supplies",
-        "https://kupkaike.com/blog/adhd-planner-etsy-niche-2026"
-      ],
-      "how_searched": [
-        "marketplace keyword-analytics tools",
-        "Etsy best-seller revenue estimators",
-        "niche research blogs",
-        "marketplace search pages"
-      ],
-      "score": 72.0,
-      "found_at": "2026-11-15T02:13:39.325971+00:00"
     },
     {
       "name": "AI Physique / Abs Photo Coach",
@@ -3391,46 +2728,6 @@
       ],
       "score": 71.0,
       "found_at": "2026-11-28T11:49:18.358324+00:00"
-    },
-    {
-      "name": "AI Receipt and Invoice to Spreadsheet",
-      "field": "Finance operations / freelancers",
-      "summary": "A free web tool that scans receipts, invoices, and bank statements, extracts vendor, date, tax, and total, categorizes each expense, and exports clean CSV or Excel files. No accounting software login is required for the basic workflow.",
-      "why_now": "ReceiptsAI grew from 17.4K to 35.4K monthly visits in September 2026, up 104% month over month, with organic search adding 9.9K visits; it ranks #1 for the query ai invoice generator free. The category is moving from manual entry to freemium OCR plus export.",
-      "monetization": "Freemium with paid plans around $12 and $29 per month, plus higher-volume tiers; public revenue is not disclosed, so verified revenue is null.",
-      "evidence": [
-        "https://sigpik.com/tools/receiptsai",
-        "https://openaitools.app/tool/receiptsai",
-        "https://www.toolify.ai/tool/receiptsai/",
-        "https://scanmyreceipts.org/"
-      ],
-      "how_searched": [
-        "SEO growth analytics",
-        "AI-tool traffic directory",
-        "pricing directory",
-        "competitor website"
-      ],
-      "score": 70.0,
-      "found_at": "2026-11-14T03:22:08.359221+00:00"
-    },
-    {
-      "name": "Agent Workflow Recipe Gallery (n8n / Claude Code automation kits)",
-      "field": "AI automation implementation tools",
-      "summary": "Free web tool: browse, preview and one-click deploy pre-built agent/automation workflows (lead capture, inbox triage, report gen) — packaging the implementation demand freelancers are drowning in.",
-      "why_now": "Two independent marketplaces agree: Fiverr searches for Claude Code specialists +938% and n8n AI automation +125% in six months (2026 Business Trends Index); Upwork found AI integration demand +178% YoY — its fastest-growing coding skill. flconsole counted 31 new AI-agent-dev jobs/day and 16 n8n jobs/day on Upwork (30 days to Oct 15 2026) at $25–30/hr median.",
-      "monetization": "Free core gallery; premium workflow packs, hosted runners and marketplace commissions; mirrors freelance fixed-price builds ($300–$2,000 per automation).",
-      "evidence": [
-        "https://www.fiverr.com/news/business-trends-index-ai-2026",
-        "https://www.upwork.com/press/releases/upworks-in-demand-skills-2026-demand-for-top-ai-skills-more-than-doubles-as-ai-is-embedded-into-everyday-work",
-        "https://flconsole.com/blog/upwork-in-demand-skills"
-      ],
-      "how_searched": [
-        "freelance marketplace trend reports",
-        "freelance job-count trackers",
-        "cross-marketplace demand comparison"
-      ],
-      "score": 70.0,
-      "found_at": "2026-11-15T02:13:40.331105+00:00"
     },
     {
       "name": "Free Google Ads Wasted-Spend Auditor",
@@ -3678,6 +2975,25 @@
       "found_at": "2026-11-27T19:31:58.025523+00:00"
     },
     {
+      "name": "HabitKit",
+      "field": "Consumer habit tracking",
+      "summary": "A visual GitHub-style habit tracker with 500,000+ users, 4.8 App Store and 4.6 Google Play ratings, and a freemium model. The founder reported $602,000 revenue in 2025, and November 2026 revenue was up 39% year over year.",
+      "why_now": "The app recovered from a June slump and had its best non-January month in November. It added 272,000 App Store and 290,000 Google Play downloads in 2025, showing durable consumer demand for simple, private habit tracking.",
+      "monetization": "Free for up to four habits, with optional monthly, yearly, or lifetime Pro upgrades; a web version could use sync and premium themes as paid features.",
+      "evidence": [
+        "https://www.indiehackers.com/product/habitkit",
+        "https://www.habitkit.app/",
+        "https://www.indiehackers.com/post/numbers/a-solo-habit-app-turned-a-slump-into-39-growth-SkdSN0xRRMJmYPQxk2pe"
+      ],
+      "how_searched": [
+        "Indie Hackers product database",
+        "Indie Hackers case-study article",
+        "HabitKit site and app-store ratings"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-06T07:40:42.916483+00:00"
+    },
+    {
       "name": "Directify",
       "field": "No-code directory website builder",
       "summary": "Generates a vertical directory site from one sentence, with listings, SEO, custom domains, lead capture and monetization tools.",
@@ -3696,68 +3012,6 @@
       ],
       "score": 68.0,
       "found_at": "2026-11-16T02:25:45.655703+00:00"
-    },
-    {
-      "name": "AI Thrift and Resale Scanner with Listing Draft",
-      "field": "Resale / e-commerce",
-      "summary": "A free web tool that takes a photo of a thrift, flea-market, or estate-sale item, identifies it, pulls recent sold comps, subtracts fees and shipping, and drafts a marketplace listing. The user gets a clear buy-or-pass profit estimate.",
-      "why_now": "Underpriced AI, a photo-to-resale-price and listing-draft app, shows $5.2K per month Stripe-verified revenue and $28K from January to September 2026. Resellers repeatedly ask for exactly this workflow in r/reselling, and ScanAndFlip already charges $9.99 per month.",
-      "monetization": "Monthly subscriptions around $9.99 plus affiliate links to marketplaces; the verified example is $5.2K per month, with revenue varying by niche.",
-      "evidence": [
-        "https://aipaidme.com/stories/underpriced-ai-reseller-pricing-app-frank-kratzer-5k-month/",
-        "https://scanandflip.tech/",
-        "https://www.reddit.com/r/reselling/comments/1nqs79z/what_apps_do_you_use_to_look_up_item_prices_when/",
-        "https://www.reddit.com/r/reselling/comments/1sulvby/i_built_an_app_that_helps_you_figure_out_what/"
-      ],
-      "how_searched": [
-        "verified revenue story",
-        "competitor website and pricing",
-        "forum demand research",
-        "community product validation"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-14T03:22:09.133424+00:00"
-    },
-    {
-      "name": "AI Video Dubbing & Localization for Creators",
-      "field": "creator economy / media localization",
-      "summary": "A free web tool that dubs and localizes short-form video into many languages using the creator's own voice, plus localized titles and captions.",
-      "why_now": "YouTube opened auto-dubbing to all creators across 27 languages and Instagram expanded Reels translation to more languages; Upwork reports AI video generation/editing demand up 329% year over year, and creators report 15-30% viewership gains from dubbed versions.",
-      "monetization": "Dubbing freelancers charge $100-$4,000/mo per client; TrustMRR-verified dubbing businesses run ~$664-$3,745 MRR; the AI dubbing market is projected to grow from ~$52M (2026) toward $620M by 2034.",
-      "evidence": [
-        "https://www.livemint.com/news/ai-dubbing-instagram-reels-youtube-auto-dubbing-regional-content-creators-multilingual-videos-creator-economy-11794547920225.html",
-        "https://www.upwork.com/research/in-demand-skills-2026",
-        "https://perso.ai/research/state-of-ai-dubbing-2026/state-of-ai-dubbing-2026.pdf",
-        "https://printcashwithai.com/guides/ai-translation-language-learning-business/"
-      ],
-      "how_searched": [
-        "news",
-        "freelance/job boards",
-        "market research",
-        "open revenue directories"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-14T21:32:49.520730+00:00"
-    },
-    {
-      "name": "TikTok Shop / E-commerce Trend & Best-Seller Finder",
-      "field": "e-commerce / dropshipping",
-      "summary": "A free web tool that surfaces trending TikTok Shop and Shopify products with estimated revenue, growth velocity, creator counts and commission data.",
-      "why_now": "TikTok Shop top listings move millions of dollars monthly (medicube body-care set ~$7.2M/30d at +94%, Comfrt blanket ~$3.4M/30d at +97%); 'Sell The Trend AI Dropshipping' is the #1 trending Shopify app with 15.5% share and 1,214 new Shopify apps shipped in Nov 2026 alone.",
-      "monetization": "Paid product-research tools (Sell The Trend, Dropship.io) and affiliate/commission tracking; TikTok Shop creator commissions run ~5-15% and research SaaS is subscription-based.",
-      "evidence": [
-        "https://trendhog.io/products",
-        "https://www.shopdigest.com/shopify/apps/keywords/trending/charts",
-        "https://ugc.live/tiktok-shop-best-sellers",
-        "https://deviantly.ai/trending/products/home"
-      ],
-      "how_searched": [
-        "marketplace best-seller boards",
-        "app store charts",
-        "trend trackers"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-14T21:32:51.003152+00:00"
     },
     {
       "name": "Competitor ad creative research from public ad libraries",
@@ -3900,27 +3154,6 @@
       "found_at": "2026-11-29T18:09:19.454031+00:00"
     },
     {
-      "name": "Temp Mail with Custom Domains and API",
-      "field": "Privacy / everyday utility",
-      "summary": "A free disposable-email website that creates instant inboxes, rotates custom domains when the main ones are blocked, extracts verification codes and links in one click, and offers a simple API for developers.",
-      "why_now": "temp-mail.org drew 16.8M visits in September 2026 and the sector exceeds 40M monthly visits; tempmail.ninja grew to 4.83M visits in September, up 65% month over month. Users increasingly need custom domains and an API because mainstream temporary-email domains are widely blocklisted.",
-      "monetization": "Display advertising plus paid API access and premium custom domains; public revenue is not disclosed, so verified revenue is null.",
-      "evidence": [
-        "https://vaneform.com/e/temp-mail-org",
-        "https://vip.215.im/blog/temp-mail-market-2026-en",
-        "https://www.semrush.com/website/tempmail.ninja/overview/",
-        "https://mail123.click/comparatif-email-jetable"
-      ],
-      "how_searched": [
-        "traffic estimator",
-        "market analysis",
-        "SEMrush traffic data",
-        "provider comparison site"
-      ],
-      "score": 67.0,
-      "found_at": "2026-11-14T03:22:11.886434+00:00"
-    },
-    {
       "name": "Niche KDP Book Designer (Journals/Planners/Activity)",
       "field": "Creator publishing tools",
       "summary": "AI workspace that researches a specific buyer, designs a differentiated interior+cover, checks KDP royalty math and exports print-ready files — quality-over-volume for the post-cap KDP era.",
@@ -4020,27 +3253,6 @@
       ],
       "score": 67.0,
       "found_at": "2026-11-25T13:15:52.989357+00:00"
-    },
-    {
-      "name": "Browser Screen Recorder with Auto-Zoom and Cursor Effects",
-      "field": "Creator tools / productivity",
-      "summary": "A free browser-based screen recorder that smooths cursor motion, adds automatic zooms and click emphasis, applies backgrounds and captions, and exports a polished demo video without a desktop app.",
-      "why_now": "Screen Studio 4.0 reached #4 on Product Hunt's November 2026 monthly leaderboard with 475 upvotes, and Screen Charm has passed $58K all-time with a macOS recorder. The screen-recording software market is about $2.95B in 2026 with roughly 18.5% annual growth, and browser-based capture is still underserved.",
-      "monetization": "One-time purchases or subscriptions for HD/4K exports and watermark removal; Screen Charm has made $58K all-time, and Screen Studio is a paid desktop product.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/monthly/2026/11",
-        "https://shippedandpaid.beehiiv.com/p/yadaphone-at-13-6k-in-30-days-plus-3-more-ai-built-apps-with-verified-revenue",
-        "https://www.fortunebusinessinsights.com/fr/screen-recording-software-market-107056",
-        "https://seektool.ai/ranking/categories/ai_screen_recorder"
-      ],
-      "how_searched": [
-        "Product Hunt leaderboard",
-        "verified-revenue newsletter",
-        "market research report",
-        "traffic estimator"
-      ],
-      "score": 66.0,
-      "found_at": "2026-11-14T03:22:13.425514+00:00"
     },
     {
       "rank": 10,
@@ -4186,45 +3398,6 @@
       ],
       "score": 65.0,
       "found_at": "2026-11-20T11:51:51.370155+00:00"
-    },
-    {
-      "name": "Old-photo restoration and colorization with free preview",
-      "field": "Consumer / photo",
-      "summary": "A free-preview web tool that colorizes, de-scratches and upscales old family photos, then charges per photo or pack for full-resolution downloads and prints, built for genealogy and memorial use.",
-      "why_now": "TrustMRR's Stripe-verified colorize.cc profile, updated 2026-11-12, shows $117,821 all-time and about $3.5K-$4.9K in the last 30 days with no subscriptions. 1M.chat's 2026-10-02 case shows steady $2.7K-$5.5K monthly revenue since 2025-10, and PrintCash's 2026-10-31 roundup lists restoration as one of the few profitable photo niches, though purchases are one-off so search traffic is the moat.",
-      "monetization": "Free low-resolution preview; paid per-photo packs; framed-print upsell; studio and museum bulk plans; holiday and genealogy campaigns.",
-      "evidence": [
-        "https://trustmrr.com/startup/colorize-cc",
-        "https://1m.chat/cases/colorize-cc/",
-        "https://printcashwithai.com/guides/ai-photo-editing-business-ideas/"
-      ],
-      "how_searched": [
-        "Browsed TrustMRR verified photo businesses",
-        "Read 1M.chat's month-by-month verified case",
-        "Compared PrintCash's photo-niche revenue roundup"
-      ],
-      "score": 64.0,
-      "found_at": "2026-11-12T19:05:02.313612+00:00"
-    },
-    {
-      "name": "On-Device, Privacy-First Transcription & Dictation (Web Tool)",
-      "field": "productivity / privacy software",
-      "summary": "A free browser tool that transcribes, cleans up and summarizes audio or meetings entirely on-device, with no audio leaving the machine.",
-      "why_now": "Google quietly shipped a free, fully offline iOS dictation app in April 2026, undercutting $15/mo cloud rivals; an open-source on-device meeting tool 'Yogurt' hit Hacker News on Nov 11, 2026; a dictation market map counts 79 dictation apps and finds accuracy, not price, is the top user complaint, while ~41% report subscription fatigue.",
-      "monetization": "Incumbent cloud apps charge $15/mo (Wispr Flow, Willow) or $85/yr (Superwhisper); a local-first web tool can charge a one-time/low fee with a BYOK AI cleanup layer to avoid inference costs.",
-      "evidence": [
-        "https://thenextweb.com/news/google-offline-dictation-app-ios",
-        "https://yapapp.cc/market",
-        "https://lumevoice.com/blog/dictation-apps-privacy-compared/"
-      ],
-      "how_searched": [
-        "tech news",
-        "Hacker News",
-        "market maps",
-        "privacy comparison blogs"
-      ],
-      "score": 64.0,
-      "found_at": "2026-11-14T21:32:52.298650+00:00"
     },
     {
       "name": "Zero-Friction Visual Proofing & Sign-off",
@@ -4468,6 +3641,43 @@
       "found_at": "2026-11-20T11:51:52.679675+00:00"
     },
     {
+      "name": "SyncSignature",
+      "field": "Email signature SaaS",
+      "summary": "A free email signature generator with paid team management, directory sync, and banner campaigns. TrustMRR shows $2,829 MRR, 136 active subscriptions, $4,772 in the last 30 days, and about 40,000 users.",
+      "why_now": "The product grew 225% over the last 30 days and now serves 1,200+ companies. A free generator is a strong SEO wedge into higher-priced team and enterprise plans.",
+      "monetization": "Free generator, Solo at $6/month, Teams at $15/month for five users then $2 per extra user, plus agency and custom pricing.",
+      "evidence": [
+        "https://trustmrr.com/startup/syncsignature",
+        "https://syncsignature.com",
+        "https://mrrwars.com/startup/syncsignature"
+      ],
+      "how_searched": [
+        "TrustMRR verified revenue database",
+        "MRR Wars startup stats",
+        "SyncSignature pricing and feature page"
+      ],
+      "score": 61.0,
+      "found_at": "2026-12-06T07:40:44.742133+00:00"
+    },
+    {
+      "name": "CanIVibecodeIt",
+      "field": "AI app-replacement directory",
+      "summary": "A free directory that rates 1,093 apps on whether AI can rebuild them, monetized with ten $1,000/month sponsor slots. The Indie Hackers Money Sheet reports $15,120 in November sponsor revenue and $41,794.82 total November revenue for founder Rob Hallam.",
+      "why_now": "The site shows 1,088,944 visits since July 29 and sponsor revenue now exceeds the founder's SaaS revenue. The December 4 report makes this one of the clearest current examples of an AI-replacement site turning attention into cash.",
+      "monetization": "Sponsor slots at $1,000/month, affiliate or lead-gen deals for build tools, premium reports, and a paid job board.",
+      "evidence": [
+        "https://canivibecodeit.com/",
+        "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK"
+      ],
+      "how_searched": [
+        "Indie Hackers Money Sheet December 4 2026",
+        "CanIVibecodeIt homepage traffic and sponsor pricing",
+        "Product Hunt and Indie Hackers revenue roundups"
+      ],
+      "score": 60.7,
+      "found_at": "2026-12-06T07:40:41.310713+00:00"
+    },
+    {
       "name": "Yadaphone",
       "field": "VoIP / international calling",
       "summary": "Browser-based pay-as-you-go dialer for cheap international calls to landlines and mobiles, with team credit pools and call recording.",
@@ -4483,26 +3693,6 @@
       ],
       "score": 60.0,
       "found_at": "2026-11-17T13:40:00.738818+00:00"
-    },
-    {
-      "name": "No-Code AI Directory Builder",
-      "field": "no-code / SEO / local marketing",
-      "summary": "A free web tool that generates a niche directory site (categories, listings, SEO pages, lead capture) from a one-sentence description, letting owners monetize listings.",
-      "why_now": "Directify, a no-code directory builder, reached $50K ARR seven months after an $85K acquisition (Sept 2026) and hosts 4,039 sites holding 513,929 listings, though 61% never publish a listing; a hand-done 'AI Directories' business reached $10K/mo, showing demand on both the tool and labor sides.",
-      "monetization": "Subscriptions $12-$149/mo (Directify takes 0% commission); owners monetize via premium listings, top placements, ads, membership tiers and lead sales.",
-      "evidence": [
-        "https://small-start.com/en/cases/global-directify-85k-acquisition/",
-        "https://www.soloez.com/weekly/soloez-164",
-        "https://arrfounder.com/news/directify-reaches-3-1k-mrr",
-        "https://fast-makers.beehiiv.com/p/how-i-sold-directify-for-85-000-and-the-fight-i-picked-next"
-      ],
-      "how_searched": [
-        "indie acquisition case studies",
-        "maker newsletters",
-        "revenue milestone trackers"
-      ],
-      "score": 60.0,
-      "found_at": "2026-11-14T21:32:54.280534+00:00"
     },
     {
       "name": "Paid Attention During AI Wait Time",
@@ -4562,42 +3752,6 @@
       ],
       "score": 60.0,
       "found_at": "2026-11-30T00:34:46.491443+00:00"
-    },
-    {
-      "name": "AEO Engine",
-      "field": "AI search / answer engine optimization (AEO)",
-      "summary": "A tool focused on improving visibility in AI answers/search experiences. A rebuildable version could be an original web app that audits content, tracks answer presence, and suggests optimization actions for AI-driven discovery.",
-      "why_now": "As AI answer engines grow, businesses need tooling to appear in AI-generated responses; current verified revenue places it among fast-monetizing AEO products.",
-      "monetization": "Subscription SaaS. TrustMRR/Stripe-verified revenue reported as $188,713 MRR, $173,542 last 30 days, $2,729,739 all-time, 64 subscriptions (AI Agents Info, checked 2026-11-12); The AI Receipts lists $189,000 MRR from TrustMRR (Stripe) as of 2026-11-12.",
-      "evidence": [
-        "https://www.aiagentsinfo.com/verified-revenue",
-        "https://theaireceipts.com/how-much-do-ai-companies-make/"
-      ],
-      "how_searched": [
-        "web search for fastest-growing AI tools and revenue",
-        "verified revenue leaderboards",
-        "cross-checking product-level MRR across sources"
-      ],
-      "score": 59.3,
-      "found_at": "2026-11-13T00:26:03.042794+00:00"
-    },
-    {
-      "name": "GLP-1 companion tracker",
-      "field": "health / GLP-1 medication tracking",
-      "summary": "A non-medical tracking web app for people on GLP-1 shots or pills: log doses, injection sites, side effects, protein, water and weight, and show an estimated medication-level curve between doses.",
-      "why_now": "45 apps exist, 33 launched in the last 18 months, and the niche's review pace is 2.1x its earlier rate; nine researched apps have a combined floor above $640k/month. MeAgain launched in April 2025, now has 41K App Store ratings and sits in the $20–50k/month band.",
-      "monetization": "Subscriptions: most leaders charge $29.99–$79.99/year or $8.99–$9.99/month; MeAgain sells eight plans from $14.99 to $119.99.",
-      "evidence": [
-        "https://www.appaloma.com/research/glp1-companions",
-        "https://apps.apple.com/us/app/meagain-glp-1-tracker-app/id6744178534"
-      ],
-      "how_searched": [
-        "niche app-market research with revenue bands",
-        "Apple App Store ratings and in-app pricing",
-        "app-store review-velocity analysis"
-      ],
-      "score": 58.7,
-      "found_at": "2026-11-13T22:46:27.607968+00:00"
     },
     {
       "name": "Fastlane",
@@ -4667,43 +3821,6 @@
       ],
       "score": 58.7,
       "found_at": "2026-12-03T13:33:13.907706+00:00"
-    },
-    {
-      "name": "Persistent Memory Layer for AI Coding Agents",
-      "field": "AI developer tools",
-      "summary": "An open-source, self-improving memory layer that lets AI coding agents (Claude Code, Cursor, Codex, and others) remember and reuse prior sessions.",
-      "why_now": "beacon.sh was the top-scoring Product Hunt launch of the month and a top Show HN entry (321-516 votes) for 'open-source self-improving memory for AI coding agents'; weekly trend reporting notes open-source agent memory climbing the GitHub trending charts as a distinct category.",
-      "monetization": "Open-source core with paid hosted/team tiers (standard dev-tool model); adjacent agent-memory projects are pitched as swappable infrastructure and are drawing funding.",
-      "evidence": [
-        "https://launchindexai.beehiiv.com/p/same-volume-more-winners-how-hackerbooks-topped-show-hn",
-        "https://wynter.ai/blog/ai-product-report-2026-11-11",
-        "https://www.producthunt.com/"
-      ],
-      "how_searched": [
-        "launch sites",
-        "weekly trend reports",
-        "GitHub trending coverage"
-      ],
-      "score": 58.0,
-      "found_at": "2026-11-14T21:32:55.183373+00:00"
-    },
-    {
-      "name": "Audn.AI",
-      "field": "AI security / automated penetration testing for AI apps & agents",
-      "summary": "An automated black-box penetration testing service for AI companies and agent-based applications. A rebuildable idea is an original web security scanner that tests prompts, endpoints, and agent behaviors for common vulnerabilities and produces reports.",
-      "why_now": "Rapid adoption of AI agents is creating urgent security/testing demand; reported verified revenue growth shows fast recent uptake.",
-      "monetization": "B2B subscription/service pricing. Reported at $36,300 MRR from ~110 subscriptions at $999/month, with verified monthly revenue rising from ~$980 in April to $53,400 in October (How I Muse, citing The AI Receipts/TrustMRR data, 2026-11-10); TrustMRR newsletter also listed $10,632 in 30-day revenue with 920% 30-day growth in August 2025.",
-      "evidence": [
-        "https://howimuse.com/ai-money-moves-tuesday-november-10-2026-the-money-is-in-the-plumbing-around-ai/",
-        "https://trustmrr.com/newsletter/this-ai-tool-just-boosted-revenue-by-2308"
-      ],
-      "how_searched": [
-        "web search for recent AI startup revenue and MRR milestones",
-        "news/newsletter sources on AI money/revenue moves",
-        "historical growth snapshots from TrustMRR newsletter"
-      ],
-      "score": 57.3,
-      "found_at": "2026-11-13T00:26:05.763820+00:00"
     },
     {
       "name": "Submagic",
@@ -4822,42 +3939,6 @@
       ],
       "score": 56.7,
       "found_at": "2026-11-17T13:40:03.065265+00:00"
-    },
-    {
-      "name": "RelistDeck",
-      "field": "Resale operations / e-commerce automation",
-      "summary": "A resale operations workbench for secondhand sellers: AI listing copy, bulk relisting, price and negotiation suggestions, and inventory/sales tracking across Vinted, Depop, eBay and Shopify.",
-      "why_now": "ControlResell shows verified $22.4k MRR, 459 subscriptions and $179k all-time revenue on Nov 13, 2026, with about 1,177 users. It is France-focused, leaving other resale markets and platforms underserved.",
-      "monetization": "Free tier, then Growth EUR 29.99/mo, Business EUR 59.99/mo and Enterprise EUR 119.99/mo; add AI-credit top-ups.",
-      "evidence": [
-        "https://trustmrr.com/startup/controlresell",
-        "https://theaireceipts.com/case-studies/controlresell/"
-      ],
-      "how_searched": [
-        "TrustMRR revenue database",
-        "The AI Receipts case study",
-        "web search"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-13T16:28:12.111927+00:00"
-    },
-    {
-      "name": "AI agent simulation and testing",
-      "field": "AI developer tools / agent reliability",
-      "summary": "A sandboxed testing platform that builds a digital twin of a customer-facing AI agent, runs simulated and adversarial users against its tools and policies, and replays production failures with suggested fixes.",
-      "why_now": "Plurai raised a $13M seed led by Team8 and opened its platform on 2026-11-13; its Plurai Simulation product launched on 2026-11-11, hit #1 on Product Hunt the next day, and its launch post passed 1,000 likes and 1.7M views on X.",
-      "monetization": "Plurai offers a free one-time allowance and charges $60/month for its Base plan plus pay-as-you-go usage; design partners claim 82% fewer failures reaching users and 97% lower running costs (company figures).",
-      "evidence": [
-        "https://securitybrief.news/story/plurai-raises-usd-13-million-for-ai-agent-testing-platform",
-        "https://toolhype.dev/new"
-      ],
-      "how_searched": [
-        "startup funding and product news",
-        "weekly AI launch tracker",
-        "Product Hunt launch signal"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-13T22:46:28.349710+00:00"
     },
     {
       "name": "Photo AI",
@@ -5128,24 +4209,6 @@
       "found_at": "2026-11-16T20:37:39.637679+00:00"
     },
     {
-      "name": "AI ecommerce product photography",
-      "field": "ecommerce / AI photo editing",
-      "summary": "A web tool that turns seller snapshots into clean product backgrounds, ghost-mannequin shots, on-model fashion photos and campaign scenes suitable for marketplace listings and ads.",
-      "why_now": "Photoroom is estimated at ~$94M ARR with ~19.5M monthly visits, and its free background-remover page alone draws about 2.37M organic visits/month against 3.8M monthly searches for 'background remover'. Look Atlas launched on 2026-11-13 with $49–$399/month plans and a Shopify app.",
-      "monetization": "Photoroom combines consumer subscriptions with a $0.02/image API; Look Atlas charges $49/month Starter, $99/month Pro and $399/month Business, and offers a free first shoot with watermarked images.",
-      "evidence": [
-        "https://www.systemaic.com/teardowns/photoroom",
-        "https://toolhype.dev/new"
-      ],
-      "how_searched": [
-        "SaaS revenue and traffic teardown",
-        "AI launch tracker",
-        "search-volume data inside the teardown"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-13T22:46:28.608056+00:00"
-    },
-    {
       "name": "GoMotion AI",
       "field": "AI video generation for faceless YouTube channels",
       "summary": "A web app that turns a script into a finished long-form YouTube documentary with voiceover, matched footage, captions, motion graphics, and music.",
@@ -5323,6 +4386,25 @@
       "found_at": "2026-12-03T13:33:19.151203+00:00"
     },
     {
+      "name": "SmartInterview",
+      "field": "AI customer research",
+      "summary": "An AI tool that designs customer interviews and surveys, recruits respondents, and produces automated reports. TrustMRR shows $305 MRR, two active subscriptions, $3,970 collected in the last 30 days, and $6,603 all-time revenue.",
+      "why_now": "The 30-day revenue growth rate is 2,856%, and the site was updated December 5 with a free 50-respondent plan. The absolute base is still tiny, so this is an early demand signal rather than proven durable revenue.",
+      "monetization": "Free 50 respondents, then paid research studies, team seats, and B2B plans.",
+      "evidence": [
+        "https://trustmrr.com/startup/smartinterview-ai",
+        "https://smartinterview.ai",
+        "https://mrrwars.com/startup/smartinterview-ai"
+      ],
+      "how_searched": [
+        "TrustMRR verified revenue database",
+        "MRR Wars startup stats",
+        "SmartInterview product and pricing page"
+      ],
+      "score": 51.0,
+      "found_at": "2026-12-06T07:40:45.775173+00:00"
+    },
+    {
       "name": "Secret Santa and White Elephant group organizer",
       "field": "Seasonal group coordination and gifting",
       "summary": "Free web tool that draws names, enforces exclusions such as couples or housemates, emails private matches, and attaches wishlists for offices, families and schools. HintDrop reports more than 4,500 draws this season, while Drawnames shows 521.2K to 2.1M App Store downloads in the Nov 2 to Dec 2 2026 window with 237,272 ratings at 4.9 stars.",
@@ -5413,6 +4495,24 @@
       "found_at": "2026-12-03T13:33:20.249664+00:00"
     },
     {
+      "name": "Bazzly",
+      "field": "Reddit marketing SaaS",
+      "summary": "A SaaS for finding customers from Reddit, priced at $199/month. TrustMRR shows $38,294 MRR, 193 active subscriptions, $53,832 collected in the last 30 days, and $147,952 all-time revenue.",
+      "why_now": "Indie Hackers reports November revenue of about $56k versus $29k in October. Reddit remains a cheap acquisition channel, and Bazzly has grown quickly since launching in June 2025.",
+      "monetization": "Free Reddit thread and lead search, then paid monitoring, alerts, team seats, and agency plans.",
+      "evidence": [
+        "https://trustmrr.com/startup/bazzly",
+        "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK"
+      ],
+      "how_searched": [
+        "TrustMRR verified revenue database",
+        "Indie Hackers Money Sheet",
+        "TrustMRR recently added and high-growth startups"
+      ],
+      "score": 48.7,
+      "found_at": "2026-12-06T07:40:42.016510+00:00"
+    },
+    {
       "name": "Family caregiver coordination hub",
       "field": "Eldercare",
       "summary": "Free shared workspace for siblings and caregivers: one calendar, task list, medication log, document vault and care-team handoff. Starts consumer-free and sells to employers and health plans.",
@@ -5501,6 +4601,24 @@
       ],
       "score": 43.3,
       "found_at": "2026-12-02T11:02:57.539330+00:00"
+    },
+    {
+      "name": "TrackAI",
+      "field": "AI calorie tracking",
+      "summary": "An AI photo calorie counter that estimates calories and macros from meal photos. TrustMRR shows $19,437 MRR, 5,160 active subscriptions, $286,028 all-time revenue, and 510,000+ downloads.",
+      "why_now": "It reportedly reached $244k ARR and 327k+ installs within 12 months and has been profitable since month two. The latest TrustMRR snapshot is dated October 27, 2026 because the RevenueCat key expired, so the revenue is recent but not live.",
+      "monetization": "Three-day free trial, then $5.99/week, $9.99/month, or $42.99/year; a free web scan tier could feed paid subscriptions.",
+      "evidence": [
+        "https://trustmrr.com/startup/trackai",
+        "https://trackai.app"
+      ],
+      "how_searched": [
+        "TrustMRR verified revenue database",
+        "TrackAI product site and download claims",
+        "TrustMRR high-growth mobile apps"
+      ],
+      "score": 43.3,
+      "found_at": "2026-12-06T07:40:43.615670+00:00"
     },
     {
       "name": "Text and image to 3D asset generator",
