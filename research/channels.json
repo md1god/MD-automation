@@ -5282,6 +5282,25 @@
       "found_at": "2026-11-10T18:18:19.196461+00:00"
     },
     {
+      "name": "Mastodon server communities (Fediverse) via official app/API",
+      "url": "https://joinmastodon.org/servers",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Pick a relevant, well-moderated server from joinmastodon.org/servers, create an account manually, complete profile, and participate in local/topic timelines. Post useful updates, native short posts, and replies (not just links) using the server's web/app or the official Mastodon API from your own tools; use hashtags sparingly and follow local norms.",
+      "rules_and_risks": "Account creation is manual per server and subject to moderation/approval. Each server has its own rules; link-dumping, unsolicited promo, and automation that behaves like spam can get limited or banned. Reach depends on server fit and reputation, not posting volume.",
+      "why_it_works": "Federated servers provide niche, opt-in communities with chronological/local discovery; genuine participation can drive real followers and referral visits without ads.",
+      "evidence": [
+        "https://joinmastodon.org/servers"
+      ],
+      "how_searched": [
+        "reviewed non-obvious social/community channels beyond those already known",
+        "opened Mastodon servers directory to confirm independent server ecosystem and discovery entry point"
+      ],
+      "score": 19.3,
+      "found_at": "2026-12-06T00:14:11.563581+00:00"
+    },
+    {
       "name": "Quora: durable answers on questions your audience already asks",
       "url": "https://factors.ai/blog/increase-blog-traffic",
       "kind": "community",
@@ -5449,6 +5468,25 @@
       ],
       "score": 18.3,
       "found_at": "2026-10-18T18:34:31.387338+00:00"
+    },
+    {
+      "name": "Lobsters (invite-only computing community)",
+      "url": "https://lobste.rs/",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Get to know the community (chat/profile) and request an invite from a recognized user; after the 70-day new-user period and with a real history, submit on-topic stories occasionally. When you share your own work, make it a minority of your activity (<~1/4), write a factual title/tag it well, and engage in comments.",
+      "rules_and_risks": "Invite required; new users cannot self-promote. Off-topic, promotional, or brigading behavior is poorly received and can lead to flags/bans. No official posting API for promotion; do not automate submissions/comments.",
+      "why_it_works": "Highly relevant, high-signal developer audience; a genuinely useful technical writeup can bring real visits and feedback, but only when it fits strict topicality and self-promo limits.",
+      "evidence": [
+        "https://lobste.rs/about"
+      ],
+      "how_searched": [
+        "searched for niche high-signal communities with clear rules",
+        "opened Lobsters about page and verified invitation tree, new-user/self-promo limits, tagging and flagging rules"
+      ],
+      "score": 18.3,
+      "found_at": "2026-12-06T00:14:11.823717+00:00"
     },
     {
       "name": "Wiby submit — indie search engine for simple web pages",
@@ -5836,6 +5874,25 @@
       "found_at": "2026-10-13T18:47:42.087271+00:00"
     },
     {
+      "name": "Write.as (WriteFreely) anonymous publishing API",
+      "url": "https://write.as/",
+      "kind": "platform",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "POST JSON to https://write.as/api/posts with title/body (and optional font/lang). Save the returned post id + token to update/delete later; optionally authenticate to claim posts or publish into a collection/blog. Use Markdown content and include a canonical link from your main site; share the post URL in relevant communities you already belong to.",
+      "rules_and_risks": "Anonymous posts are hard to recover if you lose the token. Don't spam low-value posts or use it for link dumps; WriteFreely API/ToS expects normal publishing. Reach is modest (mostly SEO/indexing and people you share with), not an instant audience.",
+      "why_it_works": "It gives a zero-friction, official API endpoint to publish a public, indexable page with no account setup, useful for lightweight announcements or mirrored content when you keep canonical/source links clear.",
+      "evidence": [
+        "https://developers.write.as/docs/api/#publish-a-post"
+      ],
+      "how_searched": [
+        "web search for 'free platforms with official API to publish articles and get traffic 2025 developer content distribution'",
+        "opened Write.as API docs and verified anonymous POST /api/posts and returned token behavior"
+      ],
+      "score": 14.0,
+      "found_at": "2026-12-06T00:14:11.147590+00:00"
+    },
+    {
       "name": "TabNews (Portuguese-language developer community)",
       "url": "https://www.tabnews.com.br/",
       "kind": "community",
@@ -5909,6 +5966,82 @@
       ],
       "score": 12.0,
       "found_at": "2026-10-11T19:02:41.119387+00:00"
+    },
+    {
+      "name": "Link Centre (editorial web directory, free listing)",
+      "url": "https://www.linkcentre.com/",
+      "kind": "directory",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Submit your site via the Link Centre add-URL flow, pick the most specific category, and write a plain-English, non-keyword-stuffed description. Use the free review (expect weeks) and track submission status in a spreadsheet.",
+      "rules_and_risks": "Slow free queue and limited direct referral traffic; value is mainly citation/backlink. Wrong category or spammy descriptions get rejected. Do not mass-submit low-quality sites.",
+      "why_it_works": "Long-running, human-edited general directory with an open free submission path; a legitimate listing can add a crawlable citation/backlink for a new domain.",
+      "evidence": [
+        "https://launchdirectories.com/free-web-directories"
+      ],
+      "how_searched": [
+        "searched for free website directories with open submission (not startup-launch lists)",
+        "opened LaunchDirectories free web directory guide and verified Link Centre free submission, no reciprocal-link claim, and queue/citation caveats"
+      ],
+      "score": 10.3,
+      "found_at": "2026-12-06T00:14:12.184594+00:00"
+    },
+    {
+      "name": "Telegraph (Telegra.ph) instant publish API",
+      "url": "https://telegra.ph/",
+      "kind": "platform",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "Call createAccount via https://api.telegra.ph/createAccount to get an access_token, then createPage with title and content nodes. Publish a concise, useful page (guide, resource, changelog summary) and share its URL where appropriate; pages render cleanly and support Telegram Instant View.",
+      "rules_and_risks": "No built-in discovery/feed; reach comes from where you share it. Keep content legitimate and non-spammy. Token management is your responsibility; abusive/misleading content can be reported/removed.",
+      "why_it_works": "Official, no-login API makes publishing a fast public page trivial for sharing artifacts or lightweight docs; low effort but not a standalone traffic source.",
+      "evidence": [
+        "https://telegra.ph/api"
+      ],
+      "how_searched": [
+        "looked for simple official publishing APIs with no paywall",
+        "opened Telegraph API docs and verified createAccount/createPage methods and access model"
+      ],
+      "score": 9.3,
+      "found_at": "2026-12-06T00:14:11.457609+00:00"
+    },
+    {
+      "name": "Active Search Results (indie search engine URL submission)",
+      "url": "https://www.activesearchresults.com/",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Use the 'add a URL' submission form with your site URL and email (no sign-up form). Confirm via the emailed link (which activates the created account). Then wait for crawling/indexing (they state sites added by 4:00 AM US Eastern are searchable by noon).",
+      "rules_and_risks": "Very small audience versus major search engines; expect minimal traffic. Submission creates an account via email confirmation, so keep access to that email. Avoid repeated/spammy submissions.",
+      "why_it_works": "It's a free, open submission mechanism to an independent search index with a stated 24-hour crawl/index window, giving a small but real extra discovery/indexing surface.",
+      "evidence": [
+        "https://submitmystartup.com/bundles/free-directories-no-catches/"
+      ],
+      "how_searched": [
+        "used SubmitMyStartup bundle pages to find free-no-catch submission channels",
+        "opened the 'free directories no catches' bundle and extracted Active Search Results submission/confirmation/indexing details"
+      ],
+      "score": 8.0,
+      "found_at": "2026-12-06T00:14:12.003690+00:00"
+    },
+    {
+      "name": "SoMuch (human-edited free web directory)",
+      "url": "https://somuch.com/",
+      "kind": "directory",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Choose a precise category on SoMuch and submit your site with a short, factual description (no keyword stuffing). Use it as part of a small batch of editorial directories and record the listing URL/date.",
+      "rules_and_risks": "Low direct traffic; mainly a citation. Editorial review rejects promotional/keyword-stuffed submissions. Treat as a minor SEO hygiene step, not a growth engine.",
+      "why_it_works": "Free, human-edited directory submission creates a legitimate third-party listing that can help new sites get discovered/crawled; low cost but low upside.",
+      "evidence": [
+        "https://launchdirectories.com/free-web-directories"
+      ],
+      "how_searched": [
+        "compared surviving general web directories and their free-submission conditions",
+        "opened LaunchDirectories guide and confirmed SoMuch is free/human-edited with editorial quality expectations"
+      ],
+      "score": 7.3,
+      "found_at": "2026-12-06T00:14:12.238377+00:00"
     }
   ]
 }
