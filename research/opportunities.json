@@ -3600,6 +3600,24 @@
       "found_at": "2026-11-23T21:30:42.003455+00:00"
     },
     {
+      "name": "Free form builder with AI form drafting",
+      "field": "No-code / productivity SaaS",
+      "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
+      "why_now": "Tally reported crossing $501,000 MRR ($6M+ ARR run-rate) and 2.5M users by Sep 2026 after 6 years bootstrapped; it also notes 30% of new-account forms are now built with its AI and 1M+ AI tool calls/month. This shows sustained demand plus a fresh AI-assisted creation shift.",
+      "monetization": "Freemium subscriptions (Pro/team tiers, custom domains, branding removal, workspace features). Tally evidence: $501,000 MRR / $6M+ ARR; payment-verified tracking also lists $501,000 MRR.",
+      "evidence": [
+        "https://blog.tally.so/6-years-in-6-million-far/",
+        "https://vaqira.com/data.csv"
+      ],
+      "how_searched": [
+        "indie SaaS public revenue pages",
+        "verified revenue CSV/dataset",
+        "founder blog updates"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-06T17:13:16.219640+00:00"
+    },
+    {
       "name": "Notes/meeting-to-designed-slides web tool",
       "field": "Productivity / presentations",
       "summary": "Paste rough notes or a transcript, review an outline, then generate and hand-tune designed slides with editable export — an original clone of the idea only.",
@@ -3754,6 +3772,24 @@
       "found_at": "2026-11-30T00:34:46.491443+00:00"
     },
     {
+      "name": "Open-source social media scheduler for small teams",
+      "field": "Social media marketing / SaaS",
+      "summary": "A web scheduler that lets users plan and publish posts across social platforms from one calendar, with lightweight AI caption/help features and clear analytics. Build as an original, simpler UX for small businesses.",
+      "why_now": "Postiz shows large, current paid demand: TrustMRR page shows $572,912 last 30 days, $516,059 MRR, 15,150 active subscriptions, and $2,331,073 all-time revenue (last updated Dec 6, 2026). TheAireceipts also lists it as the top verified AI SaaS at $514,000/mo (Dec 6, 2026).",
+      "monetization": "Monthly subscription tiers by channels/users/posts. Evidence: $516,059 MRR and 15,150 active subscriptions (TrustMRR); $514,000/mo verified listing (TheAireceipts).",
+      "evidence": [
+        "https://trustmrr.com/startup/postiz",
+        "https://theaireceipts.com/ai-saas-ideas/"
+      ],
+      "how_searched": [
+        "TrustMRR verified revenue pages",
+        "AI SaaS revenue databases",
+        "cross-checking same product across two sources"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-06T17:13:17.795389+00:00"
+    },
+    {
       "name": "Fastlane",
       "field": "AI short-form video marketing",
       "summary": "AI tool that turns a product website into thousands of Tinder-style short-form videos and schedules them to TikTok, Instagram and YouTube.",
@@ -3821,6 +3857,24 @@
       ],
       "score": 58.7,
       "found_at": "2026-12-03T13:33:13.907706+00:00"
+    },
+    {
+      "name": "B2B ad attribution and revenue dashboard for small SaaS",
+      "field": "Marketing analytics / B2B SaaS",
+      "summary": "A web dashboard that connects ad platforms and payment/CRM data to show which campaigns create paying customers, using UTMs and simple revenue attribution reports.",
+      "why_now": "Cometly shows current paid demand for attribution: TrustMRR-verified figures reported on The AI Receipts list $194,000 MRR, 260 paying subs, ~$750 avg per sub (last verified Dec 6, 2026). The same source shows marketing/sales as the highest-revenue AI SaaS segment in that dataset.",
+      "monetization": "High-ticket monthly SaaS subscription. Evidence: Cometly $194,000 MRR, 260 active subscriptions (verified via TrustMRR, reported Dec 6, 2026).",
+      "evidence": [
+        "https://theaireceipts.com/ai-saas-ideas/",
+        "https://trustmrr.com/startup/postiz"
+      ],
+      "how_searched": [
+        "verified MRR leaderboards",
+        "AI SaaS revenue databases",
+        "cross-checking payment-verified startup profiles"
+      ],
+      "score": 58.7,
+      "found_at": "2026-12-06T17:13:16.673729+00:00"
     },
     {
       "name": "Submagic",
@@ -3922,6 +3976,24 @@
       ],
       "score": 57.3,
       "found_at": "2026-11-30T00:34:48.340496+00:00"
+    },
+    {
+      "name": "Freelance job lead radar for Upwork-style marketplaces",
+      "field": "Freelancing / sales automation",
+      "summary": "A web tool that monitors public freelance job feeds, filters opportunities by skill/budget/fit, and drafts proposal outlines for the user to review before sending.",
+      "why_now": "GigRadar proves strong willingness to pay: TrustMRR-verified $75,217 last 30 days, $74,468 MRR, 302 active subscriptions, and $6,041,268 all-time revenue (Dec 6, 2026 snapshot). AI Founder Radar also flagged it as a $75k MRR / $6M+ lifetime signal on Dec 4, 2026.",
+      "monetization": "B2B subscription tiers by seats/alerts/usage. Evidence: $74,468 MRR, 302 active subs, $129-$999/mo pricing, $6,041,268 all-time (TrustMRR).",
+      "evidence": [
+        "https://trustmrr.com/startup/gigradar",
+        "https://radar.aibuildon.com/en/daily/2026-12-04"
+      ],
+      "how_searched": [
+        "TrustMRR verified startup pages",
+        "daily indie revenue signal radar",
+        "marketplace/lead-gen category scan"
+      ],
+      "score": 57.3,
+      "found_at": "2026-12-06T17:13:16.951285+00:00"
     },
     {
       "name": "ParakeetAI",
@@ -4117,6 +4189,24 @@
       ],
       "score": 56.0,
       "found_at": "2026-12-03T13:33:16.392530+00:00"
+    },
+    {
+      "name": "One-time secret and encrypted file sharing link",
+      "field": "Security / developer & IT utilities",
+      "summary": "A browser-based tool that encrypts a password, API key, or file client-side and generates a self-destructing link that expires after a set time or view count.",
+      "why_now": "A Dec 2026 builder signal reported 1time.io ranking #1 on Google for its niche and reaching ~3,500 daily users but with zero monetization, indicating strong pull/search demand and an unmet conversion wedge. The live product confirms end-to-end AES-256-GCM encryption, no signup, and one-time links.",
+      "monetization": "Freemium B2B plans (team audit logs, custom domains, retention controls, API), or ads/light paid tier. Current observed revenue: null (site is free; no verified revenue found).",
+      "evidence": [
+        "https://1time.io/",
+        "https://radar.aibuildon.com/en/daily/2026-12-02"
+      ],
+      "how_searched": [
+        "Reddit pain-point roundup pages",
+        "indie SaaS signal radar",
+        "direct product inspection"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-06T17:13:16.396372+00:00"
     },
     {
       "name": "Local Ad Lead-to-Job ROAS Reconciler",
@@ -4350,6 +4440,24 @@
       "found_at": "2026-11-29T08:54:26.714321+00:00"
     },
     {
+      "name": "Influencer campaign matchmaker from a product URL",
+      "field": "Creator marketing / SMB marketing",
+      "summary": "A web app where a brand pastes a product link and gets a shortlist of matching creators, outreach drafts, and campaign tracking. The rebuild should focus on transparent matching and manual-send outreach, not spam automation.",
+      "why_now": "hiCreator ranked #1 on Product Hunt's Dec 2026 monthly leaderboard (score 520, 378 comments) and was also #1 on hunted.space and Nodus monthly snapshot (490 votes shown there), indicating fresh launch demand for creator-campaign tooling.",
+      "monetization": "SaaS subscription + agency/team plans; possible per-campaign fee. Public revenue: null.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://hunted.space/top-products/monthly/2026/December"
+      ],
+      "how_searched": [
+        "Product Hunt monthly leaderboards",
+        "third-party PH ranking trackers",
+        "launch trend comparison across sources"
+      ],
+      "score": 54.7,
+      "found_at": "2026-12-06T17:13:17.273092+00:00"
+    },
+    {
       "name": "Perimenopause symptom and care navigator",
       "field": "Women's health",
       "summary": "Free hormone-symptom tracker that turns logged symptoms into patterns, doctor-visit prep and treatment questions. A lightweight web version can start with tracking plus a clinician-ready summary.",
@@ -4459,6 +4567,24 @@
       "found_at": "2026-12-03T13:33:19.706457+00:00"
     },
     {
+      "name": "Browser teleprompter for webcam recordings",
+      "field": "Creator tools / video productivity",
+      "summary": "A free web teleprompter that scrolls scripts near the webcam, supports speed/font controls, and works in-browser for demos, webinars, and short videos without installing a Mac app.",
+      "why_now": "Upgaze was highlighted as Product Hunt #1 on 2026-12-02 by AI Founder Radar, showing fresh interest in teleprompters that improve eye contact for recordings. A web version lowers install friction and works across OSes.",
+      "monetization": "Freemium (script length, branding, mirror mode, remote control, team scripts) or $5-$15/mo pro plan. Public revenue: null.",
+      "evidence": [
+        "https://radar.aibuildon.com/en/daily/2026-12-02",
+        "https://hunted.space/top-products/latest"
+      ],
+      "how_searched": [
+        "Product Hunt daily/top signal roundups",
+        "product category browsing (Productivity/Creator tools)",
+        "web-rebuild feasibility check"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-06T17:13:17.506867+00:00"
+    },
+    {
       "name": "AI film and digicam photo editor",
       "field": "Consumer photo editing",
       "summary": "Browser-first or lightweight app that turns selfies and camera-roll photos into retro digicam, flash, glow and film-style images with one-tap presets. Boothie is at $65,927 MRR from 3,025 subscribers with a solo builder in about five months, while AppInsider shows 1,000 plus downloads per day, a number two Photo and Video free rank in Turkey and 50,000 plus lifetime installs.",
@@ -4565,6 +4691,24 @@
       ],
       "score": 45.3,
       "found_at": "2026-12-02T11:02:56.196957+00:00"
+    },
+    {
+      "name": "Privacy-first link shortener with safety checks",
+      "field": "Marketing utilities / web tools",
+      "summary": "A link shortener that adds destination safety checks, private click stats, QR codes, and link expiry/backups. The free web version can target creators and small businesses needing trustworthy short links.",
+      "why_now": "slsh.it appeared as Product Hunt Top #4 on 2026-12-02 in AI Founder Radar's launch scan, suggesting current interest in a safer/privacy-focused alternative in a crowded but still-used category.",
+      "monetization": "Freemium SaaS (custom domains, branded links, analytics, team workspaces, API). Public revenue: null.",
+      "evidence": [
+        "https://radar.aibuildon.com/en/daily/2026-12-02",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12"
+      ],
+      "how_searched": [
+        "Product Hunt launch signals",
+        "daily indie launch radar",
+        "comparison against existing utility categories"
+      ],
+      "score": 45.3,
+      "found_at": "2026-12-06T17:13:17.619076+00:00"
     },
     {
       "name": "OpenClaw skill and plugin marketplace with trust scanning",
