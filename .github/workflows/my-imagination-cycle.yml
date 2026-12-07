@@ -56,6 +56,7 @@ jobs:
         shell: bash
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
         run: |
           set -uo pipefail
           echo "OpenCode CLI version:"
@@ -90,7 +91,7 @@ jobs:
         shell: bash
         env:
           # Existing MD-automation secrets only. TinyFish web search is keyless;
-          # OpenRouter is optional and used only for verified :free model IDs.
+          # OpenRouter is routed through OpenCode only for verified :free models.
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
           MD1_PROVIDER: opencode-cli
@@ -182,7 +183,7 @@ jobs:
           if not latest_discovery.get("queries"):
               fail("latest cycle did not record a real web-search query")
           provenance = latest_discovery.get("provenance_note", "")
-          counts = re.search(r"نتائج البحث:\s*(\\d+)؛ الصفحات المسترجعة:\s*(\\d+)", provenance)
+          counts = re.search(r"نتائج البحث:\s*(\d+)؛ الصفحات المسترجعة:\s*(\d+)", provenance)
           if not counts or int(counts.group(1)) < 1 or int(counts.group(2)) < 1:
               fail("latest cycle did not prove both web-search results and fetched pages")
 
