@@ -67,9 +67,24 @@ jobs:
         working-directory: my-imagination
         run: |
           set -euo pipefail
+          # Rust cache can restore a release binary whose mtime is newer than
+          # checked-out sources. Force Cargo to rebuild the actual application.
+          rm -f target/release/genesis_seed target/release/genesis_seed.d
+          touch src/*.rs skills/*.md
           cargo fmt --all --check
           cargo test --locked
           cargo build --release --locked
+
+          # Prove this is the current organism CLI, not the legacy Seed entrypoint.
+          smoke_dir="$(mktemp -d)"
+          (
+            cd "$smoke_dir"
+            MD1_PROVIDER=offline MD1_DAILY_TOKEN_BUDGET=0 \
+              "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" organism run 1
+            test -s organism/state.json
+            grep -q '"cycles": 1' organism/state.json
+          )
+          rm -rf "$smoke_dir"
 
       - name: Run one bounded free research cycle
         shell: bash
