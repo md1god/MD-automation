@@ -48,10 +48,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          npm install -g opencode-ai@1.19.4
-          if ! command -v opencode >/dev/null 2>&1; then
-            npm install -g --allow-scripts=opencode-ai opencode-ai@1.19.4
-          fi
+          npm install -g @opencode/cli@2.4.5
           opencode --version
 
       - name: Verify and build My-imagination
@@ -65,8 +62,8 @@ jobs:
       - name: Run one bounded free research cycle
         shell: bash
         env:
-          # These are the pre-existing secrets of MD-automation, not new
-          # secrets in My-imagination. OpenRouter is optional.
+          # Existing MD-automation secrets only. TinyFish web search is keyless;
+          # OpenRouter is optional and used only for verified :free model IDs.
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
           MD1_PROVIDER: opencode-cli
@@ -76,7 +73,6 @@ jobs:
           MD1_TIMEOUT_SECS: "150"
           MD1_MAX_RETRIES: "0"
           MD1_DAILY_TOKEN_BUDGET: "12000"
-          OPENCODE_ENABLE_EXA: "1"
           RUST_BACKTRACE: "0"
         run: |
           set -euo pipefail
