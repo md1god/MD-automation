@@ -60,9 +60,7 @@ jobs:
           echo "OpenCode CLI version:"
           opencode --version
           echo "Refreshing/listing OpenCode models (no inference request):"
-          opencode models --refresh || echo "::warning::OpenCode model refresh failed"
-          opencode models opencode || echo "::warning::OpenCode model listing failed"
-          opencode models opencode-go || echo "::notice::No separate opencode-go model list"
+          opencode models || echo "::warning::OpenCode model listing failed"
 
       - name: Verify and build My-imagination
         working-directory: my-imagination
