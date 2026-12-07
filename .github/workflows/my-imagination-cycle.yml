@@ -1,5 +1,5 @@
 name: My-imagination Free Research Cycle
-# model/tool path revision: require websearch + webfetch before JSON output
+# model/tool path revision: explicitly select restricted OpenCode explore agent
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
