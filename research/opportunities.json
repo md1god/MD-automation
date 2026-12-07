@@ -87,26 +87,6 @@
       "found_at": "2026-11-26T15:29:13.887249+00:00"
     },
     {
-      "name": "Laper",
-      "field": "AI screenwriting and pre-production software",
-      "summary": "Screenplay editor with AI continuation, structure diagnosis, character sheets and storyboard generation for writers and directors.",
-      "why_now": "Stripe-verified MRR rose from under $1k in early 2026 to about $52k by mid-November 2026, with roughly 1,500-1,600 active subscriptions and about 121k estimated monthly visits.",
-      "monetization": "Subscriptions from about $9 to $400 per month plus credit packs; $51-55k MRR, $52-56k last 30 days, about $190-221k all-time.",
-      "evidence": [
-        "https://whyitearns.com/daily/2026-11-14",
-        "https://horizontal.one/cases/zhao-chunxiang-laper-claude-code-screenwriting/",
-        "https://www.jimmydecodes.com/en/cases/laper/",
-        "https://mrrtrack.com/saas/laper.ai"
-      ],
-      "how_searched": [
-        "AI revenue daily feed",
-        "TrustMRR-derived revenue trackers",
-        "product case-study sites"
-      ],
-      "score": 90.0,
-      "found_at": "2026-11-16T02:25:34.067718+00:00"
-    },
-    {
       "name": "GLP-1 dose, protein and side-effect companion",
       "field": "Health / GLP-1 medication tracking",
       "summary": "A web and mobile companion for people on Ozempic, Wegovy, Mounjaro and Zepbound: shot and pill logging, injection-site rotation, a medication-level curve, protein and fiber targets, side-effect tracking and a doctor-ready PDF report.",
@@ -654,48 +634,6 @@
       "found_at": "2026-11-28T11:49:12.030886+00:00"
     },
     {
-      "name": "NotFair",
-      "field": "AI ad-spend optimization for small advertisers",
-      "summary": "Connects Google, Meta, X, LinkedIn, Reddit and TikTok ad accounts, finds wasted spend, recommends fixes, and executes approved bid and keyword changes.",
-      "why_now": "Founded April 2026 and reached about $14k MRR by mid-November 2026 with 118-120 active subscriptions; listed for sale at $1.5M.",
-      "monetization": "Freemium plus Growth at about $79 per month billed annually; $14.0k MRR, $18.0k last 30 days, $73.7k all-time.",
-      "evidence": [
-        "https://whyitearns.com/daily/2026-11-15",
-        "https://trustmrr.com/startup/notfair",
-        "https://theaireceipts.com/case-studies/notfair/",
-        "https://mrrledger.com/b/notfair/"
-      ],
-      "how_searched": [
-        "AI revenue daily feed",
-        "TrustMRR startup profile",
-        "verified revenue case studies"
-      ],
-      "score": 84.0,
-      "found_at": "2026-11-16T02:25:35.629607+00:00"
-    },
-    {
-      "rank": 1,
-      "name": "Trendtrack",
-      "category": "E-commerce ad intelligence",
-      "summary": "Ad-spy and competitor-intelligence workspace for e-commerce teams, covering shops, advertisers, and Meta/Google/TikTok ad libraries.",
-      "why_now": "Founder reports $800K MRR and 100% bootstrapping; press coverage reports 100,000 users, showing durable demand for affordable e-commerce research.",
-      "monetization": "Freemium ad-library search, paid seats, alerts, and agency/API access.",
-      "free_rebuild_angle": "Free daily ad-library search with saved-competitor watchlists; monetize team workspaces, alerts, and bulk exports.",
-      "evidence": [
-        "https://www.trendtrack.io/",
-        "https://clickarticles.net/trendtrack-revendique-100-000-utilisateurs-pour-sa-veille-publicitaire-e-commerce",
-        "https://www.linkedin.com/posts/vincent-alo_im-26-french-and-18-months-ago-we-started-activity-7505914282065432576-b6fj"
-      ],
-      "how_searched": [
-        "ARR/founder-signal sweep",
-        "opened company site",
-        "opened press coverage",
-        "opened founder LinkedIn"
-      ],
-      "score": 84.0,
-      "found_at": "2026-11-16T20:37:38.039457+00:00"
-    },
-    {
       "name": "Verified Revenue Micro-Acquisition Marketplace",
       "field": "Startup data / micro-acquisitions",
       "summary": "A free public database where founders opt in to verify monthly revenue from payment processors, publish anonymized business metrics, and receive acquisition offers through a simple escrow-backed flow.",
@@ -817,28 +755,6 @@
       ],
       "score": 84.0,
       "found_at": "2026-12-06T23:34:25.912065+00:00"
-    },
-    {
-      "rank": 2,
-      "name": "Postiz",
-      "category": "Agentic social-media scheduling",
-      "summary": "Open-source social-media scheduler that lets AI agents draft, queue, and publish across channels.",
-      "why_now": "AI Receipts verified $418,575 MRR on 2026-11-14; TrustMRR showed $427,514 MRR, 12,583 active subscriptions, and $1,935,274 all-time revenue on 2026-11-16.",
-      "monetization": "SaaS subscriptions from $29/mo, with higher tiers for teams, channels, and automation.",
-      "free_rebuild_angle": "Free single-user scheduler with AI-assisted drafts and limited channels; paid team collaboration and cross-channel automation.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/postiz/",
-        "https://trustmrr.com/startup/postiz",
-        "https://postiz.com/"
-      ],
-      "how_searched": [
-        "revenue/case-study sweep",
-        "opened AI Receipts",
-        "opened TrustMRR",
-        "opened product site"
-      ],
-      "score": 83.0,
-      "found_at": "2026-11-16T20:37:38.368301+00:00"
     },
     {
       "name": "Buying Signals / Intent Data (B2B lead gen)",
@@ -1124,27 +1040,6 @@
       "found_at": "2026-11-28T20:06:09.264746+00:00"
     },
     {
-      "rank": 4,
-      "name": "Bustem",
-      "category": "Brand protection and DMCA takedowns",
-      "summary": "Pay-per-takedown service that removes counterfeit listings, fake ads, and infringing websites for e-commerce brands.",
-      "why_now": "Founder interview reports $1M ARR within 60 days; Bustem says it protects 200+ e-commerce brands.",
-      "monetization": "Per-takedown fees and monthly brand-protection retainers.",
-      "free_rebuild_angle": "Free infringement scanner and guided DMCA packet generator; paid monitoring, enforcement, and retainer coverage.",
-      "evidence": [
-        "https://bustem.com/",
-        "https://bustem.com/about",
-        "https://joinhampton.com/blog/oliver-brocato-bustem"
-      ],
-      "how_searched": [
-        "brand-protection founder-interview sweep",
-        "opened company site",
-        "opened founder interview"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-16T20:37:40.097295+00:00"
-    },
-    {
       "name": "Etsy SEO Keyword Research Tool",
       "field": "e-commerce SEO",
       "summary": "Keyword research and competition analysis for Etsy sellers using live Etsy/Google data.",
@@ -1288,27 +1183,6 @@
       "found_at": "2026-11-27T19:31:54.747895+00:00"
     },
     {
-      "rank": 5,
-      "name": "Zigpoll",
-      "category": "Shopify post-purchase surveys",
-      "summary": "Post-purchase and on-site survey layer for Shopify that attributes revenue and captures zero-party data.",
-      "why_now": "Founder posts report August MRR above $141K, a $1.7M annual run rate, and 13% quarterly growth, with three consecutive record months.",
-      "monetization": "Shopify app subscription with response/usage tiers and agency plans.",
-      "free_rebuild_angle": "Free post-purchase attribution survey with limited responses; paid advanced targeting, integrations, and agency seats.",
-      "evidence": [
-        "https://www.linkedin.com/posts/jason-zigelbaum_august-pushed-zigpoll-past-141000-in-monthly-activity-7500545550866440193-hdBi",
-        "https://www.linkedin.com/posts/jason-zigelbaum_q3-ends-today-three-numbers-all-from-before-activity-7511054776873140224-llJ3",
-        "https://www.zigpoll.com/"
-      ],
-      "how_searched": [
-        "founder-post sweep",
-        "opened founder LinkedIn posts",
-        "opened product site"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-16T20:37:41.039322+00:00"
-    },
-    {
       "name": "EU software product-liability evidence ledger and update-attestation SaaS",
       "field": "RegTech / software compliance",
       "summary": "A web ledger that anchors each software release, configuration, supplier component, security update, and disclosure decision to tamper-evident records, then exports evidence packs for product-liability claims. Original wedge: startup-friendly release evidence and support-window records.",
@@ -1404,26 +1278,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-11-24T17:54:27.068216+00:00"
-    },
-    {
-      "name": "GETebook.ai",
-      "field": "AI ebook generation for creators and marketers",
-      "summary": "Generates an outline, chapters and cover from topic, audience and tone, exporting PDF, EPUB and Word for lead magnets or KDP products.",
-      "why_now": "Solo founder took it from under $800 per month through June 2026 to about $11.7k MRR and about $32-33k in 30 days by November 2026.",
-      "monetization": "From $29 per month plus credits and one-off sales; $11.7k MRR, $32.4k last 30 days, $169k all-time.",
-      "evidence": [
-        "https://whyitearns.com/daily/2026-11-15",
-        "https://trustmrr.com/startup/getebook-ai",
-        "https://theaireceipts.com/case-studies/getebook/",
-        "https://danraine.substack.com/p/he-couldnt-code-18-months-ago-his"
-      ],
-      "how_searched": [
-        "AI revenue daily feed",
-        "TrustMRR startup profile",
-        "verified revenue case studies"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-16T02:25:39.300599+00:00"
     },
     {
       "name": "Dual Subtitles Language Learning (web tool)",
@@ -1754,48 +1608,6 @@
       "found_at": "2026-11-26T15:29:18.608085+00:00"
     },
     {
-      "rank": 7,
-      "name": "Paternal",
-      "category": "Pregnancy app for expectant fathers",
-      "summary": "Pregnancy companion app built for expectant fathers and birth partners, with week-by-week guidance, tasks, and practical tools.",
-      "why_now": "Launched in August 2026 and reported over $23K first-month revenue, 6,000+ downloads, and 750+ subscriptions.",
-      "monetization": "Consumer subscription plus premium content and partner/sponsor placements.",
-      "free_rebuild_angle": "Free web week-by-week dad guide with checklists, contraction timer, and shareable partner tasks; paid personalized plans.",
-      "evidence": [
-        "https://reicaps.com/card/6077",
-        "https://paternalapp.com/",
-        "https://www.linkedin.com/posts/patrick-mark-brennan_paternal-dad-pregnancy-app-official-tiktok-activity-7518685877926289408-v-Uj"
-      ],
-      "how_searched": [
-        "parenting-app revenue-card sweep",
-        "opened Reicaps card",
-        "opened official site",
-        "opened founder LinkedIn"
-      ],
-      "score": 76.0,
-      "found_at": "2026-11-16T20:37:43.147315+00:00"
-    },
-    {
-      "name": "Local SEO Bot",
-      "field": "Local SEO and Google Maps automation",
-      "summary": "Automates Google Business Profile posting, review replies, citations and map-rank tracking for local businesses.",
-      "why_now": "Stripe-verified MRR grew to about $11.2k by November 2026 from only about 1.4k visits per month in August, serving 82 subscribers.",
-      "monetization": "From $99 per month with a 30-day guarantee; $11.2k MRR, $13.1k 30-day revenue, $116.7k all-time.",
-      "evidence": [
-        "https://whyitearns.com/daily/2026-11-15",
-        "https://trustmrr.com/startup/local-seo-bot",
-        "https://mrrtrack.com/saas/localseobot.com",
-        "https://whyitearns.com/ranking"
-      ],
-      "how_searched": [
-        "AI revenue daily feed",
-        "TrustMRR startup profile",
-        "revenue tracker"
-      ],
-      "score": 76.0,
-      "found_at": "2026-11-16T02:25:42.967182+00:00"
-    },
-    {
       "name": "Browser Embroidery Digitizer & Stitch-File Studio",
       "field": "Maker tools / machine embroidery",
       "summary": "Free browser tool to import SVG or trace PNG/JPEG into stitches, edit lettering and thread colors, preview stitch-outs and export PES/DST/JEF/EXP/VP3 without a vendor app or subscription.",
@@ -1954,6 +1766,31 @@
       "found_at": "2026-12-06T23:34:27.789015+00:00"
     },
     {
+      "name": "E-commerce Product AEO: get your SKUs named in ChatGPT/Google AI Mode shopping answers",
+      "field": "AI search visibility / e-commerce SEO",
+      "summary": "Per-product monitoring of whether AI assistants recommend a store's products when shoppers ask what to buy, with page audits, fixes and before/after verification.",
+      "why_now": "Answer Engine Optimization is exploding: Exploding Topics lists 'Answer Engine Optimization' at 99x+ growth (Dec 1, 2026), 'ai overviews' searches +137% YoY (Next Big Pulse), and AEOsome launched on Product Hunt W49 while publishing a 30,855-question four-engine shopping study (Oct 2026). Category revenue is verified: Peec AI ARR went $10M→$15M in 3 months (Ramp data, Oct 2026), AEO Engine holds ~$193K MRR from 62 clients, Rank Prompt grew 101x to $54,580/mo in 11 months.",
+      "monetization": "SaaS subscriptions priced per catalog: AEOsome Free/$39/$99/$249/$499 per month; Rank Prompt ~$195 ARPU across 217 subs; AEO Engine retainers $1,597-$2,997/mo; Peec ~$15M ARR.",
+      "evidence": [
+        "https://aeosome.com/",
+        "https://aeosome.com/pricing",
+        "https://www.producthunt.com/products/aeosome",
+        "https://oddig.com/signals/ai-seo-aeo-tools",
+        "https://finance.yahoo.com/technology/ai/articles/peec-ai-named-fastest-growing-163300344.html",
+        "https://www.jimmydecodes.com/en/cases/rank-prompt/",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "revenue trackers (TrustMRR/ODDIG teardowns)",
+        "search-trend tools (Exploding Topics, Next Big Pulse)",
+        "launch site (Product Hunt)",
+        "vendor pricing pages",
+        "funding/press (GlobeNewswire via Yahoo)"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-07T22:06:38.208688+00:00"
+    },
+    {
       "name": "Gmail Read Receipts Web Tool",
       "field": "email productivity",
       "summary": "Free web tool/extension tracking email opens in Gmail (personal accounts lack read receipts).",
@@ -2098,24 +1935,26 @@
       "found_at": "2026-11-29T18:09:16.945984+00:00"
     },
     {
-      "name": "Imposter AI",
-      "field": "AI party game",
-      "summary": "Pass-the-phone social-deduction party game with AI-generated categories and online play.",
-      "why_now": "RevenueCat-verified MRR is about $20.7k with 5,571 subscriptions and $254k all-time, driven by TikTok, Instagram and App Store optimization.",
-      "monetization": "Free download with in-app subscription; $20.7k MRR, $19.2-20.4k 30-day revenue, $254k all-time.",
+      "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
+      "field": "Personal finance / consumer fintech",
+      "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
+      "why_now": "Rocket Money's audited 2025 revenue hit $390M (+31% YoY) with 4.583M paying subscribers, and the subscription-cleanup segment is forecast $1.44B (2025) → $6.21B (2034) at 16.9% CAGR; Reddit threads this year still surface users paying for exactly this ('AI that cancels your forgotten subscriptions'), complaining average spend $219/mo vs $86 perceived.",
+      "monetization": "Freemium premium tiers like Rocket Money's $2.99-$11.99/mo (49% of recent reviews mention price); market's bill-and-subscription-management slice growing fastest at 10.7%/yr.",
       "evidence": [
-        "https://whyitearns.com/daily/2026-11-14",
-        "https://trustmrr.com/startup/imposter-ai",
-        "https://theaireceipts.com/case-studies/imposter-ai/",
-        "https://www.jimmydecodes.com/en/cases/debatium-imposter-ai-coupleai-vs-werewolf-undercover/"
+        "https://dataintelo.com/report/budgeting-app-market",
+        "https://growthmarketreports.com/report/subscription-clean-up-app-market",
+        "https://trends.vc/opportunities/subscription-management-apps",
+        "https://www.reddit.com/r/alphaandbetausers/comments/1tmhhw9/im_building_an_ai_that_cancels_your_forgotten/",
+        "https://appto.store/apps/rocket-money"
       ],
       "how_searched": [
-        "AI revenue daily feed",
-        "TrustMRR startup profile",
-        "verified revenue case studies"
+        "market-research reports with filings (Rocket 10-K)",
+        "open-startup/revenue aggregators (Trends.vc)",
+        "communities (Reddit demand threads)",
+        "app-store revenue estimates (Appto)"
       ],
-      "score": 74.0,
-      "found_at": "2026-11-16T02:25:43.534390+00:00"
+      "score": 75.0,
+      "found_at": "2026-12-07T22:06:39.877194+00:00"
     },
     {
       "name": "Browser-Game Discovery and Pay-Per-Play Directory",
@@ -2295,6 +2134,28 @@
       "found_at": "2026-11-29T18:09:18.647640+00:00"
     },
     {
+      "name": "Privacy-first PDF table / bank-statement to Excel converter",
+      "field": "Document conversion / bookkeeping tools",
+      "summary": "Upload a PDF (invoices, bank statements, reports), extract tables to XLSX/CSV with layout preserved, processed locally or deleted after conversion, with per-bank/per-format parsers.",
+      "why_now": "Demand is huge and persistent: ~2.1M global monthly searches for 'pdf to excel' (US ~350K/yr, +33% YoY per KWS Trends), 'pdf to Excel conversion' work on Fiverr is a 551,363-listing category, and Excel-cleaning/PDF-to-Excel gig searches rose +210%/+153% (Fiverr 2026 index). Money proof: solo-built BankStatementConverter clears $16K/mo baseline and $38-40K/mo tax season at >95% margin despite free ChatGPT.",
+      "monetization": "Usage-tier subscriptions: $30/$60/$99 per month page plans (BankStatementConverter), freemium caps, API upsell; AcquirRadar estimates incumbent ~$40K/mo.",
+      "evidence": [
+        "https://www.jimmydecodes.com/en/cases/bankstatementconverter/",
+        "https://www.kwstrends.com/zh/keywords/us/pdf-to-excel",
+        "https://pushbuild.com/research/freelance-demand/",
+        "https://www.acquiradar.com/opportunities/ff57a953-1485-4ed8-812d-51d0c58c5a00",
+        "https://incbook.com/en-US/9-ai-services-small-businesses-are-buying-fastest-right-now/"
+      ],
+      "how_searched": [
+        "keyword/search-volume tools (KWS Trends)",
+        "freelance marketplaces (Upwork/Fiverr aggregates)",
+        "indie teardowns (Jimmy Decodes)",
+        "opportunity-intelligence sites (AcquirRadar)"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-07T22:06:42.251406+00:00"
+    },
+    {
       "name": "Shopify bulk variant-metafield editor with preview/undo",
       "field": "Ecommerce merchant tools",
       "summary": "A spreadsheet-style bulk editor for product AND variant metafields with diff preview, validation and one-click rollback, built as an installable free web tool.",
@@ -2397,6 +2258,28 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-06T23:34:28.611346+00:00"
+    },
+    {
+      "name": "Self-serve AI Agent Evaluation Harness (web)",
+      "field": "AI agent testing / MLOps",
+      "summary": "Paste an agent endpoint or connect an MCP/tool-using agent, run scenario and adversarial test suites, get pass/fail scorecards on tool use, hallucination and policy violations.",
+      "why_now": "Two agent-testing launches hit Product Hunt in one week (Rook for Agent Assurance #2 Dec 3 with 407 pts; PandaProbe #4 Dec 6), while capital floods the category: Patronus AI $50M Series B with revenue up 15x in a year, Arena $200M Series B at $3.1B on ~$100M ARR run-rate, Judgment Labs $32M, Galtea $3.2M + self-serve tier; EU AI Act validation duties add compliance pull.",
+      "monetization": "Enterprise eval SaaS (Arena $100M ARR run-rate June 2026; Galtea free trial → enterprise tiers); a lighter free web harness can upsell CI runs and compliance exports.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
+        "https://huntmonitor.co/month/2026-12/",
+        "https://techcrunch.com/2026/06/25/patronus-ai-lands-50m-to-build-digital-worlds-that-stress-test-ai-agents/",
+        "https://www.tmcnet.com/insight/arena-secures-200-million-as-ai-evaluation-expands-to-agent-behavior-mv0i1cnd",
+        "https://thenextweb.com/news/galtea-3-2m-ai-evaluation-platform"
+      ],
+      "how_searched": [
+        "launch site (Product Hunt daily/monthly)",
+        "news (TechCrunch, BusinessWire, TNW)",
+        "funding trackers",
+        "category landscape reports"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-07T22:06:58.788277+00:00"
     },
     {
       "name": "AI Stock Analysis / Trading Assistant",
@@ -2594,47 +2477,27 @@
       "found_at": "2026-11-28T11:49:18.358324+00:00"
     },
     {
-      "name": "Excel Formula Bot (Better Analyst)",
-      "field": "AI spreadsheet formula and data analysis",
-      "summary": "Turns plain-English requests into Excel and Google Sheets formulas, expanded into an AI data-analysis chat over uploaded files and connected sources.",
-      "why_now": "Viral Reddit and TikTok launch led to 1M+ users; founder reports about $23k per month early and about $42k per month by May 2025.",
-      "monetization": "Freemium with $2.99 to $80 per month plans; self-reported about $42k MRR, about $500k ARR, and about $21k profit in May 2023.",
+      "name": "Chat-native group expense splitter (no app install for friends)",
+      "field": "Social fintech / bill splitting",
+      "summary": "Add a bot to WhatsApp/Telegram/iMessage or open a link, type 'I paid $300 for Airbnb', AI records, splits (by person, item or receipt photo) and nudges settle-up - no Splitwise account needed.",
+      "why_now": "Product Hunt #4-5 launch 'finerd split' (Dec 4, 368 pts, 380 comments) shows the chat-native angle landing now; 'split pay' searches +300% in a year (Next Big Pulse #14); category fundamentals are huge - Splitwise 50M+ registered users, tricount users split EUR 16.4B in 2024, bill-splitting app market $1.8B in 2025 growing 11%/yr.",
+      "monetization": "Freemium Pro tiers (Splitwise Pro $3.99/mo; last known Splitwise ARR ~$25M; app-store grossing ~$270-320K per 30d), ads and settlement fees elsewhere in the market.",
       "evidence": [
-        "https://finance.yahoo.com/video/does-simple-website-23k-month-223242293.html",
-        "https://aiolum.com/story/formula-bot/",
-        "https://startupfounderstories.com/stories/david-bressler-formulabot-20k",
-        "https://buildr.news/issue-002"
+        "https://www.producthunt.com/products/finerd-split",
+        "https://nextbig.io/pulse/rankings",
+        "https://dataintelo.com/report/bill-splitting-apps-market",
+        "https://evenround.com/blog/every-expense-splitter-compared-2026",
+        "https://startupfounderstories.com/stories/jon-bittner-splitwise-expense-splitting"
       ],
       "how_searched": [
-        "Starter Story video",
-        "founder-story database",
-        "founder case study"
+        "launch site (Product Hunt)",
+        "search-trend tools (Next Big Pulse)",
+        "market-size reports",
+        "app-store revenue estimators (Outearn)",
+        "comparison reviews (EvenRound)"
       ],
-      "score": 70.0,
-      "found_at": "2026-11-16T02:25:44.436317+00:00"
-    },
-    {
-      "rank": 9,
-      "name": "Senja",
-      "category": "Testimonial collection and display",
-      "summary": "Testimonial collection and display platform with widgets, Wall of Love pages, and AI video testimonials.",
-      "why_now": "Arrfounder reports $90K MRR in March 2026 while bootstrapped, following earlier $1M+ ARR milestones.",
-      "monetization": "Freemium SaaS with paid widgets, video features, team access, and branding removal.",
-      "free_rebuild_angle": "Free testimonial collection page and embeddable wall; paid custom branding, video, and team workflows.",
-      "evidence": [
-        "https://arrfounder.com/news/senja-hits-90k-mrr",
-        "https://arrfounder.com/@helloitsolly",
-        "https://www.linkedin.com/posts/olivermeakings_buildinpublic-activity-7445017884021518336-ndWH",
-        "https://senja.io/"
-      ],
-      "how_searched": [
-        "ARR founder/announcement sweep",
-        "opened Arrfounder news",
-        "opened Arrfounder profile",
-        "opened product site"
-      ],
-      "score": 70.0,
-      "found_at": "2026-11-16T20:37:44.695502+00:00"
+      "score": 71.0,
+      "found_at": "2026-12-07T22:06:59.832723+00:00"
     },
     {
       "name": "Cross-AI Chat Search & Workspace",
@@ -2800,6 +2663,28 @@
       "found_at": "2026-12-06T23:34:28.757810+00:00"
     },
     {
+      "name": "KDP print-book formatter & print-rule checker (manuscript → print-ready files)",
+      "field": "Self-publishing / publishing tools",
+      "summary": "Import a manuscript, typeset to Amazon KDP trim/gutter/bleed/spine rules enforced by code, export interior PDF, full-wrap cover, Kindle EPUB and listing sheet with a pre-upload rule check.",
+      "why_now": "kdpbook.io (launched Sep 26, 2026) already shows $13,446 revenue/30d and $8,658 MRR across 287 subs, with +134.2% 30-day revenue growth on FindProMax - independent TrustMRR, ChartMRR and BizPeel readings agree; self-publishing demand keeps rising as KDP AI-disclosure rules make compliant file generation valuable.",
+      "monetization": "Credit freemium then $25/$49/$99 per month plans; ~$16 per 32-page picture book at Starter rates; 1 credit ≈ $0.01.",
+      "evidence": [
+        "https://trustmrr.com/startup/kdpbook",
+        "https://findpromax.com/en/rankings/growth",
+        "https://kdpbook.io/",
+        "https://chartmrr.com/startup/kdpbook",
+        "https://agentmoneylist.com/e/kdpbook/"
+      ],
+      "how_searched": [
+        "verified-revenue trackers (TrustMRR, ChartMRR)",
+        "growth rankings (FindProMax)",
+        "product site/pricing pages",
+        "curated stack directories (Agent Money List)"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-07T22:07:01.616084+00:00"
+    },
+    {
       "name": "AI guardrails / prompt-injection & output-safety checker",
       "field": "AI security",
       "summary": "A free web tool/API that scans prompts and model outputs for injection, jailbreaks, PII and policy violations before they ship, with an original rules engine.",
@@ -2855,26 +2740,6 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-06T07:40:42.916483+00:00"
-    },
-    {
-      "name": "Directify",
-      "field": "No-code directory website builder",
-      "summary": "Generates a vertical directory site from one sentence, with listings, SEO, custom domains, lead capture and monetization tools.",
-      "why_now": "Reached $50k ARR in September 2026 under a new owner, after recovering from a revenue dip during handover.",
-      "monetization": "$12 to $149 per month subscriptions plus customers' own listing and ad revenue; about $4-5k MRR, $50k ARR.",
-      "evidence": [
-        "https://www.soloez.com/weekly/soloez-164",
-        "https://arrfounder.com/news/directify-reaches-50k-arr",
-        "https://small-start.com/en/cases/global-directify-85k-acquisition/",
-        "https://www.starterstory.com/businesses/directify"
-      ],
-      "how_searched": [
-        "indie SaaS weekly newsletter",
-        "ARR milestone tracker",
-        "acquisition case study"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-16T02:25:45.655703+00:00"
     },
     {
       "name": "Competitor ad creative research from public ad libraries",
@@ -3037,6 +2902,30 @@
       "found_at": "2026-12-06T23:34:29.416776+00:00"
     },
     {
+      "name": "MCP Server Vetting Desk: permission-risk scanner + trust directory",
+      "field": "AI agent security / developer tools",
+      "summary": "Submit an MCP server URL or repo, get a permission and supply-chain risk report (tool poisoning, exfil paths, typosquats, malware), plus a searchable scored directory of vetted servers.",
+      "why_now": "'mcp server' broke onto Next Big's weekly rising list (week of Dec 7, 2026 - busiest week since 2023) and 'awesome mcp servers' was a >50x Google breakout; research scanned 69,104 MCP servers finding 12,522 real vulnerabilities plus three confirmed trojans, and directories are already monetizing traffic (MCP Market ~1.6M visits/mo with $29 expedited listings).",
+      "monetization": "Paid listing/boost fees ($29-$49 one-time submissions, Glama $49/mo boost) plus enterprise CI scanning subscriptions; directory ad/featured slots.",
+      "evidence": [
+        "https://nextbig.io/weekly/2026-12-07",
+        "https://github.com/punkpeye/awesome-mcp-servers",
+        "https://agentlaun.ch/directories/mcp-registries/",
+        "https://pickaplugin.com/guides/where-to-submit-mcp-server",
+        "https://www.politesi.polimi.it/bitstream/10589/260118/8/How__In_secure_Are_MCP_Servers__A_Large_Scale_Security_Analysis_of_the_MCP_Ecosystem.pdf",
+        "https://arxiv.org/html/2604.01905v2",
+        "https://www.synscribe.com/agentic-discovery/ai-agent-registries-and-directories"
+      ],
+      "how_searched": [
+        "search-trend tools (Next Big weekly)",
+        "code-hosting popularity (GitHub stars)",
+        "directory traffic comparisons",
+        "academic security papers (arXiv/polisensi)"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-07T22:07:04.449197+00:00"
+    },
+    {
       "name": "Lightweight free AI music generator web tool",
       "field": "AI media generation",
       "summary": "No-sign-up, limited-free-credit song/beat generator from text or lyrics, differentiated on speed, no watermark and export rather than competing head-on with Suno.",
@@ -3115,28 +3004,6 @@
       ],
       "score": 67.0,
       "found_at": "2026-11-25T13:15:52.989357+00:00"
-    },
-    {
-      "rank": 10,
-      "name": "Lannis",
-      "category": "AI accounting for freelancers",
-      "summary": "WhatsApp-based AI accountant for Argentine freelancers and small businesses, covering tax guidance, invoicing, and payment integrations.",
-      "why_now": "iProUP reported about 4,000 active individuals and 150 SMBs, with a projection of $800K annual revenue.",
-      "monetization": "Monthly subscription plus premium tax filings and advisory.",
-      "free_rebuild_angle": "Free tax calendar and ARCA/monotributo checklists; paid filing automation and advisory workflows.",
-      "evidence": [
-        "https://www.iproup.com/innovacion/60538-crearon-el-primer-contador-con-ia-para-freelancers-y-preven-facturar-us800-mil-en-un-ano",
-        "https://www.lannis.ai/",
-        "https://www.cronista.com/economia-politica/como-la-inteligencia-artificial-ya-simplifica-la-liquidacion-de-impuestos-y-agiliza-tiempos/"
-      ],
-      "how_searched": [
-        "Latin America startup press sweep",
-        "opened iProUP",
-        "opened product site",
-        "opened Cronista context"
-      ],
-      "score": 66.0,
-      "found_at": "2026-11-16T20:37:45.101334+00:00"
     },
     {
       "name": "Verified Revenue Leaderboard & Micro-Startup Marketplace",
@@ -3243,6 +3110,25 @@
       "found_at": "2026-12-06T23:34:30.452573+00:00"
     },
     {
+      "name": "Programmatic SEO landing-page generator from a dataset",
+      "field": "SEO / marketing tools",
+      "summary": "Upload a structured dataset (locations, use-cases, comparisons), generate thousands of unique optimized landing pages with templates, internal linking and indexation controls.",
+      "why_now": "Distribb posted the fastest 30-day growth in the verified AI-SEO pool above $25K (+60.5% to ~$27K/30d, 201 subs), independently confirmed at +59% on Realo; 'ai seo' searches +61% YoY (Next Big Pulse) while 71% of verified indie AI-SEO revenue now comes from AI-search visibility work.",
+      "monetization": "SaaS subscriptions: Distribb ~$118 ARPU across 201 active subs at ~$27K/30d; agency tiers.",
+      "evidence": [
+        "https://oddig.com/signals/ai-seo-aeo-tools",
+        "https://tryrealo.com/fastest-growing-startups",
+        "https://nextbig.io/pulse/rankings"
+      ],
+      "how_searched": [
+        "category revenue pools (ODDIG/TrustMRR)",
+        "startup growth radars (Realo)",
+        "search-trend tools (Next Big Pulse)"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-07T22:07:05.666662+00:00"
+    },
+    {
       "name": "Dual-subtitle language-learning web tool",
       "field": "Education / language learning",
       "summary": "A web player/extension that overlays two subtitle lines on YouTube/Netflix-style video with hover translation and saved vocabulary, in a new design and name.",
@@ -3283,6 +3169,28 @@
       ],
       "score": 65.0,
       "found_at": "2026-11-20T11:51:51.370155+00:00"
+    },
+    {
+      "name": "Ticket resale sell-or-hold price tracker",
+      "field": "Live events / secondary ticketing",
+      "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
+      "why_now": "TixSight launched on Product Hunt Dec 6, 2026 and a whole tool cohort is active (Eventory, Ticker with 631,507 completed-sale records, SeatData, NeedATicket hourly indexes); FTC all-in pricing rules and volatile post-2025 resale curves make timing tools necessary - median resale prices swing 2-3x by window.",
+      "monetization": "Paid subscriptions with real price points: TixSight Core $99/Pro $199/Broker $349 per month; Eventory Monitors EUR 138-960/mo and seats EUR 27-68/mo.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
+        "https://tixsight.com/terms",
+        "https://eventory.ai/for/ticket-brokers",
+        "https://findticker.com/ticket-broker-pricing-tool",
+        "https://needaticket.net/data"
+      ],
+      "how_searched": [
+        "launch site (Product Hunt)",
+        "vendor pricing/terms pages",
+        "market-data products (Ticker, NeedATicket)",
+        "industry news/pricing-rule explainers"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-07T22:07:07.498438+00:00"
     },
     {
       "name": "Zero-Friction Visual Proofing & Sign-off",
@@ -3523,6 +3431,28 @@
       "found_at": "2026-12-06T17:13:16.219640+00:00"
     },
     {
+      "name": "Product-link → signed influencer campaign runner",
+      "field": "Creator marketing / influencer SaaS",
+      "summary": "Paste a product URL, AI drafts the brief, discovers matching creators, generates personalized outreach, contracts and payment tracking in one workflow.",
+      "why_now": "hiCreator took Product Hunt's December 2026 #1 (Dec 3, 485 pts, 532 comments) - the biggest launch of the month - promising 'one brief, AI sources and signs creators'; Fiverr's 2026 index shows AI UGC ad searches +265% and video & animation AI demand +278%, with creator-led growth the default playbook for DTC brands.",
+      "monetization": "Credit-based pay-per-action pricing (hiCreator charges per match run/email lookup, free tier start); category platforms price at agency scale - revenue for hiCreator itself is null (not publicly verified).",
+      "evidence": [
+        "https://huntmonitor.co/month/2026-12/",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://hicreator.ai",
+        "https://www.fiverr.com/news/business-trends-index-ai-2026",
+        "https://ventureaix.com/p/gigs-of-the-week-3-ai-services-small-businesses-pay-for-right-now"
+      ],
+      "how_searched": [
+        "launch site (Product Hunt monthly/daily)",
+        "product site (full fetch)",
+        "marketplace demand indices (Fiverr)",
+        "gig-economy roundups"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-07T22:07:08.615139+00:00"
+    },
+    {
       "name": "Notes/meeting-to-designed-slides web tool",
       "field": "Productivity / presentations",
       "summary": "Paste rough notes or a transcript, review an outline, then generate and hand-tune designed slides with editable export — an original clone of the idea only.",
@@ -3733,6 +3663,24 @@
       "found_at": "2026-12-06T23:34:32.696660+00:00"
     },
     {
+      "name": "In-app affiliate/referral program builder",
+      "field": "SaaS growth / affiliate marketing",
+      "summary": "Drop a snippet or widget into your app to sign users up as affiliates, track referrals, attribute revenue and pay out - without building a partner platform.",
+      "why_now": "Refgrow 3.0 ('turn your users into affiliates, inside your app') is climbing Product Hunt Week 50 (Dec 7-13), while Shopify's affiliate category is entrenched and growing: UpPromote runs on 51,458 stores and GOAFFPRO on 40,914, both still adding stores weekly per Shoplist/StoreCensus.",
+      "monetization": "SaaS plans plus take-rate on referred revenue; comparable Shopify apps monetize via monthly subscriptions across tens of thousands of stores (specific Refgrow revenue is null).",
+      "evidence": [
+        "https://www.producthunt.com/feed",
+        "https://shoplist.co/shopify-apps/rankings/top",
+        "https://www.storecensus.com/stats/most-popular-shopify-apps"
+      ],
+      "how_searched": [
+        "launch site (Product Hunt feed)",
+        "app-store install trackers (Shoplist, StoreCensus)"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-07T22:07:09.123558+00:00"
+    },
+    {
       "name": "Fastlane",
       "field": "AI short-form video marketing",
       "summary": "AI tool that turns a product website into thousands of Tinder-style short-form videos and schedules them to TikTok, Instagram and YouTube.",
@@ -3937,6 +3885,25 @@
       ],
       "score": 57.3,
       "found_at": "2026-12-06T17:13:16.951285+00:00"
+    },
+    {
+      "name": "ATS resume tailoring & parse-check tool",
+      "field": "Job search tools",
+      "summary": "Paste a resume plus a job description, get an ATS-parse check, keyword gap list and tailored rewrite that keeps formatting machine-readable.",
+      "why_now": "Multiple ATS resume products show sharp verified 30-day revenue growth at once on FindProMax (ats resume builder +500%, AyeHigh +620%, ATSPrep +135.8%), and resume/job-tailoring remains a top freelance-adjacent job-search spend as AI applications flood ATS systems.",
+      "monetization": "Low-ticket subscriptions: observed tools range roughly $18-$125 MRR with fast percentage growth; freemium free scan → paid rewrite is the standard ladder (individual product revenue remains small).",
+      "evidence": [
+        "https://findpromax.com/en/rankings/growth",
+        "https://pushbuild.com/research/freelance-demand/",
+        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026"
+      ],
+      "how_searched": [
+        "growth/revenue rankings (FindProMax TrustMRR)",
+        "freelance job-post aggregates (Pushbuild)",
+        "skills-demand writeups (Upwork/Fiverr data)"
+      ],
+      "score": 57.0,
+      "found_at": "2026-12-07T22:07:13.270184+00:00"
     },
     {
       "name": "ParakeetAI",
@@ -4220,26 +4187,6 @@
       ],
       "score": 55.0,
       "found_at": "2026-11-19T21:41:46.710863+00:00"
-    },
-    {
-      "rank": 3,
-      "name": "GeoSports",
-      "category": "Daily sports-geography game",
-      "summary": "Browser sports-geography game that turned a weekend build into a recurring daily habit with spin-off game variants.",
-      "why_now": "Founder interview reports about $40K/month, several spin-off games, and two national-TV features, showing high revenue relative to build cost.",
-      "monetization": "Programmatic/display ads plus optional premium play and sponsored daily challenges.",
-      "free_rebuild_angle": "Free daily sports-geography challenge with shareable results, leaderboards, and sponsor slots.",
-      "evidence": [
-        "https://viewrankai.com/tools/youtube-transcript/s9aLA4IOSZE.txt",
-        "https://www.starterstory.com/businesses/geosports"
-      ],
-      "how_searched": [
-        "Starter Story/YouTube transcript sweep",
-        "opened interview transcript",
-        "opened business profile"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-16T20:37:39.637679+00:00"
     },
     {
       "name": "GoMotion AI",
