@@ -1,8 +1,7 @@
 name: MDM1 Office — AI task worker
 
+# Manual only: office-relay was deleted on 2026-12-06; restore the schedule if it is redeployed.
 on:
-  schedule:
-    - cron: '17,47 * * * *'
   workflow_dispatch:
 
 permissions:
