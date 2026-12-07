@@ -1,4 +1,5 @@
 name: My-imagination Free Research Cycle
+# runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
   schedule:
