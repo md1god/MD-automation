@@ -1,0 +1,177 @@
+name: My-imagination Free Research Cycle
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/my-imagination-cycle.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: my-imagination-free-research-cycle
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    steps:
+      - name: Checkout automation repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+
+      - name: Checkout My-imagination source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: md1god/My-imagination
+          path: my-imagination
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Install stable Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+
+      - name: Cache Rust build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: my-imagination -> target
+
+      - name: Install the existing OpenCode CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install -g opencode-ai@1.19.4
+          if ! command -v opencode >/dev/null 2>&1; then
+            npm install -g --allow-scripts=opencode-ai opencode-ai@1.19.4
+          fi
+          opencode --version
+
+      - name: Verify and build My-imagination
+        working-directory: my-imagination
+        run: |
+          set -euo pipefail
+          cargo fmt --all --check
+          cargo test --locked
+          cargo build --release --locked
+
+      - name: Run one bounded free research cycle
+        shell: bash
+        env:
+          # These are the pre-existing secrets of MD-automation, not new
+          # secrets in My-imagination. OpenRouter is optional.
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
+          MD1_PROVIDER: opencode-cli
+          MD1_MAX_CALLS_PER_CYCLE: "1"
+          MD1_MAX_SEARCHES_PER_CYCLE: "3"
+          MD1_MAX_TOKENS: "4096"
+          MD1_TIMEOUT_SECS: "150"
+          MD1_MAX_RETRIES: "0"
+          MD1_DAILY_TOKEN_BUDGET: "12000"
+          OPENCODE_ENABLE_EXA: "1"
+          RUST_BACKTRACE: "0"
+        run: |
+          set -euo pipefail
+          mkdir -p md1_imagination_state
+          cd md1_imagination_state
+          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" organism run 1
+
+      - name: Validate persistent research state
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, re, sys
+
+          root = "md1_imagination_state/organism"
+          limits = {
+              "state.json": 1_000_000,
+              "episodes.jsonl": 10_000_000,
+              "knowledge.jsonl": 10_000_000,
+          }
+          secret_patterns = [
+              re.compile(r"sk-ant-[A-Za-z0-9_-]{8,}"),
+              re.compile(r"sk-or-v1-[A-Za-z0-9_-]{8,}"),
+              re.compile(r"gh[pousr]_[A-Za-z0-9_]{20,}"),
+              re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
+          ]
+
+          def fail(message):
+              print("::error::" + message)
+              raise SystemExit(1)
+
+          for name, limit in limits.items():
+              path = os.path.join(root, name)
+              if os.path.islink(path) or not os.path.isfile(path):
+                  fail(name + " is missing or not a regular file")
+              if os.path.getsize(path) > limit:
+                  fail(name + " exceeds its size limit")
+
+          try:
+              state = json.load(open(os.path.join(root, "state.json"), encoding="utf-8"))
+          except Exception as exc:
+              fail("state.json is invalid: " + str(exc))
+          if not isinstance(state.get("cycles"), int) or state["cycles"] < 0:
+              fail("state.json has an invalid cycle counter")
+
+          episode_count = 0
+          with open(os.path.join(root, "episodes.jsonl"), encoding="utf-8") as handle:
+              for line_number, line in enumerate(handle, 1):
+                  if not line.strip():
+                      continue
+                  try:
+                      json.loads(line)
+                  except Exception as exc:
+                      fail("episodes.jsonl line " + str(line_number) + " is invalid: " + str(exc))
+                  episode_count += 1
+
+          knowledge_count = 0
+          with open(os.path.join(root, "knowledge.jsonl"), encoding="utf-8") as handle:
+              for line_number, line in enumerate(handle, 1):
+                  if not line.strip():
+                      continue
+                  try:
+                      item = json.loads(line)
+                  except Exception as exc:
+                      fail("knowledge.jsonl line " + str(line_number) + " is invalid: " + str(exc))
+                  if not isinstance(item, dict) or not item.get("id") or not item.get("claim"):
+                      fail("knowledge.jsonl line " + str(line_number) + " lacks id/claim")
+                  confidence = item.get("confidence")
+                  if not isinstance(confidence, (int, float)) or isinstance(confidence, bool) or not 0 <= confidence <= 1:
+                      fail("knowledge.jsonl line " + str(line_number) + " has invalid confidence")
+                  knowledge_count += 1
+
+          for name in limits:
+              text = open(os.path.join(root, name), encoding="utf-8").read()
+              if any(pattern.search(text) for pattern in secret_patterns):
+                  fail(name + " appears to contain a secret; refusing to persist")
+
+          print("State validation passed: cycles=" + str(state["cycles"]) +
+                ", episodes=" + str(episode_count) +
+                ", knowledge_records=" + str(knowledge_count))
+          PY
+
+      - name: Persist only My-imagination's state in this automation repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "MD1 Research Bot"
+          git config user.email "action@github.com"
+          git add --             md1_imagination_state/organism/state.json             md1_imagination_state/organism/episodes.jsonl             md1_imagination_state/organism/knowledge.jsonl
+          if git diff --cached --quiet; then
+            echo "No state changes to persist."
+            exit 0
+          fi
+          git diff --cached --check
+          git commit -m "my-imagination: persist research state [skip ci]"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
