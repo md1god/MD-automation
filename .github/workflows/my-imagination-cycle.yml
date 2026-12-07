@@ -51,6 +51,19 @@ jobs:
           npm install -g @opencode/cli@2.4.5
           opencode --version
 
+      - name: Inspect available OpenCode models (catalogue only)
+        shell: bash
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
+        run: |
+          set -uo pipefail
+          echo "OpenCode CLI version:"
+          opencode --version
+          echo "Refreshing/listing OpenCode models (no inference request):"
+          opencode models --refresh || echo "::warning::OpenCode model refresh failed"
+          opencode models opencode || echo "::warning::OpenCode model listing failed"
+          opencode models opencode-go || echo "::notice::No separate opencode-go model list"
+
       - name: Verify and build My-imagination
         working-directory: my-imagination
         run: |
