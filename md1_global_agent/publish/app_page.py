@@ -123,7 +123,7 @@ def _extract(text: str, slug: str) -> dict:
         return m.group(1).strip() if m else ""
     faq = parse_faq(_section(text, "FAQ", "END"))
     return {"slug": slug, "title": head("TITLE")[:90], "h1": head("H1")[:80], "description": head("DESCRIPTION")[:200],
-            "body_html": _section(text, "BODY", "CSS"), "css": _section(text, "CSS", "JS"),
+            "body_html": re.sub(r"<!--.*?-->", "", _section(text, "BODY", "CSS"), flags=re.S), "css": _section(text, "CSS", "JS"),
             "script_js": _section(text, "JS", "FAQ"), "faq": faq[:5]}
 
 

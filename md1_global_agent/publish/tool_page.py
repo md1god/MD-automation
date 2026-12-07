@@ -16,6 +16,7 @@ import requests
 
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
 from publish import brand, js_repair, naming
+from publish.app_page import strip_lang_label
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
 TOOL_WORKFLOW = "trend-pages.yml"
@@ -152,6 +153,8 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 3, deadline: float = 
             continue
         spec["slug"] = slug
         spec["h1"] = brand.chosen(slug, spec.get("description") or idea, complete, llm, deadline)     # short expressive English name, reviewed + unique
+        if "arabic" not in slug:
+            strip_lang_label(spec)      # drop the filler "in Arabic" instead of losing the whole tool
         feedback = check(spec)
         if not feedback:
             return spec, provider, ""
