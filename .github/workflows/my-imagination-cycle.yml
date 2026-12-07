@@ -1,5 +1,5 @@
 name: My-imagination Free Research Cycle
-# model/tool path revision: free OpenRouter routed through OpenCode CLI
+# model/tool path revision: require websearch + webfetch before JSON output
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
