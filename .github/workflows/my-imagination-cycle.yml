@@ -180,11 +180,11 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
           MD1_PROVIDER: opencode-cli
           # Pin the research worker to a currently listed zero-price, tool-capable model.
-          MD1_MODEL: "opencode/deepseek-v4.1-flash-free"
+          MD1_MODEL: "openrouter/nvidia/nemotron-3.5-lightning:free"
           MD1_MAX_CALLS_PER_CYCLE: "1"
           MD1_MAX_SEARCHES_PER_CYCLE: "3"
           # Two distinct OpenCode free-tier verifier models; gateway checks zero pricing before use.
-          MD1_VERIFIER_MODELS: "opencode/hy4-flash-free,opencode/mimo-v2.6-flash-free"
+          MD1_VERIFIER_MODELS: "openrouter/google/gemma-4-26b-a4b-it:free,openrouter/nvidia/nemotron-3.5-super-vl:free"
           MD1_EXPERIMENT_ID: ${{ github.event.inputs.experiment_id || '' }}
           MD1_EXPERIMENT_GROUP: ${{ github.event.inputs.experiment_id && github.event.inputs.experiment_group || '' }}
           MD1_MAX_TOKENS: "4096"
