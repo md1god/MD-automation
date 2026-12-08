@@ -201,7 +201,12 @@ jobs:
           before_cycles="$(python3 -c 'import json; p="md1_imagination_state/organism/state.json"; print(json.load(open(p))["cycles"] if __import__("os").path.exists(p) else 0)')"
           echo "MD1_EXPECTED_CYCLE=$((before_cycles + 1))" >> "$GITHUB_ENV"
           cd md1_imagination_state
-          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" organism run 1
+          cycle_status=0
+          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" organism run 1 || cycle_status=$?
+          echo "MD1_CYCLE_EXIT_STATUS=$cycle_status" >> "$GITHUB_ENV"
+          if [[ "$cycle_status" -ne 0 ]]; then
+            echo "::warning::Research provider failed or rate-limited (exit $cycle_status); the next state validator decides whether a truthful offline cycle can be persisted."
+          fi
 
       - name: Validate persistent research state
         shell: bash
