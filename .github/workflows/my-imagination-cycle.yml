@@ -1,5 +1,5 @@
 name: My-imagination Free Research Cycle
-# model/tool path revision: primary research agent, web-only tools, experiment samples and persisted workspace/self-model
+# model/tool path revision: primary research agent loaded from per-run OpenCode V2 opencode.json workspace
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
