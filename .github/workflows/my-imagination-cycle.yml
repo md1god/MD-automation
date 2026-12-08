@@ -4,10 +4,6 @@ name: My-imagination Free Research Cycle
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/my-imagination-cycle.yml"
   schedule:
     # Run once after the OpenRouter free-tier daily reset (00:00 UTC).
     - cron: "17 3 * * *"
