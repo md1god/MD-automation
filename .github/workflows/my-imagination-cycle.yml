@@ -183,7 +183,7 @@ jobs:
           MD1_MODEL: "openrouter/nvidia/nemotron-3.5-lightning:free"
           MD1_MAX_CALLS_PER_CYCLE: "1"
           MD1_MAX_SEARCHES_PER_CYCLE: "3"
-          # Two distinct OpenCode free-tier verifier models; gateway checks zero pricing before use.
+          # Two distinct OpenRouter :free verifier models; explicit IDs bypass the auto top-four shortlist only after live catalogue validation.
           MD1_VERIFIER_MODELS: "openrouter/google/gemma-4-26b-a4b-it:free,openrouter/nvidia/nemotron-3.5-super-vl:free"
           MD1_EXPERIMENT_ID: ${{ github.event.inputs.experiment_id || '' }}
           MD1_EXPERIMENT_GROUP: ${{ github.event.inputs.experiment_id && github.event.inputs.experiment_group || '' }}
