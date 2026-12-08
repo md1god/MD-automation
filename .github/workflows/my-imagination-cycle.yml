@@ -1,5 +1,5 @@
 name: My-imagination Free Research Cycle
-# model/tool path revision: custom primary research agent with web-only permissions and optional experiments
+# model/tool path revision: primary research agent, web-only tools, experiment samples and persisted workspace/self-model
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
@@ -129,7 +129,7 @@ jobs:
           BASELINE_MODEL: ${{ github.event.inputs.baseline_model }}
           CANDIDATE_MODEL: ${{ github.event.inputs.candidate_model }}
           EXPERIMENT_HYPOTHESIS: ${{ github.event.inputs.experiment_hypothesis }}
-          SPEC_PATH: md1_imagination_state/organism/experiments/${{ github.event.inputs.experiment_id }}.json
+          SPEC_PATH: organism/experiments/${{ github.event.inputs.experiment_id }}.json
         run: |
           set -euo pipefail
           if [[ ! "$EXPERIMENT_ID" =~ ^[a-z0-9_-]{1,48}$ ]]; then
