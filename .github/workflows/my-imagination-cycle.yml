@@ -444,11 +444,13 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
           MD1_PROVIDER: opencode-cli
           MD1_MODEL: "openrouter/nvidia/nemotron-3.5-lightning:free"
-          MD1_TIMEOUT_SECS: "90"
+          # Allow OpenCode to return a provider quota response instead of killing it at 90s.
+          # The shared queue deadline covers up to four 150s waves of five workers.
+          MD1_TIMEOUT_SECS: "150"
           MD1_MAX_RETRIES: "0"
           MD1_MAX_TOKENS: "1024"
           MD1_MAX_PARALLEL_AGENTS: "5"
-          MD1_AGENT_TIMEOUT_SECS: "90"
+          MD1_AGENT_TIMEOUT_SECS: "660"
           MD1_AGENT_MAX_RETRIES: "0"
         run: |
           set -euo pipefail

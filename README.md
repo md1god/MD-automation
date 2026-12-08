@@ -139,3 +139,7 @@ The resumable worker scheduler now prioritizes agents with no prior attempt for 
 ## Manual worker-batch default — 2026-12-08
 
 The `workflow_dispatch` input `run_agents` is enabled by default. The workflow now treats an omitted/empty input as enabled and skips the 20-worker batch only when the caller explicitly selects `false`. The same condition is used by the ledger validator, so a default manual dispatch cannot silently skip both execution and validation. This repairs a real run-39 observation: the research cycle and state persistence succeeded, but both worker steps were skipped. The cycle itself was `offline-discovery` after OpenRouter returned HTTP 429 (`free-models-per-day`, remaining=0); it created no externally sourced evidence. The workflow edit is committed to `main`; post-change Actions verification is still pending.
+
+### Worker batch timeout and quota handling
+
+The daily worker job has a 12-minute step limit, a 660-second shared queue deadline, and a 150-second per-provider-call timeout. This separation prevents a single 90-second batch deadline from cancelling the remaining queue while still bounding each OpenCode call. My-imagination now trips a shared circuit breaker when a worker reports an explicit daily free-tier quota exhaustion; queued tasks are checkpointed as cancelled rather than repeatedly calling an exhausted provider. The workflow may still finish successfully with zero successful workers when the ledger is valid; inspect the success/error/cancelled counts before interpreting a green run as useful model work.
