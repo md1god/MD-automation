@@ -252,10 +252,32 @@ jobs:
               if path.stat().st_size > limit:
                   fail(name + " exceeds its size limit")
 
-          for optional in ("knowledge.jsonl.bak", "self_model.json.bak"):
+          for optional in ("knowledge.jsonl.bak", "self_model.json.bak", "predictions.jsonl"):
               path = root / optional
               if path.exists() and (path.is_symlink() or not path.is_file() or path.stat().st_size > 10_000_000):
-                  fail(optional + " is not a safe regular backup file")
+                  fail(optional + " is not a safe regular state file")
+          prediction_path = root / "predictions.jsonl"
+          if prediction_path.exists():
+              prediction_cycles = set()
+              with prediction_path.open(encoding="utf-8") as handle:
+                  for line_number, line in enumerate(handle, 1):
+                      if not line.strip():
+                          continue
+                      try:
+                          item = json.loads(line)
+                      except Exception as exc:
+                          fail("predictions.jsonl line " + str(line_number) + " is invalid: " + str(exc))
+                      cycle = item.get("cycle")
+                      predicted = item.get("predicted")
+                      outcome = item.get("outcome")
+                      history_len = item.get("history_len")
+                      if not isinstance(cycle, int) or cycle < 1 or cycle in prediction_cycles:
+                          fail("predictions.jsonl has an invalid or duplicate cycle")
+                      if not isinstance(predicted, (int, float)) or isinstance(predicted, bool) or not 0 <= predicted <= 1:
+                          fail("predictions.jsonl has an invalid probability")
+                      if not isinstance(outcome, bool) or not isinstance(history_len, int) or history_len < 0:
+                          fail("predictions.jsonl has an invalid outcome/history_len")
+                      prediction_cycles.add(cycle)
 
           try:
               state = json.loads((root / "state.json").read_text(encoding="utf-8"))
@@ -529,7 +551,7 @@ jobs:
             md1_imagination_state/organism/knowledge.jsonl \
             md1_imagination_state/organism/workspace.jsonl \
             md1_imagination_state/organism/self_model.json
-          for optional in knowledge.jsonl.bak self_model.json.bak agent_runs.jsonl agent_runs_summary.json; do
+          for optional in knowledge.jsonl.bak self_model.json.bak predictions.jsonl agent_runs.jsonl agent_runs_summary.json; do
             if [[ -f "md1_imagination_state/organism/$optional" ]]; then
               git add -- "md1_imagination_state/organism/$optional"
             fi

@@ -143,3 +143,8 @@ The `workflow_dispatch` input `run_agents` is enabled by default. The workflow n
 ### Worker batch timeout and quota handling
 
 The daily worker job has a 12-minute step limit, a 660-second shared queue deadline, and a 150-second per-provider-call timeout. This separation prevents a single 90-second batch deadline from cancelling the remaining queue while still bounding each OpenCode call. My-imagination now trips a shared circuit breaker when a worker reports an explicit daily free-tier quota exhaustion; queued tasks are checkpointed as cancelled rather than repeatedly calling an exhausted provider. The workflow may still finish successfully with zero successful workers when the ledger is valid; inspect the success/error/cancelled counts before interpreting a green run as useful model work.
+
+
+### Prediction ledger persistence
+
+The research runner now validates and persists organism/predictions.jsonl alongside the other organism state. Each record must have a unique positive cycle number, a finite probability in [0,1], a boolean observed outcome, and a non-negative history length. The file remains optional for offline cycles that have not produced a cloud forecast yet; when present, it is size-bounded and checked for malformed records before persistence.
