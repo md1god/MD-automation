@@ -299,7 +299,7 @@ jobs:
 
           discovery_time = latest_discovery.get("timestamp_unix")
           newly_sourced = any(
-              item.get("created_at") == discovery_time
+              item.get("updated_at") == discovery_time
               and isinstance(item.get("evidence"), list)
               and bool(item.get("evidence"))
               and isinstance(item.get("source_url"), str)
@@ -340,7 +340,7 @@ jobs:
                   fail("experiment sample claims accepted quotations without persisted source evidence")
               if sample.get("accepted_quotes", 0) == 0:
                   for item in knowledge:
-                      if item.get("created_at") == discovery_time and item.get("verification_status") in ("supported", "partially_supported"):
+                      if item.get("updated_at") == discovery_time and item.get("verification_status") in ("supported", "partially_supported"):
                           fail("unsourced experiment output was marked as supported")
               print("Experiment observation validated as a measurement, not as verified research evidence.")
           else:
@@ -351,6 +351,7 @@ jobs:
               if not counts or int(counts.group(1)) < 1 or int(counts.group(2)) < 1:
                   fail("latest cycle did not prove both web-search results and fetched pages")
               if not newly_sourced:
+                  print("::notice::Evidence diagnostics: " + provenance[:900])
                   fail("latest cycle has no quotation-backed HTTPS evidence in semantic memory; refusing to persist")
 
           for path in (root / "state.json", root / "episodes.jsonl", root / "knowledge.jsonl", root / "workspace.jsonl", root / "self_model.json"):
