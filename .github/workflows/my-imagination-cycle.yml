@@ -186,7 +186,9 @@ jobs:
           MD1_MAX_TOKENS: "4096"
           MD1_TIMEOUT_SECS: "150"
           MD1_MAX_RETRIES: "0"
-          MD1_DAILY_TOKEN_BUDGET: "12000"
+          # Higher operational ceiling to avoid stopping after the persisted 34k-token day total.
+          # The gateway still rejects every model without confirmed zero input/output pricing.
+          MD1_DAILY_TOKEN_BUDGET: "100000"
           RUST_BACKTRACE: "0"
         run: |
           set -euo pipefail
