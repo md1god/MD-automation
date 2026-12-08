@@ -116,3 +116,8 @@ node --check page-generator/build-pages.js
 | `LEDGER_SALT` (اختياري) | تقوية هاش سجل منع التكرار |
 
 إعادة بناء كود مشاريع خارجية ليست مفعّلة تلقائيًا: الوكيل يولد خطة فقط ولا يشغّل كودًا غير موثوق داخل GitHub Actions.
+
+
+## My-imagination workflow validation note — 2026-12-08
+
+The `my-imagination-cycle.yml` workflow now captures the CLI output and handles the Rust episode ledger's intentional duplicate suppression for identical `offline-discovery` cycles. The validator accepts that fallback only when the exact deduplication message is present, the cycle command exits successfully, the cycle counter advances exactly once, and a previous offline-discovery episode exists. It does not weaken evidence provenance, quotation matching, semantic-verifier, experiment, backup, or secret-scanning checks. OpenRouter HTTP 429/free-model quota exhaustion remains an expected provider limitation; offline cycles are operational continuity and are never reported as externally sourced research.
