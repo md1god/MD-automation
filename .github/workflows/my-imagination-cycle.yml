@@ -43,10 +43,6 @@ on:
         description: "Preregistered hypothesis"
         required: false
         type: string
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/my-imagination-cycle.yml"
 
 permissions:
   contents: write
