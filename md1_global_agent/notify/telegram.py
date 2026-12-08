@@ -196,7 +196,10 @@ def daily_report(config, opportunities, report, plan_id, provider, plan_error, p
     for pid, outcome in (retried or []):
         if outcome["state"] == "published":
             lines.append(f"♻️ إعادة محاولة ناجحة لفرصة {pid}: {outcome['url']}")
-    if plan_id:
+    if plan_id and publish and publish["state"] == "duplicate":
+        lines += [f"⏭️ فرصة {plan_id} منشورة من قبل: {publish['url']} (لا نشر ولا ترويج جديد)",
+                  "تفاصيل المصدر تصلك في رسالة خاصة منفصلة."]
+    elif plan_id:
         lines.append(f"الخطة: فرصة {plan_id} (النموذج: {provider})")
         if publish and publish["state"] == "published":
             langs = ", ".join((page or {}).get("languages", []))
