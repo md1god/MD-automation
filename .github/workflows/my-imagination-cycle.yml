@@ -4,7 +4,8 @@ name: My-imagination Free Research Cycle
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    # Run once after the OpenRouter free-tier daily reset (00:00 UTC).
+    - cron: "17 3 * * *"
   workflow_dispatch:
     inputs:
       experiment_id:
