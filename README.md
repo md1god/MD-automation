@@ -121,3 +121,8 @@ node --check page-generator/build-pages.js
 ## My-imagination workflow validation note — 2026-12-08
 
 The `my-imagination-cycle.yml` workflow now captures the CLI output and handles the Rust episode ledger's intentional duplicate suppression for identical `offline-discovery` cycles. The validator accepts that fallback only when the exact deduplication message is present, the cycle command exits successfully, the cycle counter advances exactly once, and a previous offline-discovery episode exists. It does not weaken evidence provenance, quotation matching, semantic-verifier, experiment, backup, or secret-scanning checks. OpenRouter HTTP 429/free-model quota exhaustion remains an expected provider limitation; offline cycles are operational continuity and are never reported as externally sourced research.
+
+
+## Post-repair verification — 2026-12-08
+
+Companion workflow run #38 completed successfully: Rust build, organism cycle, state validation, and persistence all passed. The cycle was `offline-discovery` because OpenRouter returned HTTP 429 with the daily free-model quota exhausted; no external research evidence is claimed. The validated state contained 8 cycles, 16 episodes, 19 knowledge records, and 6 workspace decisions. The temporary push-only smoke-test trigger has been removed; the workflow is back to scheduled and manual-dispatch triggers. Run #38 did not execute the worker batch because it was a push smoke test. The exact duplicate-offline fallback still needs a dedicated test because #38 followed the normal offline-discovery path.
