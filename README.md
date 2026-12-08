@@ -134,3 +134,8 @@ The research workflow now rejects duplicate agent IDs within a batch and indepen
 
 
 The resumable worker scheduler now prioritizes agents with no prior attempt for the selected goal before retrying failed/cancelled workers. This prevents a persistent provider quota outage in the first batch from starving later agent IDs. The first pass advances through all 99 roles; retries begin once every role has been attempted at least once.
+
+
+## Manual worker-batch default — 2026-12-08
+
+The `workflow_dispatch` input `run_agents` is enabled by default. The workflow now treats an omitted/empty input as enabled and skips the 20-worker batch only when the caller explicitly selects `false`. The same condition is used by the ledger validator, so a default manual dispatch cannot silently skip both execution and validation. This repairs a real run-39 observation: the research cycle and state persistence succeeded, but both worker steps were skipped. The cycle itself was `offline-discovery` after OpenRouter returned HTTP 429 (`free-models-per-day`, remaining=0); it created no externally sourced evidence. The workflow edit is committed to `main`; post-change Actions verification is still pending.
