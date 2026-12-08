@@ -126,3 +126,8 @@ The `my-imagination-cycle.yml` workflow now captures the CLI output and handles 
 ## Post-repair verification — 2026-12-08
 
 Companion workflow run #38 completed successfully: Rust build, organism cycle, state validation, and persistence all passed. The cycle was `offline-discovery` because OpenRouter returned HTTP 429 with the daily free-model quota exhausted; no external research evidence is claimed. The validated state contained 8 cycles, 16 episodes, 19 knowledge records, and 6 workspace decisions. The temporary push-only smoke-test trigger has been removed; the workflow is back to scheduled and manual-dispatch triggers. Run #38 did not execute the worker batch because it was a push smoke test. The exact duplicate-offline fallback still needs a dedicated test because #38 followed the normal offline-discovery path.
+
+
+## Worker-ledger validation — 2026-12-08
+
+The research workflow now rejects duplicate agent IDs within a batch and independently checks every `ok` record for non-empty model/provider identity plus the worker JSON contract (`claim`, `risk`, and `next_action` as non-empty strings; `evidence_needed` as an array of non-empty strings). These checks establish operational record integrity only, not factual correctness. The Rust runtime applies the same strict schema gate before marking a worker response `ok`.
