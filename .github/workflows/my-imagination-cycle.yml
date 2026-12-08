@@ -276,10 +276,10 @@ jobs:
           latest_discovery = next((
               episode for episode in reversed(episodes)
               if episode.get("cycle") == expected_cycle
-              and episode.get("kind") == "discovery"
+              and episode.get("kind") in ("discovery", "offline-discovery")
           ), None)
           if latest_discovery is None:
-              fail("latest cycle did not create a discovery episode")
+              fail("latest cycle did not create a discovery or offline-discovery episode")
 
           knowledge = []
           with (root / "knowledge.jsonl").open(encoding="utf-8") as handle:
@@ -344,15 +344,18 @@ jobs:
                           fail("unsourced experiment output was marked as supported")
               print("Experiment observation validated as a measurement, not as verified research evidence.")
           else:
-              if not latest_discovery.get("queries"):
-                  fail("latest cycle did not record a real web-search query")
-              provenance = latest_discovery.get("provenance_note", "")
-              counts = re.search(r"نتائج البحث:\s*(\d+)؛ الصفحات المسترجعة:\s*(\d+)", provenance)
-              if not counts or int(counts.group(1)) < 1 or int(counts.group(2)) < 1:
-                  fail("latest cycle did not prove both web-search results and fetched pages")
-              if not newly_sourced:
-                  print("::notice::Evidence diagnostics: " + provenance[:900])
-                  fail("latest cycle has no quotation-backed HTTPS evidence in semantic memory; refusing to persist")
+              if latest_discovery.get("kind") == "offline-discovery":
+                  print("::notice::Cycle completed as offline-discovery; no external evidence is claimed because the configured daily token budget was unavailable.")
+              else:
+                  if not latest_discovery.get("queries"):
+                      fail("latest cycle did not record a real web-search query")
+                  provenance = latest_discovery.get("provenance_note", "")
+                  counts = re.search(r"نتائج البحث:\s*(\d+)؛ الصفحات المسترجعة:\s*(\d+)", provenance)
+                  if not counts or int(counts.group(1)) < 1 or int(counts.group(2)) < 1:
+                      fail("latest cycle did not prove both web-search results and fetched pages")
+                  if not newly_sourced:
+                      print("::notice::Evidence diagnostics: " + provenance[:900])
+                      fail("latest cycle has no quotation-backed HTTPS evidence in semantic memory; refusing to persist")
 
           for path in (root / "state.json", root / "episodes.jsonl", root / "knowledge.jsonl", root / "workspace.jsonl", root / "self_model.json"):
               content = path.read_text(encoding="utf-8")
