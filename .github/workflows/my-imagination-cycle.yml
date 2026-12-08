@@ -204,8 +204,14 @@ jobs:
           echo "MD1_EXPECTED_CYCLE=$((before_cycles + 1))" >> "$GITHUB_ENV"
           cd md1_imagination_state
           cycle_status=0
-          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" organism run 1 || cycle_status=$?
+          cycle_log="$RUNNER_TEMP/md1-research-cycle.log"
+          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" organism run 1 2>&1 | tee "$cycle_log" || cycle_status=$?
           echo "MD1_CYCLE_EXIT_STATUS=$cycle_status" >> "$GITHUB_ENV"
+          if grep -Fq 'تخطي حلقة مكررة (نفس المحتوى مسجل مسبقًا): kind=offline-discovery' "$cycle_log"; then
+            echo "MD1_OFFLINE_DEDUPLICATED=1" >> "$GITHUB_ENV"
+          else
+            echo "MD1_OFFLINE_DEDUPLICATED=0" >> "$GITHUB_ENV"
+          fi
           if [[ "$cycle_status" -ne 0 ]]; then
             echo "::warning::Research provider failed or rate-limited (exit $cycle_status); the next state validator decides whether a truthful offline cycle can be persisted."
           fi
@@ -292,8 +298,27 @@ jobs:
               if episode.get("cycle") == expected_cycle
               and episode.get("kind") in ("discovery", "offline-discovery")
           ), None)
+          duplicate_offline = False
+          if (
+              latest_discovery is None
+              and os.environ.get("MD1_OFFLINE_DEDUPLICATED") == "1"
+              and os.environ.get("MD1_CYCLE_EXIT_STATUS") == "0"
+              and not os.environ.get("MD1_EXPERIMENT_ID", "").strip()
+          ):
+              # append_episode intentionally suppresses identical offline cycles.
+              # Accept that path only when the CLI itself reported the exact
+              # offline-discovery dedup event, the cycle counter advanced once,
+              # and an earlier offline-discovery episode is present.
+              latest_discovery = next((
+                  episode for episode in reversed(episodes)
+                  if episode.get("kind") == "offline-discovery"
+                  and episode.get("cycle", expected_cycle) < expected_cycle
+              ), None)
+              duplicate_offline = latest_discovery is not None
           if latest_discovery is None:
-              fail("latest cycle did not create a discovery or offline-discovery episode")
+              fail("latest cycle did not create a discovery/offline episode or a verified duplicate-offline event")
+          if duplicate_offline:
+              print("::notice::Identical offline-discovery content was deduplicated by the Rust episode ledger; cycle counter and CLI dedup event were verified.")
 
           knowledge = []
           with (root / "knowledge.jsonl").open(encoding="utf-8") as handle:
@@ -359,6 +384,9 @@ jobs:
               print("Experiment observation validated as a measurement, not as verified research evidence.")
           else:
               if latest_discovery.get("kind") == "offline-discovery":
+                  if duplicate_offline:
+                  print("::notice::Repeated offline-discovery was not appended twice; no external evidence is claimed.")
+              else:
                   print("::notice::Cycle completed as offline-discovery; no external evidence is claimed because the configured daily token budget was unavailable.")
               else:
                   if not latest_discovery.get("queries"):
