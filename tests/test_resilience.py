@@ -196,6 +196,20 @@ class PlanRewriteTests(unittest.TestCase):
     def tearDown(self):
         self.main.make_plan, planner.expand_plan, self.main.telegram.send_private = self.orig
 
+    def test_opportunity_already_on_the_site_is_not_published_or_announced_again(self):
+        orig = (mdm1_page.registry_slug, mdm1_page.publish, self.main.announce)
+        self.addCleanup(lambda: (setattr(mdm1_page, "registry_slug", orig[0]),
+                                 setattr(mdm1_page, "publish", orig[1]),
+                                 setattr(self.main, "announce", orig[2])))
+        mdm1_page.registry_slug = lambda token, scout_id: "726"
+        mdm1_page.publish = self.main.announce = lambda *a, **k: self.fail("must not publish or announce")
+        _err, outcome, _prov, payload, sent = self.main.plan_and_publish(self.best, {"llm": {}}, self.ledger)
+        self.assertEqual(outcome["state"], "duplicate")
+        self.assertTrue(outcome["url"].endswith("/pages/726.html"))
+        self.assertIsNone(payload)
+        self.assertFalse(sent)
+        self.assertTrue(self.ledger.is_published(self.best["repo"]["full_name"]))
+
     def test_short_plan_is_rewritten_once_and_then_passes_the_gate(self):
         seen = []
 

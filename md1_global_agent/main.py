@@ -66,6 +66,15 @@ def plan_and_publish(best: dict, config: dict, ledger: Ledger):
     llm = config.get("llm", {})
     name = best["repo"]["full_name"]
     pub_id = public_id(name)
+    # The site never makes a second page for the same scout_id. Without this check an old page was reported and
+    # promoted as new, under a new name that the page itself does not carry.
+    slug = mdm1_page.registry_slug(mdm1_page.env_token(), pub_id) if config.get("publish_pages", True) else ""
+    if slug:
+        url = f"{mdm1_page.SITE_URL}/pages/{slug}.html"
+        print(f"Plan {pub_id}: already on the site ({url}) - skipped")
+        ledger.mark_published(name, url)
+        ledger.save()
+        return None, {"state": "duplicate", "url": url, "reason": ""}, None, None, False
     try:
         plan_md = make_plan(best, llm)
     except Exception as exc:
