@@ -181,6 +181,8 @@ jobs:
           MD1_PROVIDER: opencode-cli
           MD1_MAX_CALLS_PER_CYCLE: "1"
           MD1_MAX_SEARCHES_PER_CYCLE: "3"
+          # Two distinct OpenCode free-tier verifier models; gateway checks zero pricing before use.
+          MD1_VERIFIER_MODELS: "opencode/deepseek-v4.1-flash-free,opencode/hy4-flash-free"
           MD1_EXPERIMENT_ID: ${{ github.event.inputs.experiment_id || '' }}
           MD1_EXPERIMENT_GROUP: ${{ github.event.inputs.experiment_id && github.event.inputs.experiment_group || '' }}
           MD1_MAX_TOKENS: "4096"
