@@ -385,9 +385,9 @@ jobs:
           else:
               if latest_discovery.get("kind") == "offline-discovery":
                   if duplicate_offline:
-                  print("::notice::Repeated offline-discovery was not appended twice; no external evidence is claimed.")
-              else:
-                  print("::notice::Cycle completed as offline-discovery; no external evidence is claimed because the configured daily token budget was unavailable.")
+                      print("::notice::Repeated offline-discovery was not appended twice; no external evidence is claimed.")
+                  else:
+                      print("::notice::Cycle completed as offline-discovery; no external evidence is claimed because the configured daily token budget was unavailable.")
               else:
                   if not latest_discovery.get("queries"):
                       fail("latest cycle did not record a real web-search query")
