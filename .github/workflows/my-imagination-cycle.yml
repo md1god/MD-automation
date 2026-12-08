@@ -179,6 +179,8 @@ jobs:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY || secrets.OPENROUTER }}
           MD1_PROVIDER: opencode-cli
+          # Pin the research worker to a currently listed zero-price, tool-capable model.
+          MD1_MODEL: "openrouter/google/gemma-4-31b-it:free"
           MD1_MAX_CALLS_PER_CYCLE: "1"
           MD1_MAX_SEARCHES_PER_CYCLE: "3"
           # Two distinct OpenCode free-tier verifier models; gateway checks zero pricing before use.
