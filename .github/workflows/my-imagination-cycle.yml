@@ -437,7 +437,7 @@ jobs:
           PY
 
       - name: Run resumable batch of 99 independent LLM workers (20 per daily run)
-        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_agents == 'true') }}
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_agents != 'false') }}
         shell: bash
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY || secrets.OPENCODE }}
@@ -461,7 +461,7 @@ jobs:
           fi
 
       - name: Validate resumable agent ledger
-        if: ${{ always() && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_agents == 'true')) }}
+        if: ${{ always() && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_agents != 'false')) }}
         shell: bash
         run: |
           set -euo pipefail
