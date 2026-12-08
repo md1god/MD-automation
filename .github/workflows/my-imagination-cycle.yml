@@ -1,5 +1,6 @@
 name: My-imagination Free Research Cycle
 # model/tool path revision: quote-provenance rejection counters enabled; verify 33479cb main
+# validator smoke test: offline episode dedup path after Rust CI #191
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
