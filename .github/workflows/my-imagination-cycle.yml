@@ -439,8 +439,6 @@ jobs:
       - name: Validate resumable agent ledger
         if: ${{ always() && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.event.inputs.run_agents == 'true')) }}
         shell: bash
-        env:
-          AGENT_BATCH_START: ${{ env.AGENT_BATCH_START || '0' }}
         run: |
           set -euo pipefail
           python3 - <<'PY'
