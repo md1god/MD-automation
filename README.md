@@ -131,3 +131,6 @@ Companion workflow run #38 completed successfully: Rust build, organism cycle, s
 ## Worker-ledger validation — 2026-12-08
 
 The research workflow now rejects duplicate agent IDs within a batch and independently checks every `ok` record for non-empty model/provider identity plus the worker JSON contract (`claim`, `risk`, and `next_action` as non-empty strings; `evidence_needed` as an array of non-empty strings). These checks establish operational record integrity only, not factual correctness. The Rust runtime applies the same strict schema gate before marking a worker response `ok`.
+
+
+The resumable worker scheduler now prioritizes agents with no prior attempt for the selected goal before retrying failed/cancelled workers. This prevents a persistent provider quota outage in the first batch from starving later agent IDs. The first pass advances through all 99 roles; retries begin once every role has been attempted at least once.
