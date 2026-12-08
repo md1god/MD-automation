@@ -1,6 +1,5 @@
 name: My-imagination Free Research Cycle
 # model/tool path revision: quote-provenance rejection counters enabled; verify 33479cb main
-# validator smoke test: offline episode dedup path after Rust CI #191
 # runner revision: OpenCode 2.4.5 + keyless TinyFish search
 
 on:
@@ -475,6 +474,7 @@ jobs:
               raise SystemExit(0)
           start = int(os.environ.get("AGENT_BATCH_START", "0"))
           records = []
+          seen_ids = set()
           with path.open(encoding="utf-8") as handle:
               for number, line in enumerate(handle, 1):
                   if not line.strip():
@@ -483,18 +483,36 @@ jobs:
                       record = json.loads(line)
                   except Exception as exc:
                       raise SystemExit(f"agent_runs.jsonl line {number} invalid: {exc}")
-                  if not 1 <= int(record.get("agent_id", 0)) <= 99:
+                  agent_id = int(record.get("agent_id", 0))
+                  if not 1 <= agent_id <= 99:
                       raise SystemExit(f"agent_runs.jsonl line {number} has invalid agent_id")
                   if record.get("status") not in {"ok", "offline", "error", "budget_exhausted", "cancelled"}:
                       raise SystemExit(f"agent_runs.jsonl line {number} has invalid status")
                   if not record.get("goal") or not record.get("council") or not record.get("role"):
                       raise SystemExit(f"agent_runs.jsonl line {number} lacks role metadata")
                   if int(record.get("timestamp_unix", 0)) >= start:
+                      if agent_id in seen_ids:
+                          raise SystemExit(f"agent batch contains duplicate agent_id={agent_id}")
+                      seen_ids.add(agent_id)
+                      if record.get("status") == "ok":
+                          if not record.get("model") or not record.get("provider"):
+                              raise SystemExit(f"successful agent {agent_id} has no model/provider identity")
+                          try:
+                              output = json.loads(record.get("output", ""))
+                          except Exception as exc:
+                              raise SystemExit(f"successful agent {agent_id} output is invalid JSON: {exc}")
+                          if not isinstance(output, dict) or not isinstance(output.get("claim"), str) or not output["claim"].strip():
+                              raise SystemExit(f"successful agent {agent_id} output has no non-empty claim")
+                          if not isinstance(output.get("evidence_needed"), list) or not all(isinstance(item, str) and item.strip() for item in output["evidence_needed"]):
+                              raise SystemExit(f"successful agent {agent_id} output has invalid evidence_needed")
+                          if not isinstance(output.get("risk"), str) or not output["risk"].strip() or not isinstance(output.get("next_action"), str) or not output["next_action"].strip():
+                              raise SystemExit(f"successful agent {agent_id} output has invalid risk/next_action")
                       records.append(record)
           if len(records) > 20:
               raise SystemExit("agent batch exceeded the 20-worker daily cap")
           print("Agent ledger valid: batch_records=" + str(len(records)) +
-                ", successful=" + str(sum(r.get("status") == "ok" for r in records)))
+                ", successful=" + str(sum(r.get("status") == "ok" for r in records)) +
+                ", unique_agents=" + str(len(seen_ids)))
           PY
 
       - name: Persist only My-imagination's state in this automation repository
