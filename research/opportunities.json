@@ -130,27 +130,6 @@
       "found_at": "2026-11-21T02:20:53.178783+00:00"
     },
     {
-      "name": "AI receptionist / missed-call recovery web tool",
-      "field": "AI voice agents for local businesses",
-      "summary": "Build a free browser-based missed-call recovery tool that answers common questions, qualifies callers, books appointments, captures voicemail, and sends SMS/email follow-ups without requiring businesses to buy telephony hardware.",
-      "why_now": "Retell reported a $100M revenue run rate, 4,000+ customers, and 100M+ calls/month; RingCentral reported 22,000+ AI Receptionist customers, nearly 4x YoY, and $400M AI product ARR; SMB missed-call loss is a clear pain point.",
-      "monetization": "Free tier for call capture and basic booking; charge for extra numbers, CRM/calendar integrations, custom scripts, multi-language support, analytics, and team accounts.",
-      "evidence": [
-        "https://www.retellai.com/blog/retell-100m-revenue-run-rate",
-        "https://www.fool.com/earnings/call-transcripts/2026/10/22/ringcentral-rng-q3-2026-earnings-call-transcript/",
-        "https://www.antler.co/blog/sophiie-ai"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "vendor site",
-        "earnings transcript",
-        "VC blog"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-18T14:05:01.565819+00:00"
-    },
-    {
       "name": "Consent-first AI job-application autopilot with human review and outcome ledger",
       "field": "HR tech / job search",
       "summary": "A web tool that imports a resume, finds matching roles, tailors application materials, fills ATS forms with explicit user approval, and logs every submission and employer response. Differentiate with transparency, consent controls, and response-rate analytics rather than silent mass applying.",
@@ -473,27 +452,6 @@
       "found_at": "2026-12-06T23:34:22.539991+00:00"
     },
     {
-      "name": "Long-video to short-clip editor",
-      "field": "creator tools / AI video editing",
-      "summary": "Create a free transcript-first web editor that finds engaging moments in long videos, crops them into vertical clips, adds captions, removes silence, and exports platform-ready shorts.",
-      "why_now": "OpusClip reached 20M users, 300,000 paying customers, and over $50M ARR within three years; Sacra estimated $50M ARR and 150% growth; creator-editor displacement is already being covered in 2026 reporting.",
-      "monetization": "Free clips with watermark or limited minutes; charge for HD exports, brand kits, batch processing, scheduling, team workspaces, and API access.",
-      "evidence": [
-        "https://www.withtitan.com/founders/young",
-        "https://sacra.com/c/opusclip/",
-        "https://www.digitaltrends.com/computing/the-influencer-economys-invisible-workers-are-first-in-line-for-the-ai-chop/"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "revenue teardown",
-        "founder interview",
-        "news"
-      ],
-      "score": 85.0,
-      "found_at": "2026-11-18T14:05:02.462499+00:00"
-    },
-    {
       "name": "German B2B e-invoicing validator and PDF-to-XRechnung/ZUGFeRD converter",
       "field": "Accounting / EU compliance",
       "summary": "A web tool that validates invoices against EN 16931 rules, converts simple PDFs into XRechnung or ZUGFeRD, explains rejected fields, and archives machine-readable output for SMEs. Original wedge: plain-language remediation and a free validator before paid conversion.",
@@ -716,29 +674,6 @@
       ],
       "score": 83.0,
       "found_at": "2026-11-23T09:13:31.582532+00:00"
-    },
-    {
-      "name": "Browser voice dictation with custom commands",
-      "field": "AI productivity / accessibility",
-      "summary": "Build a free web dictation tool with reusable snippets, custom commands, formatting rules, and app-specific templates for email, chat, docs, and support replies.",
-      "why_now": "AudioPen reached $15K-$20K/month; Wispr raised at a $2B valuation with 100,000 business customers and >150% revenue growth for four quarters; voice input is being positioned as the next major interface.",
-      "monetization": "Free local dictation and basic snippets; charge for cloud sync, unlimited command libraries, team snippets, premium transcription models, and integrations.",
-      "evidence": [
-        "https://www.indiehackers.com/post/tech/building-an-ai-tool-in-a-half-day-hackathon-and-hitting-20k-mo-BCloDTDRfjuip0pDghap",
-        "https://fortune.com/2026/08/17/wispr-2-billion-valuation-dictations-only-the-beginning/",
-        "https://perspectives.acrewcapital.com/p/why-we-backed-wispr-the-interface",
-        "https://transcribe.so/blog/audiopen-starter-story-interview-answered"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "community",
-        "news",
-        "VC blog",
-        "founder interview"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-18T14:05:03.075155+00:00"
     },
     {
       "name": "Cross-platform AI chat organizer and exporter",
@@ -1341,6 +1276,25 @@
       "found_at": "2026-12-09T05:57:47.121359+00:00"
     },
     {
+      "name": "Unified social-media posting API for AI agents (PostPeer)",
+      "field": "Developer tools / social-media automation API",
+      "summary": "An API and dashboard that lets apps or AI agents publish, schedule, analyze, reply to comments, and handle messages across multiple social platforms through one integration (includes MCP/agent-skill positioning).",
+      "why_now": "Agentic workflows need 'post everywhere' infrastructure now. TrustMRR (Polar-verified, last updated 2026-12-09) shows $8,242 MRR, 203 active subscriptions, $43,647 all-time revenue, founded April 2026. WhyItEarns’ AI developer tools revenue table (as of 2026-12-09) lists PostPeer at $8,014/mo and 197 paying subs.",
+      "monetization": "Credit-based SaaS/API: free start (20 free credits) then paid usage/subscriptions (TrustMRR shows active subscriptions/MRR; exact plan amounts not fully shown on fetched pages). Verified revenue: $8,242 MRR / $43,647 all-time (TrustMRR, 2026-12-09).",
+      "evidence": [
+        "https://postpeer.dev",
+        "https://trustmrr.com/startup/postpeer",
+        "https://whyitearns.com/answers/ai-developer-tools-revenue"
+      ],
+      "how_searched": [
+        "verified-revenue dev-tool roundup (WhyItEarns)",
+        "payment-verified startup profile (TrustMRR)",
+        "direct product site review"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-09T21:03:05.312570+00:00"
+    },
+    {
       "name": "AI-Free Search Launcher (Overview/AI-Mode stripper + setup generator)",
       "field": "Search utilities / browser tools",
       "summary": "One free website that generates the correct no-AI search setup for every browser and phone (udm=14 default engine, bookmarklets, blocker rules) and offers a clean results front-end.",
@@ -1464,27 +1418,6 @@
       ],
       "score": 77.0,
       "found_at": "2026-11-26T15:29:18.608085+00:00"
-    },
-    {
-      "name": "AI mini-course / microlearning builder",
-      "field": "education tools / lead magnets",
-      "summary": "Create a free web tool that turns PDFs, notes, links, or videos into short interactive courses with quizzes, checklists, certificates, and embeddable lead-capture pages.",
-      "why_now": "Mini Course Generator shows 11,257 AppSumo purchases and 226 reviews; online classes has 22,200 monthly searches and online courses 18,471; AI course creator demand is small but rising.",
-      "monetization": "Free course builder with one published course; charge for hosting, custom domains, SCORM export, analytics, lead capture, remove branding, and team seats.",
-      "evidence": [
-        "https://appsumo.com/products/mini-course-generator/",
-        "https://www.appsumoreview.com/reviews/mini-course-generator/",
-        "https://thepayday.ai/trends/online-courses"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "AppSumo listing",
-        "AppSumo review",
-        "trend explorer"
-      ],
-      "score": 76.0,
-      "found_at": "2026-11-18T14:05:04.622704+00:00"
     },
     {
       "name": "Full-mix audio to MIDI and sheet music workspace",
@@ -2497,28 +2430,6 @@
       "found_at": "2026-12-06T07:40:42.916483+00:00"
     },
     {
-      "name": "Competitor ad creative research from public ad libraries",
-      "field": "marketing intelligence",
-      "summary": "Create a free ad-library research tool that tracks public ads across Meta, Google, TikTok, and LinkedIn, extracts hooks and transcripts, and compares creative angles, timing, and landing pages.",
-      "why_now": "Rival Ads sold 484 deals at $49 with a 4.94 rating; PowerAdSpy claims 500M+ indexed ads and 50K+/500K+ daily ads; Hawky's 2026 comparison shows paid tools ranging from $49 to $175/month.",
-      "monetization": "Free search with limited history; charge for alerts, unlimited filters, creative downloads, transcript search, white-label reports, and team folders.",
-      "evidence": [
-        "https://appsumo.com/products/rival-ads/",
-        "https://hawky.ai/blog/facebook-ad-spy-tools",
-        "https://poweradspy.com/",
-        "https://poweradspy.com/competitor-ad-intelligence/"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "AppSumo listing",
-        "competitor blog",
-        "vendor site"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-18T14:05:07.648055+00:00"
-    },
-    {
       "name": "Indie App Testing and Feedback Exchange",
       "field": "Developer tools / user research",
       "summary": "A credit-based web exchange where makers test each other's apps, leave structured written reports, publish app archives, and aggregate feedback themes by platform and app type.",
@@ -3042,27 +2953,6 @@
       ],
       "score": 63.0,
       "found_at": "2026-12-06T23:34:30.862514+00:00"
-    },
-    {
-      "name": "AI slide generator from meeting or chat context",
-      "field": "presentations / meeting productivity",
-      "summary": "Build a free web tool that turns Zoom transcripts, meeting notes, or chat threads into editable slides with speaker notes, outlines, and simple visuals.",
-      "why_now": "Zoom Slides was Product Hunt Product of the Day on 2026-11-16 with 296 upvotes and 101 comments; Gamma reached $102M ARR in Oct 2025, but standalone AI slides are collapsing into broader suites, so this is a narrower wedge.",
-      "monetization": "Free basic decks with limited slides; charge for premium templates, brand themes, PowerPoint export, team collaboration, and integrations with meeting tools.",
-      "evidence": [
-        "https://hunted.space/dashboard/zoom",
-        "https://sacra.com/research/rip-ai-slides-2022-2026/",
-        "https://thenextweb.com/news/kristin-fracchia-gamma-ai-second-buyer-marketing-tnw-podcast"
-      ],
-      "how_searched": [
-        "websearch",
-        "webfetch",
-        "Product Hunt/Hunted.space",
-        "revenue teardown",
-        "news"
-      ],
-      "score": 62.0,
-      "found_at": "2026-11-18T14:05:08.723686+00:00"
     },
     {
       "name": "Screen-Share and Screenshot Redaction Layer",
@@ -3699,6 +3589,23 @@
       "found_at": "2026-12-06T17:13:16.396372+00:00"
     },
     {
+      "name": "Apple pickup stock checker & restock alerts (Store Stock Checker)",
+      "field": "Consumer retail-availability tools (Apple product pickup tracking)",
+      "summary": "A web tool that monitors Apple Store pickup inventory for exact device configurations and sends push/email alerts when a chosen model becomes available nearby. The live site tracks iPhone/Mac/HomeView configs across Apple Stores and also publishes restock timing pages.",
+      "why_now": "Scarcity-driven demand around hard-to-get Apple devices is active now: the live site shows 1,926,012 notifications sent since Oct 22, 2026, 471 Apple Stores alerted, ~2s alert timing, and a live 'in stock' snapshot dated 3:59 PM ET on Dec 9, 2026. On Realo Radar’s solo-founder leaderboard (updated 2026-12-09) Store Stock Checker is #5 at $29.3k/mo with +101% growth.",
+      "monetization": "Subscription alerts: $5/mo (10 store alerts), $10/mo (25), $20/mo (50), billed monthly/cancel anytime; stock checking itself is free. Revenue evidence: $29.3k/mo (+101%) on Realo Radar (2026-12-09).",
+      "evidence": [
+        "https://storestockchecker.com",
+        "https://tryrealo.com/indie-hacker-mrr-list"
+      ],
+      "how_searched": [
+        "indie revenue leaderboards (Realo Radar solo-founder MRR list)",
+        "direct product website inspection for live demand/pricing signals"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-09T21:03:03.229182+00:00"
+    },
+    {
       "name": "Local Ad Lead-to-Job ROAS Reconciler",
       "field": "local services marketing ops",
       "summary": "A free web tool that imports Google Ads/LSA leads and CRM job outcomes, reconciles platform-reported leads against booked jobs and revenue, and flags calls that failed to connect or never became jobs.",
@@ -4127,6 +4034,40 @@
       "found_at": "2026-12-03T13:33:20.504416+00:00"
     },
     {
+      "name": "Chat-agent-native image/design generator plugin (CreativeClaw-style)",
+      "field": "AI design tools / agent plugins",
+      "summary": "A lightweight AI image/design generation product that lives inside chat/agent environments (ChatGPT, Claude, Codex, Grok) so users can generate assets without leaving their workflow.",
+      "why_now": "Agent-native distribution is monetizing now. WhyItEarns (2026-12-09, TrustMRR-sourced verified revenue) lists CreativeClaw at $13,540/mo with 244 paying subs and ~3-week rebuild estimate. Realo Radar (2026-12-09) lists CreativeClaw at $13.6k/mo (solo founder), showing meaningful paid demand despite -6% recent growth.",
+      "monetization": "Subscription/paid usage. Revenue evidence: $13,540/mo, 244 paying subs (WhyItEarns/TrustMRR snapshot 2026-12-09); $13.6k/mo on Realo Radar (2026-12-09).",
+      "evidence": [
+        "https://whyitearns.com/answers/ai-developer-tools-revenue",
+        "https://tryrealo.com/indie-hacker-mrr-list"
+      ],
+      "how_searched": [
+        "verified-revenue AI developer tools list",
+        "solo-founder MRR leaderboard cross-check"
+      ],
+      "score": 48.0,
+      "found_at": "2026-12-09T21:03:05.962934+00:00"
+    },
+    {
+      "name": "Local-business decision-maker email finder from company websites (ListMiner)",
+      "field": "B2B lead generation / sales prospecting SaaS",
+      "summary": "A web tool that turns a company website into verified decision-maker contacts (names, roles, work emails, LinkedIn) and also sells prebuilt US industry contact lists for outbound campaigns.",
+      "why_now": "Fast recent revenue ramp in a boring but paid SMB outbound niche. Webhunter’s case study (as of Dec 2026, citing TrustMRR Stripe-verified sync 2026-12-08) reports $13,291 last 30 days, $4,491 last 7 days, $1,000 MRR, founded 2026-11-01. The same-day Webhunter launches roundup independently lists ListMiner at $13,291 last 30 days (synced 2026-12-07/08).",
+      "monetization": "Pay-per-verified-result ($0.01 generic inbox / $0.02 named decision-maker, per site) plus one-time industry lists ($999 each); TrustMRR also shows $1,000 MRR. Verified revenue: $13,291 last 30 days (Webhunter/TrustMRR).",
+      "evidence": [
+        "https://webhunter.io/en/stories/listminer",
+        "https://webhunter.io/en/blog/daily-launches-2026-12-08"
+      ],
+      "how_searched": [
+        "daily verified-revenue launches feed (Webhunter)",
+        "deep-dive founder/revenue case study on same product"
+      ],
+      "score": 47.3,
+      "found_at": "2026-12-09T21:03:07.472754+00:00"
+    },
+    {
       "name": "Curated Claude-skill and MCP directory with install pages",
       "field": "AI developer tooling and directories",
       "summary": "Searchable directory that gives every named Claude skill and MCP server its own page covering what it does, requirements, install command, author, license and security scan. SkillGild's analysis of 38,147 US queries found about 650,000 monthly US searches, roughly 183,000 skill-specific and 207,000 MCP-specific, while Mint Security just raised $35M to govern agents, MCP servers and skills.",
@@ -4197,6 +4138,23 @@
       ],
       "score": 44.7,
       "found_at": "2026-12-02T11:02:57.072271+00:00"
+    },
+    {
+      "name": "Seasonal AI personalized Santa video generator (Nordpolgruß-style)",
+      "field": "AI video gifts / seasonal consumer web apps",
+      "summary": "A one-off purchase web app where parents enter a child’s details and receive an AI-generated personalized Santa video by email within minutes, with optional add-ons (song, photo-in-book).",
+      "why_now": "Immediate seasonal demand spike (early Dec 2026). Webhunter case study (TrustMRR Stripe-verified, synced 2026-12-08) shows $8,131 last 30 days, $6,224 last 7 days, $12,493 all-time, founded 2026-11-17, 1-person team. Webhunter’s 2026-12-08 daily launches page also highlights it as the fastest-moving seasonal product ($6,224 last 7 days).",
+      "monetization": "One-time purchases: €19.90 base video plus add-ons (e.g., €19.90 song, €4.90 photo in book, €6.99 sibling add-on per terms cited by Webhunter). No subscription MRR (0).",
+      "evidence": [
+        "https://webhunter.io/en/stories/nordpolgruss",
+        "https://webhunter.io/en/blog/daily-launches-2026-12-08"
+      ],
+      "how_searched": [
+        "daily verified-revenue launches feed (Webhunter)",
+        "founder/revenue case study review for pricing and build stack"
+      ],
+      "score": 44.0,
+      "found_at": "2026-12-09T21:03:08.984290+00:00"
     },
     {
       "name": "Hands-on Excel and spreadsheet skills trainer",
@@ -4303,6 +4261,23 @@
       ],
       "score": 38.7,
       "found_at": "2026-12-03T13:33:20.888329+00:00"
+    },
+    {
+      "name": "SAT score-projection practice web app (StudyType)",
+      "field": "Edtech / test-prep SaaS",
+      "summary": "A web SAT-prep product that updates a projected score after every answer, prioritizes practice by point impact, and includes traps/mistake review, full-length mocks, and a question bank.",
+      "why_now": "Ongoing exam-prep demand with verified small-saas revenue. Webhunter case study (TrustMRR Stripe-verified as of 2026-12-07) reports $1,873 last 30 days, $6,208 last 3 months, $15,554 last 12 months, $923 MRR, 41 active subscriptions, 99% 30-day margin. Webhunter daily launches (2026-12-08) also lists it with $1,873 last 30 days.",
+      "monetization": "Subscription/one-time pass mix: $29/month, $49 3-month pass, $129 lifetime (per Webhunter case study). Verified revenue: $923 MRR / $15,554 last 12 months.",
+      "evidence": [
+        "https://webhunter.io/en/stories/studytype",
+        "https://webhunter.io/en/blog/daily-launches-2026-12-08"
+      ],
+      "how_searched": [
+        "daily verified-revenue launches feed (Webhunter)",
+        "product case study inspection for pricing, retention, and user-pain fit"
+      ],
+      "score": 38.7,
+      "found_at": "2026-12-09T21:03:10.492127+00:00"
     }
   ]
 }
