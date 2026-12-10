@@ -76,6 +76,9 @@ destinations:
 # opencode_cli = the real OpenCode CLI (free models are refused over the API).
 llm:
   providers: [opencode_cli, groq, github]
+  # Output limit for the HTTP providers (groq / github). 4000 cut whole apps off in the middle of the JS
+  # ("js syntax error: Unexpected end of input"); an answer that still hits the limit now fails over to the next model.
+  max_tokens: 8000
   models:
     opencode_cli: [big-pickle, mimo-v2.6-flash-free, nemotron-3-ultra-free]
     github: [openai/gpt-4o]

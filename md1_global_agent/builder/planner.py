@@ -62,6 +62,7 @@ ANSI = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
 LLM_DOWN = "llm-unavailable: "   # prefix callers use to tell "providers are down" from "bad answer"
 MAX_FAILS = 2                    # consecutive failures before a model is benched
 COOLDOWN = 900                   # seconds a benched model is skipped before it gets another chance
+DEFAULT_MAX_TOKENS = 4000        # override with llm.max_tokens in config.yaml (a whole app needs far more)
 
 
 class LLMUnavailable(RuntimeError):
@@ -266,7 +267,8 @@ def _call_cli(model: str, prompt: str, timeout: int = 240) -> str:
     return text
 
 
-def _call_http(name: str, model: str, prompt: str, key: str, timeout: int = 180) -> str:
+def _call_http(name: str, model: str, prompt: str, key: str, timeout: int = 180,
+               max_tokens: int = DEFAULT_MAX_TOKENS) -> str:
     spec = PROVIDERS[name]
     if spec["style"] == "anthropic":
         headers = {"x-api-key": key, "anthropic-version": "2023-06-01",
@@ -274,7 +276,7 @@ def _call_http(name: str, model: str, prompt: str, key: str, timeout: int = 180)
     else:
         headers = {"Authorization": f"Bearer {key}", "content-type": "application/json"}
     headers.update(spec.get("extra_headers", {}))
-    body = {"model": model, "max_tokens": 4000,
+    body = {"model": model, "max_tokens": max_tokens,
             "messages": [{"role": "user", "content": prompt}]}
     resp = requests.post(spec["url"], headers=headers, json=body, timeout=timeout)
     if not resp.ok:
@@ -285,10 +287,17 @@ def _call_http(name: str, model: str, prompt: str, key: str, timeout: int = 180)
         raise RuntimeError(f"non-JSON answer (HTTP {resp.status_code}): {resp.text[:120]!r}")
     if spec["style"] == "anthropic":
         text = "".join(b.get("text", "") for b in data.get("content", []))
+        cut = data.get("stop_reason") == "max_tokens"
     else:
-        text = ((data.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+        choice = (data.get("choices") or [{}])[0]
+        text = (choice.get("message") or {}).get("content") or ""
+        cut = choice.get("finish_reason") == "length"
     if not text.strip():
         raise RuntimeError("empty answer")
+    if cut:
+        # A cut-off app ends in the middle of a statement ("js syntax error: Unexpected end of input").
+        # Fail this model so the next one gets a turn, instead of returning half an answer.
+        raise RuntimeError(f"answer cut off at the {max_tokens}-token limit")
     return text
 
 
@@ -298,6 +307,10 @@ def complete(prompt: str, llm: dict = None, deadline: float = None) -> str:
     `deadline` (epoch seconds) stops further attempts once passed, so a slow chain cannot hang a job.
     """
     llm = llm or {}
+    try:
+        limit = max(1000, int(llm.get("max_tokens", DEFAULT_MAX_TOKENS)))
+    except (TypeError, ValueError):
+        limit = DEFAULT_MAX_TOKENS
     errors = []
     complete.used = None
     queue = [(n, None) for n in llm.get("providers", ["opencode_cli", "groq", "github"])]
@@ -325,7 +338,7 @@ def complete(prompt: str, llm: dict = None, deadline: float = None) -> str:
                 if spec["style"] == "cli":
                     text = _call_cli(model, prompt, _budget(deadline, 240))
                 else:
-                    text = _call_http(name, model, prompt, key, _budget(deadline, 180))
+                    text = _call_http(name, model, prompt, key, _budget(deadline, 180), max_tokens=limit)
                 _record(name, model, True)
                 complete.used = f"{name}/{model}"
                 return text
