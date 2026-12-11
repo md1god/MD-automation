@@ -8382,5 +8382,45 @@
     "audio": "theme-tech.mp3",
     "date": "2026-12-08T04:00:21.398Z",
     "file": "pages/page-1048.html"
+  },
+  {
+    "id": "page-1049",
+    "title": "ثقة بلا وسيط",
+    "image": "code-trust.jpg",
+    "audio": "theme-horus.mp3",
+    "date": "2026-12-08T16:15:46.347Z",
+    "file": "pages/page-1049.html"
+  },
+  {
+    "id": "page-1050",
+    "title": "ميزان العدالة المالية",
+    "image": "scale-balance.jpg",
+    "audio": "theme-tech.mp3",
+    "date": "2026-12-09T02:17:17.124Z",
+    "file": "pages/page-1050.html"
+  },
+  {
+    "id": "page-1051",
+    "title": "جسر السلاسل",
+    "image": "chains-bridge.jpg",
+    "audio": "theme-tech.mp3",
+    "date": "2026-12-09T15:59:45.670Z",
+    "file": "pages/page-1051.html"
+  },
+  {
+    "id": "page-1052",
+    "title": "ميزان العدالة المالية",
+    "image": "scale-balance.jpg",
+    "audio": "theme-tech.mp3",
+    "date": "2026-12-10T06:11:46.744Z",
+    "file": "pages/page-1052.html"
+  },
+  {
+    "id": "page-1053",
+    "title": "بناء يدوم",
+    "image": "pyramid-build.jpg",
+    "audio": "theme-calm.mp3",
+    "date": "2026-12-10T23:46:20.227Z",
+    "file": "pages/page-1053.html"
   }
 ]

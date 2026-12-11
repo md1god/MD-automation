@@ -191,13 +191,16 @@ class AppBuilderTests(unittest.TestCase):
         opp = {"repo": {"full_name": "acme-labs/super-tracker", "category": "x", "description": "d"}}
         terms = privacy.identity_terms(REPO)
         orig = app_page.complete
+        orig_existing_slugs = app_page.naming.existing_slugs
         try:
+            app_page.naming.existing_slugs = lambda: set()
             for answer, expect in (("SKIP", None), ("SLUG: time-tracker\nIDEA: تطبيق لتتبع الوقت", ("time-tracker", "تطبيق لتتبع الوقت")),
                                    ("SLUG: time-tracker\nIDEA: نسخة من super-tracker", None)):
                 app_page.complete = lambda *a, **k: answer
                 self.assertEqual(app_page.idea_from_opportunity({}, opp, terms), expect)
         finally:
             app_page.complete = orig
+            app_page.naming.existing_slugs = orig_existing_slugs
 
     def test_social_skips_without_secrets(self):
         import os

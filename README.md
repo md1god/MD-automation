@@ -116,3 +116,35 @@ node --check page-generator/build-pages.js
 | `LEDGER_SALT` (اختياري) | تقوية هاش سجل منع التكرار |
 
 إعادة بناء كود مشاريع خارجية ليست مفعّلة تلقائيًا: الوكيل يولد خطة فقط ولا يشغّل كودًا غير موثوق داخل GitHub Actions.
+
+
+## My-imagination workflow validation note — 2026-12-08
+
+The `my-imagination-cycle.yml` workflow now captures the CLI output and handles the Rust episode ledger's intentional duplicate suppression for identical `offline-discovery` cycles. The validator accepts that fallback only when the exact deduplication message is present, the cycle command exits successfully, the cycle counter advances exactly once, and a previous offline-discovery episode exists. It does not weaken evidence provenance, quotation matching, semantic-verifier, experiment, backup, or secret-scanning checks. OpenRouter HTTP 429/free-model quota exhaustion remains an expected provider limitation; offline cycles are operational continuity and are never reported as externally sourced research.
+
+
+## Post-repair verification — 2026-12-08
+
+Companion workflow run #38 completed successfully: Rust build, organism cycle, state validation, and persistence all passed. The cycle was `offline-discovery` because OpenRouter returned HTTP 429 with the daily free-model quota exhausted; no external research evidence is claimed. The validated state contained 8 cycles, 16 episodes, 19 knowledge records, and 6 workspace decisions. The temporary push-only smoke-test trigger has been removed; the workflow is back to scheduled and manual-dispatch triggers. Run #38 did not execute the worker batch because it was a push smoke test. The exact duplicate-offline fallback still needs a dedicated test because #38 followed the normal offline-discovery path.
+
+
+## Worker-ledger validation — 2026-12-08
+
+The research workflow now rejects duplicate agent IDs within a batch and independently checks every `ok` record for non-empty model/provider identity plus the worker JSON contract (`claim`, `risk`, and `next_action` as non-empty strings; `evidence_needed` as an array of non-empty strings). These checks establish operational record integrity only, not factual correctness. The Rust runtime applies the same strict schema gate before marking a worker response `ok`.
+
+
+The resumable worker scheduler now prioritizes agents with no prior attempt for the selected goal before retrying failed/cancelled workers. This prevents a persistent provider quota outage in the first batch from starving later agent IDs. The first pass advances through all 99 roles; retries begin once every role has been attempted at least once.
+
+
+## Manual worker-batch default — 2026-12-08
+
+The `workflow_dispatch` input `run_agents` is enabled by default. The workflow now treats an omitted/empty input as enabled and skips the 20-worker batch only when the caller explicitly selects `false`. The same condition is used by the ledger validator, so a default manual dispatch cannot silently skip both execution and validation. This repairs a real run-39 observation: the research cycle and state persistence succeeded, but both worker steps were skipped. The cycle itself was `offline-discovery` after OpenRouter returned HTTP 429 (`free-models-per-day`, remaining=0); it created no externally sourced evidence. The workflow edit is committed to `main`; post-change Actions verification is still pending.
+
+### Worker batch timeout and quota handling
+
+The daily worker job has a 12-minute step limit, a 660-second shared queue deadline, and a 150-second per-provider-call timeout. This separation prevents a single 90-second batch deadline from cancelling the remaining queue while still bounding each OpenCode call. My-imagination now trips a shared circuit breaker when a worker reports an explicit daily free-tier quota exhaustion; queued tasks are checkpointed as cancelled rather than repeatedly calling an exhausted provider. The workflow may still finish successfully with zero successful workers when the ledger is valid; inspect the success/error/cancelled counts before interpreting a green run as useful model work.
+
+
+### Prediction ledger persistence
+
+The research runner now validates and persists organism/predictions.jsonl alongside the other organism state. Each record must have a unique positive cycle number, a finite probability in [0,1], a boolean observed outcome, and a non-negative history length. The file remains optional for offline cycles that have not produced a cloud forecast yet; when present, it is size-bounded and checked for malformed records before persistence.
