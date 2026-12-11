@@ -226,6 +226,28 @@
       "found_at": "2026-11-29T18:09:11.770341+00:00"
     },
     {
+      "name": "Grocery Label Additive & Ingredient Scanner",
+      "field": "consumer health / food transparency",
+      "summary": "Free web tool where shoppers paste a barcode or ingredient list and instantly get a plain-language score plus red-flag additive explanations and cleaner alternatives.",
+      "why_now": "Exposr (same idea as an app) hit #6 on the US App Store Health chart on Dec 4 after an 80-rank jump, with $104K revenue on 80K downloads in November alone (MWM) and 50M+ monthly short-video views driving installs; AppSprint still shows ~$8K/mo and #30 US Health on Dec 11, while 'cereal recall 2026' entered Google's top-25 trends on Dec 11 — food-ingredient fear is peaking right now.",
+      "monetization": "Subscription freemium: Exposr charges $4.99/wk to $49.99/yr and crossed $104K in Nov 2026 (MWM) / ~$61K per AppFuel / ~$480K/mo worldwide per AppStoreTracker; a free web version can monetize premium deep-scans, affiliate grocery links and ads.",
+      "evidence": [
+        "https://mwm.ai/articles/app-trends/exposr-leaps-to-number-six-on-app-store-in-december-2026-amid-viral-food-scares",
+        "https://www.appstoretracker.com/app/exposr-food-product-scanner-6752903766",
+        "https://appsprint.app/apps/6752903766",
+        "https://cbn.com/news/health/food-scanning-app-delivers-health-score-reveal-what-youre-really-eating",
+        "https://trends.google.com/trending"
+      ],
+      "how_searched": [
+        "app-store chart trackers",
+        "app revenue estimators",
+        "news (TV outlet coverage)",
+        "Google Trends trending-now board"
+      ],
+      "score": 88.0,
+      "found_at": "2026-12-11T21:04:10.624650+00:00"
+    },
+    {
       "name": "EU battery Digital Product Passport builder and supplier evidence vault",
       "field": "RegTech / EU product compliance",
       "summary": "A self-serve web workspace that turns supplier documents into battery passport drafts, checks Annex XIII-style completeness, hosts QR passport pages, and tracks evidence confidence and version history. Original wedge: a small-importer-friendly builder with gap narratives and registry-ready exports.",
@@ -263,29 +285,6 @@
       ],
       "score": 87.0,
       "found_at": "2026-11-22T19:45:06.246054+00:00"
-    },
-    {
-      "name": "Always-On AI Bot Team Workspace (own-computer agents, bring-your-own subscriptions)",
-      "field": "AI agents / prosumer productivity",
-      "summary": "A browser workspace where you create named bots that each get a sandboxed computer, memory, scheduled routines and approval gates, then delegate tasks between them; original code/name/design, BYO model keys.",
-      "why_now": "Grok Bot's Aug 2026 launch triggered a clone wave: Rakazo gained 5,801 GitHub stars in 61 days (8.4k total, 1,155 forks) and took 410 Product Hunt upvotes on Nov 15; MausBot had ~22k stars by Nov 14; three rival 'Grok Bot alternative' launches (Rakazo, Turnstone 278, dusk bot 141) shipped in Nov; Meta's Muse sidebar reached 200k Chrome users by Nov 19.",
-      "monetization": "MausBot reports $18,841 MRR from 490 subscriptions (DodoPayment-verified, Nov 20) at $15/$49/$89 personal and $169+ team tiers; WhyItEarns ranks it the fastest-growing Nov 2026 product at +365%. Rakazo charges $15-$99/mo hosted.",
-      "evidence": [
-        "https://trustmrr.com/startup/mausbot",
-        "https://whyitearns.com/monthly/2026-11",
-        "https://trendshift.io/repositories/151572",
-        "https://www.producthunt.com/leaderboard/monthly/2026/11",
-        "https://crewmark.ai/blog/open-source-grok-bot-alternatives"
-      ],
-      "how_searched": [
-        "Product Hunt monthly leaderboard",
-        "GitHub star-trend tracker",
-        "open-startup revenue page (TrustMRR)",
-        "verified-revenue monthly report",
-        "comparison-article sweep"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-20T11:51:46.867933+00:00"
     },
     {
       "name": "X Growth Copilot With Voice Matching and Analytics",
@@ -657,6 +656,49 @@
       "found_at": "2026-12-06T23:34:25.912065+00:00"
     },
     {
+      "name": "AI-Slop Cleanup Studio (paste draft → humanized, with change list)",
+      "field": "writing / content QA",
+      "summary": "Web app that strips AI writing tells from any draft while preserving facts and voice, printing an accept/reject change list and a detect-only 'is this slop?' mode.",
+      "why_now": "Three freelance platforms reported explosion in cleanup demand: Freelancer.com AI-fix listings +87% to 10,760 (Aug 2025–Jun 2026), Upwork AI-remediation gigs +70% YoY, Fiverr 'AI cleanup' searches up 20x since 2023; open-source anti-slop skills hit 12.5K–63K GitHub stars, Show HN 'GUI for polishing coding-agent text' got 238 points (Dec 1), and Product Hunt launched both Draftmux-adjacent tools and 'Ink: Remove AI slop from text' (130 upvotes, Dec 10).",
+      "monetization": "Freemium SaaS ($10–20/mo for teams/batch/API) plus usage credits; the underlying paid-gig market already burns 10K+ freelance jobs a quarter on cleanup alone.",
+      "evidence": [
+        "https://www.searchenginejournal.com/ai-slop-cleanup-job-listings-report/588235/",
+        "https://www.feedough.com/best-anti-ai-slop-claude-skills/",
+        "https://bestofshowhn.com/2026/12",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/10"
+      ],
+      "how_searched": [
+        "freelance-marketplace demand reports",
+        "GitHub star traction roundups",
+        "Hacker News Show HN rankings",
+        "Product Hunt daily leaderboard"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-11T21:04:11.407195+00:00"
+    },
+    {
+      "name": "AI Astrology & Tarot Reading Web App",
+      "field": "entertainment / spiritual wellness",
+      "summary": "Free web app generating personalized birth charts, daily horoscopes and AI tarot/coffee-ground readings, upsold into subscriptions and one-off deep reports.",
+      "why_now": "The astrology-app market is projected at $5.69B in 2026 (+20.2% YoY); a verified TrustMRR astrology app ('Project A') shows $68.4K MRR / $106.9K per 30 days and is listed for sale at $5M; Astrotalk's FY26 profit jumped 10x to ₹222cr on ₹1,823cr revenue (+55%); Whop's astrology-and-tarot-apps category grew +5,215% to $1.01M in the last 30 days; Midjourney acquired Co-Star in July 2026.",
+      "monetization": "Subscriptions ($5–12/mo), per-reading credits and paid deep reports; verified peers: $68K MRR (Project A), CHANI ~$832K/30d, Astrotalk ₹1,657cr consultation revenue.",
+      "evidence": [
+        "https://www.researchandmarkets.com/reports/6090017/astrology-app-market-report",
+        "https://chartmrr.com/startup/project-a",
+        "https://entrackr.com/fintrackr/astrotalks-profit-jumps-10x-to-rs-222-cr-in-fy26-overseas-biz-grows-26x-12761666",
+        "https://digitalsellerguide.com/whop-industry-data/",
+        "https://apar.tv/astrologie-machine-a-millions-astrotalk-co-star/"
+      ],
+      "how_searched": [
+        "market-research report indexes",
+        "verified-MRR marketplace listings",
+        "funding/profit news",
+        "Whop Trends category dashboard"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-11T21:04:15.199856+00:00"
+    },
+    {
       "name": "HYROX race finder and training-plan generator",
       "field": "Fitness / hybrid racing",
       "summary": "A HYROX race finder, results and percentile tracker, and personalised 8-station training-plan generator for singles, doubles and relay athletes.",
@@ -676,46 +718,6 @@
       ],
       "score": 83.0,
       "found_at": "2026-11-23T09:13:31.582532+00:00"
-    },
-    {
-      "name": "Cross-platform AI chat organizer and exporter",
-      "field": "AI productivity / personal knowledge management",
-      "summary": "One web workspace that imports chats from ChatGPT, Claude, Gemini and Grok into nested folders, prompt library, full-text search, cross-model transfer, and clean PDF/Markdown/Notion export.",
-      "why_now": "Sortbase reports 20,000+ accounts and 400+ ratings with a 7-day trial; AI Exporter has 100,000 Chrome downloads, 4.8 stars and 1,651 reviews, plus 20,766 Edge downloads and 4,636 Firefox downloads, showing heavy demand for taming scattered AI chats.",
-      "monetization": "Sortbase is $10/mo or $100/yr after trial; AI Exporter Pro is $3.88/mo billed annually ($46.56/yr) with free PDF 3/day and Word 8/day caps.",
-      "evidence": [
-        "https://sortbase.ai/",
-        "https://tooltivity.com/extensions/ai-exporter",
-        "https://chromewebstore.google.com/detail/sortbase-%E2%80%93-one-ai-workspa/gdocioajfidpnaejbgmbnkflgmppibfe"
-      ],
-      "how_searched": [
-        "startup website with user counts",
-        "extension review site with download and rating data",
-        "Chrome Web Store listing"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-20T03:20:16.981374+00:00"
-    },
-    {
-      "name": "One-Key Data Validation & Enrichment Checker (phone, email, IP)",
-      "field": "Data quality / sales infrastructure",
-      "summary": "A free web checker for whether phone numbers, emails and IPs are real and risky, with bulk CSV upload and one shared credit balance across dozens of checks, plus an optional API for agents.",
-      "why_now": "1Lookup added an MCP server and an 'every new lead checks itself' agent pitch while expanding to 76 data products; its $10M for-sale listing (Oct 21) had 71,941 views and 75 interested buyers, and 30-day revenue ($513,650) is nearly twice MRR.",
-      "monetization": "$271,697 MRR from 751 subscriptions and $5,728,373 all-time, Stripe-verified Nov 4; $99-$1,999/mo plans; business listed for $10M. A free checker can earn from credits/API tiers and affiliate enrichment.",
-      "evidence": [
-        "https://untoldstartups.com/stories/1lookup-robby-frank-data-validation-api-272k-mrr",
-        "https://builtbynpcs.com/stories/1lookup-266k-mrr-validation-api",
-        "https://whyitearns.com/monthly/2026-11",
-        "https://trustmrr.com/startup/mausbot"
-      ],
-      "how_searched": [
-        "open-startup revenue page (TrustMRR)",
-        "indie founder profile article",
-        "startup-for-sale listing coverage",
-        "monthly verified-revenue report"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-20T11:51:48.490145+00:00"
     },
     {
       "name": "Personal AI agent action approval and deletion receipt ledger",
@@ -1118,6 +1120,27 @@
       "found_at": "2026-11-24T17:54:27.068216+00:00"
     },
     {
+      "name": "Buying-Signal B2B Prospecting Agent",
+      "field": "B2B sales / lead generation",
+      "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
+      "why_now": "Paris startup Gojiberry hit $5M ARR in 12 months with 4,000+ customers and raised $4M (Dec 9); ListMiner took $13,291 in 30 days on TrustMRR (Dec 8); Whop's lead-generation services category is its #1 services industry at $20.35M/30d, +21.4%; smaller peers (Prospect Loop $3.6K/mo, Bavlio $5.9K/mo) are also live-verified this month.",
+      "monetization": "Credit-based subscriptions (verified peers: $5M ARR, $13K/mo, $3.6–5.9K/mo) plus pay-per-verified-contact.",
+      "evidence": [
+        "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
+        "https://webhunter.io/en/blog/daily-launches-2026-12-08",
+        "https://digitalsellerguide.com/whop-industry-data/",
+        "https://webhunter.io/en/launches"
+      ],
+      "how_searched": [
+        "funding news",
+        "payment-provider-verified revenue boards",
+        "Whop Trends industry dashboard",
+        "daily launch trackers"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-11T21:04:17.643217+00:00"
+    },
+    {
       "name": "Content Provenance Verification and AI-Use Label Generator",
       "field": "Media tools / trust and safety / compliance",
       "summary": "A free web tool that reads C2PA Content Credentials and other embedded provenance data from uploads, shows an asset history, detects missing or stripped credentials, and generates a shareable disclosure label; paid plans add batch checks, publisher widgets, and audit logs.",
@@ -1340,28 +1363,6 @@
       "found_at": "2026-12-10T09:43:44.851865+00:00"
     },
     {
-      "name": "AI-Free Search Launcher (Overview/AI-Mode stripper + setup generator)",
-      "field": "Search utilities / browser tools",
-      "summary": "One free website that generates the correct no-AI search setup for every browser and phone (udm=14 default engine, bookmarklets, blocker rules) and offers a clean results front-end.",
-      "why_now": "'Hide Google AI Overviews' has 800,000 users and 1.2k ratings (updated Nov 10); 'Disable AI Mode & AI Overview' has 20,000 users (updated Nov 9); a paid 'NoAI' variant launched Nov 4; four independent removal guides appeared Nov 4-19 after Google told schools its AI search cannot be turned off.",
-      "monetization": "Freemium pattern: NoAI sells a weekly subscription or one-time lifetime purchase (price null); most rivals are free/open-source. A free launcher can monetize optional team/school deployment and affiliate search.",
-      "evidence": [
-        "https://chromewebstore.google.com/detail/hide-google-ai-overviews/neibhohkbmfjninidnaoacabkjonbahn",
-        "https://chromewebstore.google.com/detail/disable-ai-mode-ai-overvi/ebefbfhaicjahbdopihcjonaokjjmchp",
-        "https://chromewebstore.google.com/detail/noai-hide-google-ai-overv/iegfeojpbjhifbpgmaiglfcbaofcfofc",
-        "https://techxplore.com/news/2026-11-dont-ai-online-options.pdf",
-        "https://bushe.co/blog/how-to-get-rid-of-ai-overview/"
-      ],
-      "how_searched": [
-        "Chrome Web Store listing analytics",
-        "tech news article",
-        "how-to guide sweep",
-        "competitor user-count comparison"
-      ],
-      "score": 77.0,
-      "found_at": "2026-11-20T11:51:49.338744+00:00"
-    },
-    {
       "name": "Personal data-broker exposure scanner",
       "field": "Privacy / consumer data removal",
       "summary": "A free personal-exposure scanner that checks people-search and data-broker sites for a name, city and phone, shows what is public, and guides or automates opt-outs with links to removal services.",
@@ -1463,6 +1464,28 @@
       ],
       "score": 77.0,
       "found_at": "2026-11-26T15:29:18.608085+00:00"
+    },
+    {
+      "name": "Agent Eval & Replay Workbench",
+      "field": "AI developer tools",
+      "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
+      "why_now": "Product Hunt's week of Dec 7 put 'Evals by Agnost AI' at #2 (365–370 votes) and monthly #4 'Rook for Agent Assurance' (433 votes), alongside Trigger.dev agent observability; agent-observability funding hit $664M YTD across 18 deals vs $252M last year (median round $18M), Braintrust raised $80M at $800M valuation, and a Dec 10, 2026 market report sizes agent evaluation at $150M in 2026 growing 45.9% CAGR to $990M by 2031.",
+      "monetization": "SaaS tiers by seats/traces (enterprise peers raised $50–80M rounds; free sandbox tier to hook indie agent builders).",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://huntmonitor.co/week/2026-w50/",
+        "https://newmarketpitch.com/blogs/news/ai-agent-observability-funding-trends",
+        "https://botmemo.com/ai-observability-llmops-funding-map",
+        "https://www.marketresearch.com/Knowledge-Sourcing-Intelligence-LLP-v4221/AI-Agent-Evaluation-Size-Share-46775953/"
+      ],
+      "how_searched": [
+        "Product Hunt leaderboards",
+        "VC funding trackers",
+        "market-research release feeds",
+        "Hacker News launch aggregators"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-11T21:04:18.832540+00:00"
     },
     {
       "name": "Full-mix audio to MIDI and sheet music workspace",
@@ -1728,24 +1751,6 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-07T22:06:39.877194+00:00"
-    },
-    {
-      "name": "Browser DTF gang-sheet designer",
-      "field": "Print-on-demand / Shopify tools",
-      "summary": "Build a free web-based gang-sheet builder with drag-and-drop artwork placement, auto-nesting, cut lines, 300 DPI preview, PNG/PDF export and shop embeddable product widgets.",
-      "why_now": "Shopify's Build a Gang Sheet app has 4.4 stars from 45 ratings and charges 5% per fulfilled gang sheet up to $12 per order; Gang Sheet PRO has 4.5 stars from 8 reviews with recent 2026 reviews praising 300 DPI files, auto-nesting, AI background removal and mobile usability; Kixxl's 2026 comparison shows multiple competing fee models.",
-      "monetization": "Free core designer, per-order transaction fee, flat monthly shop plans, white-label embeds and paid AI layout/background-removal credits.",
-      "evidence": [
-        "https://apps.shopify.com/build-a-gang-sheet",
-        "https://apps.shopify.com/gang-sheet-pro/reviews",
-        "https://kixxl.com/best-gang-sheet-builders-2026-a-detailed-comparison/"
-      ],
-      "how_searched": [
-        "websearch: Shopify gang sheet builder reviews pricing 2026",
-        "webfetch: Shopify app listing, Gang Sheet PRO reviews and 2026 comparison article"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-19T21:41:40.252211+00:00"
     },
     {
       "name": "GLP-1 & peptide injection tracker (free web + freemium)",
@@ -2053,6 +2058,25 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-09T05:57:52.755433+00:00"
+    },
+    {
+      "name": "SMB Finance Agent (cash, covenant & variance alerts)",
+      "field": "fintech / accounting automation",
+      "summary": "Free web agent that connects to bank feeds and a simple ledger, then proactively flags low cash, past-due invoices and budget variances with a drafted next action you approve.",
+      "why_now": "Concourse launched its 'build proactive finance agents in plain English' platform to Product Hunt on Dec 8 (323 votes, #8 of the week) claiming 1,000+ agents deployed at Fortune 500s; meanwhile Rogo passed $100M ARR (6x since January) on $400M raise at $3.75B (Reuters, Dec 10) proving finance-agent budgets are real, and Whop's tax-strategy/finance niches keep growing.",
+      "monetization": "Freemium SaaS $29–99/mo per entity; verified analogues: Rogo $100M ARR, Concourse enterprise seats, OfinTech Desk accounting workspace (173 PH votes).",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/weekly/2026/50",
+        "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/",
+        "https://www.investing.com/news/stock-market-news/rogo-hits-375-billion-valuation-on-strong-demand-from-wall-street-banks-5079069"
+      ],
+      "how_searched": [
+        "Product Hunt weekly leaderboard",
+        "startup funding news wires",
+        "verified-revenue launch digests"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-11T21:04:20.645232+00:00"
     },
     {
       "name": "AI UGC video ad generator",
@@ -2417,6 +2441,26 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-09T05:57:55.308463+00:00"
+    },
+    {
+      "name": "Free Ad-Supported Personal AI Assistant",
+      "field": "consumer productivity AI",
+      "summary": "Unlimited hosted personal assistant in the browser that books, shops, schedules and runs routines across email/calendar/tasks, funded by non-intrusive ads instead of a subscription.",
+      "why_now": "Freebuff's 'Buffy' took Product Hunt's week of Dec 7 at #1 (406–550 votes, 142 comments) explicitly marketing 'completely free and unlimited, powered by ads'; Muse from Meta holds #1 on both US app charts for 27+ days (25.6M downloads, +1.77M in one day), proving mass appetite for free AI assistants — while paid agent workspaces (Viktor: $50M ARR, 80K teams) show the underlying willingness to delegate tasks.",
+      "monetization": "Advertising/sponsored actions, affiliate take-rate on bookings and purchases, optional premium ad-free tier.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/weekly/2026/50",
+        "https://hunted.space/stats",
+        "https://appcurves.com/charts/us",
+        "https://appstoretrends.xyz/charts"
+      ],
+      "how_searched": [
+        "Product Hunt weekly leaderboard",
+        "app-store download chart trackers",
+        "app ranking dashboards"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-11T21:04:21.981001+00:00"
     },
     {
       "name": "Renovation Floor Plan Studio",
@@ -2797,27 +2841,6 @@
       "found_at": "2026-12-09T05:57:57.144776+00:00"
     },
     {
-      "name": "3D File-to-One-Link Viewer with Viewer Analytics",
-      "field": "3D / AEC / e-commerce media",
-      "summary": "A web tool that takes a GLB/FBX/IFC file or floor plan, streams a progressive browser viewer, and returns a revocable share link, embed code and viewer analytics.",
-      "why_now": "Verse Engine launched Nov 16-19 with a 10.3-billion-triangle city streaming in Chrome (founder post Nov 5), ranked #2 on Product Hunt on Nov 19, and was listed by Khronos on Nov 10; it claims 45s Blender-to-link and 0.9s first picture.",
-      "monetization": "Published tiers: Free, Starter $29/mo, Pro $99, Scale $499, Enterprise from $2,000/mo; actual revenue null. Claimed delivery cost $252 per 1,000 viewer-hours vs $498-$6,000 for cloud-GPU streaming.",
-      "evidence": [
-        "https://www.producthunt.com/products/verse-engine-by-ctruh",
-        "https://verse.ctruh.com/",
-        "https://ecosystem.khronos.org/pe-project/verse-engine-by-ctruh/",
-        "https://www.startupstarter.co/launches/verse-engine-ctruh-browser-3d-streaming"
-      ],
-      "how_searched": [
-        "Product Hunt daily leaderboard",
-        "vendor pricing/feature page",
-        "Khronos ecosystem directory",
-        "launch coverage article"
-      ],
-      "score": 65.0,
-      "found_at": "2026-11-20T11:51:51.370155+00:00"
-    },
-    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -2858,6 +2881,25 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-10T09:43:51.891652+00:00"
+    },
+    {
+      "name": "Bank Statement & Receipt → Spreadsheet Converter",
+      "field": "finance utilities / SME bookkeeping",
+      "summary": "Browser tool that converts PDF bank statements, invoices and receipts into clean Excel/CSV with category mapping for accountants and small businesses.",
+      "why_now": "BankConv (PDF statements → Excel/accounting formats) holds verified $1,164/30d on TrustMRR; Fiverr's own 2026 trends show PDF-to-Excel conversion searches +153% and Excel-data cleaning +210%, while 'pdf' is the single largest Fiverr search with 551,363 listings — conversion work is still one of the biggest freelance demand pools.",
+      "monetization": "Pay-per-file credits or $9–19/mo unlimited (verified analogue: $1,164/mo and a $25K asking price for BankConv); accountant-tier plans.",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-02",
+        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026",
+        "https://pushbuild.com/research/freelance-demand/"
+      ],
+      "how_searched": [
+        "verified-revenue launch digests",
+        "freelance-platform trend reports",
+        "marketplace listing counts"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-11T21:04:28.031901+00:00"
     },
     {
       "name": "Local free-stuff finder (free web aggregator)",
@@ -2920,23 +2962,23 @@
       "found_at": "2026-12-09T05:58:00.131091+00:00"
     },
     {
-      "name": "AI DM Closer for High-Ticket Offers (agency white-label)",
-      "field": "Sales automation / agencies",
-      "summary": "A web-based chat agent that qualifies inbound DM leads, pitches a high-ticket offer and books calls, sold with an agency tier to resell under your brand.",
-      "why_now": "DM Champ's October 2026 cash revenue spiked to $28,426, roughly 3x its typical $6.2k-$12.3k month, alongside an AppSumo 'Best Seller 2026' badge and a Nov 18 relaunch; WhyItEarns lists it at +91% growth for Nov 2026.",
-      "monetization": "$241,273 all-time cash and a reported $53,882 'MRR' from 61 subscriptions, but the MRR cannot be reconciled with listed prices — treat it as unreliable. Yearly plans are $48.50/$148.50/$248.50 per month.",
+      "name": "Clearance & Penny-Deal Store Finder",
+      "field": "retail arbitrage / deal hunting",
+      "summary": "Free web tool that maps a ZIP code to nearby store clearance, markdown and penny deals with expiry alerts, built for in-store bargain hunters.",
+      "why_now": "PennyLoot (founded Oct 20, 2026) reached $4,569/30d with 172 active subscriptions on Whop in six weeks; Whop's retail-arbitrage ecosystem is deep (Hidden Clearances Pro 3,437 reviews, Divine Pro 4,134 reviews) and Whop's retail-arbitrage training category grossed $1.85M in 30 days — the audience is already paying for this information.",
+      "monetization": "Membership ($19–75/mo; verified PennyLoot $3,582 MRR) plus affiliate/store partnership deals.",
       "evidence": [
-        "https://trustmrr.com/startup/dm-champ",
-        "https://oddig.com/reports/dm-champ-revenue-teardown",
-        "https://whyitearns.com/monthly/2026-11"
+        "https://webhunter.io/en/blog/daily-launches-2026-12-06",
+        "https://membertape.com/",
+        "https://digitalsellerguide.com/whop-industry-data/"
       ],
       "how_searched": [
-        "open-startup revenue page (TrustMRR)",
-        "independent revenue teardown",
-        "monthly verified-revenue report"
+        "verified-revenue launch boards",
+        "Whop marketplace review trackers",
+        "Whop Trends industry dashboard"
       ],
-      "score": 63.0,
-      "found_at": "2026-11-20T11:51:52.416335+00:00"
+      "score": 64.0,
+      "found_at": "2026-12-11T21:04:29.366786+00:00"
     },
     {
       "name": "Simple returns & exchanges portal for small stores",
@@ -3024,24 +3066,6 @@
       "found_at": "2026-12-10T09:43:54.849101+00:00"
     },
     {
-      "name": "Paid waiting-screen browser extension",
-      "field": "Browser extensions / ad monetization",
-      "summary": "Build a browser extension that shows an optional sponsored line while AI sites generate responses, shares revenue with users and pays out through a third-party payout platform.",
-      "why_now": "Chatwait's Chrome Web Store listing shows 70K users, 946 ratings and a 3.5 rating; its site says users receive 50% of ad revenue via Whop, is open source and asks only four host permissions; StoreTally listed it at #1,358 among Productivity extensions.",
-      "monetization": "50% revenue share from sponsors, payouts via Whop with a $10 minimum, premium placements and optional merchant subscriptions.",
-      "evidence": [
-        "https://chatwait.com/",
-        "https://chromewebstore.google.com/detail/chatwait-get-paid-while-a/fjbgbmkdallahjigblomfalbpblojfng",
-        "https://storetally.com/chrome/fjbgbmkdallahjigblomfalbpblojfng/chatwait-get-paid-while-a"
-      ],
-      "how_searched": [
-        "websearch: Chrome extension get paid while ChatGPT thinks revenue share",
-        "webfetch: official site, Chrome Web Store listing and StoreTally analytics"
-      ],
-      "score": 62.0,
-      "found_at": "2026-11-19T21:41:43.990103+00:00"
-    },
-    {
       "name": "AI Overview clean search mode",
       "field": "Search utilities",
       "summary": "A free browser extension or web wrapper that forces clean web results, preserves source links, hides AI answer panels and lets users share a clean-search preset.",
@@ -3101,26 +3125,6 @@
       "found_at": "2026-12-07T22:07:08.615139+00:00"
     },
     {
-      "name": "SaaS Exit Planner: Data Export & Alternative Finder",
-      "field": "SaaS migration / consumer tools",
-      "summary": "A free website that tells you how to get your data out of a tool before cancelling, with maintained export scripts and alternatives per product.",
-      "why_now": "ExitPath ('open-source ways out of Slack, Notion and Microsoft 365') got 248 points and 93 comments on Show HN on Nov 18; HackerChurn (which SaaS HN wants to cancel) got 71 points Nov 3; complaints spiked about NotebookLM (196 points Oct 12), Cursor (57 points Oct 13) and Webflow price hikes (72 points).",
-      "monetization": "No verified revenue for the exit-tools themselves — null. Realistic revenue would be affiliate links to alternatives, sponsored migration guides and paid concierge exports.",
-      "evidence": [
-        "https://bestofshowhn.com/2026/11",
-        "https://www.reddit.com/r/SaaS/comments/1ua9jau/why_modern_saas_products_are_becoming_unbearable/",
-        "https://www.reddit.com/r/notebooklm/comments/1x47dg6/i_used_notebooklm_8_hours_a_day_after_the_update/",
-        "https://www.reddit.com/r/webflow/comments/1tdyfdo/recent_price_changes_are_we_serious_been_with/"
-      ],
-      "how_searched": [
-        "Show HN aggregator",
-        "Reddit complaint threads",
-        "launch-rank tracker"
-      ],
-      "score": 61.0,
-      "found_at": "2026-11-20T11:51:52.679675+00:00"
-    },
-    {
       "name": "SyncSignature",
       "field": "Email signature SaaS",
       "summary": "A free email signature generator with paid team management, directory sync, and banner campaigns. TrustMRR shows $2,829 MRR, 136 active subscriptions, $4,772 in the last 30 days, and about 40,000 users.",
@@ -3176,6 +3180,27 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-10T09:43:55.340590+00:00"
+    },
+    {
+      "name": "Free PC Game Giveaway Alert Dashboard",
+      "field": "gaming deals / utilities",
+      "summary": "Free site that aggregates 100%-off Steam/Epic/GOG/itch giveaways in one claim-ready feed with deadlines, value totals and email/Discord alerts.",
+      "why_now": "'steam free games december 11' hit Google's trending board with 20K+ searches (+1,000%) on Dec 11; Free Game Claimer was open-sourced the same day across five stores (VGTimes, Dec 11), FreeGameAlert lists 18 live giveaways worth $196, and multiple dedicated extensions (Free Games Watcher, Free Game Claimer) are actively growing in the Chrome store — demand is seasonal-peak right now.",
+      "monetization": "Display ads, email sponsorships and affiliate store links; weaker than others (revenue null for most operators) — freemium Discord/email alerts possible.",
+      "evidence": [
+        "https://trends.google.com/trending",
+        "https://vgtimes.com/gaming-news/177606-free-game-claimer-automatically-claims-giveaways-across-five-pc-stores.html",
+        "https://freegamealert.com/",
+        "https://fgw.bz/"
+      ],
+      "how_searched": [
+        "Google Trends trending board",
+        "gaming news wires",
+        "extension-store growth trackers",
+        "dedicated giveaway sites"
+      ],
+      "score": 61.0,
+      "found_at": "2026-12-11T21:04:31.499405+00:00"
     },
     {
       "name": "CanIVibecodeIt",
@@ -3478,60 +3503,6 @@
       "found_at": "2026-12-07T22:07:13.270184+00:00"
     },
     {
-      "name": "Conductor",
-      "field": "Developer tools / accounting integrations (QuickBooks Desktop API)",
-      "summary": "A managed API that lets developers read and write QuickBooks Desktop and Enterprise data over REST, Python, or Node without dealing with the Web Connector or qbXML.",
-      "why_now": "QuickBooks Desktop remains widely used by SMBs and integrators, and Conductor shows current paying demand: Stripe-verified $50,145 MRR from 344 subscriptions and $46,591 in the last 30 days (synced Nov 19, 2026); the listing is also marked for sale.",
-      "monetization": "Subscription SaaS priced at $49 per company file per month (production), with Stripe-verified $50,145 MRR / 344 active subscriptions and $533,116 all-time revenue (TrustMRR, Nov 19, 2026).",
-      "evidence": [
-        "https://trustmrr.com/startup/conductor",
-        "https://www.wlad.me/blog/2026-11-07"
-      ],
-      "how_searched": [
-        "verified startup revenue databases (TrustMRR listings)",
-        "indie SaaS revenue roundups/blogs (Boring SaaS)"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-19T13:12:52.372074+00:00"
-    },
-    {
-      "name": "Fair-priced single-job Amazon seller research tool",
-      "field": "E-commerce / Amazon seller SaaS",
-      "summary": "A focused web tool that does one seller job well - reverse-ASIN keyword research or product-size/price-history checks - rebuilt from scratch instead of another expensive all-in-one suite.",
-      "why_now": "Launch Fast hit $30K MRR and 330 active extension users after solving 20-30 hours of manual Google Sheets research per product; Helium 10 retired its $39/mo Starter, made $99/mo Platinum the entry plan with 100 keyword searches and no rank tracking, pushing sellers toward $29-$49/mo alternatives.",
-      "monetization": "Launch Fast reports $30K MRR; comparable tools charge $19-$279/mo (sellerboard $19, Jungle Scout $29-$49, Helium 10 Diamond $279).",
-      "evidence": [
-        "https://www.indiehackers.com/post/tech/building-a-product-in-48-hours-and-hitting-30k-mrr-as-a-non-technical-founder-wWtWIH5tmwASUbxKaLT9",
-        "https://amztoolset.com/helium-10-alternatives/"
-      ],
-      "how_searched": [
-        "Indie Hackers revenue case study",
-        "Amazon seller tool pricing roundup",
-        "forum complaint snippets"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-20T03:20:16.474045+00:00"
-    },
-    {
-      "name": "Idle-Time Ad Revenue Split for AI Chats",
-      "field": "Adtech / AI consumer",
-      "summary": "A privacy-preserving layer that shows one sponsored line in the empty space while an AI generates, splitting ad revenue with the user; rebuildable as an original free site plus optional companion.",
-      "why_now": "Chatwait reached 70,000 Chrome users (+10k in 30 days) and 812 ratings by Nov 18 and was the #2 fastest-rising Chrome extension for Nov 16-22 (+18.4%, +120 ratings); its rating fell from 4.49 (Oct 29) to 3.65 (Nov 18) as users complained payouts are too low.",
-      "monetization": "Claims 50% of ad revenue in cash via Whop ($10 minimum; heavy users $3-$8/mo) but no verified revenue was found — null. Treat the earnings claims and host-ToS compliance as unproven.",
-      "evidence": [
-        "https://chromewebstore.google.com/detail/chatwait-get-paid-while-a/fjbgbmkdallahjigblomfalbpblojfng",
-        "https://extensiontracker.com/extension/fjbgbmkdallahjigblomfalbpblojfng",
-        "https://storetally.com/chrome/week"
-      ],
-      "how_searched": [
-        "Chrome Web Store listing",
-        "extension analytics tracker",
-        "weekly app-store riser dashboard"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-20T11:51:53.062620+00:00"
-    },
-    {
       "name": "Croatia Base-Price and Machine-Readable Price-List Generator",
       "field": "Regulatory tech / retail pricing",
       "summary": "A free web validator that uploads a CSV/XLSX catalog, checks required retail price fields, calculates and stores the base price, flags sale-price errors, and exports the official machine-readable price list for websites; paid plans add hosted feeds and multi-store monitoring.",
@@ -3724,58 +3695,6 @@
       ],
       "score": 55.3,
       "found_at": "2026-11-30T00:34:48.672305+00:00"
-    },
-    {
-      "name": "SMS waitlist and queue manager",
-      "field": "Local business operations / SaaS",
-      "summary": "Build a browser-based waitlist tool for restaurants, salons, barbers, retail and events with guest links, SMS alerts, kiosk mode, floor planning, reservations and analytics.",
-      "why_now": "Exploding Topics shows Waitlist Me search volume rising from 108 to 1,300 monthly searches between October 2024 and September 2026, a 1,100% increase; its Google Play listing shows 50K+ downloads, a 3.5 rating and features including text alerts, kiosk mode, public waitlist pages, floorplans and analytics.",
-      "monetization": "Subscription plans from $27.99/mo, annual discounts, location add-ons, SMS credits and premium analytics.",
-      "evidence": [
-        "https://explodingtopics.com/business-topics",
-        "https://www.waitlist.me/",
-        "https://play.google.com/store/apps/details?hl=en_US&id=com.nosh.list.NoshList"
-      ],
-      "how_searched": [
-        "websearch: exploding business topics waitlist management SMS app",
-        "webfetch: Exploding Topics business page, official site and Google Play listing"
-      ],
-      "score": 55.0,
-      "found_at": "2026-11-19T21:41:46.710863+00:00"
-    },
-    {
-      "name": "GoMotion AI",
-      "field": "AI video generation for faceless YouTube channels",
-      "summary": "A web app that turns a script into a finished long-form YouTube documentary with voiceover, matched footage, captions, motion graphics, and music.",
-      "why_now": "Demand for automated long-form/faceless channel production is surging: TrustMRR-verified monthly revenue rose from $18,400 (Aug 2026) to $87,600 (Oct 2026), reaching $74,500 MRR from 1,600 subscriptions as of Nov 19, 2026.",
-      "monetization": "Credit-based monthly subscriptions (Creator $27/mo, Studio $59/mo, Agency $110/mo) with $74,500 MRR, $97,300 in the last 30 days, and $210,000 all-time revenue (TrustMRR-verified via The AI Receipts, Nov 19, 2026).",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/gomotion-ai/",
-        "https://theaireceipts.com/ai-saas-ideas/"
-      ],
-      "how_searched": [
-        "verified AI revenue case-study databases (The AI Receipts)",
-        "ranked verified AI SaaS revenue lists (The AI Receipts)"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-19T13:12:52.706072+00:00"
-    },
-    {
-      "name": "Phone, email and IP validation API with a free checker",
-      "field": "Developer tools / data validation",
-      "summary": "Build a free single-field checker plus bulk CSV upload and a paid API that unifies phone validation, email verification, IP intelligence, spam checks, enrichment and CRM integrations behind one credit balance.",
-      "why_now": "1Lookup shows $550,266 in 30-day revenue, $256,260 MRR, 721 active subscriptions and $6,015,963 all-time revenue verified by Stripe; 76 data products and REST/MCP/HubSpot/Salesforce support show demand beyond a simple validator.",
-      "monetization": "Paid API credits and subscriptions: $99/mo for 20,000 credits, $299/mo for 85,000, $799/mo for 250,000 and $1,999/mo for 1,000,000, with a 7-day trial and rollover credits.",
-      "evidence": [
-        "https://trustmrr.com/startup/1lookup",
-        "https://www.1lookup.io/pricing"
-      ],
-      "how_searched": [
-        "websearch: verified revenue directories for phone, email and IP validation APIs",
-        "webfetch: TrustMRR profile and official pricing page"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-19T21:41:38.572640+00:00"
     },
     {
       "name": "Australia APP 1.7 Automated-Decision Disclosure Builder",
@@ -4225,6 +4144,23 @@
       "found_at": "2026-12-09T21:03:08.984290+00:00"
     },
     {
+      "name": "Personalized Holiday Greeting Video Generator",
+      "field": "seasonal consumer AI video",
+      "summary": "Free-to-try web tool that turns a child's name, photo and a wish list into a personalized Santa/reindeer video message, sold per-clip in the Christmas window.",
+      "why_now": "Nordpolgruß launched Nov 17 and banked €8,131 in 30 days — €6,224 of it in the last 7 days alone (Dec 8 report), i.e. revenue accelerating into the final pre-Christmas week; personalized Santa videos are the fastest-moving verified new product of the month on the daily launch boards.",
+      "monetization": "One-time per-video fees (verified: €19.90/video, $6,224 in 7 days); gift upsells and bulk family packs.",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-08",
+        "https://webhunter.io/en/launches"
+      ],
+      "how_searched": [
+        "payment-verified daily launch boards",
+        "new-product revenue digests"
+      ],
+      "score": 44.0,
+      "found_at": "2026-12-11T21:04:23.945937+00:00"
+    },
+    {
       "name": "Hands-on Excel and spreadsheet skills trainer",
       "field": "Edtech and professional skills",
       "summary": "Browser-based Excel practice that simulates a real spreadsheet, scores formula answers and teaches shortcuts through repetition. Excel Exercises does $30,000 to $35,000 per month with about 50,000 monthly visitors, roughly 2,500 active paying subscribers, 250,000 plus registered users and more than 50 corporate or university partners.",
@@ -4277,6 +4213,23 @@
       ],
       "score": 42.0,
       "found_at": "2026-12-02T11:02:58.380944+00:00"
+    },
+    {
+      "name": "Notion Second-Brain Template Builder & Gallery",
+      "field": "productivity templates",
+      "summary": "Web app that scaffolds a 16+ section second-brain dashboard from a short interview, exports to Notion, and sells/gives away remixable template packs.",
+      "why_now": "Focusity's 16-section Notion Second Brain took $9,970 in 30 days with 500+ reviews (verified Dec 10); Whop's digital-templates-and-planners category grew +138.6% to $1.8M in 30 days across 649 sellers and 35,411 customers — template demand is spiking, not fading.",
+      "monetization": "Template marketplace take-rate, $9–29 template packs, $19/mo pro generator (verified analogue $10K/30d).",
+      "evidence": [
+        "https://webhunter.io/en/launches",
+        "https://digitalsellerguide.com/whop-industry-data/"
+      ],
+      "how_searched": [
+        "verified-revenue launch boards",
+        "Whop Trends industry dashboard"
+      ],
+      "score": 42.0,
+      "found_at": "2026-12-11T21:04:30.462925+00:00"
     },
     {
       "name": "Investor pre-round deal-flow radar",
