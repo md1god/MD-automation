@@ -1,27 +1,6 @@
 {
   "items": [
     {
-      "name": "AI Answer Share-of-Voice Auditor for Local Brands",
-      "field": "Marketing / AI search / SEO",
-      "summary": "A free web tool that takes a domain, competitor set, country, and 20 target prompts, then reports where the brand is cited across AI answers, why competitors won the citation, missing source pages, sentiment, and a weekly fix list; paid plans add daily monitoring and agency workspaces.",
-      "why_now": "Dageno AI 2.0 launched on 2026-11-09 with 388 Product Hunt votes and 89 comments, covering 12,000+ niche markets, 3M+ brands, nine AI platforms, and 86+ countries. Hunted.Space shows Dageno AI 2.0 at 375 votes/63 comments in November marketing products, while Launch Index shows RankSpot at 417 votes and EkLine at 261 votes in the same week. A Yahoo headline forecasts GEO software reaching $4.12B by 2036 at 27.3% CAGR.",
-      "monetization": "Free one-off audit; paid continuous prompt tracking, competitor alerts, citation-repair recommendations, multi-location dashboards, and white-label agency reports.",
-      "evidence": [
-        "https://chatgate.ai/post/dageno-ai-2-0",
-        "https://www.hunted.space/top-products/2026/November",
-        "https://launchindex.ai/week/2026-11-16",
-        "https://finance.yahoo.com/technology/ai/articles/generative-engine-optimization-geo-software-153900636.html"
-      ],
-      "how_searched": [
-        "Product Hunt launch rankings",
-        "launch aggregator scans",
-        "GEO market forecast search",
-        "AI search visibility tool queries"
-      ],
-      "score": 92.0,
-      "found_at": "2026-11-21T02:20:52.716786+00:00"
-    },
-    {
       "name": "Hosted SEO and Search-Console MCP Execution Layer",
       "field": "SEO tooling for AI agents",
       "summary": "Build a free hosted connector that gives coding agents and marketing agents read-only access to Google Search Console, GA4, Ads, SERP, backlink, keyword, and Core Web Vitals data, with optional write actions.",
@@ -109,25 +88,25 @@
       "found_at": "2026-11-28T11:49:11.597442+00:00"
     },
     {
-      "name": "AI-Written PR Risk Triage and Auto-Merge Gate",
-      "field": "Developer tools / code review / DevOps",
-      "summary": "A free web app that ingests a GitHub PR or pasted diff, ranks regression, auth, data-loss, and rollback risk, recommends which files need human review, and produces an auto-approve eligibility report; paid plans add GitHub App checks and team policy controls.",
-      "why_now": "LiveReview launched 2026-11-07 around the claim that AI made code cheap to write while review stayed expensive, with a 40-50% low-risk PR auto-approval angle. Hunted.Space shows LiveReview at 252 votes/52 comments in November GitHub products, and arXiv 2611.18939v1, submitted 2026-11-13, uses interviews n=24 and a survey n=2,590 to document the AI-code-review bottleneck. Launch Index reports 28 of 477 developer-tool launches got traction that week.",
-      "monetization": "Free PR risk score; paid GitHub/GitLab app, risk-policy presets, review-time analytics, audit logs, and team seats.",
+      "name": "Daily rare-answer trivia game (Krillion model)",
+      "field": "Consumer games / social web",
+      "summary": "A free browser game with a handful of daily prompts where you score points for correct but uncommon answers, then compare results with friends. It turns a 3-minute habit into a shareable social ritual.",
+      "why_now": "Krillion went from launch in July 2026 to about 6M daily players, with Similarweb showing 154.5M visits in October rising to 437.3M in November (+183%); 3.27M visits reached Stripe checkout in November, the #3 site by Stripe referral traffic. Google search demand hit 100K-1M/month and a Trends score of 100 in early December.",
+      "monetization": "Display/outstream ads via Mediavine plus a $5 one-time ad-free Unlimited unlock, themed packs and merch. Revenue is not disclosed; MRR Ideas models $900K-$4M/month from ads alone, and the $5 unlock plus 3.27M checkout visits shows real pay intent at scale.",
       "evidence": [
-        "https://journal.hexmos.com/introducing-livereview/",
-        "https://arxiv.org/abs/2611.18939v1",
-        "https://www.hunted.space/top-products/2026/November",
-        "https://launchindex.ai/week/2026-11-16"
+        "https://fortune.com/2026/12/06/krillion-wordle-daily-brain-games/",
+        "https://quietlionreport.com/en/insights/krillion-traffic-november-2026",
+        "https://www.theguardian.com/puzzles/2026/dec/08/you-cant-help-but-play-along-social-medias-favourite-rare-answer-game",
+        "https://mrrideas.com/notes/how-krillion-grew-to-6-million-daily-players"
       ],
       "how_searched": [
-        "developer launch rankings",
-        "Show HN and Product Hunt scans",
-        "academic paper search",
-        "vendor teardown review"
+        "news search",
+        "traffic/Stripe-referral estimator analysis",
+        "trend and keyword data",
+        "revenue teardown site"
       ],
-      "score": 89.0,
-      "found_at": "2026-11-21T02:20:53.178783+00:00"
+      "score": 90.0,
+      "found_at": "2026-12-12T11:11:54.125819+00:00"
     },
     {
       "name": "Consent-first AI job-application autopilot with human review and outcome ledger",
@@ -471,6 +450,27 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-10T09:43:41.684713+00:00"
+    },
+    {
+      "name": "Privacy-first local utility suite (JellyKit model)",
+      "field": "Browser utilities / productivity",
+      "summary": "A single site bundling hundreds of small file, image, PDF, data and developer tools that all run locally in the browser with no upload, sign-up or install.",
+      "why_now": "JellyKit hit 3M+ users in about three days after one X post, with 1M+ bookmarks and 55-65M views; it now offers 546+ tools in 12+ languages and is expanding to native apps. Demand is driven by privacy fears (people uploading Aadhaar/PAN/PDFs) and ad/spam fatigue on incumbents.",
+      "monetization": "Sponsorships and user support/donations; the founder confirms good revenue but keeps the exact figure private. No ads, no paywall, no uploads.",
+      "evidence": [
+        "https://www.indiatoday.in/technology/news/story/vit-grad-uses-ai-to-build-free-tools-website-for-students-turns-side-hustle-into-a-money-minting-machine-3055240-2026-12-06",
+        "https://aiforeverytask.com/jellykit-viral-free-tools-site/",
+        "https://www.linkedin.com/posts/abhinavxj_i-am-the-creator-of-the-viral-website-jellykitsite-activity-7534587979986821120-Bl65",
+        "https://mokhames.com/en/articles/jellykit/"
+      ],
+      "how_searched": [
+        "news search",
+        "creator social post",
+        "viral-product writeups",
+        "search engine"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-12T11:11:56.166688+00:00"
     },
     {
       "name": "German B2B e-invoicing validator and PDF-to-XRechnung/ZUGFeRD converter",
@@ -879,26 +879,6 @@
       "found_at": "2026-11-28T20:06:09.264746+00:00"
     },
     {
-      "name": "California Chatbot Disclosure and Human-Handoff Auditor",
-      "field": "AI compliance / customer experience",
-      "summary": "A free web scanner that reviews a website chatbot or IVR flow for AI disclosure, one-click human escalation, 15-minute connection or callback language, posted support numbers, and SLA logging; paid plans add continuous monitoring and evidence exports.",
-      "why_now": "AB 1609 takes effect 2027-01-01 and applies to large private businesses with over $500M revenue. Hunton's 2026-11-17 analysis details four duties: AI disclosure, simple human escalation, 15-minute connection or one-business-day callback, and hold/queue limits; Latham says California enacted more than two dozen AI laws in 2026 and penalties are up to $5,000 initially and $10,000 subsequently.",
-      "monetization": "Free single-site audit; paid multi-brand monitoring, escalation-flow testing, SLA dashboards, audit evidence, and vendor SLAs.",
-      "evidence": [
-        "https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access",
-        "https://www.lw.com/en/insights/newest-slate-of-ai-laws-keeps-california-at-the-forefront-of-us-regulation",
-        "https://www.quarles.com/newsroom/publications/please-hold-for-no-longer-than-fifteen-minutes-new-customer-service-requirements-for-ai-chatbots"
-      ],
-      "how_searched": [
-        "state AI law search",
-        "law-firm client alert comparison",
-        "chatbot compliance query",
-        "customer-service regulation scan"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-21T02:20:56.421137+00:00"
-    },
-    {
       "name": "Screen-Share Blur, Redact, and Screenshot Utility",
       "field": "Privacy and meeting tools",
       "summary": "Build a free browser or desktop web utility that blurs sensitive windows, redacts regions during screen share, and captures clean screenshots without exposing private tabs.",
@@ -1139,27 +1119,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-11T21:04:17.643217+00:00"
-    },
-    {
-      "name": "Content Provenance Verification and AI-Use Label Generator",
-      "field": "Media tools / trust and safety / compliance",
-      "summary": "A free web tool that reads C2PA Content Credentials and other embedded provenance data from uploads, shows an asset history, detects missing or stripped credentials, and generates a shareable disclosure label; paid plans add batch checks, publisher widgets, and audit logs.",
-      "why_now": "C2PA's 2026-08-11 implementation guide covers machine-readable AI classification, AI-disclosure assertions, region-level edits, generation-recipe ingredients, and standardized actions, with 500+ members and 6,000+ affiliates. OpenAI announced Content Credentials, SynthID, and a public verification tool in May 2026 and expanded to text in the EU on 2026-10-05; The Verge reported in April 2026 on proof-of-human-made content demands, and POY cites EU AI Act Article 50 enforceability from 2026-08-02.",
-      "monetization": "Free single-file verification; paid batch API, publisher embed, brand-protection alerts, compliance exports, and studio workspaces.",
-      "evidence": [
-        "https://c2pa.org/a-new-implementation-guide-for-content-credentials/",
-        "https://openai.com/index/advancing-content-provenance/",
-        "https://www.theverge.com/tech/906453/human-made-ai-free-logo-creative-content",
-        "https://poyverify.com/products/ai-content-label"
-      ],
-      "how_searched": [
-        "content provenance standards search",
-        "AI labeling regulation search",
-        "company announcement review",
-        "media trust news scan"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-21T02:20:57.117561+00:00"
     },
     {
       "name": "AI microdrama & audio-serial platform (episode-unlock fiction)",
@@ -1753,6 +1712,27 @@
       "found_at": "2026-12-07T22:06:39.877194+00:00"
     },
     {
+      "name": "Agentic social-media scheduler (Postiz model)",
+      "field": "Social media management / SaaS",
+      "summary": "An open-source, self-hostable scheduler that plans and publishes to 30+ networks and exposes an MCP/API so AI agents can schedule on the user's behalf.",
+      "why_now": "Postiz reached $537.7K MRR and $591.7K in the last 30 days across 15,741 subscriptions, with the founder claiming about $5M ARR; revenue rose from roughly $21K MRR in March to six figures after its agent/MCP pivot, and is still up 33.9% in 30 days.",
+      "monetization": "Hosted subscription tiers at $29, $39, $49 and $99/month per workspace (about 20% off yearly), with a free self-hosted AGPL version. 15,741 active subscriptions; revenue is verified via Stripe, with some Whop revenue excluded.",
+      "evidence": [
+        "https://theaireceipts.com/case-studies/postiz/",
+        "https://www.indiehackers.com/post/numbers/a-bootstrapped-social-media-scheduler-says-it-reached-5m-arr-e2ZJb6l2sNFMj9iVBH03",
+        "https://postiz.com/pricing",
+        "https://moneypeel.com/revenue"
+      ],
+      "how_searched": [
+        "public revenue tracker",
+        "founder interview / Indie Hackers",
+        "official pricing page",
+        "payment-verified revenue board"
+      ],
+      "score": 75.0,
+      "found_at": "2026-12-12T11:11:58.053734+00:00"
+    },
+    {
       "name": "GLP-1 & peptide injection tracker (free web + freemium)",
       "field": "Digital health self-tracking",
       "summary": "A browser-based tracker for weekly GLP-1/peptide shots: dose schedule, injection-site rotation, weight curve, side effects, protein/water goals and vial inventory—the Shotsy/MeAgain/PeptidePal job done as a free website.",
@@ -2193,6 +2173,25 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-10T09:43:45.464787+00:00"
+    },
+    {
+      "name": "AI chat export and archive tool (AI Exporter model)",
+      "field": "AI productivity / browser extension",
+      "summary": "A tool that saves conversations from ChatGPT, Claude and Gemini as PDF, Markdown and other formats so users can archive, share or search them later.",
+      "why_now": "The AI Exporter extension has about 200K users and gained 100K in seven days (+100%), with 1,990 ratings, per Chrome Web Store trackers for early December 2026. Growth tracks the explosion of AI chat use and users' need to keep their work.",
+      "monetization": "Freemium Chrome extension; exact revenue is not public (null). Likely paid tiers for bulk/format export, with the free tier driving installs.",
+      "evidence": [
+        "https://www.chromeextensions.org/trending/",
+        "https://extensiondownloader.com/trending",
+        "https://storetally.com/chrome/week"
+      ],
+      "how_searched": [
+        "Chrome Web Store trend tracker",
+        "extension user-growth tracker",
+        "weekly store momentum report"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-12T11:12:08.657752+00:00"
     },
     {
       "name": "Combat Sport Video Breakdown",
@@ -2841,6 +2840,27 @@
       "found_at": "2026-12-09T05:57:57.144776+00:00"
     },
     {
+      "name": "Team email-signature generator and admin (SyncSignature model)",
+      "field": "B2B productivity / email",
+      "summary": "A free signature generator that also lets a company design one on-brand signature and push it to every Gmail, Outlook or Apple Mail user, with per-seat admin.",
+      "why_now": "SyncSignature did $4,427 in the last 30 days and $2,839 MRR from 136 subscriptions, up about 188% over the prior 30 days, and claims 40K+ professionals. It ranks #1 for 'best email signature generator' and #2 for 'free email signature maker' with 3,008 ranked keywords.",
+      "monetization": "Free generator for SEO; Solo $6/month, Teams $15/month for 5 users then $2/user/month, and custom agency pricing. 136 active subscriptions, about $21 ARPU.",
+      "evidence": [
+        "https://trustmrr.com/startup/syncsignature",
+        "https://oddig.com/reports/syncsignature-revenue-teardown",
+        "https://www.wlad.me/blog/companies/syncsignature",
+        "https://liststartup.in/business/syncsignature"
+      ],
+      "how_searched": [
+        "public revenue tracker",
+        "SEO/revenue teardown",
+        "indie SaaS case study",
+        "revenue dashboard"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-12T11:12:10.909419+00:00"
+    },
+    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -2981,6 +3001,26 @@
       "found_at": "2026-12-11T21:04:29.366786+00:00"
     },
     {
+      "name": "Freelance job scanner with voice-matched proposal drafting (GigRadar model)",
+      "field": "Freelance / B2B sales tooling",
+      "summary": "An AI assistant that watches a freelance marketplace, filters relevant jobs, drafts proposals in the user's voice and routes replies into a small CRM.",
+      "why_now": "GigRadar does $71.9K MRR and about $69.9K in the last 30 days from roughly 300 subscriptions at ~$240/month, with $6M+ all-time Stripe revenue; TrustMRR shows +4,402% 30-day growth, though actual cash has roughly halved from its $150K/month 2026 peak after Upwork launched its own agent route.",
+      "monetization": "Start $129/month, Unlimited $499/month, Agency lifetime $2,497; about 300 active subscriptions now. Revenue is verified via Stripe (30%+ of payments reportedly happen off-Stripe).",
+      "evidence": [
+        "https://theaireceipts.com/case-studies/gigradar/",
+        "https://tryrealo.com/category/artificial-intelligence/fastest-growing",
+        "https://theaireceipts.com/blog/how-much-does-gigradar-make/"
+      ],
+      "how_searched": [
+        "payment-verified revenue case study",
+        "revenue growth ranking",
+        "founder revenue profile",
+        "platform-risk analysis"
+      ],
+      "score": 64.0,
+      "found_at": "2026-12-12T11:12:26.648264+00:00"
+    },
+    {
       "name": "Simple returns & exchanges portal for small stores",
       "field": "E-commerce SaaS",
       "summary": "A hosted, self-serve returns/exchange page for small merchants (branded URL, rules, labels, store credit) that is cheaper and far simpler than Loop/AfterShip—the 3.7x-fastest-growing Shopify category rebuilt as a lightweight web tool.",
@@ -3064,6 +3104,26 @@
       ],
       "score": 63.0,
       "found_at": "2026-12-10T09:43:54.849101+00:00"
+    },
+    {
+      "name": "Private friend-group scrapbook and pet app (frenzy model)",
+      "field": "Social / consumer web",
+      "summary": "An invite-only social space for close friends to share photos, build a shared digital scrapbook, raise virtual pets, do daily check-ins and play small 'packs' of games, with no public follower counts or algorithm.",
+      "why_now": "frenzy is #1 on the US App Store free chart and reached about 1.2M downloads (Sensor Tower) to 1.5M globally, with daily downloads above 100K in early December and 150M+ messages/posts per month; it scaled in November-December 2026 after launching a year earlier.",
+      "monetization": "No public revenue model yet: the app is free, has no ads and an invite-only model (null). Likely future subscriptions or paid packs; profit is unproven.",
+      "evidence": [
+        "https://www.businessinsider.com/meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends-2026-12",
+        "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
+        "https://www.woshipm.com/share/6507553.html"
+      ],
+      "how_searched": [
+        "App Store top charts",
+        "tech news",
+        "app review site",
+        "Chinese product/market analysis"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-12T11:12:28.265790+00:00"
     },
     {
       "name": "AI Overview clean search mode",
@@ -3201,6 +3261,26 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-11T21:04:31.499405+00:00"
+    },
+    {
+      "name": "Self-updating AI to-do list and chief-of-staff (Bond model)",
+      "field": "AI productivity / work assistant",
+      "summary": "A to-do list that reads email, Slack, calendar and meeting notes, builds and re-ranks your tasks, shows the source message, drafts replies and checks items off.",
+      "why_now": "Bond was #1 Product of the Day on Product Hunt on Dec 10, 2026 with 531 upvotes and is a top-10 US App Store free app; it is YC-backed and charges $49/month after a 14-day trial, showing willingness to pay for 'self-managing work.'",
+      "monetization": "$49/month for 20,000 credits, $99 and $199 tiers, custom enterprise; a card is required for the trial. Revenue is not disclosed (null).",
+      "evidence": [
+        "https://www.bondapp.io/llms.txt",
+        "https://www.producthunt.com/products/bond-12",
+        "https://hunted.space/product/bond-12"
+      ],
+      "how_searched": [
+        "official product facts file",
+        "Product Hunt launch data",
+        "launch-day review",
+        "Product Hunt tracker"
+      ],
+      "score": 61.0,
+      "found_at": "2026-12-12T11:12:58.875552+00:00"
     },
     {
       "name": "CanIVibecodeIt",
@@ -3382,25 +3462,6 @@
       "found_at": "2026-12-06T17:13:16.673729+00:00"
     },
     {
-      "name": "HSA/FSA Eligibility Checker and Receipt Vault",
-      "field": "Consumer fintech / benefits",
-      "summary": "A free browser-based checker that scans a product URL or shopping cart, estimates HSA/FSA/LSA eligibility and tax savings, flags uncertain categories, and stores itemized receipts for reimbursement; it deliberately avoids letters of medical necessity or licensed clinical workflows.",
-      "why_now": "Caeli's Chrome Web Store listing shows 40,000 users, a 5.0 rating with 18 ratings, and an update on 2026-11-20. Ulu Ventures describes Caeli as targeting 150M Americans and cites founder data that 42% of people waste benefit dollars, with real-time browser eligibility, wallet stacking, and receipt vaulting as the core workflow.",
-      "monetization": "Free eligibility lookup and receipt capture; paid family benefit profiles, long-term receipt vault, multi-employer perk support, employer referral SaaS, and exportable reimbursement packets.",
-      "evidence": [
-        "https://chromewebstore.google.com/detail/caeli-shop-with-hsa-fsa-b/dekfdfadajndgnicbjaeacnahmljpmka",
-        "https://uluventures.com/helping-employees-maximize-their-benefits-using-ai/"
-      ],
-      "how_searched": [
-        "Chrome Web Store trend search",
-        "extension growth search",
-        "founder story and investor interview scan",
-        "benefits-eligibility keyword research"
-      ],
-      "score": 57.3,
-      "found_at": "2026-11-21T02:20:53.471227+00:00"
-    },
-    {
       "name": "DataFast",
       "field": "Web analytics",
       "summary": "Revenue-first analytics that attributes traffic sources to Stripe/Lemon Squeezy/Polar payments so founders see which channels bring paying customers.",
@@ -3503,23 +3564,23 @@
       "found_at": "2026-12-07T22:07:13.270184+00:00"
     },
     {
-      "name": "Croatia Base-Price and Machine-Readable Price-List Generator",
-      "field": "Regulatory tech / retail pricing",
-      "summary": "A free web validator that uploads a CSV/XLSX catalog, checks required retail price fields, calculates and stores the base price, flags sale-price errors, and exports the official machine-readable price list for websites; paid plans add hosted feeds and multi-store monitoring.",
-      "why_now": "Croatia's NN 132/2026 regulation is dated 2026-11-16, and Billko states the new base-price and website price-list rules apply from 2026-11-17. Billko also says price lists must be published in machine-readable XML/CSV form and that fines apply; this creates an immediate, deadline-driven need for retailers.",
-      "monetization": "Free validation for one catalog; paid hosted XML/CSV feeds, multi-location catalogs, change history, audit-ready exports, and agency/accountant plans.",
+      "name": "Real-time tab-audio transcription and live captions (TranscribeAudio model)",
+      "field": "Accessibility / productivity web tool",
+      "summary": "A browser tool that captures any tab's audio and shows live, floating captions/transcripts in 50+ languages with no bot joining the meeting and no file upload.",
+      "why_now": "TranscribeAudio has 2,000+ users and its 30-day revenue grew about 573% to $444, per TrustMRR/FindProMax; it targets meetings, lectures, podcasts, anime and language learning, where native captions are missing or wrong.",
+      "monetization": "Starter $9/month for 2 hours, Pro $19/month for 10 hours (or $152/year), with a one-week free trial. Revenue is small but growing ($444 in 30 days).",
       "evidence": [
-        "https://www.zakon.hr/c/podzakonski-propis/1615715/nn-132-2026-%2816.11.2026.%29%2C-pravilnik-o-nacinu-objave-cjenika-proizvoda",
-        "https://www.billko.eu/en/resources/bazne-cijene"
+        "https://www.transcribe-audio.com/",
+        "https://findpromax.com/en/rankings/growth",
+        "https://chromewebstore.google.com/detail/transcribeaudio-tab-audio/iapdhjddhilcdflnlpaklgohgmcaennf"
       ],
       "how_searched": [
-        "regulation search",
-        "legal text review",
-        "accounting and compliance source scan",
-        "deadline-driven retail compliance query"
+        "official product site/pricing",
+        "public revenue growth ranking",
+        "Chrome Web Store listing"
       ],
-      "score": 56.0,
-      "found_at": "2026-11-21T02:20:54.238418+00:00"
+      "score": 57.0,
+      "found_at": "2026-12-12T11:12:59.548329+00:00"
     },
     {
       "name": "Browser Audio-to-MIDI Studio",
@@ -3695,25 +3756,6 @@
       ],
       "score": 55.3,
       "found_at": "2026-11-30T00:34:48.672305+00:00"
-    },
-    {
-      "name": "Australia APP 1.7 Automated-Decision Disclosure Builder",
-      "field": "Privacy compliance / governance SaaS",
-      "summary": "A free web questionnaire that maps software, spreadsheets, AI tools, and third-party programs used in significant decisions, then drafts the APP 1.7-1.9 privacy-policy disclosures and vendor information requests; paid plans add monitoring across HR, pricing, lending, grants, and customer-support tools.",
-      "why_now": "The Australian obligation starts 2026-12-10. Legal500/Corrs says APP 1.7-1.9 covers AI, algorithms, chatbots, spreadsheets, and third-party tools where decisions significantly affect rights or interests, and requires disclosure of personal-information types and decision types. Makinson d'Apice emphasizes human review is not enough to avoid scope and warns that generic statements like 'we may use AI' are insufficient.",
-      "monetization": "Free gap check; paid policy generator, automated inventory, vendor-questionnaire workflows, review reminders, and consultant/legal-firm workspaces.",
-      "evidence": [
-        "https://www.legal500.com/intelligence/australia/privacy/transparency-in-automated-decision-making-what-the-oaic-guidance-means-for-your-business",
-        "https://www.makdap.com.au/is-your-charitys-privacy-policy-ready-for-automated-decision-making-changes/"
-      ],
-      "how_searched": [
-        "privacy law search",
-        "regulator guidance follow-up",
-        "law-firm article comparison",
-        "automated decision disclosure queries"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-21T02:20:55.387069+00:00"
     },
     {
       "name": "No-Timeline Template Video Editor",
@@ -4316,6 +4358,24 @@
       ],
       "score": 38.7,
       "found_at": "2026-12-10T09:43:55.450528+00:00"
+    },
+    {
+      "name": "AI-free web directory and de-AI browser filter",
+      "field": "Privacy / anti-AI consumer tools",
+      "summary": "A directory of non-AI alternatives plus a light browser layer that hides AI sidebars, removes AI inserts and helps users rebuild a tool stack without generative AI.",
+      "why_now": "Anti-AI threads are clustering in December 2026 (r/antiai complaints about forced AI in Pinterest, Gmail, Docs, search and Canva), while the 'Sans AI' extension grew from 1K to 5K users (+400%) in a week and 'Remove Google Sidebar - Hide AI Mode Sidebar' added about 1,781 users (+813% week / +1,700% rating count). Reddit's age-verification push is also driving users to rebuild their stacks.",
+      "monetization": "Affiliate links to alternative tools, directory sponsorships and optional paid API/keyword alerts; no verified revenue yet (null).",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-12-11",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "Reddit demand monitoring",
+        "Chrome extension growth tracker",
+        "extension rating-growth tracker"
+      ],
+      "score": 36.0,
+      "found_at": "2026-12-12T11:13:02.271443+00:00"
     }
   ]
 }
