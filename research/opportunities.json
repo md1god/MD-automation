@@ -553,6 +553,26 @@
       "found_at": "2026-11-28T11:49:12.030886+00:00"
     },
     {
+      "name": "Tattoo stencil generator (Stencil AI model)",
+      "field": "Tattoo / creative tooling",
+      "summary": "Web tool that turns a client photo or sketch into a print-ready tattoo stencil (outline, shading, hatching) in under a minute, then lets artists retouch, warp to body curves and print true-to-size.",
+      "why_now": "A 2026 breakout that is already very popular and profitable: payment-verified via RevenueCat/Polar at ~$48.8K MRR with 1,764 active subscriptions, ~$536K all-time revenue, a 4.7 App Store rating and ~$28 average revenue per subscriber, from a solo founder in Slovenia. The niche is still app-first, leaving room for an original browser-first tool.",
+      "monetization": "Credits on subscription: Hobby $13.99/mo (20 stencils), Pro $29.99/mo (100), Studio $69.99/mo for shops (+$25 per extra artist); ~$48.8K MRR and 1,764 paying subs.",
+      "evidence": [
+        "https://trustmrr.com/startup/stencil-ai",
+        "https://oddig.com/reports/stencil-ai-revenue-teardown",
+        "https://www.launchvault.ca/blog/stencil-ai/"
+      ],
+      "how_searched": [
+        "Payment-verified revenue tracker (TrustMRR)",
+        "Revenue teardown/report sites (ODDIG, LaunchVault)",
+        "Product-revenue case-study blogs",
+        "App-store ratings referenced in teardown reports"
+      ],
+      "score": 85.0,
+      "found_at": "2026-12-13T02:59:56.616954+00:00"
+    },
+    {
       "name": "Agentic-commerce product-data and storefront readiness auditor",
       "field": "Ecommerce / AI search",
       "summary": "A web audit that checks whether a store's catalog, policies, structured data, options, inventory, and feeds are ready for ChatGPT, Google AI Mode, Gemini, Copilot, Meta AI, and Shop discovery. Original wedge: a scorecard plus concrete fixes for non-Shopify stores.",
@@ -838,6 +858,27 @@
       ],
       "score": 82.0,
       "found_at": "2026-12-06T23:34:26.714614+00:00"
+    },
+    {
+      "name": "Employer-direct job finder (DirectRoles model)",
+      "field": "Job search / recruiting",
+      "summary": "Job board that crawls companies' own career pages and ATS postings, filters out staffing-agency reposts, and sends candidates straight to the hiring employer.",
+      "why_now": "Explosive recent growth: $59.7K verified MRR (+203% MRR growth in 30 days), 1,735 paying subscribers and ~70% margin, launched only July 2026 and already listed for sale at $150K. Last-30-day cash was ~$20K (weekly/lifetime plans), which shows real conversion; job seekers' dislike of recruiters and agency reposts is a loud, durable pain.",
+      "monetization": "Weekly/monthly/lifetime subscription unlocking the full employer-direct feed; ~$59.7K MRR, ~$20K collected in the last 30 days, 1,735 active subscriptions.",
+      "evidence": [
+        "https://trustmrr.com/startup/directroles",
+        "https://chartmrr.com/startup/directroles",
+        "https://directroles.net/",
+        "https://bizpeel.com/project/directroles"
+      ],
+      "how_searched": [
+        "Payment-verified revenue leaderboards (TrustMRR, ChartMRR, MRR Wars)",
+        "Growth/acquisition tracker (BizPeel, IdeaWave)",
+        "Product site",
+        "For-sale/startup marketplace listing"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-13T03:00:01.013900+00:00"
     },
     {
       "name": "AI-Overview-free search and citation-check layer",
@@ -2462,6 +2503,27 @@
       "found_at": "2026-12-11T21:04:21.981001+00:00"
     },
     {
+      "name": "Wearable recovery & sleep dashboard (Livity model)",
+      "field": "Health & fitness / wearables",
+      "summary": "Recovery and readiness dashboard that turns Apple Watch, Garmin, Fitbit and Oura data into daily recovery, sleep, strain, stress and 'fitness age' scores plus a plain-language AI coach.",
+      "why_now": "Realo Radar's verified solo-founder revenue list shows Livity at ~$110.9K/mo (+5%), and its App Store listing carries a 4.7 rating from ~1.5K reviews. Demand for cheaper Whoop/Oura-style recovery insight is high, and the category is overwhelmingly app-first, so a privacy-first web dashboard is still a gap.",
+      "monetization": "Freemium subscription (monthly, yearly or lifetime Pro) for full detail and the AI coach; ~$110.9K/mo verified on the indie revenue list.",
+      "evidence": [
+        "https://tryrealo.com/indie-hacker-mrr-list",
+        "https://apps.apple.com/us/app/livity-sleep-health-tracker/id6498938838",
+        "https://www.fitcoin.co/articles/livity-review",
+        "https://livity-app.com/en"
+      ],
+      "how_searched": [
+        "Indie revenue leaderboard (Realo Radar)",
+        "Apple App Store listing",
+        "Independent app review",
+        "Product marketing site"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-13T03:00:02.559994+00:00"
+    },
+    {
       "name": "Renovation Floor Plan Studio",
       "field": "home design",
       "summary": "Free browser tool for generating editable 2D floor plans from room descriptions, converting sketches to clean layouts, previewing simple 3D massing, and exporting DXF/PDF renovation packs.",
@@ -3021,6 +3083,26 @@
       "found_at": "2026-12-12T11:12:26.648264+00:00"
     },
     {
+      "name": "US SaaS sales-tax calculator & registration checklist (CA/CO 2027)",
+      "field": "SMB finance / tax compliance",
+      "summary": "Free calculator and checklist that estimates sales/use tax on SaaS and digital products and flags nexus, sourcing and exemption-certificate changes for California and Colorado from Jan 1, 2027.",
+      "why_now": "California SB 122 and Colorado HB 26-1223 bring SaaS/digital products into the sales-tax base on January 1, 2027 — 19 days away — with new sourcing rules, a $5M purchaser threshold and a Colorado negotiated-license exemption. Government and law-firm advisories are landing now, and small SaaS sellers/buyers are scrambling to understand exposure.",
+      "monetization": "Unknown (null); a free calculator can upsell state-by-state nexus monitoring, filing reminders and exemption-certificate workflow.",
+      "evidence": [
+        "https://cdtfa.ca.gov/formspubs/l1049.pdf",
+        "https://www.alston.com/en/insights/publications/2026/12/california-and-colorado-expand-sales-tax-to-saas",
+        "https://www.taxglobal.com/resources/california-colorado-saas-sales-tax-2027-small-business"
+      ],
+      "how_searched": [
+        "Government tax-agency publication (CDTFA)",
+        "Law-firm regulatory advisory",
+        "SMB tax explainer site",
+        "News/regulatory search"
+      ],
+      "score": 64.0,
+      "found_at": "2026-12-13T03:00:05.292628+00:00"
+    },
+    {
       "name": "Simple returns & exchanges portal for small stores",
       "field": "E-commerce SaaS",
       "summary": "A hosted, self-serve returns/exchange page for small merchants (branded URL, rules, labels, store credit) that is cheaper and far simpler than Loop/AfterShip—the 3.7x-fastest-growing Shopify category rebuilt as a lightweight web tool.",
@@ -3392,6 +3474,26 @@
       "found_at": "2026-12-07T22:07:09.123558+00:00"
     },
     {
+      "name": "Roof takeoff & quoting tool (RoofReady model)",
+      "field": "Construction / trades SaaS",
+      "summary": "Web app where a roofer uploads a plan PDF or picks an address, gets AI-measured roof area, ridge/hip/valley/barge lengths and a sheet cut list, then sends a branded quote and invoice.",
+      "why_now": "Verified $1.9K MRR with +172.7% growth in 30 days and 29 active subscriptions at $99/mo, built by a Queensland roofer with no audience. It proves small trades will pay for one workflow that replaces manual takeoff and quoting — a niche that is still mostly spreadsheets and phone calls.",
+      "monetization": "$99/mo + GST subscription with a 14-day card-gated trial; ~$1.9K MRR and 29 active subscriptions.",
+      "evidence": [
+        "https://webhunter.io/en/stories/roof-ready",
+        "https://tryrealo.com/s/roof-ready",
+        "https://copyinpublic.com/item?id=5282"
+      ],
+      "how_searched": [
+        "Founder-story revenue site",
+        "Indie revenue tracker (Realo Radar)",
+        "Deal/launch listing aggregator",
+        "TrustMRR-sourced verified figures"
+      ],
+      "score": 59.0,
+      "found_at": "2026-12-13T03:00:07.182681+00:00"
+    },
+    {
       "name": "XSLT Migration Checker",
       "field": "browser compatibility tooling",
       "summary": "A free site that scans uploaded XSL/XSLT files and stylesheets, maps affected pages, detects browser-specific breakage risk, and generates a migration plan to JavaScript or server-side rendering.",
@@ -3460,23 +3562,6 @@
       ],
       "score": 58.7,
       "found_at": "2026-12-06T17:13:16.673729+00:00"
-    },
-    {
-      "name": "DataFast",
-      "field": "Web analytics",
-      "summary": "Revenue-first analytics that attributes traffic sources to Stripe/Lemon Squeezy/Polar payments so founders see which channels bring paying customers.",
-      "why_now": "Stripe-verified MRR rose from about $15.8K in Jan 2026 to roughly $27-31K by Nov 2026, with ~1,300 active subscriptions and ~25.8K users.",
-      "monetization": "SaaS subscriptions from $9/month by monthly event volume; ~$28-31K MRR and ~$346K all-time revenue.",
-      "evidence": [
-        "https://trustmrr.com/startup/datafast",
-        "https://indiemakerlist.com/revenue/datafast/"
-      ],
-      "how_searched": [
-        "verified revenue leaderboard (TrustMRR)",
-        "maker revenue directory"
-      ],
-      "score": 57.3,
-      "found_at": "2026-11-21T23:34:19.208244+00:00"
     },
     {
       "name": "Checkout Fairness Scanner",
@@ -3758,39 +3843,24 @@
       "found_at": "2026-11-30T00:34:48.672305+00:00"
     },
     {
-      "name": "No-Timeline Template Video Editor",
-      "field": "creative tools",
-      "summary": "Rebuild as a free browser editor where users pick a trending template, replace text/photos/video, auto-sync captions and effects, and export square, vertical, or carousel posts.",
-      "why_now": "Product Hunt #1 Product of the Day on Nov 13 2026 with 391 upvotes and 95 comments. Official claims of 1.5M downloads and 3M+ videos show mass short-form demand.",
-      "monetization": "Free plus Pro at $4.99 weekly, $12.99 monthly, $39.99 annually, and $4.99 for 250 AI credits; revenue null.",
+      "name": "Sleep-stack & supplement dose/interaction checker",
+      "field": "Wellness / supplements",
+      "summary": "Free educational tool that explains evidence-based dose ranges, timing and potential interactions for popular sleep/stress supplements (L-theanine, magnesium, ashwagandha, apigenin) and lets users build and share a stack.",
+      "why_now": "'l-theanine dose for anxiety' interest is up ~4,979% in a year and ~2,731% in three months (~22K US searches/mo, still near its peak), and a Dec 12, 2026 Verywell Health piece documents the 'sleep stack' trend plus people asking about interactions. No dominant trusted dosage/interaction tool exists, and the science reviews give a defensible content base.",
+      "monetization": "Unknown (null); likely affiliate links to supplements, ads, and a paid tier for personalized stack tracking.",
       "evidence": [
-        "https://hunted.space/product/templify — Product of the Day 1st on Nov 13 2026, 391 upvotes, 95 comments, 1,200+ templates, 1M+ downloads, 3M+ videos, bootstrapped.",
-        "https://aitoolgyaan.org/en/review/templify-ai-review/ — Nov 14 2026 review, 4/5, Free and Pro pricing, 1,000+ templates, 1M+ downloads, mobile-only."
+        "https://nextbig.io/trend/l-theanine-dose-for-anxiety",
+        "https://www.verywellhealth.com/what-is-in-your-patients-sleep-stack-12368045",
+        "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1922819/full"
       ],
       "how_searched": [
-        "Product Hunt daily leaderboard November 2026 template video editor",
-        "Templify AI 1M downloads Product Hunt 2026",
-        "Templify AI review pricing templates 2026"
+        "Search-trend tracker blending Google/Bing",
+        "Consumer-health publication",
+        "Peer-reviewed systematic reviews",
+        "Supplement/drug reference sites"
       ],
-      "score": 54.7,
-      "found_at": "2026-11-21T17:38:59.849539+00:00"
-    },
-    {
-      "name": "Comp AI",
-      "field": "Compliance automation",
-      "summary": "AI compliance platform automating SOC 2, ISO 27001, HIPAA and GDPR evidence collection, policy generation and continuous monitoring.",
-      "why_now": "TrustMRR shows about $0.9-1.05M in 30-day Stripe collections and roughly $6.7-6.9M all-time, with 1,000+ reported customers.",
-      "monetization": "Quoted annual contracts and subscriptions; verified Stripe collections around $1.05M per 30 days, MRR about $17-20K.",
-      "evidence": [
-        "https://trustmrr.com/startup/comp-ai",
-        "https://untoldstartups.com/stories/comp-ai-lewis-carhart-ai-compliance-6-9m-revenue"
-      ],
-      "how_searched": [
-        "verified revenue leaderboard (TrustMRR)",
-        "startup revenue reporting"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-21T23:34:21.221147+00:00"
+      "score": 55.0,
+      "found_at": "2026-12-13T03:00:08.556488+00:00"
     },
     {
       "name": "Natural-Language OpenStreetMap Search and Routing",
@@ -4149,6 +4219,25 @@
       ],
       "score": 45.3,
       "found_at": "2026-12-06T17:13:17.619076+00:00"
+    },
+    {
+      "name": "Hyperlocal clearance & penny-deal finder (PennyLoot model)",
+      "field": "Retail deals / shopping utility",
+      "summary": "ZIP-based tool that scans nearby big-box stores for penny items, hidden prices and clearance markdowns, showing store-level price history, 'still there/gone' signals and drop alerts.",
+      "why_now": "Founded October 2026 and already ~$4.9K payment-verified MRR (Whop), with ~352% MRR growth in 30 days, ~14K deal hunters and an 80% margin at $39.99/mo. Holiday deal-hunting is peak season, and the core workflow is exactly the kind of simple browser tool that can be rebuilt cheaply.",
+      "monetization": "Free preview/account; $39.99/mo membership for full deal access, price history and alerts; ~$4.9K MRR and 244 active subscriptions.",
+      "evidence": [
+        "https://trustmrr.com/startup/pennyloot",
+        "https://webhunter.io/en/stories/pennyloot"
+      ],
+      "how_searched": [
+        "Payment-verified revenue trackers",
+        "Founder-story/revenue teardown site",
+        "Growth chart tracker",
+        "Independent-tool/ToS review in coverage"
+      ],
+      "score": 45.3,
+      "found_at": "2026-12-13T03:00:04.236124+00:00"
     },
     {
       "name": "OpenClaw skill and plugin marketplace with trust scanning",
