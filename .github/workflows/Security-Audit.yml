@@ -61,7 +61,7 @@ jobs:
           fail-on: high
       - name: Upload SARIF results
         if: always() && steps.detect.outputs.present == 'true' && hashFiles('results.sarif') != ''
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: results.sarif
       # continue-on-error hides failures, so high-severity findings could never turn the job red.
