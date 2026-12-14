@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "created_at_unix": 1796702580,
-  "updated_at_unix": 1796721536,
+  "updated_at_unix": 1797276897,
   "summary": {
-    "cycles": 9,
-    "cloud_cycles": 1,
-    "search_attempts": 1,
-    "completed_search_calls": 1,
+    "cycles": 10,
+    "cloud_cycles": 2,
+    "search_attempts": 4,
+    "completed_search_calls": 4,
     "search_success_rate": 1.0,
-    "fetch_attempts": 3,
-    "completed_fetch_calls": 3,
-    "fetch_success_rate": 1.0,
-    "search_results": 10,
-    "fetched_pages": 3,
-    "accepted_quotes": 3,
+    "fetch_attempts": 7,
+    "completed_fetch_calls": 5,
+    "fetch_success_rate": 0.7142857142857143,
+    "search_results": 30,
+    "fetched_pages": 5,
+    "accepted_quotes": 6,
     "unverified_cycles": 8,
-    "unverified_rate": 0.8888888888888888,
-    "input_tokens": 33673,
-    "output_tokens": 885,
+    "unverified_rate": 0.8,
+    "input_tokens": 104135,
+    "output_tokens": 2746,
     "classified_tool_errors": {}
   },
   "recent": [
@@ -35,6 +35,7 @@
       "input_tokens": 33673,
       "output_tokens": 885,
       "outcome": "partially_supported",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -53,6 +54,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -71,6 +73,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -91,6 +94,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -111,6 +115,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -131,6 +136,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -151,6 +157,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -171,6 +178,7 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
@@ -191,6 +199,26 @@
       "input_tokens": 0,
       "output_tokens": 0,
       "outcome": "unverified",
+      "confidence": 0.0,
+      "experiment_id": "",
+      "experiment_group": "",
+      "model_id": ""
+    },
+    {
+      "cycle": 12,
+      "used_cloud": true,
+      "search_attempts": 3,
+      "completed_search_calls": 3,
+      "search_results": 20,
+      "fetch_attempts": 4,
+      "completed_fetch_calls": 2,
+      "fetched_pages": 2,
+      "accepted_quotes": 3,
+      "tool_errors": [],
+      "input_tokens": 70462,
+      "output_tokens": 1861,
+      "outcome": "inconclusive",
+      "confidence": 0.3,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
