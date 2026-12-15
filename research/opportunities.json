@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "name": "Hosted SEO and Search-Console MCP Execution Layer",
-      "field": "SEO tooling for AI agents",
-      "summary": "Build a free hosted connector that gives coding agents and marketing agents read-only access to Google Search Console, GA4, Ads, SERP, backlink, keyword, and Core Web Vitals data, with optional write actions.",
-      "why_now": "Advanced GSC MCP shows $4,902 MRR, $20,928 all-time, and 146 active subscriptions; Aiolum reported $4.9K MRR in October 2026 and open-source-led growth. RankSpot 2.0 launched on Nov 17, 2026 after a prior #1 Product of the Day, pivoting from SEO automation to agent SEO superpowers.",
-      "monetization": "Free local connector and one-property tier; paid hosted tiers for agencies, multiple properties, write actions, scheduled reports, team seats, and usage limits.",
-      "evidence": [
-        "https://aiolum.com/story/advanced-gsc-mcp/",
-        "https://trustmrr.com/startup/advanced-gsc-mcp",
-        "https://www.advancedgsc.com/mcp",
-        "https://chromewebstore.google.com/detail/cdiccpnglfpnclonhpchpaaoigfpieel",
-        "https://www.indiehackers.com/post/rankspot-2-0-launching-on-ph-after-1-product-of-the-day-xA50A7c10BMWQlEDpHZQ"
-      ],
-      "how_searched": [
-        "revenue-tracker search for SEO MCP products",
-        "vendor docs review",
-        "Chrome Web Store traction check",
-        "Indie Hackers launch cross-check"
-      ],
-      "score": 92.0,
-      "found_at": "2026-11-23T01:01:35.600008+00:00"
-    },
-    {
       "name": "AI Interactive Story & Playable Narrative Builder",
       "field": "AI entertainment / interactive fiction",
       "summary": "Free web tool where users create and play branching, AI-generated stories or visual-novel-style adventures with choices, characters and shareable links—idea only, original code/design/name.",
@@ -44,26 +22,6 @@
       ],
       "score": 92.0,
       "found_at": "2026-11-26T15:29:13.887249+00:00"
-    },
-    {
-      "name": "GLP-1 dose, protein and side-effect companion",
-      "field": "Health / GLP-1 medication tracking",
-      "summary": "A web and mobile companion for people on Ozempic, Wegovy, Mounjaro and Zepbound: shot and pill logging, injection-site rotation, a medication-level curve, protein and fiber targets, side-effect tracking and a doctor-ready PDF report.",
-      "why_now": "The niche has 45 apps, 33 launched in the last 18 months, and review velocity is 2.1x its earlier pace. Two leaders sit in the $20K-$50K a month band, and researched apps have a combined revenue floor above $640K a month (Appaloma, updated Nov 11, 2026). Pep AI went from launch to about $60K MRR by May 2026, and Shotsy alone is estimated at $26.2K-$213.6K in October 2026 on iOS.",
-      "monetization": "Subscriptions: most leaders charge $8.99-$9.99 a month or $29.99-$119.99 a year. Pep AI reported $60K MRR; Shotsy was estimated at $26.2K-$213.6K gross in Oct 2026. A free web tool can gate PDF reports, stacked reminders and an AI coach.",
-      "evidence": [
-        "https://www.appaloma.com/research/glp1-companions",
-        "https://startupfounderstories.com/stories/cedric-roberge-pep-ai-60k-mrr-glp1-tracker",
-        "https://appgazers.com/reports/apps/ios-6499510249",
-        "https://peekly.app/apps/59885e58-f2ae-4e13-b6b6-1382829a7c88"
-      ],
-      "how_searched": [
-        "app-store revenue estimators (Appaloma, AppGazers, Peekly)",
-        "founder revenue interviews",
-        "app ranking and review-velocity research"
-      ],
-      "score": 90.0,
-      "found_at": "2026-11-23T09:13:25.580153+00:00"
     },
     {
       "name": "TikTok slideshow remixer for app marketers",
@@ -107,44 +65,6 @@
       ],
       "score": 90.0,
       "found_at": "2026-12-12T11:11:54.125819+00:00"
-    },
-    {
-      "name": "Consent-first AI job-application autopilot with human review and outcome ledger",
-      "field": "HR tech / job search",
-      "summary": "A web tool that imports a resume, finds matching roles, tailors application materials, fills ATS forms with explicit user approval, and logs every submission and employer response. Differentiate with transparency, consent controls, and response-rate analytics rather than silent mass applying.",
-      "why_now": "Tsenta was reported at about $3M annualized within three months, 90,000+ job seekers, and $170K MRR up from $17K in seven weeks; UMD's newer Pinloop had 3,000 sign-ups by Nov 10, 2026, 183 paying users and over $4,000 MRR by Nov 17, 2026. Application automation is moving from autofill to agentic submission.",
-      "monetization": "Volume credits and subscriptions; Tsenta charges $19.99/$39.99/$99.99 per month for 600/1,500/4,500 applications and $0.09 per API-submitted application. New entrant revenue is unknown (null).",
-      "evidence": [
-        "https://www.founderland.ai/articles/tsenta-reaches-3m-arr-in-three-months-with-ai-job-agent-mtsdkmz7",
-        "https://www.cs.umd.edu/article/2026/11/taking-work-out-job-hunting",
-        "https://www.ycombinator.com/companies/tsenta"
-      ],
-      "how_searched": [
-        "startup profile",
-        "founder news article",
-        "university research news"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-22T11:43:03.068261+00:00"
-    },
-    {
-      "name": "White-label social DM sales closer for agencies",
-      "field": "AI sales automation",
-      "summary": "A free web tool that turns Instagram, Facebook, WhatsApp and website DMs into qualified sales conversations, with a white-label client dashboard, handoff notes and booking links.",
-      "why_now": "The AI Receipts listed DM Champ as the fastest-growing verified AI startup in the 30 days to Nov 12, 2026, up 299.2 percent to about 136,000 dollars a month. TrustMRR showed 244,756 dollars all-time revenue and 77 active subscriptions on its DM Champ listing, with pricing at 97, 297 and 497 dollars a month.",
-      "monetization": "Free single-channel workflow, then paid agency seats, client workspaces, white-label domains and per-connection fees.",
-      "evidence": [
-        "https://trustmrr.com/startup/dm-champ",
-        "https://dmchamp.com/pricing/",
-        "https://theaireceipts.com/fastest-growing-ai-startups/"
-      ],
-      "how_searched": [
-        "white label AI DM closer Instagram WhatsApp Facebook DM automation agencies 2026",
-        "TrustMRR DM Champ revenue 2026",
-        "fastest growing AI startups TrustMRR 2026"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-23T21:30:37.323556+00:00"
     },
     {
       "name": "Local-business website prospector and pitch-page generator",
@@ -225,85 +145,6 @@
       ],
       "score": 88.0,
       "found_at": "2026-12-11T21:04:10.624650+00:00"
-    },
-    {
-      "name": "EU battery Digital Product Passport builder and supplier evidence vault",
-      "field": "RegTech / EU product compliance",
-      "summary": "A self-serve web workspace that turns supplier documents into battery passport drafts, checks Annex XIII-style completeness, hosts QR passport pages, and tracks evidence confidence and version history. Original wedge: a small-importer-friendly builder with gap narratives and registry-ready exports.",
-      "why_now": "The European Commission published DPP Registry technical guidance on Nov 16, 2026 covering OpenAPI, service accounts, self-hosted authentication, and semantic data resources. Traceable says the EU Battery Regulation requires passports from Feb 18, 2027 for LMT/EV batteries and industrial batteries over 2 kWh, and vendors already charge substantial per-passport fees.",
-      "monetization": "Per-passport SaaS and activation fees: Traceable lists €15/passport up to 500, €12/passport up to 2,000, €8/passport up to 5,000, €2,000 activation, and €18 pay-as-you-go; DPP Hero lists €49/€99/€249 monthly tiers. Circularise has $12.68M raised and 35 employees, showing funded B2B demand.",
-      "evidence": [
-        "https://single-market-economy.ec.europa.eu/news/digital-product-passport-registry-technical-guidance-available-2026-11-16_en",
-        "https://traceable.digital/pricing/",
-        "https://dpphero.com/en/pricing/",
-        "https://www.bouncewatch.com/company/circularise"
-      ],
-      "how_searched": [
-        "official EU regulatory announcement",
-        "vendor pricing pages",
-        "company funding profile"
-      ],
-      "score": 87.0,
-      "found_at": "2026-11-22T11:43:04.861125+00:00"
-    },
-    {
-      "name": "Benefits Eligibility & Receipt Vault",
-      "field": "consumer finance / employee benefits",
-      "summary": "A free web tool that checks whether everyday purchases are HSA, FSA, LSA, or employer-perk eligible, estimates tax savings, tells users which benefit card or wallet to use, and stores itemized receipts and eligibility notes for later reimbursement.",
-      "why_now": "Caeli says it passed 10,000 users, is No. 1 in Chrome's HSA/FSA shopping-assistance category, and targets 150 million Americans while claiming 42% of benefit dollars are wasted; Chrome extension trend data in this research showed +45,000 users in 7 days for the category leader, so demand is moving now.",
-      "monetization": "B2B2C employer/benefits-provider referral plus retailer and benefits partnerships; comparable Caeli says users and employers do not pay directly, public revenue null.",
-      "evidence": [
-        "https://uluventures.com/helping-employees-maximize-their-benefits-using-ai/",
-        "https://www.getcaeli.com/",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "opened VC founder profile with recent milestone numbers",
-        "opened live product site for feature and positioning details",
-        "cross-checked Chrome extension growth tracking"
-      ],
-      "score": 87.0,
-      "found_at": "2026-11-22T19:45:06.246054+00:00"
-    },
-    {
-      "name": "X Growth Copilot With Voice Matching and Analytics",
-      "field": "Creator growth tooling",
-      "summary": "Build a free X-focused growth web tool that finds high-performing posts in a niche, drafts in the user's voice, schedules posts, and tracks engagement and follower growth.",
-      "why_now": "TrustMRR shows SuperX at $17,291 MRR, $273,986 all-time, and 409 active subscriptions as of Nov 22, 2026; AI Founder Atlas also reported $18,945 MRR and verified Stripe revenue. A November 2026 traction roundup cited Tweet Hunter at $83K/mo, confirming paid demand for X-specific scheduling and growth analytics.",
-      "monetization": "Free limited scheduling and analytics; paid tiers for niche trend alerts, higher scheduling limits, voice training, competitor tracking, and team workflows.",
-      "evidence": [
-        "https://trustmrr.com/startup/superx",
-        "https://ai-founder-atlas.pages.dev/cases/superx/",
-        "https://1dea.io/traction/monthly/2026-11"
-      ],
-      "how_searched": [
-        "verified revenue database search",
-        "AI founder case-study review",
-        "monthly traction roundup scan"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-23T01:01:35.859199+00:00"
-    },
-    {
-      "name": "Class-action settlement and unclaimed-money finder",
-      "field": "Consumer finance / legal claims",
-      "summary": "A free checker that matches a short anonymous profile to open class actions, FTC and CFPB refund programmes and state unclaimed-property databases, then shows deadlines, proof requirements and estimated payouts.",
-      "why_now": "One settlement-finder app launched in August 2025 reached about $1.22M ARR, 500K+ downloads and about 19,500 paying subscribers, and was listed for sale on Acquire.com after peaking at $1.83M ARR in June 2026. The theme has 123,003 monthly US searches, including 32,357 for 'class action settlement' (Payday AI). ClaimBee says 50K+ people already use its checker and 10+ new cases are added daily.",
-      "monetization": "Subscriptions plus law-firm lead sales. The Acquire listing reports about $905K TTM proceeds, $1.22M ARR, about 19,500 paying subscribers, $141K in law-firm affiliate revenue in May 2026 alone and about 71% net margin. No revenue figure exists for a free tool; affiliate lead-gen and premium alerts are the paths.",
-      "evidence": [
-        "https://app.acquire.com/public/q27ozn42ns-mobile-app-that-helps-consumers-find-class-action-settlements-they-qualify-for-and-claim-their-money",
-        "https://www.claimbee.app/",
-        "https://thepayday.ai/trends/unclaimed-money-recovery",
-        "https://appinsider.io/apps/collect-settlement-finder-6752740187"
-      ],
-      "how_searched": [
-        "acquisition marketplace listing (Acquire.com)",
-        "search-demand trend tool",
-        "product landing pages",
-        "app download estimator"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-23T09:13:27.749995+00:00"
     },
     {
       "name": "SpecGuard: spec-first E2E regression copilot for AI-built apps",
@@ -473,25 +314,6 @@
       "found_at": "2026-12-12T11:11:56.166688+00:00"
     },
     {
-      "name": "German B2B e-invoicing validator and PDF-to-XRechnung/ZUGFeRD converter",
-      "field": "Accounting / EU compliance",
-      "summary": "A web tool that validates invoices against EN 16931 rules, converts simple PDFs into XRechnung or ZUGFeRD, explains rejected fields, and archives machine-readable output for SMEs. Original wedge: plain-language remediation and a free validator before paid conversion.",
-      "why_now": "Germany's BMF FAQ updated Oct 29, 2026 says businesses must be able to receive e-invoices from Jan 1, 2025; issuers above €800,000 prior-year turnover move to mandatory issuance in 2027 and all businesses in 2028. XRechnung and ZUGFeRD 2.0.1 are named compliant formats, and validation is recommended.",
-      "monetization": "Per-invoice credits, monthly SaaS, and accounting integrations; Kontier lists €0/month plus 2.6% pay-as-you-go and fixed plans from €199/month. New entrant revenue is unknown (null).",
-      "evidence": [
-        "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-        "https://kontier.eu/en/billing-germany/",
-        "https://www.viovenia.com/en/blog/ecommerce-compliance-calendar-2027"
-      ],
-      "how_searched": [
-        "government FAQ",
-        "regulatory calendar",
-        "vendor pricing page"
-      ],
-      "score": 85.0,
-      "found_at": "2026-11-22T11:43:05.788919+00:00"
-    },
-    {
       "name": "Data Center Referendum Watch",
       "field": "civic tech and infrastructure",
       "summary": "A free map and alert tool that tracks local data-center moratoriums, zoning actions, referenda, utility constraints, and project exposure by county, with watchlists and exportable evidence links.",
@@ -571,65 +393,6 @@
       ],
       "score": 85.0,
       "found_at": "2026-12-13T02:59:56.616954+00:00"
-    },
-    {
-      "name": "Agentic-commerce product-data and storefront readiness auditor",
-      "field": "Ecommerce / AI search",
-      "summary": "A web audit that checks whether a store's catalog, policies, structured data, options, inventory, and feeds are ready for ChatGPT, Google AI Mode, Gemini, Copilot, Meta AI, and Shop discovery. Original wedge: a scorecard plus concrete fixes for non-Shopify stores.",
-      "why_now": "Shopify's Nov 11, 2026 guide details Catalog and Agentic Storefronts across major AI channels. Shopify's Q3 2026 call reported AI traffic up 2.6x, AI-channel orders up 3.3x, catalog-powered searches converting at 2x general AI search, and 1B+ product pages structured; CNBC also documented OpenAI's pivot away from Instant Checkout because product data and selection were inadequate.",
-      "monetization": "Per-store/month audits, feed fixes, and implementation retainers; Shopify's Agentic Plan has no monthly fee but card rates from 2.9% + 30¢. Auditor revenue is unknown (null).",
-      "evidence": [
-        "https://www.shopify.com/blog/how-agentic-commerce-works?country=us&lang=en",
-        "https://www.fool.com/earnings/call-transcripts/2026/11/03/shopify-shop-q3-2026-earnings-call-transcript/",
-        "https://www.cnbc.com/2026/03/20/open-ai-agentic-shopping-etsy-shopify-walmart-amazon.html"
-      ],
-      "how_searched": [
-        "official product documentation",
-        "earnings call transcript",
-        "technology news"
-      ],
-      "score": 84.0,
-      "found_at": "2026-11-22T11:43:06.379838+00:00"
-    },
-    {
-      "name": "Manufacturable Prompt-to-CAD Checker",
-      "field": "CAD / manufacturing software",
-      "summary": "An original browser tool that turns a plain-language part request into editable parametric CAD code, checks dimensions and manufacturability, produces a quote-ready export, and explains which constraints are missing before ordering a prototype.",
-      "why_now": "zCAD AI hit about 590 votes on the November 2026 Product Hunt monthly board; CADFrontier reported the top open-source text-to-CAD project passed 25,700 stars by Nov 6, while benchmarks show text-to-CAD is still weak enough that guidance and DFM checks create a clear wedge.",
-      "monetization": "Freemium CAD generation with paid STEP/STL/DXF exports, design-rule libraries, DFM checks, and supplier quote referrals; public revenue null.",
-      "evidence": [
-        "https://productlist.info/top-products/month",
-        "https://www.blackscarab.ai/insights/vibe-manufacturing-ai-physical-product-development",
-        "https://cadfrontier.com/articles/text-to-cad-status-routes-open-source-benchmarks?lang=en"
-      ],
-      "how_searched": [
-        "opened current Product Hunt-derived launch leaderboard",
-        "opened industry analysis with manufacturing market and funding numbers",
-        "cross-checked with a recent text-to-CAD benchmark and open-source review"
-      ],
-      "score": 84.0,
-      "found_at": "2026-11-22T19:45:07.520601+00:00"
-    },
-    {
-      "name": "Trading-card scanner, price and grading-ROI tracker",
-      "field": "Collectibles / Pokemon TCG",
-      "summary": "A card scanner and collection tracker that identifies Pokemon and other TCG cards from a photo, shows recent sold prices, estimates grading ROI against PSA/CGC/TAG fees, and tracks portfolio value and set completion.",
-      "why_now": "PSA's backlog was still 7.2M items on Oct 20, 2026, after peaking at 12.4M in July; April-May submissions were 2.5x a year earlier and Value grading reopened at $39.99 a card (CNBC, Polygon). UltraBall verified 569,900 US eBay card sales worth $70.3M in October 2026, and the PSA 10 premium over raw widened to 17.7x. TCGCharts puts the tracked Pokemon market at $15.47B.",
-      "monetization": "No public revenue for a scanner tool. The category pays through grading fees ($24.99-$39.99 a card), price-data subscriptions and marketplace affiliate links. The 17.7x PSA 10 premium creates strong demand for pre-submission screening.",
-      "evidence": [
-        "https://www.cnbc.com/2026/11/06/card-pokemon-grading-psa-collectors-price.html",
-        "https://ultraball.com/news/market/pokemon-card-market-report-october-2026",
-        "https://www.crowdhandler.com/blog/the-card-boom-is-back-and-so-is-the-traffic",
-        "https://tcgcharts.com/research/market-pulse-23-october-2026"
-      ],
-      "how_searched": [
-        "financial news",
-        "market data research",
-        "grading-company reporting",
-        "collectibles market index"
-      ],
-      "score": 84.0,
-      "found_at": "2026-11-23T09:13:29.024434+00:00"
     },
     {
       "name": "Party invite, RSVP and ticketing page builder",
@@ -717,46 +480,6 @@
       ],
       "score": 84.0,
       "found_at": "2026-12-11T21:04:15.199856+00:00"
-    },
-    {
-      "name": "HYROX race finder and training-plan generator",
-      "field": "Fitness / hybrid racing",
-      "summary": "A HYROX race finder, results and percentile tracker, and personalised 8-station training-plan generator for singles, doubles and relay athletes.",
-      "why_now": "HYROX grew from about 650 competitors at its first event to more than 1M participants, and 2026 finishes hit 1,049,327 by October, 2.3x the same period in 2025 (Reuters, Roxpace). Seoul sold out in about an hour and added a third day (Korea Herald); New York sold out in 40 minutes and London drew 70,000 applicants for 16,000 places (Seoul Economic Daily). Denver's first race drew nearly 14,000 athletes on Nov 12-15, 2026.",
-      "monetization": "Race entries cost about $140-$258 and ticket revenue has grown roughly 100% a year. A free tool monetises through training-plan subscriptions, gear affiliates and race or venue partnerships. No standalone revenue figure was found.",
-      "evidence": [
-        "https://www.reuters.com/sports/hyroxs-popularity-soars-fitness-racing-hybrid-chases-olympic-dream-2026-08-19/",
-        "https://www.roxpace.app/blog/state-of-hyrox-2026",
-        "https://www.koreaherald.com/article/10932253",
-        "https://en.sedaily.com/society/2026/10/05/fitness-race-hyrox-draws-koreas-young-runners-as-entries"
-      ],
-      "how_searched": [
-        "international news",
-        "event participation data research",
-        "local news",
-        "race-operator case study"
-      ],
-      "score": 83.0,
-      "found_at": "2026-11-23T09:13:31.582532+00:00"
-    },
-    {
-      "name": "Personal AI agent action approval and deletion receipt ledger",
-      "field": "AI agent governance",
-      "summary": "A free web dashboard that wraps personal AI agents with per-action approval cards, narrow scopes, copied-data inventory, deletion receipts and an exportable action timeline.",
-      "why_now": "G2 review research on 2,270 plus AI marketing agent reviews found that three quarters of vendors say customers start with approvals before increasing autonomy. Instinct AI reached a 10 billion dollar valuation pre-launch, but researchers found that disconnecting email did not delete data the agent had already copied. Google added pre-action policy checks and auditable decision logs to Gemini agent tooling in Nov 2026.",
-      "monetization": "Free local or single-agent tier, then paid cloud sync, team policies, longer retention, connector alerts and audit export.",
-      "evidence": [
-        "https://learn.g2.com/ai-agents-for-marketing",
-        "https://cellcog.ai/blog/what-is-instinct-ai/",
-        "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/"
-      ],
-      "how_searched": [
-        "AI agents for marketing G2 reviews 2026",
-        "AI agent permissions deletion copied data security consumer agents 2026 audit ledger",
-        "AI agent approvals audit trail 2026"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-23T21:30:41.176385+00:00"
     },
     {
       "name": "HelpfulIntent: consent-first Reddit buyer-intent reply desk",
@@ -881,6 +604,27 @@
       "found_at": "2026-12-13T03:00:01.013900+00:00"
     },
     {
+      "name": "Boothie",
+      "field": "AI photo styling",
+      "summary": "A TikTok-driven retro digicam selfie restyler with a simple upload-to-styled-photo flow and paid export options.",
+      "why_now": "Retro digicam edits are surging on TikTok; $61,924 in 30 days, 3,335 subscribers, and $250,972 all-time revenue show strong willingness to pay.",
+      "monetization": "Free local editor with Pro credits for HD/batch exports, watermark removal, and print affiliate revenue.",
+      "evidence": [
+        "https://aipaidme.com/stories/ai-selfie-photo-app-boothie-keremcan-seker-61924-month/",
+        "https://whyitearns.com/answers/ai-saas-ideas-that-make-money",
+        "https://9to6ai.com/boothie-ai-photo-app/",
+        "https://www.launchvault.ca/app/story/boothie/",
+        "https://ideawave.io/startup/boothie"
+      ],
+      "how_searched": [
+        "TrustMRR and WhyItEarns revenue leaderboards",
+        "Google Trends, TikTok, Product Hunt, and app-store demand checks",
+        "Reddit creator and photo-editing threads"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-15T05:25:10.364905+00:00"
+    },
+    {
       "name": "AI-Overview-free search and citation-check layer",
       "field": "Education search / digital literacy",
       "summary": "Build a free web search front end, bookmarklet, or classroom portal that strips AI Overviews, surfaces source links first, flags unreviewable claims, and gives students a citation-check checklist.",
@@ -918,46 +662,6 @@
       ],
       "score": 81.0,
       "found_at": "2026-11-28T20:06:09.264746+00:00"
-    },
-    {
-      "name": "Screen-Share Blur, Redact, and Screenshot Utility",
-      "field": "Privacy and meeting tools",
-      "summary": "Build a free browser or desktop web utility that blurs sensitive windows, redacts regions during screen share, and captures clean screenshots without exposing private tabs.",
-      "why_now": "Chrome Web Store shows Smart Blur at 4.9 stars, 15 ratings, and 433 users; TrustMRR shows BlurWeb at $33,979 all-time and BlurScreen at $17,534 all-time, proving willingness to pay despite modest current MRR.",
-      "monetization": "Free basic blur and screenshot capture; paid one-time licenses or subscriptions for teams, rule presets, auto-detection, audit logs, and admin controls.",
-      "evidence": [
-        "https://chromewebstore.google.com/detail/smart-blur-blur-redact-sc/jocedhlmkcjjolkjkjglcnpkinoodlhf",
-        "https://trustmrr.com/startup/blurweb-app",
-        "https://trustmrr.com/startup/blurscreen-app"
-      ],
-      "how_searched": [
-        "Chrome Web Store extension search",
-        "verified revenue tracker search",
-        "comparison of similar micro-SaaS products"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-23T01:01:38.060429+00:00"
-    },
-    {
-      "name": "Black Friday real-price history checker",
-      "field": "Retail / deal intelligence",
-      "summary": "An 'is this really a deal?' price-history checker and drop-alert tool for Black Friday and Cyber Monday that compares current offers with the same product's pre-sale low across major retailers.",
-      "why_now": "US searches for 'black friday deals' hit 80.6K in September 2026, up 418% from August, and November 2025 saw about 7M (Similarweb). Google interest in 'black friday' reached a 92-day high of 95 on Nov 18, 2026, while TikTok views rose 443% to 173.4M (Trends MCP). BFCM.ai launched a free hourly tracker on Nov 16 and says new offers tripled weekly from 130 to 1,360; Scouted Brands finds 60.3% of 150,552 tracked products are marked down, with an average 48% claimed discount.",
-      "monetization": "Affiliate commissions on tracked retailer links plus display ads. No verified revenue for these new tracker sites was published; the category monetises on outbound shopping clicks, so a free tool is viable but seasonal.",
-      "evidence": [
-        "https://www.similarweb.com/blog/daas/data-analysis/black-friday-2026-us-electronics/",
-        "https://www.trendsmcp.ai/reports/black-friday-demand-signals-2026",
-        "https://www.prnewswire.com/news-releases/shopvision-launches-bfcmai-a-free-live-tracker-of-black-friday-and-cyber-monday-offers-302939747.html",
-        "https://www.pricewatchpro.com/"
-      ],
-      "how_searched": [
-        "traffic and search-demand estimator (Similarweb)",
-        "search-trend API report",
-        "launch press release",
-        "live price-tracking site"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-23T09:13:33.084398+00:00"
     },
     {
       "name": "Landlord rental bookkeeping and rent-ledger tool",
@@ -1044,66 +748,6 @@
       "found_at": "2026-12-10T09:43:42.630539+00:00"
     },
     {
-      "name": "EU software product-liability evidence ledger and update-attestation SaaS",
-      "field": "RegTech / software compliance",
-      "summary": "A web ledger that anchors each software release, configuration, supplier component, security update, and disclosure decision to tamper-evident records, then exports evidence packs for product-liability claims. Original wedge: startup-friendly release evidence and support-window records.",
-      "why_now": "Directive (EU) 2024/2853 applies to products placed on the market or put into service after Dec 8, 2026; the European Commission says software and AI systems are covered, including defects appearing after release because of updates, upgrades, or machine-learning features. Evidence disclosure and burden-of-proof rules make records commercially important before the deadline.",
-      "monetization": "B2B SaaS per product, per release, or per audit pack; no public revenue figure found (null).",
-      "evidence": [
-        "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02024L2853-20241118",
-        "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en",
-        "https://reltime.com/rails/pld",
-        "https://cra.toledotechnologies.com/pld/"
-      ],
-      "how_searched": [
-        "official EU law database",
-        "regulator site",
-        "vendor compliance pages"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-22T11:43:08.262861+00:00"
-    },
-    {
-      "name": "Baby wake-window and nap-schedule planner",
-      "field": "Parenting / infant sleep",
-      "summary": "A wake-window and nap-schedule planner for babies and toddlers that turns age, sleep logs and wake times into a predicted next nap, bedtime plan and shareable routine.",
-      "why_now": "Huckleberry, the category leader, is estimated at $300K-$1M a month on the App Store in October 2026, about $900K a month overall in July, with 5M+ families and 52K-236K monthly downloads (Appto, FluxBuilder, AppGazers). Its paid plans are $11.99-$119.99 and it ranks #1-2 in US Medical grossing. The free tracking layer is exactly what a web tool can replicate.",
-      "monetization": "Subscriptions of $11.99-$119.99 for Plus/Premium; Huckleberry is estimated at $18M a year. A free planner could charge for custom sleep plans, expert chat or multi-child histories.",
-      "evidence": [
-        "https://appto.store/apps/huckleberry",
-        "https://fluxbuilder.com/explore/huckleberry-baby-tracker/",
-        "https://appgazers.com/reports/developers/ios-1169136077"
-      ],
-      "how_searched": [
-        "app revenue estimators",
-        "app-store teardown",
-        "download estimator",
-        "parenting category ranking data"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-23T09:13:49.655424+00:00"
-    },
-    {
-      "name": "Script-to-faceless-documentary video generator",
-      "field": "AI video generation",
-      "summary": "A browser tool that converts a long-form script into a finished documentary-style video with voiceover, matched stock footage, captions, motion graphics and export presets.",
-      "why_now": "GoMotion AI was shown at 71,400 dollars MRR on Nov 23, 2026, and Vid.AI at 54,700 dollars MRR with 760 subscriptions and 1.69 million dollars all-time revenue. WhyItEarns listed OpenShorts growing 161 percent in November 2026, and its content creation cohort had 15 products in the 1,000 to 10,000 dollar monthly band with a 3,804 dollar median.",
-      "monetization": "Free watermarked preview and one export, then paid HD exports, longer scripts, brand kits, bulk queues and API access.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/gomotion-ai/",
-        "https://theaireceipts.com/case-studies/vid-ai/",
-        "https://whyitearns.com/monthly/2026-11",
-        "https://doesitpay.org/ai-video-ad-services/research/"
-      ],
-      "how_searched": [
-        "script to AI documentary video generator revenue 2026",
-        "GoMotion AI revenue MRR TrustMRR",
-        "AI video ad services make money brands 2026"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-23T21:30:38.969560+00:00"
-    },
-    {
       "name": "LaunchReel: URL-to-branded launch video studio",
       "field": "marketing video, launch tooling",
       "summary": "A free web tool that takes a public URL, extracts real screenshots, copy, colors, and logo, then produces a short launch/demo video with editable scenes instead of generic stock footage or talking-head avatars.",
@@ -1160,49 +804,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-11T21:04:17.643217+00:00"
-    },
-    {
-      "name": "AI microdrama & audio-serial platform (episode-unlock fiction)",
-      "field": "Consumer entertainment / serialized fiction",
-      "summary": "A free web platform that publishes short vertical dramas and audio series—largely AI-generated—and monetizes by letting users unlock episodes with micropayments or ads, the Pocket FM/DramaBox pattern rebuilt for the browser.",
-      "why_now": "The category is exploding right now: Sensor Tower counted 850M+ short-drama downloads in Q1 2026 (+140% YoY) and ~$750M IAP (+20% YoY); Pocket FM hit $500M ARR with 93% AI content and its 3-month-old AI video app Pocket Saga runs at ~$15M ARR; DramaBox and ReelShort each grossed ~$140M in Q1 alone, and Omdia projects $14B global microdrama revenue in 2026.",
-      "monetization": "Per-episode unlocks and subscriptions: Pocket FM derives ~$415M of its $500M run-rate from users paying to unlock episodes (plus ~$85M ads); DramaBox/ReelShort ~$140M/quarter each; category IAP ~$750M/quarter.",
-      "evidence": [
-        "https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-rate-to-500m-as-ai-powers-93-of-audio-content/",
-        "https://sensortower.com/blog/state-of-short-drama-apps-2026-report",
-        "https://research.myshortee.com/2026/11/microdrama-by-the-numbers-november-2026/",
-        "https://www.prnewswire.com/news-releases/pocket-entertainment-surpasses-500m-arr-as-ai-reshapes-how-entertainment-is-created-and-scaled-302875605.html",
-        "https://www.forbes.com/sites/mattcraig/2026/09/10/inside-pocket-fms-400-million-microdrama-content-farm/"
-      ],
-      "how_searched": [
-        "news (TechCrunch, Forbes, PR Newswire)",
-        "app-market analytics (Sensor Tower report)",
-        "independent research digest (Shortee Research)",
-        "revenue run-rate disclosures"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-22T03:32:20.908018+00:00"
-    },
-    {
-      "name": "AI dating reply and profile coach",
-      "field": "Consumer / dating",
-      "summary": "A dating-chat and profile coach that reads a screenshot of a conversation or bio and suggests replies in a chosen tone, plus a profile-photo and bio scorer.",
-      "why_now": "RIZZ is estimated at $60K-$330K a month on iOS (AppCurrents) and $100K-$300K a month (Appto) in October 2026, with 40K US ratings; another tracker puts it at about $480K a month and 92K downloads. It claims 15M downloads and 5B+ creator-driven views, and ranks around #80 US grossing (Chartjump). The format is simple to rebuild as a free web tool.",
-      "monetization": "Subscriptions from $3.99 to $99.99; RIZZ's founder has claimed $15M+ cumulative revenue. A free tool can monetise through a daily message cap, tone packs, profile audits and ads.",
-      "evidence": [
-        "https://appto.store/apps/rizz",
-        "https://appcurrents.com/apps/rizz-ios-1663430725",
-        "https://chartjump.com/app/rizz",
-        "https://www.appstoretracker.com/app/rizz-1663430725"
-      ],
-      "how_searched": [
-        "app revenue estimators",
-        "app growth teardown",
-        "app store tracker",
-        "founder/creator distribution analysis"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-23T09:13:52.253327+00:00"
     },
     {
       "name": "WP Change Shield",
@@ -1363,47 +964,6 @@
       "found_at": "2026-12-10T09:43:44.851865+00:00"
     },
     {
-      "name": "Personal data-broker exposure scanner",
-      "field": "Privacy / consumer data removal",
-      "summary": "A free personal-exposure scanner that checks people-search and data-broker sites for a name, city and phone, shows what is public, and guides or automates opt-outs with links to removal services.",
-      "why_now": "Data removal is described as one of the fastest-growing corners of consumer privacy; Incogni covers 420+ brokers and has sent 245M+ removals, with plans at $95.88-$275.88 a year (Gizmodo, Cyberpresso). A 2024 Consumer Reports test found only 35% of exposed records stayed off sites after four months, and manual opt-out beat most paid services at 70%, leaving room for a smarter free workflow. The broker industry is estimated at $278B a year.",
-      "monetization": "Affiliate commissions on $96-$276 a year removal subscriptions, plus premium monitoring. No public revenue for a free scanner; Incogni and DeleteMe pricing and retention economics are documented.",
-      "evidence": [
-        "https://gizmodo.com/best-data-removal-service",
-        "https://cyberpresso.com/blog/deleteme-vs-incogni",
-        "https://primedigger.com/incogni-vs-deleteme/",
-        "https://www.cnbc.com/select/data-removal-services-worth-it/"
-      ],
-      "how_searched": [
-        "review and comparison sites",
-        "independent consumer testing (Consumer Reports via review)",
-        "pricing pages",
-        "consumer finance news"
-      ],
-      "score": 77.0,
-      "found_at": "2026-11-23T09:13:55.332820+00:00"
-    },
-    {
-      "name": "CBAM exposure and certificate calculator",
-      "field": "Trade compliance / carbon",
-      "summary": "A free CBAM exposure and certificate calculator for EU importers and non-EU suppliers: enter CN codes, tonnage and supplier emissions to see whether the 50-tonne threshold applies, estimate certificates and assemble a verifier-ready evidence pack.",
-      "why_now": "CBAM's definitive regime started Jan 1, 2026, with authorised-declarant status, verified actual emissions and certificate obligations (European Commission). The compliance-software market is put at $4.18B in 2026, growing to $8.94B by 2031 at 16.44% CAGR (Mordor). 39 vendors already sell CBAM software, with published prices from free tiers to EUR 2,990 a year, and the first annual declaration is due Sept 30, 2027 (CBAM Guide, updated Nov 21, 2026).",
-      "monetization": "B2B SaaS: published tiers run EUR 79-EUR 2,990 a year, with advisory and verifier services on top. A free calculator can qualify leads and upsell supplier portals and filing. No revenue figure exists for a hypothetical free tool.",
-      "evidence": [
-        "https://www.mordorintelligence.com/industry-reports/carbon-border-adjustment-mechanism-cbam-compliance-software-market",
-        "https://cbamguide.com/software/",
-        "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
-        "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu"
-      ],
-      "how_searched": [
-        "regulatory primary sources (European Commission, Access2Markets)",
-        "market research report",
-        "vendor comparison directory"
-      ],
-      "score": 77.0,
-      "found_at": "2026-11-23T09:13:56.645609+00:00"
-    },
-    {
       "name": "App Store Screenshot Localization Pack Builder",
       "field": "mobile app release tooling",
       "summary": "A browser-only tool that turns raw app screenshots into localized App Store and Google Play ZIP packs with per-screen captions, overflow checks, RTL/CJK handling, exact required device sizes, and no server uploads.",
@@ -1486,25 +1046,6 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-11T21:04:18.832540+00:00"
-    },
-    {
-      "name": "Full-mix audio to MIDI and sheet music workspace",
-      "field": "Music production tools",
-      "summary": "A free web tool that uploads a song and returns per-instrument MIDI, sheet music PDFs, guitar tabs, tempo maps and downbeat grids for DAW import.",
-      "why_now": "Kyutai reported that users transcribe hundreds of songs per day using MuScriptor, with tempo and downbeat detection inserted into MIDI. The public MuScriptor demo says the free open-source system turns an mp3 or wav into MIDI, sheet music PDFs and guitar tabs for every instrument.",
-      "monetization": "Free single-file transcription, then paid cloud queue, longer tracks, stem separation, batch export, DAW presets and commercial-use exports.",
-      "evidence": [
-        "https://www.linkedin.com/posts/kyutai-labs_users-transcribe-hundreds-of-songs-per-day-activity-7491175887044857857-locw",
-        "https://muscriptor.kyutai.org/",
-        "https://kyutai.org/blog/2026-07-10-muscriptor/"
-      ],
-      "how_searched": [
-        "MuScriptor Kyutai Mirelo audio to MIDI open source 2026",
-        "Kyutai users transcribe hundreds songs per day MuScriptor",
-        "free web audio to MIDI sheet music full mix 2026"
-      ],
-      "score": 76.0,
-      "found_at": "2026-11-23T21:30:43.477891+00:00"
     },
     {
       "name": "BoardSpark Pin Studio",
@@ -1626,47 +1167,6 @@
       "found_at": "2026-12-09T05:57:47.446842+00:00"
     },
     {
-      "name": "AI patent-figure generator with office-format compliance checks",
-      "field": "Legal tech / patents",
-      "summary": "A web tool that turns a text description, sketch, or photo into black-and-white patent line drawings, multi-view figures, and flowcharts with editable reference numerals and filing-sheet exports. Original wedge: jurisdiction checklists and correction suggestions before export.",
-      "why_now": "PatentFig launched in Feb 2026 and TrustMRR shows $17,130 all-time revenue, $2,790 MRR, 66 active subscriptions, and $6,030 in the last-30-day snapshot, with data last updated Jul 18, 2026. USPTO guidance still requires strict margins, FIG. labeling, reference characters, lead lines, and reproducible black lines, so format compliance remains a real problem.",
-      "monetization": "Credit subscriptions; PatentFig lists $20/$40/$80 per month for roughly 50/150/400 figures, plus a free tier.",
-      "evidence": [
-        "https://trustmrr.com/startup/patentfig",
-        "https://patentfig.ai/pricing",
-        "https://www.uspto.gov/patents/basics/apply/utility-patent"
-      ],
-      "how_searched": [
-        "revenue tracker",
-        "vendor pricing page",
-        "official patent-office requirements"
-      ],
-      "score": 75.0,
-      "found_at": "2026-11-22T11:43:08.673700+00:00"
-    },
-    {
-      "name": "EU pay-transparency job-ad and pay-gap checker",
-      "field": "HR compliance / pay equity",
-      "summary": "A free EU pay-transparency checker that audits job ads for a salary range and pay-history question, calculates a company's gender pay gap from a CSV, and flags the 5% joint-assessment trigger by country.",
-      "why_now": "Directive (EU) 2023/970 became applicable on 7 June 2026 and requires a salary range before interview, a ban on pay-history questions, pay-gap reporting for employers with 100+ staff and a joint assessment when the gap is 5%+ (European Commission, EUR-Lex). As of 20 Nov 2026 only 6 of 27 member states had a full transposing law in force, 166 days after the deadline (Deloitte), leaving employers exposed and confused.",
-      "monetization": "B2B compliance software and advisory; vendors such as Parmetra, Figures and Trusaic sell annual seats. A free job-ad checker can capture employer leads and upsell gap analysis. No public revenue for a free tool.",
-      "evidence": [
-        "https://commission.europa.eu/news-and-media/news/new-eu-rules-pay-transparency-explained-2026-06-05_en",
-        "https://eur-lex.europa.eu/EN/legal-content/summary/equal-pay-for-equal-work-or-work-of-equal-value-between-men-and-women-rules-on-pay-transparency.html",
-        "https://legalbriefs.deloitte.com/post/102oak4/eu-pay-transparency-directive-latest-country-updates-as-at-20-november-2026",
-        "https://parmetra.com/en",
-        "https://figures.hr/post/eu-transparency-job-ads"
-      ],
-      "how_searched": [
-        "regulatory primary sources (European Commission, EUR-Lex)",
-        "legal update from a professional-services firm",
-        "vendor landing pages",
-        "HR compliance guides"
-      ],
-      "score": 75.0,
-      "found_at": "2026-11-23T09:13:59.757808+00:00"
-    },
-    {
       "name": "Tip pooling and daily tip-out calculator for restaurants",
       "field": "Hospitality operations / payroll",
       "summary": "Free web calculator and audit trail for tip pools, point/weighted splits and tip-outs across shifts and job codes, with exportable compliance records (no money movement).",
@@ -1774,67 +1274,6 @@
       "found_at": "2026-12-12T11:11:58.053734+00:00"
     },
     {
-      "name": "GLP-1 & peptide injection tracker (free web + freemium)",
-      "field": "Digital health self-tracking",
-      "summary": "A browser-based tracker for weekly GLP-1/peptide shots: dose schedule, injection-site rotation, weight curve, side effects, protein/water goals and vial inventory—the Shotsy/MeAgain/PeptidePal job done as a free website.",
-      "why_now": "The niche is open and accelerating: Appaloma reports 45 apps (33 launched in 18 months) with review pace at 2.1x and demand score 73/100; MeAgain alone is estimated at ~$100K/month (41K ratings, #50–86 US grossing Health & Fitness); PeptidePal hit ~$100K/month six months after launch; Shotsy passed $4.7M/year.",
-      "monetization": "Freemium subscriptions: leaders charge $9.99–$14.99/month or $29.99–$119.99/year—MeAgain ~$100K/mo (Peekly/AppGazers), Shotsy $4.7M/yr and PeptidePal ~$100K/mo (Trends.vc/Airbridge), with a $640K+/month floor across 45 researched apps.",
-      "evidence": [
-        "https://trends.vc/opportunities/glp-1-companion-apps",
-        "https://www.appaloma.com/research/glp1-companions",
-        "https://appgazers.com/reports/apps/ios-6744178534",
-        "https://www.airbridge.io/en/app-revenue/peptidepal",
-        "https://peekly.app/apps/887785da-b5c8-4514-ba22-01d6e5f4c7d5"
-      ],
-      "how_searched": [
-        "app revenue estimators (AppGazers, Peekly, Airbridge)",
-        "niche market reports (Trends.vc, Appaloma)",
-        "store chart reads"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-22T03:32:22.905042+00:00"
-    },
-    {
-      "name": "AI product-photo studio for marketplace sellers",
-      "field": "E-commerce / product imagery",
-      "summary": "A free product-photo studio for Etsy, Shopify, Amazon and eBay sellers: background removal, AI scene and backdrop generation, ghost-mannequin and virtual-model shots, and batch catalogue cleanup.",
-      "why_now": "Photoroom reports 300M people have used it, 7B images a year, 1M+ businesses and 180+ countries, with named conversion lifts of 23%-50% (company blog, June 2026). It was at $50M ARR in Aug 2025 and Sacra estimated $94M ARR for 2024, while Airbridge estimates about $2M a month in Oct 2026 from 504K downloads. Prices run $5.99 a week to $249.99 a year.",
-      "monetization": "Freemium subscriptions ($89.99-$249.99 a year on mobile) plus API and enterprise deals. A free web tool can monetise on batch credits, brand kits and marketplace integrations.",
-      "evidence": [
-        "https://www.photoroom.com/inside-photoroom/brand-refresh",
-        "https://www.airbridge.io/en/app-revenue/photoroom",
-        "https://sacra.com/c/photoroom/",
-        "https://startupfounderstories.com/stories/matthieu-rouif-photoroom-two-week-build"
-      ],
-      "how_searched": [
-        "company blog and customer outcomes",
-        "app revenue estimator",
-        "private-company revenue research",
-        "founder revenue interview"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-23T09:14:01.133976+00:00"
-    },
-    {
-      "name": "AI UGC ad creative generator for small brands",
-      "field": "AI advertising creative",
-      "summary": "A free web workspace that turns one product brief into short UGC-style ad variants with hooks, captions, disclosures and aspect ratios for Meta, TikTok and Shorts.",
-      "why_now": "Speel.co was reported at 63,600 dollars MRR with 1,000 subscriptions and 49 to 139 dollar monthly plans, although last-30-day cash was only about 8,000 dollars. Does It Pay found that brands do buy AI-made video ads, with one agency citing retainers from 4,000 euros per month, but warned that newcomers usually get low marketplace prices and documented earners already had ad or film experience.",
-      "monetization": "Free variant generation with watermark, then paid exports, usage rights, client approval links, ad-account integrations and agency seats.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/speel/",
-        "https://doesitpay.org/ai-video-ad-services/research/",
-        "https://whyitearns.com/monthly/2026-11"
-      ],
-      "how_searched": [
-        "site:theaireceipts.com/case-studies Speel AI UGC revenue MRR TrustMRR",
-        "AI UGC video business revenue TrustMRR 2026",
-        "AI video ad services make money brands 2026"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-23T21:30:39.708929+00:00"
-    },
-    {
       "name": "FixLoop: lightweight customer-concern graph",
       "field": "product feedback, support ops",
       "summary": "A small web dashboard that imports support threads, community posts, and sales-call notes, deduplicates repeated complaints into topics, links each topic to issues/PRs, and drafts follow-ups when fixes ship.",
@@ -1933,26 +1372,6 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-07T22:06:42.251406+00:00"
-    },
-    {
-      "name": "Browser pronunciation and clarity coach",
-      "field": "Education / spoken English",
-      "summary": "A browser-based pronunciation and clarity coach for non-native English speakers that records short speech, scores phoneme-level errors, and generates a daily drill plan for interviews, meetings and presentations.",
-      "why_now": "BoldVoice raised a $21M Series A in Jan 2026 after crossing $10M ARR with 5M+ downloads in 150+ countries and just seven employees (PR Newswire, Slator). It charges $150 a year against $200-$300 an hour for human accent coaches, and its founder says the market is about 1B non-native English speakers. Competitor VocalImage is reported at $12M ARR on $19.99 a month.",
-      "monetization": "Subscription at about $150 a year (BoldVoice); the competitor charges $19.99 a month. A free web tool can cap daily minutes and sell interview-specific packs, team plans and recruiter referrals.",
-      "evidence": [
-        "https://www.prnewswire.com/news-releases/boldvoice-raises-21m-series-a-to-give-a-billion-non-native-english-speakers-their-own-ai-voice-coach-302671777.html",
-        "https://www.pmf.show/blog/boldvoice-anada-lakra-consumer-app-10m-arr",
-        "https://startupeable.com/en/boldvoice-audio-ai-lab/"
-      ],
-      "how_searched": [
-        "funding press release",
-        "founder podcast interview",
-        "industry news",
-        "startup case study"
-      ],
-      "score": 73.0,
-      "found_at": "2026-11-23T09:14:01.999597+00:00"
     },
     {
       "name": "Paste-In AI Code Review (no repo install)",
@@ -2100,25 +1519,25 @@
       "found_at": "2026-12-11T21:04:20.645232+00:00"
     },
     {
-      "name": "AI UGC video ad generator",
-      "field": "Ad creative / performance marketing",
-      "summary": "A free web tool that turns a product link or photo into actor-style UGC video ads (scripts, avatars, captions, aspect ratios) for Meta/TikTok, with paid exports or credits.",
-      "why_now": "Upwork's October 2026 insights call 'AI UGC video' the fastest-growing AI-related search YoY with AI Video Ads growing two straight months and AI video generation/editing skills up +329% for the year; category traffic is concentrated but large (Vora 1.38M monthly visits, Arcads 609K); Product Hunt's Creatify Max scored 414 on Nov 17; search interest for AI video tools is up 344% YoY.",
-      "monetization": "SaaS credits/subscriptions: AIGC ad-creative tools market ~$2.875B in 2026 (QY Research); AI video generator software ~$1.04B (Grand View); 62% of digital video buyers now use gen-AI for creative (IAB); UGC ads convert 6.73x better than non-UGC (Emplifi Q1 2026).",
+      "name": "SoldComps",
+      "field": "Resale pricing",
+      "summary": "A sold-comps and profit calculator for resellers who need fast pricing decisions before buying inventory.",
+      "why_now": "Resale arbitrage remains active; $28,971 MRR, 581 subscribers, roughly $50 ARPU, and 10-17% recent growth validate paid demand.",
+      "monetization": "Free lookup tier; $9-19/mo for bulk comps, alerts, fee calculations, and marketplace affiliate links.",
       "evidence": [
-        "https://www.upwork.com/research/upwork-monthly-hiring-insights-october-2026",
-        "https://nextbig.io/markets/ai-video-generators",
-        "https://clipstudio.ai/resources/ai-video-ad-statistics-2026"
+        "https://trustmrr.com/startup/soldcomps",
+        "https://whyitearns.com/p/soldcomps",
+        "https://mrrtrack.com/saas/sold-comps.com",
+        "https://oddig.com/reports/soldcomps-revenue-teardown",
+        "https://moxieindex.com/en/p/soldcomps"
       ],
       "how_searched": [
-        "freelance job-market data (Upwork research)",
-        "tool traffic rankings (ToolMesh, SeekTool)",
-        "search-demand market pages (Next Big)",
-        "ad-statistics hubs citing IAB/Emplifi/Wyzowl",
-        "launch site (Product Hunt daily leaderboard)"
+        "TrustMRR, MRRTrack, and Oddig revenue teardowns",
+        "Google Trends and reseller-community demand checks",
+        "Reddit flipping and eBay reseller threads"
       ],
-      "score": 72.0,
-      "found_at": "2026-11-22T03:32:23.898516+00:00"
+      "score": 73.0,
+      "found_at": "2026-12-15T05:25:16.781018+00:00"
     },
     {
       "name": "App Ad Scene Builder",
@@ -2340,50 +1759,6 @@
       "found_at": "2026-12-10T09:43:47.487882+00:00"
     },
     {
-      "name": "GTA 6 interactive map, checklist & guides companion",
-      "field": "Gaming companion tools / web utilities",
-      "summary": "A free, no-signup browser map and 100%-completion checklist for GTA 6 (collectibles, safes, stunts, money spots) with spoiler shields, progress saved locally and shareable pin links—monetized with ads, affiliates and an optional one-time Pro.",
-      "why_now": "GTA 6 launched 19 Nov 2026 and did $3.79B day-one retail sales (biggest entertainment launch ever); Google Trends UK is surfacing queries like 'gta 6 bowling alley safe code'; at least a dozen map/checklist sites (gtadb.io with 4,170 markers, HeistMaps, WantedKit, FullSweep, Six Intel HQ, GTA6Atlas) raced to launch in 72 hours, proving live demand and thin supply of verified data.",
-      "monetization": "Display ads + affiliate links on high-traffic guide pages; FullSweep already charges €4.99 one-time Pro (route optimizer, sync); pattern proven by GTA5-era map sites.",
-      "evidence": [
-        "https://www.bbc.com/news/articles/c9zr5nyv5dj2o",
-        "https://www.cnbc.com/2026/11/20/take-two-sales-as-gta-vi-launches-to-massive-fanfare.html",
-        "https://sensortower.com/blog/gta-vi-hits-all-time-record-2-3b-pre-orders",
-        "https://gtadb.io/gta-6/map",
-        "https://heistmaps.com/",
-        "https://trendoday.com/google-trends"
-      ],
-      "how_searched": [
-        "news (BBC, CNBC, Axios)",
-        "sales trackers (Sensor Tower)",
-        "search-trend pages (Google Trends trending via Trendoday)",
-        "direct scan of competing launch sites"
-      ],
-      "score": 70.0,
-      "found_at": "2026-11-22T03:32:25.153245+00:00"
-    },
-    {
-      "name": "Image-to-3D printability studio",
-      "field": "3D / creator tools",
-      "summary": "A free image-to-3D web tool for 3D-printing hobbyists and game prototypers: upload a photo or prompt, generate a textured GLB or STL, repair non-manifold meshes and preview printability.",
-      "why_now": "Meshy crossed $100M ARR in Sept 2026, up 100x in under two years, with 15M registered users and 100M generated models (PR Newswire). It ranked No. 31 on a16z's first consumer AI revenue list, the only 3D product, and closed a roughly $400M Series B at a $1.5B valuation. Tripo reached $1M+ monthly revenue with 90% of users outside China (Dealroom).",
-      "monetization": "Credits and subscriptions: Meshy Pro is about $20 a month for 1,000 credits, with enterprise API deals. A free tool can monetise through print-on-demand affiliates, paid high-resolution exports and queue priority. No revenue figure exists for a hypothetical free tool.",
-      "evidence": [
-        "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html",
-        "https://3dprintingindustry.com/news/meshy-ranks-on-a16zs-first-ai-apps-by-revenue-list-256149/",
-        "https://app.dealroom.co/news/feed/chinese-ai-startups-tripo-and-isales-target-global-markets-with-90-of-users-outside-china",
-        "https://eu.36kr.com/en/p/3783556211825920"
-      ],
-      "how_searched": [
-        "company press release",
-        "industry trade press",
-        "venture database news feed",
-        "startup revenue reporting"
-      ],
-      "score": 70.0,
-      "found_at": "2026-11-23T09:14:03.146731+00:00"
-    },
-    {
       "name": "Late-Order Rescue Dashboard",
       "field": "ecommerce operations",
       "summary": "A free Shopify-connected dashboard that flags unfulfilled orders, stuck parcels, carrier exceptions, and missed delivery dates, then drafts customer updates before support tickets or bad reviews appear.",
@@ -2562,65 +1937,6 @@
       "found_at": "2026-12-06T07:40:42.916483+00:00"
     },
     {
-      "name": "Free AI video generator (prompt/photo to finished clip)",
-      "field": "Creative AI tools",
-      "summary": "A free web workspace that turns a prompt, product photo or script into a short finished video clip (no camera/crew), with watermarked free tier and paid HD/export credits—positioned for the 'AI video generator free' searcher.",
-      "why_now": "Next Big scores this market opportunity 84/100 with median searches up 344% YoY, 8 of 8 measured trends rising, and 'AI video generator free' at ~90K–697K searches/month; 63% of video marketers used AI video tools this year (up from 51%); the software market grows from $788.5M (2025) to $1.04B (2026).",
-      "monetization": "Freemium credits/subscription: advertisers pay a median $7.31 CPC in the category; market size $1.04B in 2026 growing ~20–22% CAGR; 92% of marketers plan same-or-more video spend in 2026.",
-      "evidence": [
-        "https://nextbig.io/markets/ai-video-generators",
-        "https://sepia-lab.com/en/blog/ai-video-statistics-2026",
-        "https://www.giiresearch.com/report/tbrc1970100-artificial-intelligence-ai-video-generator-global.html",
-        "https://investors.upwork.com/news-releases/news-release-details/upworks-demand-skills-2026-demand-top-ai-skills-more-doubles-ai"
-      ],
-      "how_searched": [
-        "search-demand/market pages (Next Big, Google Ads volumes)",
-        "market research summaries (Grand View via GII)",
-        "adoption surveys (Wyzowl/Animoto via Sepia)",
-        "freelance skills report (Upwork)"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-22T03:32:25.985684+00:00"
-    },
-    {
-      "name": "Pixel & Consent Leak Inspector",
-      "field": "adtech compliance / analytics QA",
-      "summary": "A free browser-style web tool that audits tracking tags, Consent Mode states, PII leaks, duplicate conversions, silent pixels, and server-side tracking, then exports a client-ready audit report.",
-      "why_now": "Pixel Auditor shipped v2.7.6 updated Oct 28, 2026 with 24 tag types, PII-under-denied-consent checks, cross-frame CMP testing, and A-F health scoring; Chrome Web Store currently shows 10,000 users and a 5.0 rating, and extension trend data flagged +15,000 users in 7 days.",
-      "monetization": "Free core audit with paid agency workspaces, scheduled site scans, branded PDF reports, and compliance history; public revenue null.",
-      "evidence": [
-        "https://pixelauditor.ratanjhadigital.com/",
-        "https://chromewebstore.google.com/detail/pixel-auditor-tag-pii-con/eclgcapbbmjdgialkpcikjficpahmidd",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "opened product site for feature and version history",
-        "opened Chrome Web Store listing for users, rating, and update date",
-        "cross-checked browser extension growth tracking"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-22T19:45:10.402340+00:00"
-    },
-    {
-      "name": "AI agent adversarial test runner",
-      "field": "AI security testing",
-      "summary": "A free web simulator that tests an agent specification or endpoint against prompt injection, data exfiltration, unsafe tool calls and social-engineering prompts, then outputs a patch checklist.",
-      "why_now": "Audn.AI was reported at 42,400 dollars MRR on Nov 23, 2026, up from under 1,400 dollars a month until July 2026, with a 53,400 dollar October and 110 subscriptions. Its product page describes a 7x24 ethical AI hacker trained by 5,000 hackers over 1.5 years and a retest loop mapped to OWASP, NIST and the EU AI Act. Google's Nov 2026 policy post shows enterprises are adding inline tool-call checks and audit logs.",
-      "monetization": "Free single-agent scan, then paid continuous monitoring, custom attack packs, compliance reports, retest history and expert review.",
-      "evidence": [
-        "https://audn.ai/",
-        "https://theaireceipts.com/case-studies/audn-ai/",
-        "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/"
-      ],
-      "how_searched": [
-        "site:theaireceipts.com/case-studies Audn revenue MRR security AI pentest",
-        "autonomous AI pentesting agents revenue 2026",
-        "AI agent security prompt injection audit logs 2026"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-23T21:30:44.655439+00:00"
-    },
-    {
       "name": "PID Checkout Guard",
       "field": "EU customs compliance for e-commerce sellers",
       "summary": "A free CSV and listing auditor that checks M-PID, NS-PID and S-PID/GTIN fields before carriers reject EU-bound shipments, with exception-code guidance for products without barcodes.",
@@ -2702,28 +2018,6 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-07T22:07:04.449197+00:00"
-    },
-    {
-      "name": "Reading tracker & book-club platform (Goodreads challenger)",
-      "field": "Consumer apps / reading",
-      "summary": "A free web reading tracker with rich stats (pace, streaks, sessions), goal-setting, mood-based discovery and lightweight book clubs—the Fable/StoryGraph/Readwise idea rebuilt as an original site.",
-      "why_now": "BookTok-driven demand is peaking: Fable made $200K in-app last month on 300K downloads, StoryGraph >$50K/month, Booktok $60K/month; Readwise launched a Goodreads/Kindle rival on 2 Nov 2026; Bookclubs (1.5M members) shipped social features 20 Nov 2026; reading streaks on Fable hit 29 days (+300% YoY) and 64% of 18–24s read more than last year.",
-      "monetization": "Freemium subscriptions and clubs: Fable $200K/mo IAP, StoryGraph $50K+/mo, Readwise apps $7.99–$9.99/mo; global reading-tracking app market $2.8B (2025) → $7.4B (2033).",
-      "evidence": [
-        "https://www.socialgrowthengineers.com/tiktoks-obsession-untapped-mrr",
-        "https://techcrunch.com/2026/11/02/readwise-takes-on-amazons-kindle-and-goodreads-with-its-new-app-for-book-lovers/",
-        "https://www.scribdinc.com/newsroom/the-2026-state-of-reading-report-human-recommendations-surpass-algorithms-in-the-ai-era",
-        "https://mainebiz.biz/article/camden-based-bookclubs-platform-adds-social-features-to-rival-goodreads/",
-        "https://dataintelo.com/report/reading-tracking-apps-market"
-      ],
-      "how_searched": [
-        "app revenue case studies (Social Growth Engineers)",
-        "news (TechCrunch, Mainebiz)",
-        "publisher research (Scribd State of Reading)",
-        "market-size reports (Dataintelo)"
-      ],
-      "score": 67.0,
-      "found_at": "2026-11-22T03:32:26.971993+00:00"
     },
     {
       "name": "Crawler Readout",
@@ -2984,25 +2278,6 @@
       "found_at": "2026-12-11T21:04:28.031901+00:00"
     },
     {
-      "name": "Local free-stuff finder (free web aggregator)",
-      "field": "Marketplace utilities / local deals",
-      "summary": "A free website that aggregates $0 items being given away near you (curbside furniture, electronics, household goods) from public listings into one searchable, filterable map with alerts—Snag's information-arbitrage idea as a browser tool.",
-      "why_now": "Snag reached ~$30K MRR, 100K+ users and ~9,000 paying conversions within four months of launch (Superwall dashboard shown on Starter Story), proving people will pay a few dollars a month to stop hunting freebies across a dozen boards; growth was entirely UGC/Meta ads, so the underlying search demand is broad.",
-      "monetization": "Subscription freemium (Snag: weekly/monthly/yearly plans at a few dollars a month, ~$30K MRR, $80K+ total proceeds) plus affiliate/local ads on a free tier; web version can be free with premium alerts/sync.",
-      "evidence": [
-        "https://shippedandpaid.com/cases/snag-free-stuff-finder-app-30k-mrr-claude-code-cursor/",
-        "https://gtmsauce.com/companies/snag",
-        "https://milestonewins.com/stories/snag-story/",
-        "https://aidevcases.com/en/cases/snag"
-      ],
-      "how_searched": [
-        "indie revenue case studies (Shipped & Paid, GTM Sauce, MilestoneWins, AI Dev Cases)",
-        "founder interview writeups"
-      ],
-      "score": 64.0,
-      "found_at": "2026-11-22T03:32:28.540401+00:00"
-    },
-    {
       "name": "Usage-Priced Newsletter Console",
       "field": "newsletter infrastructure",
       "summary": "Free self-hostable newsletter sender and hosted web console priced by emails sent, with staged sends, bounce guards, signup forms, issue pages, and an agent-friendly API for draft-and-approve workflows.",
@@ -3103,25 +2378,25 @@
       "found_at": "2026-12-13T03:00:05.292628+00:00"
     },
     {
-      "name": "Simple returns & exchanges portal for small stores",
-      "field": "E-commerce SaaS",
-      "summary": "A hosted, self-serve returns/exchange page for small merchants (branded URL, rules, labels, store credit) that is cheaper and far simpler than Loop/AfterShip—the 3.7x-fastest-growing Shopify category rebuilt as a lightweight web tool.",
-      "why_now": "Returns & exchanges was one of the fastest-growing Shopify categories by review volume (+3.7x YoY, App Market Gap); 17 of the top 25 returns apps are still growing (Redo +49.1% installs in 90 days); merchants' #1 complaints are support silence, settings changing without consent and label failures—classic gap for a simple product; returns are 7.4% of global ecommerce revenue heading to 9% by 2029.",
-      "monetization": "SaaS plans: category entry prices median $9.99–$19/mo running up to $179; top apps hold tens of thousands of installs across 2.4M stores; ~7.4% of ecommerce revenue flows through returns.",
+      "name": "Skillry-style agent skills auditor",
+      "field": "AI agent tooling",
+      "summary": "An audited, searchable directory that rates agent skills for safety, maintenance, and real-world usefulness.",
+      "why_now": "Agent skill ecosystems have exploded to 59,351 listings on Skillselion and 15,330 pattern-checked skills on QAI, creating demand for independent audits.",
+      "monetization": "Free directory; paid security audits, verified badges, featured placement, and team subscriptions.",
       "evidence": [
-        "https://appmarketgap.com/reports/state-of-shopify-apps-2026",
-        "https://www.storecensus.com/stats/most-popular-shopify-returns-and-exchanges-apps",
-        "https://pickashippingapp.com/apps/return-prime",
-        "https://www.indiehackers.com/post/we-scored-237-apps-in-one-shopify-category-because-the-star-ratings-were-useless-741dce11ba",
-        "https://www.shopify.com/blog/returns-management-software"
+        "https://bizpeel.com/project/skillry",
+        "https://skillselion.com/skills",
+        "https://qai.io/skills",
+        "https://openskills.app/",
+        "https://bestofshowhn.com/2026/12"
       ],
       "how_searched": [
-        "Shopify App Store analyses (App Market Gap, StoreCensus, BestAppify/Indie Hackers)",
-        "merchant review mining (PickAShippingApp)",
-        "platform blog stats (Shopify)"
+        "BizPeel and Best of Show HN startup indexes",
+        "Agent-skill directory and security-audit checks",
+        "Hacker News and AI-agent community threads"
       ],
-      "score": 63.0,
-      "found_at": "2026-11-22T03:32:30.137180+00:00"
+      "score": 64.0,
+      "found_at": "2026-12-15T05:25:19.784468+00:00"
     },
     {
       "name": "AI economic calendar and market-event briefing",
@@ -3208,23 +2483,23 @@
       "found_at": "2026-12-12T11:12:28.265790+00:00"
     },
     {
-      "name": "AI Overview clean search mode",
-      "field": "Search utilities",
-      "summary": "A free browser extension or web wrapper that forces clean web results, preserves source links, hides AI answer panels and lets users share a clean-search preset.",
-      "why_now": "TideRank scored the how to get rid of AI Overview trend at 95.6, with a peak around 625 percent of GPTs and 40 trending keywords as of Nov 15, 2026. Tom's Hardware reported a blocking extension installed by 41,000 people, while Bushe noted that Google calls AI Overviews a core Search feature and says users cannot turn them off directly.",
-      "monetization": "Free personal mode, then paid family or team presets, custom filters, site allowlists and managed search policies.",
+      "name": "Cosmo-style Discord storefront",
+      "field": "Community commerce",
+      "summary": "A storefront and membership layer that lets Discord community owners sell digital products and paid access.",
+      "why_now": "Discord Server Shop uses a 90/10 revenue split and Subscord has processed over $1M, while Cosmo reached $9,961 MRR and $141k all-time.",
+      "monetization": "Free storefront; flat monthly SaaS fee or small transaction fee, plus setup and migration services.",
       "evidence": [
-        "https://tiderank.tech/en/ai-trends-rank",
-        "https://www.tomshardware.com/how-to/block-google-ai-overviews",
-        "https://bushe.co/blog/how-to-get-rid-of-ai-overview/"
+        "https://bizpeel.com/project/cosmo",
+        "https://bizpeel.com/trending",
+        "https://creator-support.discord.com/hc/en-us/articles/10423011974551-Server-Shop-For-Server-Owners-and-Admins"
       ],
       "how_searched": [
-        "how to get rid of AI Overview trend 2026",
-        "block Google AI Overviews extension installs 2026",
-        "Google AI Overviews cannot be turned off Web filter udm 14"
+        "BizPeel trending and revenue pages",
+        "Discord developer and Server Shop documentation",
+        "Creator-economy and community-commerce news"
       ],
-      "score": 62.0,
-      "found_at": "2026-11-23T21:30:42.003455+00:00"
+      "score": 63.0,
+      "found_at": "2026-12-15T05:25:20.663584+00:00"
     },
     {
       "name": "Free form builder with AI form drafting",
@@ -3381,25 +2656,6 @@
       ],
       "score": 60.7,
       "found_at": "2026-12-06T07:40:41.310713+00:00"
-    },
-    {
-      "name": "AI sketch-to-render for architects & designers",
-      "field": "Pro creative AI tools",
-      "summary": "A free web tool where architects upload a sketch or basic 3D massing and get photoreal renders in seconds via a guided chat prompt—Visualizee's sketch-to-render workflow as an original site.",
-      "why_now": "Visualizee went from ~$100–150/month for two years to ~$8.2K MRR (TrustMRR-verified, ~300 subscribers) in 2026 after replacing its node editor with a single chat box and an AI assistant—proof the simplified prompt-to-render UX unlocks the market; AI image/video adoption among marketers keeps rising (63% using AI video tools; 76% using any AI).",
-      "monetization": "Pro/Max subscriptions: Visualizee $8,204 MRR verified (TrustMRR) with ~300 subscribers after the 2026 pivot; typical creative-AI SaaS tiers $20–100/month.",
-      "evidence": [
-        "https://indiemakerlist.com/p/piotr-obidowski/",
-        "https://shippedandpaid.com/reports/ai-built-app-revenue-2026-10/data.csv",
-        "https://sepia-lab.com/en/blog/ai-video-statistics-2026"
-      ],
-      "how_searched": [
-        "indie maker directories (IndieMakerList)",
-        "verified-revenue datasets (Shipped & Paid report CSV)",
-        "AI adoption statistics"
-      ],
-      "score": 60.0,
-      "found_at": "2026-11-22T03:32:30.720404+00:00"
     },
     {
       "name": "Form backend for static sites (Web3Forms-style)",
@@ -3564,6 +2820,25 @@
       "found_at": "2026-12-06T17:13:16.673729+00:00"
     },
     {
+      "name": "Livity-style wearable recovery dashboard",
+      "field": "Wearable health",
+      "summary": "A privacy-first dashboard that combines Apple Watch, Garmin, and other wearable data into recovery and readiness scores.",
+      "why_now": "Wearable recovery tracking is mainstream; Livity generated $100,439 in 30 days, reached 21,478 subscriptions, and has about 40,000 users.",
+      "monetization": "Free local dashboard; premium trend insights, export tools, and wearable affiliate revenue.",
+      "evidence": [
+        "https://trustmrr.com/startup/stealth-venture-15",
+        "https://starbelo.com/use-case/livity-ai-health-wellness-ios-app/",
+        "https://lastsynced.com/m/mobile-apps/"
+      ],
+      "how_searched": [
+        "TrustMRR mobile-app leaderboards",
+        "App-store and wearable-integration checks",
+        "Reddit wellness and wearable-device threads"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-15T05:25:21.303485+00:00"
+    },
+    {
       "name": "Checkout Fairness Scanner",
       "field": "consumer law compliance",
       "summary": "A free URL and checkout-flow scanner that flags dark patterns, drip pricing, fake scarcity, confirmshaming, subscription renewal gaps, loot-box disclosures, and missing termination or withdrawal controls, with a downloadable evidence packet.",
@@ -3666,24 +2941,6 @@
       ],
       "score": 57.0,
       "found_at": "2026-12-12T11:12:59.548329+00:00"
-    },
-    {
-      "name": "Browser Audio-to-MIDI Studio",
-      "field": "Music AI and creator tools",
-      "summary": "Build a free browser tool that converts singing, humming, piano, and instrument audio into editable MIDI with local or privacy-safe processing.",
-      "why_now": "Dettato was released on Nov 16, 2026 with 20M parameters, about 65x smaller than MuScriptor's 1.3B model, and reported a 60.8 composite score versus 56.1, 47.4, and 45.7 for alternatives. The Show HN reached 308 points and 70 comments in 2 days.",
-      "monetization": "Free constrained transcription; paid credits for longer files, stems, batch export, DAW integrations, higher polyphony, and commercial-grade cleanup.",
-      "evidence": [
-        "https://kobi.music/research/dettato",
-        "https://github.com/kobimusic/dettato"
-      ],
-      "how_searched": [
-        "Show HN popularity scan",
-        "technical research-page review",
-        "GitHub open-source check"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-23T01:01:36.594101+00:00"
     },
     {
       "name": "AI Music Release Gatekeeper",
@@ -3861,24 +3118,6 @@
       ],
       "score": 55.0,
       "found_at": "2026-12-13T03:00:08.556488+00:00"
-    },
-    {
-      "name": "Natural-Language OpenStreetMap Search and Routing",
-      "field": "Maps and local discovery",
-      "summary": "Build a free map web app that turns plain-language queries such as cafes near a landmark, open pharmacies, or peaks above a height into deterministic OpenStreetMap queries with routing.",
-      "why_now": "HippoMaps Show HN reached 138 points and 48 comments in 2 days. Its GitHub API description emphasizes privacy-focused maps, natural-language search, routing, and traffic info, with concrete examples like open supermarkets near Lake Zurich.",
-      "monetization": "Free map search; paid tiers for saved searches, live alerts, traffic-aware routing, API access, business listings, and embeddable maps.",
-      "evidence": [
-        "https://api.github.com/repos/cdutsov/hippomaps",
-        "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935"
-      ],
-      "how_searched": [
-        "Show HN launch scan",
-        "GitHub API metadata check",
-        "product website inspection"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-23T01:01:37.518369+00:00"
     },
     {
       "name": "AI-Agent Visitor Analytics",
