@@ -147,25 +147,6 @@
       "found_at": "2026-12-11T21:04:10.624650+00:00"
     },
     {
-      "name": "SpecGuard: spec-first E2E regression copilot for AI-built apps",
-      "field": "developer tools, QA automation",
-      "summary": "A web tool where a founder pastes a PR, repo, or plain-language spec and gets a real browser test suite that checks the stated behavior after every change, with readable failure reports and PR comments.",
-      "why_now": "TestSprite launched version 4.0 on 2026-11-20 explicitly for teams whose coding agents break working features, with browser-running tests, PR/Slack/Linear/Jira checks, free 150 credits, $19/$39/$69 monthly tiers, $8.4M total funding, and $550K 2025 revenue recorded by Caplight.",
-      "monetization": "Free one-app tier; paid per-run credits and repo/environment seats, following observed $19, $39, and $69 monthly comparables.",
-      "evidence": [
-        "https://www.testsprite.com/blog/introducing-testsprite-4-0",
-        "https://www.testsprite.com/pricing",
-        "https://www.caplight.com/company/testsprite"
-      ],
-      "how_searched": [
-        "vendor launch blog",
-        "vendor pricing page",
-        "private-market/funding database"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-24T06:08:08.624496+00:00"
-    },
-    {
       "name": "AI UGC video-ad generator",
       "field": "AI advertising / creator economy",
       "summary": "A web tool that turns a product URL or brief into batches of short UGC-style talking-head ad variants (hooks, scripts, avatars, aspect ratios) for TikTok/Meta/YouTube testing.",
@@ -312,24 +293,6 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-12T11:11:56.166688+00:00"
-    },
-    {
-      "name": "Data Center Referendum Watch",
-      "field": "civic tech and infrastructure",
-      "summary": "A free map and alert tool that tracks local data-center moratoriums, zoning actions, referenda, utility constraints, and project exposure by county, with watchlists and exportable evidence links.",
-      "why_now": "GridFriction's data through November 10, 2026 records 1,121 adverse actions and 209 approvals since 2020 across 46 states; on November 3, voters in 45 local measures backed limiting measures in 44 with median support of 77%, while Ballotpedia reported the limiting side won 40 of 41 local ballot measures.",
-      "monetization": "Free public map and basic alerts; paid developer/utility/insurer dashboards, weekly briefings, siting risk reports, and API access.",
-      "evidence": [
-        "https://gridfriction.com/findings/",
-        "https://news.ballotpedia.org/2026/11/06/voters-favored-limiting-data-center-development-in-40-of-41-local-ballot-measures-on-nov-3/",
-        "https://www.geekwire.com/2026/data-center-developers-brace-for-new-reality-as-election-backlash-sinks-in/"
-      ],
-      "how_searched": [
-        "searched November 2026 data center ballot measures and local opposition",
-        "cross-checked civic tracker counts with election reporting and regional news"
-      ],
-      "score": 85.0,
-      "found_at": "2026-11-24T17:54:22.865017+00:00"
     },
     {
       "name": "AI Deal Truth Checker & Promo-Code Stack Optimizer",
@@ -480,25 +443,6 @@
       ],
       "score": 84.0,
       "found_at": "2026-12-11T21:04:15.199856+00:00"
-    },
-    {
-      "name": "HelpfulIntent: consent-first Reddit buyer-intent reply desk",
-      "field": "growth, community-led acquisition",
-      "summary": "A web app that finds fresh posts where people ask for a product like yours, scores buying intent, drafts rule-following helpful answers, and requires human approval before posting from accounts the user controls.",
-      "why_now": "Rankhog launched 2026-11-22 with 348 upvotes, 41 comments, #2 Product of the Day, a $99/month per-product plan, and 500+ founders claimed to have used its free audit; Bazzly is self-reported at $25,000 MRR on 2026-11-02 with a $199/month plan, though Reddit policy and account-ban risk are real.",
-      "monetization": "Free subreddit/intent audit; paid per-product monitoring, draft credits, and optional managed account warm-up with clear compliance guardrails.",
-      "evidence": [
-        "https://hunted.space/product/rankhog",
-        "https://rnkhg.com/ph",
-        "https://aihustletracker.com/en/cases/bazzly-filip-panoski/"
-      ],
-      "how_searched": [
-        "Product Hunt launch mirror",
-        "competitor pricing and product page",
-        "indie revenue case study"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-24T06:08:09.044622+00:00"
     },
     {
       "name": "Free web AI music generator",
@@ -664,6 +608,26 @@
       "found_at": "2026-11-28T20:06:09.264746+00:00"
     },
     {
+      "name": "AI chat export & knowledge portability suite",
+      "field": "AI productivity / data portability",
+      "summary": "Browser/web tool that turns ChatGPT, Claude, Gemini and other AI chats into clean PDF, Word, Markdown, Notion and Obsidian files, with local-first backup.",
+      "why_now": "Chrome Web Store shows 40+ export extensions with 2M+ combined installs; ChatGPT Exporter at 200K users/4.9★, AI Exporter at 100K and climbing +100K users in 7 days (Ext Ops Panel); Superpower ChatGPT alone reports 5-figure MRR from 420K downloads.",
+      "monetization": "Freemium subscriptions: ChatGPT Exporter $1.99–2.99/mo (200K users), AI Exporter $3.88–5.88/mo (100K users); Superpower reports 5-figure MRR.",
+      "evidence": [
+        "https://www.chromeextensions.org/best/chatgpt/",
+        "https://extwatch.com/best/ai-chat-export",
+        "https://www.indiehackers.com/post/tech/building-a-free-chrome-extension-in-3-days-and-turning-it-into-a-5-figure-mrr-ecosystem-3rIbjigZxiFsrgqJjJYp",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "Chrome Web Store user/rating rankings",
+        "extension trend trackers",
+        "Indie Hackers revenue posts"
+      ],
+      "score": 81.0,
+      "found_at": "2026-12-16T01:20:25.321476+00:00"
+    },
+    {
       "name": "Landlord rental bookkeeping and rent-ledger tool",
       "field": "SMB fintech / real estate",
       "summary": "Free web back-office for small landlords: per-property rent ledger, expense categorization, receipt vault, cash-flow and Schedule-E-ready tax exports.",
@@ -748,43 +712,6 @@
       "found_at": "2026-12-10T09:43:42.630539+00:00"
     },
     {
-      "name": "LaunchReel: URL-to-branded launch video studio",
-      "field": "marketing video, launch tooling",
-      "summary": "A free web tool that takes a public URL, extracts real screenshots, copy, colors, and logo, then produces a short launch/demo video with editable scenes instead of generic stock footage or talking-head avatars.",
-      "why_now": "Motionflare reached #2 Product of the Day on 2026-11-23 with 300 upvotes and 41 comments; founder notes about 3,000 videos already made and positions the product against roughly $10k agency videos, while pricing is $15 for a credit pack, $29/month Pro, $99/month Max, and $950/month Ultra.",
-      "monetization": "Free watermarked preview; pay-as-you-go export credits and tiered monthly plans, with cheaper draft models and paid premium renders.",
-      "evidence": [
-        "https://hunted.space/product/motionflare",
-        "https://motionflare.ai/pricing",
-        "https://dev.to/sugukavi/motionflare-turns-your-website-into-a-launch-video-but-the-credit-math-decides-what-it-costs-you-252"
-      ],
-      "how_searched": [
-        "Product Hunt launch mirror",
-        "vendor pricing page",
-        "independent pricing teardown"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-24T06:08:09.298704+00:00"
-    },
-    {
-      "name": "Robocall Consent & Opt-Out Auditor",
-      "field": "telecom compliance",
-      "summary": "A free tool for call centers and small businesses that reviews scripts, SMS flows, and opt-out wording against the new FCC revocation rules and produces a compliant call/text disclosure kit.",
-      "why_now": "The FCC final rule published October 26, 2026 takes effect November 25, 2026, allowing category-specific informational revocations and designated automated opt-out methods; a companion proposed rule has comments due November 25 on revoke-all methods, two-way texting, and revocation timing. CRS also flagged delayed consent rules and AI-generated robocalls in its 2026 report.",
-      "monetization": "Free disclosure checker; paid call-flow audits, monthly compliance monitoring, staff training packets, and vendor/carrier documentation.",
-      "evidence": [
-        "https://www.federalregister.gov/documents/2026/10/26/2026-21821/enhancing-the-ability-of-consumers-to-control-the-robocalls",
-        "https://www.federalregister.gov/documents/2026/10/26/2026-21820/modernizing-the-ability-of-consumers-to-control-robocalls",
-        "https://www.congress.gov/crs_external_products/R/HTML/R48941.html"
-      ],
-      "how_searched": [
-        "searched Federal Register for robocall rules effective in November 2026",
-        "cross-checked with CRS report on robocalls and robotexts"
-      ],
-      "score": 79.0,
-      "found_at": "2026-11-24T17:54:27.068216+00:00"
-    },
-    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -804,6 +731,26 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-11T21:04:17.643217+00:00"
+    },
+    {
+      "name": "Personalized AI Santa video generator",
+      "field": "Seasonal consumer AI video",
+      "summary": "Web tool where parents upload a room photo and child details and get an HD, lip-synced Santa video in minutes (name, deed, wish).",
+      "why_now": "Peak season Dec 1–24 2026: Portable North Pole cites 354M+ video views and 850K+ five-star reviews; Santa's Whisper took $1,054 in the first 14 days of December 2026 (vs $239 in Nov); at least 10 active paid sellers ($5.99–$34.95) competing with comparison guides published Nov–Dec 2026.",
+      "monetization": "One-time $5.99–$24.99 per video or $19.99/year passes; Santa's Whisper $1,054 in 14 Dec days; Santa Has a Message launch price $19.95 until Dec 22.",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-15",
+        "https://www.portablenorthpole.com/en",
+        "https://happysantaglobal.com/en/best-personalized-santa-video-services",
+        "https://magicbyname.com/en/guides/best-personalized-santa-video/"
+      ],
+      "how_searched": [
+        "seasonal product comparison roundups",
+        "verified-revenue launch tracker (TrustMRR via Webhunter)",
+        "service pricing pages"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-16T01:20:28.267439+00:00"
     },
     {
       "name": "WP Change Shield",
@@ -964,24 +911,6 @@
       "found_at": "2026-12-10T09:43:44.851865+00:00"
     },
     {
-      "name": "App Store Screenshot Localization Pack Builder",
-      "field": "mobile app release tooling",
-      "summary": "A browser-only tool that turns raw app screenshots into localized App Store and Google Play ZIP packs with per-screen captions, overflow checks, RTL/CJK handling, exact required device sizes, and no server uploads.",
-      "why_now": "ScreenParcel launched November 22, 2026 with browser-only rendering, exact 1206x2622 App Store ZIPs, zero uploads, BYO-key translation, and $9 one-time pricing; another Indie Hackers post described losing 2 days per iOS release to Figma and existing tools costing $200/mo or $500 per design gig, while Launchglot launched November 9 around the related problem of localization breaking placeholders and store listings.",
-      "monetization": "Free sample export; paid one-time release packs, multi-app passes, template packs, team workspaces, and store-listing localization add-ons.",
-      "evidence": [
-        "https://www.indiehackers.com/post/i-got-tired-of-29-mo-app-store-screenshot-saas-ai-markups-so-i-rebuilt-my-browser-only-tool-9-one-time-byo-api-key-zlhVw77Z1mcptxoFSCIA",
-        "https://www.indiehackers.com/post/i-built-an-ai-app-store-screenshot-generator-because-figma-made-me-cry-looking-for-brutal-feedback-0dLl6vB9bOHqTAZtcHhK",
-        "https://www.indiehackers.com/post/launchglot-translate-app-strings-store-listings-without-breaking-placeholders-1bEPJ6fJxOcp9fthD5dm"
-      ],
-      "how_searched": [
-        "searched Indie Hackers for app store screenshot localization pain",
-        "cross-checked recent launches around screenshots, AI captions, and store listing translation"
-      ],
-      "score": 77.0,
-      "found_at": "2026-11-24T17:54:27.681928+00:00"
-    },
-    {
       "name": "AI conversation partner for language speaking practice",
       "field": "EdTech / language learning",
       "summary": "Free web app for live voice/text roleplay, debate and call-mode practice with an AI in 100+ languages, with freemium limits and a subscription for unlimited calls.",
@@ -1046,6 +975,26 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-11T21:04:18.832540+00:00"
+    },
+    {
+      "name": "Scarcity / launch stock alert engine (drops, consoles, sneakers, limited goods)",
+      "field": "Consumer alerts SaaS",
+      "summary": "Free inventory checker + paid push/email alerts when a specific product variant appears at a specific store or drop, a generalization of the iPhone launch-alert play.",
+      "why_now": "Store Stock Checker hit $29,335 MRR (Stripe-verified) with +101% 30-day growth and 3,806 subscriptions in under two months from an Oct 23 2026 launch; already listed for sale at $135K with 12 offers — proof the alert-subscription pattern prints money at launch windows.",
+      "monetization": "$5/$10/$20 per month tiers (~$7.65 ARPU); $29.3K MRR, $37.8K all-time as of Dec 15 2026.",
+      "evidence": [
+        "https://tryrealo.com/indie-hacker-mrr-list",
+        "https://moneypeel.com/project/store-stock-checker",
+        "https://oddig.com/reports/store-stock-checker-revenue-teardown",
+        "https://storestockchecker.com/iphone-duo-stock-alerts"
+      ],
+      "how_searched": [
+        "verified-MRR leaderboards",
+        "business teardown reports",
+        "product site itself"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-16T01:20:37.768011+00:00"
     },
     {
       "name": "BoardSpark Pin Studio",
@@ -1274,23 +1223,25 @@
       "found_at": "2026-12-12T11:11:58.053734+00:00"
     },
     {
-      "name": "FixLoop: lightweight customer-concern graph",
-      "field": "product feedback, support ops",
-      "summary": "A small web dashboard that imports support threads, community posts, and sales-call notes, deduplicates repeated complaints into topics, links each topic to issues/PRs, and drafts follow-ups when fixes ship.",
-      "why_now": "Modem 2.0 launched 2026-11-18 around a customer-product graph spanning almost 20 channels; an independent launch wire on 2026-11-23 lists Free, Startup $80/month, and Scale $250/month, showing willingness to pay for turning feedback into tracked engineering work.",
-      "monetization": "Free small-team tier; priced by feedback events or connected channels, with paid issue-tracker sync and follow-up automation.",
+      "name": "AI micro-drama series studio (script → vertical episodic video)",
+      "field": "AI video production",
+      "summary": "Web pipeline that turns a premise or novel into cliffhanger-paced 9:16 episodes with a locked cast, storyboards and generated video for TikTok/ReelShort-style distribution.",
+      "why_now": "Global micro-drama revenue projected $20B in 2026 (+24%); outside China $4.87B (+33%); AI titles are 75% of the 440K new listings outside China (up from 15%); tools are multiplying — SceneMixer reports 2,900+ creators and Fiverr shows AI video/animation demand +278%.",
+      "monetization": "Credits/subscriptions: SceneMixer from $1.49 credits (~$3.73/60s episode); Topview $18–75/mo; HeyGen from $29/mo; market apps like ReelShort on track for $1.05B revenue 2026.",
       "evidence": [
-        "https://modem.ai/blog/modem-2-0-customer-product-graph",
-        "https://modem.ai/guides/best-tools-to-automate-customer-feedback-analysis",
-        "https://www.startupstarter.co/launches/modem-customer-feedback-agent"
+        "https://avia.org/micro-drama-revenue-reaches-us20-0-billion-in-2026-profit-margins-outside-china-remain-thin-media-partners-asia-report-finds/",
+        "https://sensortower.com/blog/state-of-short-drama-apps-2026-report",
+        "https://hyperframes.studio/blog/best-ai-microdrama-tools",
+        "https://scenemixer.com/ai-micro-drama/",
+        "https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026"
       ],
       "how_searched": [
-        "vendor launch post",
-        "vendor category guide",
-        "independent launch wire"
+        "industry analyst reports (MPA, Sensor Tower, DataEye)",
+        "tool comparison roundups",
+        "freelance marketplace demand index"
       ],
-      "score": 74.0,
-      "found_at": "2026-11-24T06:08:10.106659+00:00"
+      "score": 75.0,
+      "found_at": "2026-12-16T01:20:40.038785+00:00"
     },
     {
       "name": "SaaS Exit & Data-Export Migration Planner",
@@ -1540,6 +1491,25 @@
       "found_at": "2026-12-15T05:25:16.781018+00:00"
     },
     {
+      "name": "AI face analysis & glow-up routine web app",
+      "field": "Consumer beauty AI",
+      "summary": "Upload a photo, get jawline/symmetry/skin scores and a personalized daily skincare/grooming routine with progress tracking.",
+      "why_now": "Dailyglowup holds $14.6–14.7K MRR / ~1,675 subscriptions (RevenueCat-verified) from ads alone with a 7/100 domain rating; TikTok Shop beauty led holiday GMV (medicube $51.8M Nov 11–28 per Charm.io) proving massive appearance-willingness-to-pay.",
+      "monetization": "App subscriptions averaging ~$8.74–9.28 MRR per subscriber; Dailyglowup ~$17.6K last-30d, $142K all-time; listed for sale at $450K.",
+      "evidence": [
+        "https://trustmrr.com/startup/dailyglowup",
+        "https://oddig.com/reports/dailyglowup-revenue-teardown",
+        "https://beautymatter.com/articles/bfcm-2026-how-beauty-won-the-battle-for-consumer-spending"
+      ],
+      "how_searched": [
+        "verified app-revenue trackers",
+        "beauty commerce news with platform GMV",
+        "TikTok Shop best-seller data"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-16T01:20:41.371017+00:00"
+    },
+    {
       "name": "App Ad Scene Builder",
       "field": "marketing automation",
       "summary": "A tool that takes an app or product URL and produces short ad concepts, scripts, storyboards, captions and faceless reels for founders.",
@@ -1654,6 +1624,27 @@
       "found_at": "2026-12-12T11:12:08.657752+00:00"
     },
     {
+      "name": "Rent-vs-buy & housing decision engine for 2027",
+      "field": "Personal finance / housing",
+      "summary": "Interactive calculator that models mortgage rates, monthly payments, break-even wait time and local market leverage to answer 'buy now or wait'.",
+      "why_now": "Google Trends US shows 'housing recession', 'us housing market mortgage rates' and \"kevin o'leary housing market advice\" (50K+ searches, +1000%) spiking Dec 15 2026; Clever survey (Dec 15) finds 77% of buyers/sellers don't expect the market to improve in 2027; Realtor.com forecasts lowest sales since 1995 while HN upvotes 'map of where your savings would last' 133 points.",
+      "monetization": "Freemium calculators with premium scenario reports/lead-gen for lenders or agents; adjacent tools (Deal Run wholesale pricing) already at $1.8K/mo on SEO alone.",
+      "evidence": [
+        "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html",
+        "https://www.realtor.com/research/2027-national-housing-forecast/",
+        "https://whatsmostsearched.com/us/trending/",
+        "https://bestofshowhn.com/2026/12"
+      ],
+      "how_searched": [
+        "Google Trends trending-now",
+        "consumer survey press release",
+        "national housing forecast reports",
+        "Show HN upvote rankings"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-16T01:20:42.442632+00:00"
+    },
+    {
       "name": "Combat Sport Video Breakdown",
       "field": "sports training",
       "summary": "Free web uploader that analyzes boxing or MMA rounds, returns timestamped coaching notes, a skill score, recommended drills, and progress tracking without requiring a mobile app or camera-specific gear.",
@@ -1759,22 +1750,22 @@
       "found_at": "2026-12-10T09:43:47.487882+00:00"
     },
     {
-      "name": "Late-Order Rescue Dashboard",
-      "field": "ecommerce operations",
-      "summary": "A free Shopify-connected dashboard that flags unfulfilled orders, stuck parcels, carrier exceptions, and missed delivery dates, then drafts customer updates before support tickets or bad reviews appear.",
-      "why_now": "LateKit launched on the Shopify App Store on October 12, 2026 and shows 5.0 from 14 reviews, a free plan, and paid tiers at $3.99/month and $7.99/month; Shoplist's October 12 launch report highlighted it among 114 new Shopify apps that day.",
-      "monetization": "Free late-order watchlist; paid multi-recipient alerts, Slack notifications, unlimited order monitoring, customer-update drafts, and agency dashboards.",
+      "name": "Agent teammates layer for Slack / Teams",
+      "field": "AI workplace agents",
+      "summary": "Web product that turns any AI agent (ChatGPT, Claude, Cursor bots) into a proactive teammate inside Slack or Teams that pings, schedules and executes.",
+      "why_now": "Product Hunt week Dec 7–13 2026: Bond (#1, 443 pts), Claude Duet (#5), Switch AI (#7) all 'agent as teammate' launches; monthly board also ranks Buffy, Weaver, Viktor Jobs in the top 10 — the whole top of PH is this pattern right now.",
+      "monetization": "B2B seats/subscriptions; comparable agents monetize via hosted plans (Rakazo $15–199/mo) and PH launches targeting team plans; exact peer MRR not disclosed (null).",
       "evidence": [
-        "https://apps.shopify.com/latekit",
-        "https://shoplist.co/shopify-apps/new-apps-2026/october-12",
-        "https://shoplist.co/shopify-apps/latekit-late-shipment-alerts"
+        "https://www.producthunt.com/leaderboard/weekly/2026/50",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://huntmonitor.co/week/2026-w50/"
       ],
       "how_searched": [
-        "searched newly launched Shopify apps for shipping and order tracking",
-        "cross-checked Shopify App Store reviews and pricing with launch-tracker data"
+        "Product Hunt weekly/monthly leaderboards",
+        "launch monitoring sites"
       ],
-      "score": 70.0,
-      "found_at": "2026-11-24T17:54:31.041112+00:00"
+      "score": 71.0,
+      "found_at": "2026-12-16T01:20:42.831513+00:00"
     },
     {
       "name": "URL-to-Launch-Video / Brand Film Maker",
@@ -1937,6 +1928,25 @@
       "found_at": "2026-12-06T07:40:42.916483+00:00"
     },
     {
+      "name": "Financial runway & quit simulator",
+      "field": "Personal finance tools",
+      "summary": "Paste savings and essential expenses to get months-of-runway, scenario comparisons (quit now vs later) and a shareable plan.",
+      "why_now": "Show HN 'A map of where your savings would last a lifetime' hit 133 points Dec 7 2026; housing/economic anxiety surveys show 49% fear they can't afford housing payments in 2027 and 56% think the economy is heading the wrong way; QuitSim and multiple new runway calculators launched around this anxiety.",
+      "monetization": "Free calculator with paid deeper scenario suites or affiliate leads; peers like PsyFi/ChooseFI monetize via premium tool suites; no single dominant paid product (null for direct MRR).",
+      "evidence": [
+        "https://bestofshowhn.com/2026/12",
+        "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html",
+        "https://quitsim.it.com/"
+      ],
+      "how_searched": [
+        "Show HN rankings",
+        "consumer sentiment press releases",
+        "new tool launches"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-16T01:20:43.506882+00:00"
+    },
+    {
       "name": "PID Checkout Guard",
       "field": "EU customs compliance for e-commerce sellers",
       "summary": "A free CSV and listing auditor that checks M-PID, NS-PID and S-PID/GTIN fields before carriers reject EU-bound shipments, with exception-code guidance for products without barcodes.",
@@ -2093,6 +2103,25 @@
       ],
       "score": 67.0,
       "found_at": "2026-12-10T09:43:51.405473+00:00"
+    },
+    {
+      "name": "Voice-agent quality & interruption benchmarking",
+      "field": "Voice AI testing",
+      "summary": "Web workbench that scores voice agents on latency, barge-in, emotional intelligence and task completion across scripted scenarios.",
+      "why_now": "Show HN 'Cekura – Benchmarking emotional intelligence in voice AI' hit 82 points Dec 10 2026; Krisp Voice Isolation API launched on Product Hunt Dec 15 (261 pts) citing 80B+ minutes of voice/month; Upwork lists AI voice agents as a distinct paid category with $200 median budgets.",
+      "monetization": "Usage-based test runs or SaaS seats for voice-AI teams; Krisp sells API access; exact peer MRR for pure benchmarking tools not disclosed (null).",
+      "evidence": [
+        "https://bestofshowhn.com/2026/12",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/15",
+        "https://pushbuild.com/research/freelance-demand/"
+      ],
+      "how_searched": [
+        "Show HN upvotes",
+        "Product Hunt daily leaderboard",
+        "freelance job-post category counts"
+      ],
+      "score": 67.0,
+      "found_at": "2026-12-16T01:20:44.210553+00:00"
     },
     {
       "name": "Passkey / passwordless readiness auditor",
@@ -2276,6 +2305,24 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-11T21:04:28.031901+00:00"
+    },
+    {
+      "name": "Bento link-in-bio builder from one pasted URL",
+      "field": "Creator web presence",
+      "summary": "Paste any link and AI generates a polished bento-style personal page with sections, links and media — no manual layout.",
+      "why_now": "own.page 2.0 won Product Hunt daily #1 on Dec 14 2026 with 407 points and 99 comments; link-in-bio remains a high-volume creator need while AI makes full-page design free.",
+      "monetization": "Freemium custom domains and analytics; no public peer MRR found for the pure AI-bento niche (null); adjacent GoWish-style consumer apps chart highly on App Store Lifestyle.",
+      "evidence": [
+        "https://nodus-ai.app/ph/week",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://storelift.net/charts/us/"
+      ],
+      "how_searched": [
+        "Product Hunt daily winners",
+        "App Store category charts"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-16T01:20:44.897791+00:00"
     },
     {
       "name": "Usage-Priced Newsletter Console",
@@ -2750,23 +2797,6 @@
       "found_at": "2026-12-13T03:00:07.182681+00:00"
     },
     {
-      "name": "XSLT Migration Checker",
-      "field": "browser compatibility tooling",
-      "summary": "A free site that scans uploaded XSL/XSLT files and stylesheets, maps affected pages, detects browser-specific breakage risk, and generates a migration plan to JavaScript or server-side rendering.",
-      "why_now": "Chrome removes XSLT in version 158 on November 17, 2026, with Firefox and WebKit also planning removal; the XSLT Polyfill Chrome Web Store listing still shows 200,000 users and was updated November 20, 2026, so there is a dated forced-migration event with a visible installed base.",
-      "monetization": "Free scanner and migration checklist; paid bulk scans, CI integration, exported remediation reports, and agency/team dashboards.",
-      "evidence": [
-        "https://developer.chrome.com/docs/web-platform/deprecating-xslt",
-        "https://chromewebstore.google.com/detail/xslt-polyfill/hlahhpnhgficldhfioiafojgdhcppklm"
-      ],
-      "how_searched": [
-        "searched browser deprecation notes and breaking changes for November 2026",
-        "checked Chrome Web Store XSLT polyfill users and update dates"
-      ],
-      "score": 58.7,
-      "found_at": "2026-11-24T17:54:21.700221+00:00"
-    },
-    {
       "name": "Revenue-first web analytics (DataFast-style)",
       "field": "Analytics / marketing attribution",
       "summary": "Web analytics that attributes revenue to traffic sources and shows which channels bring paying customers, not just visitors.",
@@ -2837,23 +2867,6 @@
       ],
       "score": 58.0,
       "found_at": "2026-12-15T05:25:21.303485+00:00"
-    },
-    {
-      "name": "Checkout Fairness Scanner",
-      "field": "consumer law compliance",
-      "summary": "A free URL and checkout-flow scanner that flags dark patterns, drip pricing, fake scarcity, confirmshaming, subscription renewal gaps, loot-box disclosures, and missing termination or withdrawal controls, with a downloadable evidence packet.",
-      "why_now": "The European Commission published the draft Digital Fairness Act on November 11, 2026; the proposal explicitly targets dark patterns, drip pricing, fake reviews, addictive design, subscriptions, influencer marketing, and paid variable-reward systems, with proposed EU-level fines up to 6% of worldwide annual turnover and a one-year transition.",
-      "monetization": "Free single-page scan; paid full-journey audits, evidence vaults, re-scan monitoring, PDF reports, and consultant/agency workspaces.",
-      "evidence": [
-        "https://www.bclplaw.com/en-US/events-insights-news/the-eus-draft-digital-fairness-act-overhauling-consumer-protection-for-the-digital-age.html",
-        "https://www.theverge.com/policy/1031575/digital-fairness-act-eu-dfa-consumer-protection"
-      ],
-      "how_searched": [
-        "searched recent EU consumer protection regulation changes",
-        "cross-checked legal analysis with consumer-tech news coverage"
-      ],
-      "score": 57.3,
-      "found_at": "2026-11-24T17:54:22.284065+00:00"
     },
     {
       "name": "Pickup Stock Radar",
@@ -2941,23 +2954,6 @@
       ],
       "score": 57.0,
       "found_at": "2026-12-12T11:12:59.548329+00:00"
-    },
-    {
-      "name": "AI Music Release Gatekeeper",
-      "field": "music rights and creator tools",
-      "summary": "A free browser tool that audits a track, upload package, or release metadata for AI-generation policy risk, provenance gaps, missing human-authorship evidence, and platform-specific release blockers before distribution.",
-      "why_now": "On November 24, 2026, TechCrunch reported Tidal would ban and remove millions of AI-generated tracks, and The Verge reported Tidal would start banning AI-generated music next month with estimates of millions of tracks being deleted; this creates an immediate policy shock for distributors and artists.",
-      "monetization": "Free preflight check; paid provenance packets, distributor/artist dashboard, batch scans, policy updates, and label/studio workspaces.",
-      "evidence": [
-        "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-        "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban"
-      ],
-      "how_searched": [
-        "searched music platform policy changes in November 2026",
-        "cross-checked Tidal AI music ban across two news sources"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-24T17:54:23.077013+00:00"
     },
     {
       "name": "AI answer / citation visibility auditor (AEO Engine-style)",
@@ -3048,21 +3044,22 @@
       "found_at": "2026-12-09T21:03:03.229182+00:00"
     },
     {
-      "name": "Local Ad Lead-to-Job ROAS Reconciler",
-      "field": "local services marketing ops",
-      "summary": "A free web tool that imports Google Ads/LSA leads and CRM job outcomes, reconciles platform-reported leads against booked jobs and revenue, and flags calls that failed to connect or never became jobs.",
-      "why_now": "A November 2026 Hacker News discussion had 309 points and 1,122 comments, including a founder saying Google's LSA dashboard left a lot to be desired and his tool was nearing 3x ROAS; Tower33 reported on October 15 and updated November 16 that LSAs are migrating into Performance Max pay-per-lead campaigns and that merchants must reconcile platform leads with CRM cost per booked job.",
-      "monetization": "Free one-off reconciliation report; paid recurring sync, call-quality scoring, booked-job attribution, multi-location dashboards, and agency reporting.",
+      "name": "Creator newsletter on a flat cheap bill (MailCheap-style)",
+      "field": "Email / creator infrastructure",
+      "summary": "Open-source, self-hostable newsletter platform that charges by emails sent instead of per-subscriber, undercutting beehiiv/Mailchimp for small lists.",
+      "why_now": "Launched Sep 2026 and hit $7,773 revenue in 2 months at ~94% margin; TrustMRR shows $4,693 MRR from 131 subscriptions while still ranking #10 on Product Hunt December 2026 and #10 on the Dec 15 daily board with 136 points.",
+      "monetization": "Usage-based subscriptions: $19/20k emails, $39/75k, up to $799/5M; ~$36 ARPU; claimed 94% margin after Stripe; 1.15M emails delivered since Sep 12.",
       "evidence": [
-        "https://tower33.com/articles/track-google-local-services-ads/",
-        "https://www.marchex.com/local-services-ads-whats-changing-and-how-to-measure-calls-that-drive-results/"
+        "https://www.indiehackers.com/post/numbers/marc-lous-first-unprofitable-product-made-7-773-in-two-months-HAxqjmGNU8pKdvVtq9Pd",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/15"
       ],
       "how_searched": [
-        "searched Hacker News for local ads and lead quality complaints",
-        "searched Google Local Services Ads migration and call attribution changes"
+        "launch leaderboard (Product Hunt daily/weekly)",
+        "open-startup revenue coverage (Indie Hackers)",
+        "verified-MRR trackers"
       ],
-      "score": 55.3,
-      "found_at": "2026-11-24T17:54:24.973658+00:00"
+      "score": 56.0,
+      "found_at": "2026-12-16T01:20:24.758319+00:00"
     },
     {
       "name": "Browser SVG-to-embroidery digitizer",
@@ -3118,23 +3115,6 @@
       ],
       "score": 55.0,
       "found_at": "2026-12-13T03:00:08.556488+00:00"
-    },
-    {
-      "name": "AI-Agent Visitor Analytics",
-      "field": "web analytics",
-      "summary": "A privacy-first, self-hostable analytics web app that separates human visitors, AI crawler fetches, AI-answer referrals, and session replays, with consent-gated company identification and clear match-rate caveats.",
-      "why_now": "Letter Visitors launched November 23, 2026 and earned #1 Product of the Day with 402 upvotes and 63 comments on Hunted.Space; independent coverage noted that its main hook is showing people, companies, and AI agents reading pages on the site itself, while also admitting no published match rate and weak B2C identification.",
-      "monetization": "Free AI-agent and referral analytics; paid host connectors, consent-gated B2B identification, session replay, team inboxes, and CRM exports.",
-      "evidence": [
-        "https://hunted.space/product/visitors",
-        "https://ainews.gemivo.de/news/letter-visitors-zeigt-welche-menschen-und-ki-agents-eine-cmwu0zpr9034"
-      ],
-      "how_searched": [
-        "searched Product Hunt launches for AI agent analytics",
-        "cross-checked launch traction with independent product coverage"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-24T17:54:25.622316+00:00"
     },
     {
       "name": "InboxClean Sender",
