@@ -147,27 +147,25 @@
       "found_at": "2026-12-11T21:04:10.624650+00:00"
     },
     {
-      "name": "AI UGC video-ad generator",
-      "field": "AI advertising / creator economy",
-      "summary": "A web tool that turns a product URL or brief into batches of short UGC-style talking-head ad variants (hooks, scripts, avatars, aspect ratios) for TikTok/Meta/YouTube testing.",
-      "why_now": "Fiverr's CEO said demand for AI UGC video ads rose 265% in Q2 2026 while overall Fiverr transaction volume fell; Upwork's fastest-growing skill was AI video generation/editing (+329%); HeyGen reportedly crossed $200M ARR mid-2026, Arcads ~$10M ARR, Creatify $9M+ ARR — and Creatify Max was Product Hunt's #9 launch of Nov 2026 (437 score, 141 comments).",
-      "monetization": "Subscription + credits (Arcads ~$110/mo for 10 videos, Creatify from $39/mo); one Acquire.com-listed AI UGC marketplace showed $864K TTM revenue, $208K profit, 1,700+ paying subscribers.",
+      "name": "Notes-to-study-sheet quiz generator (free web)",
+      "field": "Education / AI study tools",
+      "summary": "Upload a PDF, lecture slides, or a photo of notes and get a structured study sheet, quizzes, flashcards and audio summaries in the browser.",
+      "why_now": "AI study apps are posting record months and are actively being sold: Studizy hit $20,086 in Nov 2026 (best ever, +331% vs 3 months earlier), Parkeur/NeoStudy shows $35.4k MRR and 9,097 active subs, and a comparable AI study assistant ran at ~$142.6k gross MRR at its peak.",
+      "monetization": "Subscriptions $9.99/mo or $34.99/yr (Studizy), with credit packs; Parkeur ~$5.69 ARPAS; a peer study assistant grossed $1.38M over ~9 months.",
       "evidence": [
-        "https://catalora.ai/articles/ai-ugc-ads-business",
-        "https://doesitpay.org/ai-video-ad-services/research/",
-        "https://www.producthunt.com/leaderboard/monthly/2026/11",
-        "https://app.acquire.com/public/tsw65udv4f-profitable-ai-ugc-marketplace-for-brands-creators-864k-ttm-67-growth",
-        "https://www.credenceresearch.com/report/ugc-ad-creator-marketplace-market"
+        "https://theaireceipts.com/case-studies/studizy/",
+        "https://www.whatsthe.app/parkeur",
+        "https://aiolum.com/story/snaptest/",
+        "https://approck.com/blog/due-diligence-ai-study-assistant"
       ],
       "how_searched": [
-        "launch site leaderboards (Product Hunt monthly Nov 2026)",
-        "freelance-marketplace demand reports (Fiverr/Upwork indices via secondary reporting)",
-        "market-research report",
-        "M&A marketplace listing with revenue",
-        "deep-dive industry research page"
+        "payment-verified revenue directory (TrustMRR)",
+        "app revenue/teardown sites (whatsthe.app, aiolum)",
+        "Product Hunt / launch tracking",
+        "Reddit 'wish there was an app' demand mining"
       ],
-      "score": 86.0,
-      "found_at": "2026-11-25T13:15:37.191122+00:00"
+      "score": 88.0,
+      "found_at": "2026-12-16T21:53:40.155058+00:00"
     },
     {
       "name": "Website Visitor ID + AI-Agent Traffic Inspector",
@@ -379,28 +377,6 @@
       "found_at": "2026-12-16T12:36:41.250932+00:00"
     },
     {
-      "name": "Party invite, RSVP and ticketing page builder",
-      "field": "Social events / consumer web",
-      "summary": "Free shareable event pages (link opens without app install) with themed designs, guest list, RSVP/text blasts, and optional paid-ticket checkout with QR entry.",
-      "why_now": "Exploding Topics lists Partiful at 99x+ search growth (Nov 2026 update); Partiful just launched in-app ticketing (its first monetization) and third-party estimates show revenue up ~79% to ~$542K/mo with ~600K downloads/mo; Apple's Invites hit 9.7M downloads, proving mass demand for the category while Partiful still owns the Gen Z share.",
-      "monetization": "Ticket cut on paid events (observed ~14-30% fee uplift to hit host target), freemium add-ons (Partiful Plus $4.99/mo, add-ons $1.99-$9.90), group-order/commerce fees.",
-      "evidence": [
-        "https://www.theverge.com/report/960635/partiful-app-event-planning-data-palantir",
-        "https://www.wired.com/story/partiful-is-putting-ticket-payments-on-its-platform/",
-        "https://www.cnbc.com/2025/04/19/meet-partiful-the-gen-z-party-planning-staple-thats-taking-on-apple.html",
-        "https://www.airbridge.io/en/app-revenue/partiful",
-        "https://explodingtopics.com/blog/trending-topics"
-      ],
-      "how_searched": [
-        "trend-search database (Exploding Topics trending topics, updated Nov 2026)",
-        "news magazine deep-dive (The Verge, WIRED)",
-        "business news (CNBC/Sensor Tower estimates)",
-        "third-party app revenue estimator (Airbridge)"
-      ],
-      "score": 84.0,
-      "found_at": "2026-11-25T13:15:39.195465+00:00"
-    },
-    {
       "name": "Universal Wishlist & Gift Registry (GoWish-style)",
       "field": "Consumer social shopping / gifting",
       "summary": "Free web app where people save products from any store into shareable wishlists and gift registries, friends reserve items, and the site earns affiliate commissions. Rebuild as an original free web wishlist.",
@@ -466,27 +442,25 @@
       "found_at": "2026-12-11T21:04:15.199856+00:00"
     },
     {
-      "name": "Free web AI music generator",
-      "field": "AI audio / music",
-      "summary": "Browser-based text-hum-to-song generator (freemium credits or bring-your-own API key) with lyrics, stems and commercial-use tiers.",
-      "why_now": "Exploding Topics ranks 'AI Music Generator' at +5,200% search growth in its Nov 17-20 2026 update; Suno — the category leader — announced $300M ARR and 2M paid subscribers, with AppTrendKit estimating ~$36M App Store spend and 1.3M downloads in the 30 days to Nov 22, 2026.",
-      "monetization": "Freemium subscription (Suno: free 10 songs/day, $10/mo for 500 songs, $30/mo for 2,000) plus app-store IAP; incumbents show $7M-$36M/month gross spend pools.",
+      "name": "Free browser habit tracker (New Year reset)",
+      "field": "Consumer productivity / habits",
+      "summary": "A minimalist daily habit tracker with streaks, a 30-day grid, and gentle restarts, built as a free web app.",
+      "why_now": "Habit-tracker searches peak every year in the week between Christmas and New Year (Dec 28–Jan 4), and the category is proven at scale: HabitKit reported $602k revenue in 2025 and $112k in January alone; Zero is estimated ~$300k/mo and Levla $20k+.",
+      "monetization": "HabitKit sells subscriptions/lifetime and made $112k in Jan 2025; Zero ~$300k/mo, Waterllama ~$80k/mo, Fabulous ~$70k/mo (estimates). A free web tool can monetize via premium sync/themes or donations.",
       "evidence": [
-        "https://explodingtopics.com/blog/trending-topics",
-        "https://techcrunch.com/2026/02/27/ai-music-generator-suno-hits-2-million-paid-subscribers-and-300m-in-annual-recurring-revenue/",
-        "https://www.apptrendkit.com/apps/ios/6480136315",
-        "https://sacra.com/c/suno/",
-        "https://www.airbridge.io/en/app-revenue/suno"
+        "https://www.indiehackers.com/post/numbers/a-solo-habit-app-turned-a-slump-into-39-growth-SkdSN0xRRMJmYPQxk2pe",
+        "https://sebastianroehl.substack.com/p/2025-the-year-that-changed-everything",
+        "https://provenstartups.com/blog/app-idea-check/do-habit-tracker-apps-make-money",
+        "https://www.sharevia.co/blog/market-habit-tracker-app-january"
       ],
       "how_searched": [
-        "trend-search database (Exploding Topics top-100 Nov 2026)",
-        "tech news (TechCrunch)",
-        "app-store revenue estimator (AppTrendKit, window ending Nov 22 2026)",
-        "private-company revenue tracker (Sacra)",
-        "app intelligence teardown (Airbridge)"
+        "Google Trends seasonality analysis",
+        "Indie Hackers founder post",
+        "founder newsletter / year-in-review",
+        "app revenue index (ProvenStartups)"
       ],
-      "score": 82.0,
-      "found_at": "2026-11-25T13:15:40.249802+00:00"
+      "score": 83.0,
+      "found_at": "2026-12-16T21:53:41.485855+00:00"
     },
     {
       "name": "Faceless Documentary Pipeline",
@@ -669,28 +643,6 @@
       "found_at": "2026-12-16T01:20:25.321476+00:00"
     },
     {
-      "name": "Landlord rental bookkeeping and rent-ledger tool",
-      "field": "SMB fintech / real estate",
-      "summary": "Free web back-office for small landlords: per-property rent ledger, expense categorization, receipt vault, cash-flow and Schedule-E-ready tax exports.",
-      "why_now": "'Baselane' search growth hit +7,300% on Exploding Topics (Nov 2026); the category leader announced $34.4M funding after 900% growth, 50,000+ investors and $2B+ processed annually — and an Apr 2026 partnership release put volume at $3.1B/yr while mid-term rental demand rose 136%.",
-      "monetization": "Free core with paid automation tier (Baselane Smart), rent-payment ACH fees ($2/invoice), banking interchange/wire fees; RocketReach estimates Baselane revenue at $25.8M.",
-      "evidence": [
-        "https://explodingtopics.com/blog/trending-topics",
-        "https://www.prnewswire.com/news-releases/baselane-announces-34m-in-new-funding-debuts-ai-powered-tools-to-automate-banking-and-bookkeeping-for-real-estate-investors-302572023.html",
-        "https://www.prnewswire.com/news-releases/baselane-and-furnished-finder-partner-to-bring-automated-rent-collection--financial-tools-to-mid-term-rental-owners-as-market-accelerates-302736463.html",
-        "https://rocketreach.co/baselane-profile_b43df619c19cfadb",
-        "https://www.alleywatch.com/2025/10/baselane-ai-landlord-bookkeping-banking-collection-rental-property-financial-management-platform-mathias-korder-fort/"
-      ],
-      "how_searched": [
-        "trend-search database (Exploding Topics trending topics)",
-        "company press releases with volume/funding numbers",
-        "data-company profile (RocketReach revenue estimate)",
-        "venture/industry interview (AlleyWatch)"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-25T13:15:41.141072+00:00"
-    },
-    {
       "name": "Prompt-Guided Mastering Lab",
       "field": "audio tools",
       "summary": "Free web studio for prompt-guided music mastering, reference-track matching, stem separation, loudness checks, and before/after previews, with original audio processing rather than a generic music generator.",
@@ -812,28 +764,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-16T01:20:28.267439+00:00"
-    },
-    {
-      "name": "Year-end FSA spend-down and eligibility planner",
-      "field": "Employee benefits / consumer fintech",
-      "summary": "Free web tool that counts down to the Dec 31 FSA deadline, checks whether a product or expense is HSA/FSA-eligible, and plans how to spend a remaining balance before it's forfeited.",
-      "why_now": "This is peak FSA season right now: Truemed data (updated Nov 24, 2026) shows Nov transaction volume 122.5% and Dec 148.9% above monthly average, with Sept 2026 the second-highest month on record; a wave of 'use it or lose it' stories ran Nov 13-22 (USA Today, Real Simple, Fox, Motley Fool), FSA Store launched an Early Black Friday promo Nov 10 for the Dec 31 deadline, and a Chrome HSA/FSA shopping extension grew +20K users in 7 days.",
-      "monetization": "Affiliate commissions on eligible-product recommendations, paid letter-of-medical-necessity/referral flows, premium family plan trackers; direct tool revenue null — market context: ~half of FSA holders forfeit funds, avg $436 each, ~$4.5B/yr forfeited (EBRI), $174B held across 41.7M HSAs.",
-      "evidence": [
-        "https://www.truemed.com/blog/open-enrollment-hsa-fsa-report",
-        "https://www.prnewswire.com/news-releases/early-black-friday-arrives-at-fsa-store-bundle-select-eligible-items-and-save-up-to-20-ahead-of-the-december-31-fsa-deadline-302933319.html",
-        "https://www.fool.com/retirement/2026/11/22/trying-to-use-up-your-fsa-funds-before-2026-ends-5-things-you-can-spend-them-on/",
-        "https://www.foxnews.com/deals/fsa-hsa-last-minute-funds",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "seasonal-timing analysis from a benefits platform's public data report",
-        "press-release promo calendar (FSA Store)",
-        "news cycle sweep of last-7-days consumer-finance stories",
-        "Chrome extension growth tracker (extops weekly, Nov 25 2026)"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-25T13:15:42.135975+00:00"
     },
     {
       "name": "Photo / Screenshot / PDF → Calendar Events",
@@ -977,27 +907,25 @@
       "found_at": "2026-12-16T12:36:46.881706+00:00"
     },
     {
-      "name": "AI conversation partner for language speaking practice",
-      "field": "EdTech / language learning",
-      "summary": "Free web app for live voice/text roleplay, debate and call-mode practice with an AI in 100+ languages, with freemium limits and a subscription for unlimited calls.",
-      "why_now": "'TalkPal' search growth is +6,600% on Exploding Topics (Nov 2026); Duolingo's Q3 2026 shareholder letter (Nov 2026) made AI Video Call its headline feature — cutting cost per call from $0.30 to under $0.01 and moving it into the core Super tier while sunsetting Max — proving speaking-practice AI is the category's main monetization lever.",
-      "monetization": "Subscription (TalkPal Premium $19.99/mo, $119.99/yr; est. $306K/mo revenue, ~102K downloads/mo per Airbridge Oct 2026); category anchor Duolingo booked $309M revenue and 13.1M paid subscribers in Q3 2026.",
+      "name": "Photo-to-room-redesign web studio",
+      "field": "Home / interior design",
+      "summary": "Upload a photo of a room or garden and get a restyled, shoppable redesign in seconds, in the browser.",
+      "why_now": "AI room redesign is a large, fully monetized niche: AI Home Design is estimated at ~$969k/mo, AI Remodel at ~$384k IAP over 30 days, and one analysis puts the niche floor at $1.2M+/mo with 40 of 81 apps launched in the last 18 months.",
+      "monetization": "Weekly plans of $4.99–$14.99 (often $9.99) after a trial; annual $29.99–$64.99; House Goals showed ~$6.5k MRR at 82% margin on 616 subs.",
       "evidence": [
-        "https://explodingtopics.com/blog/trending-topics",
-        "https://www.airbridge.io/en/app-revenue/talkpal",
-        "https://investors.duolingo.com/static-files/e1ee336e-b024-486f-875c-afd722653067",
-        "https://ads.openai.com/customers/talkpal",
-        "https://hightechinvesting.substack.com/p/hgi-earnings-radar-3-airbnb-duolingo-df1"
+        "https://www.airbridge.io/en/app-revenue/ai-home-design",
+        "https://www.alphamoat.ai/en/app/ai-remodel-interior-design-18436516",
+        "https://www.appaloma.com/research/ai-interior-design",
+        "https://trustmrr.com/startup/house-goals"
       ],
       "how_searched": [
-        "trend-search database (Exploding Topics)",
-        "app revenue estimator (Airbridge)",
-        "public-company investor filing (Duolingo Q3 FY26 letter)",
-        "ad-platform case study (OpenAI Ads)",
-        "earnings commentary substack"
+        "app revenue estimators (Airbridge, AlphaMoat)",
+        "niche teardown (Appaloma)",
+        "payment-verified revenue directory (TrustMRR)",
+        "app paywall library"
       ],
-      "score": 77.0,
-      "found_at": "2026-11-25T13:15:42.960336+00:00"
+      "score": 78.0,
+      "found_at": "2026-12-16T21:53:42.517126+00:00"
     },
     {
       "name": "Tinnitus Pitch Finder + Notched Sound Therapy",
@@ -1187,27 +1115,25 @@
       "found_at": "2026-12-16T12:36:48.082946+00:00"
     },
     {
-      "name": "Tip pooling and daily tip-out calculator for restaurants",
-      "field": "Hospitality operations / payroll",
-      "summary": "Free web calculator and audit trail for tip pools, point/weighted splits and tip-outs across shifts and job codes, with exportable compliance records (no money movement).",
-      "why_now": "Vista Equity made a growth investment in TipHaus announced Nov 16-17 2026 — Endeavor Strategy only backs software with $10M+ recurring revenue — while TipHaus projects $7B in tips overseen by end-2027 and 74% growth in daily tip payouts; search growth for TipHaus is +2,000% (Exploding Topics), digital/QR tipping adoption rose 29%, and the new federal tips tax deduction (OBBBA, 2025-2028) is forcing accurate tip reporting.",
-      "monetization": "Per-location SaaS for calculation/reporting (freemium), paid integrations with POS/payroll; benchmark: Vista's $10M+ ARR bar implies TipHaus clears $10M ARR on ~$4.5M previously raised; payout rails deferred (licensing) — direct revenue for a pure calculator null.",
+      "name": "Camera boxing / combat form coach (web)",
+      "field": "Health & fitness / sports training",
+      "summary": "Use the phone or webcam to analyse shadowboxing and bag work, score technique, and give drills and live cues.",
+      "why_now": "AI boxing coaches are growing fast: Brawler reached $32.8k MRR and $65,411 in the last 30 days (+~38%) with 6,380 subs, and Strikr shows $32.3k MRR and $62,422 over 28 days.",
+      "monetization": "$9.99/mo or $59.99/yr (with $29.99 annual offers); Brawler ~$5/sub/month and 55% reported margin; Strikr ~$9.87 ARPAS.",
       "evidence": [
-        "https://www.tiphaus.com/blog/tiphaus-vista-equity-partners-strategic-growth-investment/",
-        "https://www.privateequityinternational.com/vista-equity-partners-makes-growth-investment-in-tip-software-firm-tiphaus/",
-        "https://dealroom.co/news/173058-vista-backs-tip-software-maker-tiphaus-in-growth-deal/",
-        "https://explodingtopics.com/blog/trending-topics",
-        "https://www.tiphaus.com/resources/tipping-trends-report-2026/"
+        "https://theaireceipts.com/case-studies/brawler/",
+        "https://solo100k.com/en/cases/brawler/",
+        "https://www.whatsthe.app/app.rork.boxing-pro-ai-trainer",
+        "https://aiolum.com/story/boxer-ai/"
       ],
       "how_searched": [
-        "breaking PE/industry news (this week)",
-        "company press release with volume metrics",
-        "funding database journalism (Dealroom, SEC Form D check)",
-        "trend-search database (Exploding Topics)",
-        "vendor research report on tip-pool trends"
+        "payment-verified revenue directory (TrustMRR)",
+        "case-study sites (Solo100K, The AI Receipts)",
+        "app revenue teardown (whatsthe.app, aiolum)",
+        "podcast/interview coverage"
       ],
-      "score": 75.0,
-      "found_at": "2026-11-25T13:15:46.492271+00:00"
+      "score": 76.0,
+      "found_at": "2026-12-16T21:53:43.240337+00:00"
     },
     {
       "name": "Community-Recommended Book Discovery (forum-signal bookshelf)",
@@ -1416,6 +1342,27 @@
       "found_at": "2026-12-16T12:36:53.486777+00:00"
     },
     {
+      "name": "Breed-aware puppy training coach (free web)",
+      "field": "Pets / pet training",
+      "summary": "A free web coach that builds a personalised puppy/dog training plan by breed, age and behaviour problem, with lessons and an AI Q&A.",
+      "why_now": "Dog training is a proven, large category: Woofz reports ~$20M annual revenue and 21M+ downloads, Zigzag passed 1M downloads with +264% revenue growth and launched an AI assistant, and Dog Translator grew ~982% in revenue over 312 days.",
+      "monetization": "Subscriptions (Woofz ~$303k/mo estimated, 120k active subs); Zigzag premium subscription; Dog Translator sells $4.99–$9.99 weekly, $39.99/yr and lifetime.",
+      "evidence": [
+        "https://www.airbridge.io/en/app-revenue/woofz",
+        "https://uk.finance.yahoo.com/news/puppy-training-zigzag-app-060039443.html",
+        "https://www.airbridge.io/en/app-revenue/dog-translator",
+        "https://tech.eu/2025/08/01/bootstrapped-and-thriving-how-dog-training-app-woofz-hit-20m-without-vc-funding/"
+      ],
+      "how_searched": [
+        "app revenue estimator (Airbridge)",
+        "news interviews (Yahoo Finance, Tech.eu, Business Insider)",
+        "app store / growth teardown",
+        "founder case coverage"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-16T21:53:44.421702+00:00"
+    },
+    {
       "name": "Paste-In AI Code Review (no repo install)",
       "field": "Developer tools",
       "summary": "Free browser tool: paste a snippet or public PR URL and get a severity-ranked AI review (bugs, security, style) without installing GitHub apps or connecting a repository.",
@@ -1599,29 +1546,6 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-16T01:20:41.371017+00:00"
-    },
-    {
-      "name": "Padel court finder and open-play matchmaking",
-      "field": "Sports recreation / local marketplace",
-      "summary": "Free web directory of US padel clubs and courts with price filters, open-play/session boards and partner matching for players who don't know where to play.",
-      "why_now": "US padel searches rose 171% YoY (Aug-Oct 2026, Trendmule); SFIA's Apr 2026 report counted 1,073,000 US players for the first time and USPA club membership grew 51.5% YoY; CourtsApp says padel is its second-most-searched category with 'people genuinely don't know where to play', and Padel Browser found 45% of 392 US clubs have no online booking at all.",
-      "monetization": "Direct tool revenue null; market money exists around it — median non-member play $25/player/hour peak, $4.5M monthly takings across 80 measured clubs (Padelnomics), club featured listings and booking-affiliate fees as the obvious paths.",
-      "evidence": [
-        "https://trendmule.com/blog/trending-products-us-november-2026",
-        "https://padelbusinessmagazine.com/p/sfia-report-padel-surpasses-1-million-players-in-the-us",
-        "https://www.padelbrowser.com/blog/padel-booking-platforms-us-2026",
-        "https://www.primetimepadel.com/p/build-it-and-they-will-come",
-        "https://athletechnews.com/business-of-padel-just-getting-started-in-the-us-stakeholders-say/"
-      ],
-      "how_searched": [
-        "search-trend analysis with YoY percentages (Trendmule)",
-        "sports participation census (SFIA report coverage)",
-        "independent directory audit (Padel Browser club-by-club count)",
-        "industry newsletter interview (CourtsApp founder)",
-        "trade news on booking-platform market share"
-      ],
-      "score": 72.0,
-      "found_at": "2026-11-25T13:15:49.929362+00:00"
     },
     {
       "name": "Scoped AI-Agent Email Permission Sandbox",
@@ -1864,6 +1788,27 @@
       "found_at": "2026-12-16T01:20:42.831513+00:00"
     },
     {
+      "name": "Food-photo calorie tracker (free web)",
+      "field": "Health & fitness / nutrition",
+      "summary": "Snap a meal photo and get an estimated calorie and macro breakdown, with a daily log, built as a free browser tool.",
+      "why_now": "Nutria/Calyra is the #1 AI mobile app by paying subscriptions in its tracked set: ~$47.3k MRR from ~16,800 subs and $683k all-time, after peaking at $120k in a single month; the category also includes MyFitnessPal's 23.3M 2025 downloads.",
+      "monetization": "$9.99/mo or $49.99/yr (with $29.99 annual offers); ~$2.81–$2.86 MRR per subscription; 80% founder-reported margin.",
+      "evidence": [
+        "https://trustmrr.com/startup/nutria-9e3eaa",
+        "https://theaireceipts.com/blog/how-much-does-nutria-make/",
+        "https://theaireceipts.com/case-studies/nutria-ai-calorie-tracker/",
+        "https://oddig.com/reports/calyra-revenue-teardown"
+      ],
+      "how_searched": [
+        "payment-verified revenue directory (TrustMRR)",
+        "revenue teardown blogs (The AI Receipts, ODDIG)",
+        "app store data",
+        "health-app market report"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-16T21:53:45.610743+00:00"
+    },
+    {
       "name": "URL-to-Launch-Video / Brand Film Maker",
       "field": "AI video marketing",
       "summary": "Paste a product URL and get a short branded launch/demo video using the site's real screenshots, copy and colors, with chat refinement and 4K export—original tool, no copied assets.",
@@ -1984,6 +1929,27 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-13T03:00:02.559994+00:00"
+    },
+    {
+      "name": "Guided nervous-system / breathwork reset (free web)",
+      "field": "Mental health / wellness",
+      "summary": "A free 15-day browser program of short breathwork, NSDR and somatic practices to help users down-regulate anxiety and stress.",
+      "why_now": "Stateshift's verified revenue jumped from ~$1k/mo to $14,726 in the last 30 days ($7,970 MRR, 1,118 subs, +17.7%) after a rebuild, and a sister breathwork app reached ~$85k in 8 months — the 'nervous system' framing is spreading on TikTok.",
+      "monetization": "Freemium subscription: $49.99/yr or $24.99/quarter (Stateshift); creators are paid ~$500–$1,000/mo to post; a free web version can upsell premium audio packs.",
+      "evidence": [
+        "https://shippedandpaid.com/cases/stateshift-anxiety-app-14-7k-month-claude-code-codex/",
+        "https://webhunter.io/en/stories/stateshift",
+        "https://aipaidme.com/stories/anxiety-app-stateshift-jonny-miller-non-coder-14726-month/",
+        "https://www.starterstory.com/stories/our-mobile-app-made-85k-in-8-months"
+      ],
+      "how_searched": [
+        "case-study aggregator (Shipped & Paid)",
+        "founder interview (Starter Story/YouTube)",
+        "revenue teardown (Webhunter)",
+        "TikTok/creator-driven growth reporting"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-16T21:53:47.432113+00:00"
     },
     {
       "name": "Renovation Floor Plan Studio",
@@ -2126,27 +2092,6 @@
       "found_at": "2026-12-07T22:07:04.449197+00:00"
     },
     {
-      "name": "Automation workflow recipe library (n8n / Zapier / GoHighLevel)",
-      "field": "Automation / no-code tools",
-      "summary": "A searchable web library of ready-to-import automation recipes (lead capture, CRM sync, invoicing, AI steps) with ROI estimates and one-click handoff to n8n/Make/Zapier.",
-      "why_now": "Automation is one of the biggest freelance categories right now: 1,718 Upwork automation jobs in 30 days (6.3% of posts, Pushbuild Nov 22 2026), n8n named the #7 skill clients ask for (ProfilePush week of Nov 18-25), Fiverr shows 19,243 n8n listings and n8n AI-automation search +125%, and GoHighLevel tops client requests with 143 mentions.",
-      "monetization": "Paid template packs and premium recipe tiers, implementation-marketplace referral fees; comparable Fiverr n8n gigs start at $10 with median first-page start ~$60, and GHL/n8n specialists bill $60-90/hr — direct library revenue null (freemium template sales the model).",
-      "evidence": [
-        "https://pushbuild.com/research/freelance-demand/",
-        "https://profilepush.ai/freelance-demand-report",
-        "https://www.indiehackers.com/post/ai-side-hustles-2026-what-upwork-and-fiverrs-own-data-says-about-ai-freelancing-4Je4b0lytdmiuB1BOAZB",
-        "https://www.upsight.fyi/blog/upwork-skills-in-demand-2026"
-      ],
-      "how_searched": [
-        "job-market aggregator counts (Pushbuild: 42,101 jobs, 30 days to Nov 22)",
-        "cross-forum request tracker (ProfilePush, Nov 18-25)",
-        "platform trend reports (Fiverr Business Trends Index via Indie Hackers)",
-        "large Upwork skill-tag census (Upsight: 69,246 jobs)"
-      ],
-      "score": 67.0,
-      "found_at": "2026-11-25T13:15:52.989357+00:00"
-    },
-    {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
       "field": "Video creation / creator tools",
       "summary": "Upload a raw talking-head take; AI keeps the best take, cuts silences, stumbles and flubs, and exports a clean cut with captions - aimed at educators, founders and podcasters.",
@@ -2202,28 +2147,6 @@
       ],
       "score": 67.0,
       "found_at": "2026-12-16T01:20:44.210553+00:00"
-    },
-    {
-      "name": "Passkey / passwordless readiness auditor",
-      "field": "Web security / identity",
-      "summary": "Free site scanner that detects whether a domain supports WebAuthn/passkeys (native or via Google/Apple sign-in), scores login security, and issues a fix-it checklist.",
-      "why_now": "FIDO Alliance reported 5 billion passkeys worldwide on May 7 2026 and its Oct 2026 Passkey Index shows 36% of successful sign-ins now use passkeys (up from 26%) with 9 of 13 major relying parties planning passwordless within 12 months — yet a Feb 2026 census of the Tranco top 100K found only 11.3% of sites support passkeys (20% of the top 100), and 'passwordless' search growth is +1,933% on Exploding Topics.",
-      "monetization": "Direct revenue null at launch; freemium model: free single-site scan, paid continuous monitoring and agency white-label reports (Dashlane-style vendors show category spend exists but publish no scanner pricing).",
-      "evidence": [
-        "https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/",
-        "https://fidoalliance.org/passkey-index-2026/",
-        "https://arxiv.org/abs/2602.15135",
-        "https://www.dashlane.com/blog/passkey-report-2026",
-        "https://explodingtopics.com/blog/trending-topics"
-      ],
-      "how_searched": [
-        "standards-body adoption reports (FIDO Alliance)",
-        "academic measurement census (arxiv, top-100K crawler)",
-        "vendor telemetry report (Dashlane Power 20, Jul 2025-Jun 2026 data)",
-        "trend-search database (Exploding Topics)"
-      ],
-      "score": 66.0,
-      "found_at": "2026-11-25T13:15:54.095207+00:00"
     },
     {
       "name": "Logo Package Express (logo export automation)",
@@ -2424,6 +2347,27 @@
       "found_at": "2026-12-16T12:37:10.427183+00:00"
     },
     {
+      "name": "AI headshot studio (free web tier)",
+      "field": "Professional imaging / headshots",
+      "summary": "Turn a handful of selfies into studio-style professional headshots in the browser, with a free first set and paid HD packs.",
+      "why_now": "This is one of the most durable 'replace a paid service' plays: Aragon reported ~$900k/mo, HeadshotPro has passed $10M total from 250k+ customers, PhotoAI holds ~$50k MRR solo, and GIO is estimated ~$100k/mo.",
+      "monetization": "One-off shoots $29–$59 (HeadshotPro) or $35–$75 (Aragon); GIO sells weekly $5.99–$11.99 and yearly $29.99–$39.99; ~$50 average revenue per shoot.",
+      "evidence": [
+        "https://provenstartups.com/blog/app-idea-check/ai-headshot-and-photo-app-revenue",
+        "https://trends.vc/opportunities/ai-headshot-generators",
+        "https://aiolum.com/story/headshotpro/",
+        "https://adapty.io/paywall-library/gio/"
+      ],
+      "how_searched": [
+        "app revenue index (ProvenStartups)",
+        "market map (Trends.vc)",
+        "founder revenue profile (Aiolum)",
+        "paywall library (Adapty)"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-16T21:54:05.342004+00:00"
+    },
+    {
       "name": "Usage-Priced Newsletter Console",
       "field": "newsletter infrastructure",
       "summary": "Free self-hostable newsletter sender and hosted web console priced by emails sent, with staged sends, bounce guards, signup forms, issue pages, and an agent-friendly API for draft-and-approve workflows.",
@@ -2543,28 +2487,6 @@
       ],
       "score": 64.0,
       "found_at": "2026-12-15T05:25:19.784468+00:00"
-    },
-    {
-      "name": "AI economic calendar and market-event briefing",
-      "field": "Fintech data / retail markets",
-      "summary": "Free economic-calendar web tool (global releases, holidays, impact levels) with AI-generated plain-language briefings, alerts and historical-move context for retail traders.",
-      "why_now": "Financial searches are dominating Google Trends this week — 'anthropic stock' is #1 on Nov 25, 2026, with 'spacex stock', 'nasdaq today', 'gold price today' (after a 9% weekly gold crash) and DJIA also trending — while Flippa's H1 2026 report shows AI Apps & Tools became a transacting category (14 sales, avg $535,714) and SaaS sales rose 21%.",
-      "monetization": "Freemium premium alerts and AI briefings, affiliate/referral revenue from broker partnerships; proof the niche pays: a one-year-old AI economic-calendar SaaS with ~905 subscribers and $192K ARR at 92% net margin sold on Flippa for $230,000 in July 2026.",
-      "evidence": [
-        "https://trends.compsetly.com/top-searches/2026-w48/",
-        "https://www.trendsmcp.ai/trending/google-trending-searches-november-25-2026",
-        "https://flippa.com/blog/digital-ma-insights-h1-2026/",
-        "https://stealwhatworks.com/blogs/news/micro-saas-getting-acquired-now",
-        "https://greyjournal.net/hustle/grow/how-to-sell-a-micro-saas-business-2026/"
-      ],
-      "how_searched": [
-        "Google Trends weekly crawl (Nov 23-25 2026)",
-        "trend-board API snapshot (Nov 25 2026)",
-        "M&A marketplace insights report (Flippa H1 2026)",
-        "sold-deal disclosures (Steal What Works, Grey Journal)"
-      ],
-      "score": 63.0,
-      "found_at": "2026-11-25T13:15:55.811725+00:00"
     },
     {
       "name": "SaaS Competitor Change Monitor (Spyfolio-style)",
@@ -3602,6 +3524,25 @@
       "found_at": "2026-12-13T03:00:04.236124+00:00"
     },
     {
+      "name": "AI gift finder by recipient + budget (free web)",
+      "field": "E-commerce / shopping",
+      "summary": "Answer a few prompts about the recipient (age, interests, budget) and get a ranked, shoppable gift shortlist with affiliate links — not a wishlist registry.",
+      "why_now": "AI is now the front door for holiday gifts: Salesforce projects $75.8B in AI-driven Cyber Week spend and ~20% start shopping with AI, Perfect Corp finds ~70% expect to start gift discovery with AI, and Joybuy logged 1.3M AI shopping queries with volumes nearly doubling month over month.",
+      "monetization": "Affiliate revenue (Amazon/Etsy) plus ads; comparables Giftster estimated $80k–$200k MRR and Elfster $60k–$180k MRR (seasonal, affiliate-led).",
+      "evidence": [
+        "https://www.salesforce.com/news/stories/ai-first-holiday/",
+        "https://about.joybuy.com/the-rise-of-the-ai-personal-shopper-what-1-3-million-queries-reveal-about-how-consumers-shop-ahead-of-christmas/"
+      ],
+      "how_searched": [
+        "vendor consumer surveys (Salesforce, Perfect Corp, Qlik)",
+        "retailer query data (Joybuy)",
+        "marketplace/gift-app estimates",
+        "news (CNBC, eMarketer)"
+      ],
+      "score": 45.3,
+      "found_at": "2026-12-16T21:54:04.007743+00:00"
+    },
+    {
       "name": "OpenClaw skill and plugin marketplace with trust scanning",
       "field": "AI agent ecosystem and marketplaces",
       "summary": "Curated OpenClaw marketplace listing skills and plugins with verified manifests, install commands, version history and security scan status. ClawHub already hosts 30 skills and 12 plugins, while TrustMRR's OpenClaw category shows 185 startups and $608,358 revenue over 30 days, including Clawdi at $439,000 and CreativeClaw at $100,000 over the same window.",
@@ -3809,6 +3750,24 @@
       ],
       "score": 38.7,
       "found_at": "2026-12-10T09:43:55.450528+00:00"
+    },
+    {
+      "name": "Weekly free-game claimer & reminder (free web)",
+      "field": "Gaming / browser utilities",
+      "summary": "A single free web page that lists every current free game giveaway (Epic, Steam, GOG, Prime Gaming), with one-click claim links and reminders before each expires.",
+      "why_now": "A 'Free Game Claimer' Chrome extension was the fastest-growing extension of the week on 16 Dec 2026, adding ~33k users in 7 days (7k→40k, 5.0 rating, +471%), showing strong recurring demand around weekly store giveaways.",
+      "monetization": "Affiliate links to stores plus display ads; no public revenue figure found (null).",
+      "evidence": [
+        "https://extops.dev/extensions/trending",
+        "https://chrome-stats.com/chrome"
+      ],
+      "how_searched": [
+        "Chrome Web Store growth trackers (Ext Ops Panel, Chrome-Stats)",
+        "browser-extension trend sites",
+        "app-store-style user/rating data"
+      ],
+      "score": 38.7,
+      "found_at": "2026-12-16T21:54:05.646360+00:00"
     },
     {
       "name": "AI-free web directory and de-AI browser filter",
