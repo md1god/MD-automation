@@ -358,6 +358,27 @@
       "found_at": "2026-12-13T02:59:56.616954+00:00"
     },
     {
+      "name": "Mealime-vacuum weeknight meal planner + self-building grocery list",
+      "field": "Consumer food / meal planning",
+      "summary": "Free web app where households paste or pick recipes, get a week of dinners with diet/allergy filters, and one aisle-sorted grocery list that merges quantities across recipes — filling the hole left when Mealime deleted 4.5M users' plans with no export.",
+      "why_now": "Mealime shut down Oct 21 2026 and took favorites, plans and lists with it (mealime.com fully offline by Dec 13); one successor already logged ~14,000 Mealime recipe imports by Dec 13, 239 Reddit comments named the top asks (recipes included, low waste, free/cheap, household sharing, Android+iPad), and 'meal planning app' still pulls ~131.7K US searches/mo.",
+      "monetization": "Freemium: free plan + paid tier (Mealime Pro was $2.99/mo; successors charge ~$5–15/mo or £6.99/mo); ads/affiliate grocery links also viable. Numbers: null for direct competitor revenue.",
+      "evidence": [
+        "https://dinnerplans.ai/mealime-shutting-down",
+        "https://weeknightbiteapp.com/blog/mealime-shutting-down/",
+        "https://grumbl.si/app-ideas",
+        "https://www.livebetterai.com/mealime-alternatives"
+      ],
+      "how_searched": [
+        "news/shutdown trackers",
+        "Reddit demand aggregator (Grumbl)",
+        "competitor/alternative roundups",
+        "search-volume data from Reddit idea cards"
+      ],
+      "score": 85.0,
+      "found_at": "2026-12-16T12:36:41.250932+00:00"
+    },
+    {
       "name": "Party invite, RSVP and ticketing page builder",
       "field": "Social events / consumer web",
       "summary": "Free shareable event pages (link opens without app install) with themed designs, guest list, RSVP/text blasts, and optional paid-ticket checkout with QR entry.",
@@ -569,6 +590,26 @@
       "found_at": "2026-12-15T05:25:10.364905+00:00"
     },
     {
+      "name": "Whole-basket grocery & delivery-fee comparator",
+      "field": "Consumer savings / quick-commerce",
+      "summary": "Free web tool where you paste a shopping list; it prices the same basket across delivery apps (or nearby stores), adds delivery/platform/small-order fees and coupons, and names the cheapest all-in checkout or the cheapest multi-store split.",
+      "why_now": "The exact ask recurred daily on Reddit Dec 13–16 2026 ('weigh delivery fees and order combinations to pick the cheapest way to buy the same groceries'); at least seven live products in US + India (Grocery Routes 11,349 ZIPs, DotBuy 8 quick-commerce apps, CartCompare, CartSplit, BrainyBasket…) prove willingness to use it — Grocery Routes claims up to 44% off / ~$62.67 per weekly basket.",
+      "monetization": "Free + affiliate/cashback, premium price feeds, or ads (TrackParcel-style). Competitor pricing: mostly free; CartSplit/Grocery Routes monetize via premium checks. Direct revenue figures: null.",
+      "evidence": [
+        "https://productlist.info/requests",
+        "https://www.groceryroutes.com/",
+        "https://dotbuy.app/",
+        "https://cartcompare.us/"
+      ],
+      "how_searched": [
+        "daily Reddit demand feed",
+        "free tool/marketplace discovery",
+        "product marketing sites with savings claims"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-16T12:36:42.671121+00:00"
+    },
+    {
       "name": "AI-Overview-free search and citation-check layer",
       "field": "Education search / digital literacy",
       "summary": "Build a free web search front end, bookmarklet, or classroom portal that strips AI Overviews, surfaces source links first, flags unreviewable claims, and gives students a citation-check checklist.",
@@ -712,6 +753,26 @@
       "found_at": "2026-12-10T09:43:42.630539+00:00"
     },
     {
+      "name": "Sound-by-sound AI pronunciation coach (web)",
+      "field": "Language learning / speech AI",
+      "summary": "Browser tool where you record a word or sentence; AI scores each phoneme and tone against a native reference, shows exactly which sounds failed, and serves short targeted drills — plus a free accent-check page to acquire users.",
+      "why_now": "TonePerfect (same mechanic) went $4 → $16.7–17.3K verified 30-day revenue in ~10 months from a Feb 2026 solo launch (RevenueCat+Stripe, 580 subs, 85% margin, now listed ~$500K); Reddit's #1 language idea is speaking/pronunciation practice (score 79, 10 asks, 8 would-pay) and TalkPal search grew +6,600%.",
+      "monetization": "Subscription ~$9.99/mo (TonePerfect), school tier $2/student/mo, speech API credits ($10–150/mo plans). TonePerfect: $16,767 last 30d, $5,220 MRR, 85% margin.",
+      "evidence": [
+        "https://trustmrr.com/startup/toneperfect",
+        "https://obsidesk.com/startups/toneperfect",
+        "https://grumbl.si/app-ideas",
+        "https://webhunter.io/en/stories/toneperfect"
+      ],
+      "how_searched": [
+        "payment-verified revenue leaderboards",
+        "Reddit idea demand cards",
+        "search-trend tools (TalkPal)"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-16T12:36:44.348296+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -751,21 +812,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-16T01:20:28.267439+00:00"
-    },
-    {
-      "name": "WP Change Shield",
-      "field": "site operations",
-      "summary": "A safety layer for AI-assisted site edits that copies a site, previews changes, blocks duplicates, requires approval and supports one-click rollback.",
-      "why_now": "WhyItEarns lists Respira for WordPress at $7,678 MRR, 426 paying subscribers and $11,828 in the last 30 days, checked Nov 23; the same monthly report names it the fastest-growing product at +367%, and its site reports G2 4.7/5 from 11 reviews.",
-      "monetization": "Per-site monthly subscription for preview environments, approval logs, backups and rollback history.",
-      "evidence": [
-        "https://whyitearns.com/opportunities/respira-for-wordpress-1",
-        "https://www.respira.press/",
-        "https://whyitearns.com/monthly/2026-11"
-      ],
-      "how_searched": "Cross-checked a monthly growth report, an individual revenue-opportunity page and the live vendor site.",
-      "score": 78.0,
-      "found_at": "2026-11-25T02:38:11.754008+00:00"
     },
     {
       "name": "Year-end FSA spend-down and eligibility planner",
@@ -911,6 +957,26 @@
       "found_at": "2026-12-10T09:43:44.851865+00:00"
     },
     {
+      "name": "AI-built bento-grid link-in-bio page",
+      "field": "Creator web presence",
+      "summary": "Paste one social/link URL and get an AI-generated bento tile grid (media players, widgets, booking, email capture) published in under a minute — a free, exportable rebuild of the Bento.me concept Linktree absorbed.",
+      "why_now": "Bento.me shut down Feb 13 2026 after Linktree's acquisition (bento.me now redirects); own.page 2.0 rode that displacement to #1 Product Hunt on Dec 14 2026 with 430 upvotes/102 comments, and Bento-alternative comparison pages are still being written in Dec 2026.",
+      "monetization": "Freemium subscriptions: own.page Creator $36/yr–Business $25/mo; Kasbu $4.99/mo; Beacons/Linktree seller-fee models (9–12% on free tiers). Market size numbers: null.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/daily/2026/12/14",
+        "https://own.page/blog/bento-alternatives",
+        "https://www.hunted.space/product/own-page",
+        "https://featurd.me/guides/link-in-bio-tools-2026"
+      ],
+      "how_searched": [
+        "Product Hunt daily leaderboard",
+        "shutdown/alternative journalism",
+        "launch trackers (HuntMonitor/Hunted)"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-16T12:36:46.881706+00:00"
+    },
+    {
       "name": "AI conversation partner for language speaking practice",
       "field": "EdTech / language learning",
       "summary": "Free web app for live voice/text roleplay, debate and call-mode practice with an AI in 100+ languages, with freemium limits and a subscription for unlimited calls.",
@@ -995,22 +1061,6 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-16T01:20:37.768011+00:00"
-    },
-    {
-      "name": "BoardSpark Pin Studio",
-      "field": "content distribution",
-      "summary": "A URL-to-Pinterest campaign tool that turns a product or blog page into ready-to-post pins, titles, descriptions, images and a scheduled calendar.",
-      "why_now": "URL2Pin hit a $2,000 MRR milestone on Nov 18, charges from $9/mo, claims 1,500+ creators and 36,000+ pins, and uses the official Pinterest API; Pinterest announced a Microsoft Advertising integration on Nov 23 built around Pinterest search queries and first-party intent data.",
-      "monetization": "Creator subscription for scheduled pins, bulk URL imports, brand templates and analytics.",
-      "evidence": [
-        "https://mrrbench.com/t/url2pin.html",
-        "https://url2pin.com/",
-        "https://newsroom.pinterest.com/news/pinterest-microsoft-advertising-integration-2026/",
-        "https://mrrbench.com/milestones.html"
-      ],
-      "how_searched": "Checked a revenue milestone, product page, launch tracker and official Pinterest newsroom announcement.",
-      "score": 76.0,
-      "found_at": "2026-11-25T02:38:12.412660+00:00"
     },
     {
       "name": "Boat (agent cloud computers)",
@@ -1114,6 +1164,27 @@
       ],
       "score": 76.0,
       "found_at": "2026-12-09T05:57:47.446842+00:00"
+    },
+    {
+      "name": "Zero-install live face-swap & camera-effects studio in the browser",
+      "field": "Real-time consumer AI video",
+      "summary": "Open a tab, pick a face/voice filter, and route it as a virtual camera into Meet/Zoom/Discord/OBS with no GPU install — free utility pages (mic test, soundboard, webcam check) drive SEO, live swap is the paid feature.",
+      "why_now": "Facecam AI proved the model: Stripe-verified revenue jumped from <$200/mo for nine months to ~$8–10K in 30 days after an Oct 2026 relaunch, traffic +386% MoM to 209K visits, 445 subs, 83% margin, $0 ad spend — now listed for sale at $150K.",
+      "monetization": "Credits subscriptions $10/$20/$50 per month (Facecam: $8,269 30d revenue, $5,978 MRR, 445 active subs, ~83% margin after GPU/API costs).",
+      "evidence": [
+        "https://trustmrr.com/startup/facecam-ai",
+        "https://oddig.com/reports/facecam-ai-revenue-teardown",
+        "https://www.sideprojectors.com/project/118361/facecam-ai",
+        "https://sigpik.com/reports/facecam-ai-growth-teardown"
+      ],
+      "how_searched": [
+        "payment-verified revenue boards",
+        "SaaS sale marketplaces",
+        "growth teardown reports",
+        "traffic/SEO analyses"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-16T12:36:48.082946+00:00"
     },
     {
       "name": "Tip pooling and daily tip-out calculator for restaurants",
@@ -1325,6 +1396,26 @@
       "found_at": "2026-12-07T22:06:42.251406+00:00"
     },
     {
+      "name": "Marketplace listing image + A+ content set generator",
+      "field": "E-commerce creative tooling",
+      "summary": "Upload a product photo (or ASIN) and get a full compliant image set — white main image, infographics, lifestyle scenes, A+ modules — planned slot-by-slot for Amazon/Shopify rules at a fraction of photographer cost.",
+      "why_now": "AlgoFuse posted +10,200% 7-day growth on MoneyPeel (from $20 to $2,060/week) in Dec 2026; the category is crowded and paid (GreenOnion $19/mo, APlus $10/credit pack, Pumo $39–199/mo, Photoroom $12.99/mo) and Reddit sellers actively document Nano Banana/ChatGPT listing-image workflows (49 sourced cases).",
+      "monetization": "Per-listing credits (~$5 vs $150–500 designer) or $19–39/mo subscriptions; APlus sells 10 credits for $10 with no subscription. Exact AlgoFuse revenue beyond the weekly spike: null.",
+      "evidence": [
+        "https://moneypeel.com/revenue",
+        "https://greenonion.ai/blog/best-ai-product-photography-tools-amazon",
+        "https://aiagentsforsellers.com/tool/gemini/",
+        "https://apluslisting.app/blog/best-ai-amazon-listing-image-generators"
+      ],
+      "how_searched": [
+        "payment growth leaderboards",
+        "vendor comparison roundups",
+        "Reddit seller case compilations"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-16T12:36:53.486777+00:00"
+    },
+    {
       "name": "Paste-In AI Code Review (no repo install)",
       "field": "Developer tools",
       "summary": "Free browser tool: paste a snippet or public PR URL and get a severity-ranked AI review (bugs, security, style) without installing GitHub apps or connecting a repository.",
@@ -1510,21 +1601,6 @@
       "found_at": "2026-12-16T01:20:41.371017+00:00"
     },
     {
-      "name": "App Ad Scene Builder",
-      "field": "marketing automation",
-      "summary": "A tool that takes an app or product URL and produces short ad concepts, scripts, storyboards, captions and faceless reels for founders.",
-      "why_now": "Upsight counted 69,246 Upwork jobs from Oct 20 to Nov 11 with Video Editing at 9.9%, Graphic Design at 9.1% and Social Media Marketing at 8.0%; lightugc shows $1,100 MRR on Nov 22 with $49-$149 tiers, while AppZoku shows $1,576 MRR, 70 active subscriptions and a Nov export-based model.",
-      "monetization": "Free generation with paid exports, commercial seats, brand-kit storage and scheduled publishing.",
-      "evidence": [
-        "https://www.upsight.fyi/blog/upwork-skills-in-demand-2026",
-        "https://mrrbench.com/t/lightugc.html",
-        "https://trustmrr.com/startup/appzoku"
-      ],
-      "how_searched": "Combined a job-demand study with two independent revenue-tracker pages and product details.",
-      "score": 72.0,
-      "found_at": "2026-11-25T02:38:12.947397+00:00"
-    },
-    {
       "name": "Padel court finder and open-play matchmaking",
       "field": "Sports recreation / local marketplace",
       "summary": "Free web directory of US padel clubs and courts with price filters, open-play/session boards and partner matching for players who don't know where to play.",
@@ -1643,6 +1719,26 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-16T01:20:42.442632+00:00"
+    },
+    {
+      "name": "Browser-side e-commerce profit-per-SKU analyzer (CSV upload)",
+      "field": "Seller analytics",
+      "summary": "Drag in Shopify/eBay/Amazon settlement CSVs; the page never uploads them and returns true net profit per SKU after COGS, fees, shipping, ads and refunds, plus which products silently lose money.",
+      "why_now": "Reddit demand scores 76 (24 asks, 7 would-pay) for 'true net profit per item'; the paid market proves money (Sellerboard $19/mo, Shopkeeper $20, TrueProfit $35, MarginOS $375, ReProfit €9.99) while new free browser tools (MarginReality: CSV → PDF report, no signup) are launching now.",
+      "monetization": "Free report → paid export/history/automation ($10–50/mo tier undercuts Sellerboard/Shopkeeper). Direct revenue of the free-tool wave: null.",
+      "evidence": [
+        "https://grumbl.si/app-ideas",
+        "https://marginreality.com/",
+        "https://www.blerrp.com/5-reporting-tools-that-show-true-sku-profitability/",
+        "https://reprofit.app/"
+      ],
+      "how_searched": [
+        "Reddit demand aggregator with payment intent",
+        "tool comparison articles",
+        "free-tool product sites"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-16T12:36:54.463753+00:00"
     },
     {
       "name": "Combat Sport Video Breakdown",
@@ -2030,22 +2126,6 @@
       "found_at": "2026-12-07T22:07:04.449197+00:00"
     },
     {
-      "name": "Crawler Readout",
-      "field": "analytics",
-      "summary": "A privacy-friendly dashboard that separates AI crawler reads from AI assistant referrals and shows whether key pages are readable in raw HTML.",
-      "why_now": "Letter Visitors sells visitor and AI-agent identification with API/CLI/MCP and pricing from $100/mo; a Nov 21 104-day log found 28,850 AI bot fetches with OAI-SearchBot rising from 5 to 1,837 and PerplexityBot from 10 to 3,388, while a Nov 8 64-site study found 22,614 crawler requests in six days but only 1,174 assistant referrals in ten months.",
-      "monetization": "Free single-page report with paid history, alerts, multi-site dashboards and team export.",
-      "evidence": [
-        "https://letter.dev/visitors",
-        "https://letter.dev/pricing",
-        "https://bloggingtitan.com/blog-seo/ai-crawler-log-104-days/",
-        "https://divitiai.com/blog/ai-crawlers-vs-ai-referrals-what-64-sites-show/"
-      ],
-      "how_searched": "Compared a live product/pricing page with two independent field-log studies published in November.",
-      "score": 67.0,
-      "found_at": "2026-11-25T02:38:15.031721+00:00"
-    },
-    {
       "name": "Automation workflow recipe library (n8n / Zapier / GoHighLevel)",
       "field": "Automation / no-code tools",
       "summary": "A searchable web library of ready-to-import automation recipes (lead capture, CRM sync, invoicing, AI steps) with ROI estimates and one-click handoff to n8n/Make/Zapier.",
@@ -2323,6 +2403,25 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-16T01:20:44.897791+00:00"
+    },
+    {
+      "name": "Free browser 3D device mockup generator",
+      "field": "Design tools",
+      "summary": "Drop a screenshot, orbit a photoreal iPhone/MacBook/laptop in WebGL, add lighting and scenes, export PNG/video — no account, nothing uploaded — with optional Pro for 3D/turntable exports.",
+      "why_now": "Ultramock hit #2 Product Hunt Dec 6 2026 (317 upvotes) at $2.7K/mo with 286 Stripe subs; the free segment is heating up simultaneously (Beveled, Plinth, Perspecto $19 one-time, Threed.io OSS) as launch-visual demand grows.",
+      "monetization": "Freemium $5–20/mo Pro for 3D/video (Ultramock Pro $10–20/mo, $2,710 30d revenue, $2,214 MRR; Plinth Pro $5/mo; Rotato one-time $79–199).",
+      "evidence": [
+        "https://www.hunted.space/product/ultramock",
+        "https://beveled.app/3d-mockup-generator",
+        "https://perspecto.io/best-3d-mockup-tools"
+      ],
+      "how_searched": [
+        "Product Hunt launch trackers",
+        "Stripe-verified revenue catalogs",
+        "free-tool comparison articles"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-16T12:37:10.427183+00:00"
     },
     {
       "name": "Usage-Priced Newsletter Console",
@@ -2777,6 +2876,26 @@
       "found_at": "2026-12-07T22:07:09.123558+00:00"
     },
     {
+      "name": "Cross-agent shared memory sync (web dashboard + hosted store)",
+      "field": "Developer productivity",
+      "summary": "Hosted, plain-markdown shared memory that Claude Code, Codex, Cursor and other harnesses read/write so one agent's decisions, failed paths and handoffs survive switching tools — with a web UI to browse, edit and audit what the agents remembered.",
+      "why_now": "Fresh r/ClaudeCode pain (Codex re-running paths Claude already ruled out) named the #1 ask in late Oct 2026; 10+ shipping products appeared within weeks (ai-memory 20+ harnesses, Marrow, hippo, Constant, deja-vu 46 agents, DMN, crossmem) — clear supply race but almost all free/OSS.",
+      "monetization": "Hosted team tier / cloud sync subscription (most rivals are $0 local CLIs today, so a paid managed web service is open). Revenue across the category: null.",
+      "evidence": [
+        "https://clauday.com/article/84ae524f-1f0f-44aa-8a82-b3c4f05159cf",
+        "https://github.com/akitaonrails/ai-memory",
+        "https://www.marrow.works/docs/claude-code-codex-shared-memory",
+        "https://hippo-memory.com/shared-memory/"
+      ],
+      "how_searched": [
+        "community idea-radar aggregators",
+        "GitHub product launches",
+        "developer docs/product sites"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-16T12:37:12.556674+00:00"
+    },
+    {
       "name": "Roof takeoff & quoting tool (RoofReady model)",
       "field": "Construction / trades SaaS",
       "summary": "Web app where a roofer uploads a plan PDF or picks an address, gets AI-measured roof area, ridge/hip/valley/barge lengths and a sheet cut list, then sends a branded quote and invoice.",
@@ -2869,18 +2988,24 @@
       "found_at": "2026-12-15T05:25:21.303485+00:00"
     },
     {
-      "name": "Pickup Stock Radar",
-      "field": "ecommerce monitoring",
-      "summary": "A web tool that watches public retailer inventory pages for exact model, color and store availability, then sends instant pickup alerts with deep links.",
-      "why_now": "Store Stock Checker shows $33,605 MRR, 4,392 active subscriptions, about 14,970 users, $5/$10/$20 monthly tiers and Stripe-verified revenue; its site reports 471,119 notifications across 471 Apple Stores since Oct 22 with alerts in about 2 seconds.",
-      "monetization": "Low monthly tiers by store count, product count and alert speed; sell team/region dashboards.",
+      "name": "Self-serve SOC 2 readiness checklist + policy draft generator",
+      "field": "B2B compliance tooling",
+      "summary": "Answer questions about your stack, get a control-by-control SOC 2 gap checklist, drafted policies and an evidence-collection plan you can hand to an auditor — the free self-serve top of funnel that Comp AI turned into a $1M/month business.",
+      "why_now": "Comp AI collected ~$987K–1.1M in 30 days (Stripe-verified, ~$8.1M all-time, $34M Series A Sep 2026, 1,000+ customers) selling 'compliance that helps you close deals'; demand is triggered by enterprise buyers asking for SOC 2 reports, and Vanta/Drata price out small teams.",
+      "monetization": "Quoted SaaS + services (Comp AI has no public price list; most revenue is annual/service billings, MRR only ~$18–24K). A free checklist can upsell templates, monitoring or auditor intros; exact small-team ARPU: null.",
       "evidence": [
-        "https://trustmrr.com/startup/store-stock-checker",
-        "https://www.storestockchecker.com/"
+        "https://sacra.com/c/comp-ai/",
+        "https://oddig.com/reports/comp-ai-revenue-teardown",
+        "https://moneypeel.com/project/comp-ai",
+        "https://untoldstartups.com/stories/comp-ai-lewis-carhart-ai-compliance-6-9m-revenue"
       ],
-      "how_searched": "Compared verified revenue-tracker data with the live product page and recent milestone pages.",
-      "score": 57.3,
-      "found_at": "2026-11-25T02:38:08.164148+00:00"
+      "how_searched": [
+        "payment-verified revenue teardowns",
+        "funding news (Sacra/TechCrunch coverage)",
+        "open-startup leaderboards"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-16T12:37:15.629693+00:00"
     },
     {
       "name": "eBay sold-listings price research API (SoldComps-style)",
@@ -3402,6 +3527,24 @@
       ],
       "score": 46.7,
       "found_at": "2026-12-02T11:02:55.827231+00:00"
+    },
+    {
+      "name": "Reaction-clip library + AI composite for app-founder TikToks",
+      "field": "UGC content supply",
+      "summary": "Membership library (or AI generator) of 'person reacting to a phone screen' clips that founders drop behind their app demo to fake organic UGC — solving the $900/mo-per-creator cost.",
+      "why_now": "VolumeReel sold $46,364 in 14 days (402 buyers, $49 rising lifetime deal, one X post) after launch Dec 1 2026; a separate reaction-clip site hit ~$10.4K in 7 hours on Marc Lou's hackathon board — two independent products showing the same spike in Dec 2026.",
+      "monetization": "Lifetime deals $29–49 with rising price (VolumeReel $46,364 by Dec 15, 100% profit claimed) or subscription clip packs. Null for longer-run revenue.",
+      "evidence": [
+        "https://100first.cc/reads/volumereel",
+        "https://radar.aibuildon.com/en/signal/ernesto-lopez-s-ai-reaction-clips-site-hit-10-sig-6331854d9d51"
+      ],
+      "how_searched": [
+        "X launch-post revenue writeups",
+        "hackathon verified-revenue boards",
+        "indie revenue briefings"
+      ],
+      "score": 46.7,
+      "found_at": "2026-12-16T12:36:54.878942+00:00"
     },
     {
       "name": "AI social-deduction party game",

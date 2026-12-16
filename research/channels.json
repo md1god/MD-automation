@@ -2134,26 +2134,6 @@
       "found_at": "2026-11-27T00:46:38.893178+00:00"
     },
     {
-      "name": "DevHunt",
-      "url": "https://devhunt.org/",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Submit developer tools/open-source projects for free weekly launch. Good if product has API/CLI/GitHub repo.",
-      "rules_and_risks": "Free listing. Best for technical audience; needs to fit dev tools category.",
-      "why_it_works": "Curated for developers who try tools; weekly cadence provides discovery opportunity.",
-      "evidence": [
-        "https://www.indieneed.com/blog/free-startup-directories-2026",
-        "https://venturelist.app/guides/saas-directories"
-      ],
-      "how_searched": [
-        "websearch for dev tool directories",
-        "read startup directory lists"
-      ],
-      "score": 54.0,
-      "found_at": "2026-10-25T06:14:04.279068+00:00"
-    },
-    {
       "name": "SmartNews (free publisher distribution via SmartFormat RSS)",
       "url": "https://about.smartnews.com/en/press/publishers.html",
       "kind": "feed",
@@ -2370,6 +2350,26 @@
       ],
       "score": 50.7,
       "found_at": "2026-11-24T06:15:12.868931+00:00"
+    },
+    {
+      "name": "Cooperpress developer newsletters",
+      "url": "https://weekly.statuscode.com/llms.txt",
+      "kind": "feed",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Pick the Cooperpress title(s) matching your audience (the network index lists Frontend Focus, JavaScript Weekly, Node Weekly, React Status, Go Weekly, Postgres Weekly, Ruby Weekly). Email each relevant title's editors a short pitch with the URL, a 1-2 sentence description, why it fits their stack, and that you are the author. One pitch per title.",
+      "rules_and_risks": "Editorial newsletters: the free path is an editorial suggestion, inclusion is not guaranteed, and payment is a separate sponsorship path. Only pitch stack-relevant items; irrelevant or repeated pitches are ignored.",
+      "why_it_works": "Long-running curated developer newsletters consolidated under the Cooperpress network; one accepted link is delivered by email to subscribers who opted into that specific stack.",
+      "evidence": [
+        "https://weekly.statuscode.com/llms.txt",
+        "https://tracert.site/routes/tool-newsletters-free-submission"
+      ],
+      "how_searched": [
+        "searched free developer newsletter submission routes",
+        "fetched Cooperpress network index and a free-newsletter submission roundup"
+      ],
+      "score": 50.7,
+      "found_at": "2026-12-16T12:56:16.331618+00:00"
     },
     {
       "name": "HackerNoon free story submission (human editor review)",
@@ -2701,6 +2701,26 @@
       "found_at": "2026-12-05T18:11:10.490170+00:00"
     },
     {
+      "name": "Console.dev",
+      "url": "https://console.dev/selection-criteria",
+      "kind": "feed",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Read the published selection criteria, confirm the product has self-service signup, then email a concise suggestion with URL, what it does, and who it is for to the address listed on the page.",
+      "rules_and_risks": "Editorial pick featuring 2-3 tools per week. Product must meet the published criteria and be usable via self-service signup. Inclusion is not guaranteed; avoid repeat pitches.",
+      "why_it_works": "Free suggestions route into a curated developer-tool newsletter with public criteria and a small weekly list, so accepted tools stand out.",
+      "evidence": [
+        "https://console.dev/selection-criteria",
+        "https://tracert.site/routes/tool-newsletters-free-submission"
+      ],
+      "how_searched": [
+        "searched developer newsletter free submission pages",
+        "checked Console.dev published selection criteria"
+      ],
+      "score": 44.0,
+      "found_at": "2026-12-16T12:56:17.245442+00:00"
+    },
+    {
       "name": "Feedly RSS discovery and 10-follower threshold",
       "url": "https://docs.feedly.com/article/557-can-someone-search-for-my-site-on-feedly-by-name",
       "kind": "feed",
@@ -2962,26 +2982,6 @@
       "found_at": "2026-10-09T06:45:26.174273+00:00"
     },
     {
-      "name": "Uneed",
-      "url": "https://www.uneed.best/submit-a-tool",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Paste your product URL (no account needed to start — the site auto-fetches details), then sign up to save and launch. Choose the free waiting-line launch, which grants homepage visibility and a do-follow backlink from a high-authority domain. An official API/MCP exists for agents.",
-      "rules_and_risks": "Free launches sit in a waiting line and launch one at a time; staying published/keeping the do-follow backlink may require a minimum launch-day upvote score. No cheating (vote manipulation) — the operator actively removes it.",
-      "why_it_works": "It is an active maker community that sends sustained referral traffic and provides a strong do-follow backlink, with testimonials citing months of ongoing visitors.",
-      "evidence": [
-        "https://www.uneed.best/submit-a-tool",
-        "https://help.uneed.best/getting-started/how-to-submit-your-first-product"
-      ],
-      "how_searched": [
-        "websearch: free startup launchpads do-follow backlink 2026",
-        "webfetch: Uneed submit page"
-      ],
-      "score": 40.0,
-      "found_at": "2026-11-13T00:30:55.821303+00:00"
-    },
-    {
       "name": "Raycast Store extension submission",
       "url": "https://developers.raycast.com/basics/publish-an-extension",
       "kind": "directory",
@@ -3000,6 +3000,26 @@
       ],
       "score": 40.0,
       "found_at": "2026-11-27T00:46:37.351857+00:00"
+    },
+    {
+      "name": "PyCoder's Weekly submissions",
+      "url": "https://pycoders.com/submissions",
+      "kind": "feed",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Open the submission page and fill out the linked free Google Form with the article URL and a short description; no account is required.",
+      "rules_and_risks": "Free editorial submission; inclusion is not guaranteed. Keep items Python-relevant and avoid repeatedly submitting the same link.",
+      "why_it_works": "Direct no-account form to a long-running Python newsletter; an accepted link is emailed to opted-in Python developers at zero cost.",
+      "evidence": [
+        "https://pycoders.com/submissions",
+        "https://tracert.site/routes/tool-newsletters-free-submission"
+      ],
+      "how_searched": [
+        "searched developer newsletter submission forms",
+        "verified PyCoder's Weekly submission page"
+      ],
+      "score": 40.0,
+      "found_at": "2026-12-16T12:56:18.459928+00:00"
     },
     {
       "name": "Apple Business / Apple Business Connect local listing",
@@ -3097,6 +3117,26 @@
       ],
       "score": 38.0,
       "found_at": "2026-11-24T06:15:22.032815+00:00"
+    },
+    {
+      "name": "Mastodon (open network + REST API)",
+      "url": "https://docs.joinmastodon.org/api/",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Sign up on a Mastodon instance, create an app and OAuth token, and post statuses through the REST API. To aid discovery, opt into the profile directory, set featured hashtags, and pin up to 5 posts.",
+      "rules_and_risks": "Follow instance rules and rate limits; no spam. There is no algorithmic recommendation feed, so reach depends on hashtags and genuine engagement. Account creation is manual.",
+      "why_it_works": "Free open-source federated network with an official REST API. Discoverability features are documented (opt-in profile directory, featured hashtags, up to 5 pinned posts) and posts can federate across instances.",
+      "evidence": [
+        "https://docs.joinmastodon.org/api/",
+        "https://docs.joinmastodon.org/user/discoverability/"
+      ],
+      "how_searched": [
+        "searched free open social APIs",
+        "verified Mastodon API and discoverability documentation"
+      ],
+      "score": 37.3,
+      "found_at": "2026-12-16T12:56:19.874160+00:00"
     },
     {
       "name": "Wiby",
@@ -3234,6 +3274,26 @@
       ],
       "score": 35.3,
       "found_at": "2026-11-24T06:15:23.350836+00:00"
+    },
+    {
+      "name": "Uneed",
+      "url": "https://www.uneed.best/submit-a-tool",
+      "kind": "directory",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Open the submission page; you can start without an account, then create one to save and manage the listing. Submit tagline, URL, and visuals, follow moderation, and choose the free waiting-line launch rather than paid skip options.",
+      "rules_and_risks": "Free queue can mean a long wait and the free launch depends on enough community upvotes to stay published. Do not solicit fake or purchased votes; paid fast-track options exist and cost money.",
+      "why_it_works": "Free product listing on a tool-discovery site gives a permanent page and a possible launch-day traffic bump; the free path is confirmed in independent directory coverage.",
+      "evidence": [
+        "https://www.uneed.best/submit-a-tool",
+        "https://thecleansite.com/software-directories/"
+      ],
+      "how_searched": [
+        "searched free launch directories",
+        "checked Uneed submission page and directory comparison coverage"
+      ],
+      "score": 34.7,
+      "found_at": "2026-12-16T12:56:20.903802+00:00"
     },
     {
       "name": "Micro.blog Discover",
@@ -3882,6 +3942,24 @@
       "found_at": "2026-11-29T18:17:59.705751+00:00"
     },
     {
+      "name": "DevHunt",
+      "url": "https://devhunt.org",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free account, submit the developer tool with name, URL, tagline, and images, schedule a launch, and share the public launch page with your audience.",
+      "rules_and_risks": "Developer tools only. Follow launch/voting rules; do not buy, bot, or coordinate fake votes. One genuine launch per product; low-effort launches get little visibility.",
+      "why_it_works": "Free dev-tool launch platform whose page reports 921,700 unique visitors, 8,011 tools launched, 54,411 developers, and Ahrefs DR 71.",
+      "evidence": [
+        "https://devhunt.org"
+      ],
+      "how_searched": [
+        "searched free developer launch platforms and compared directory guides"
+      ],
+      "score": 24.7,
+      "found_at": "2026-12-16T12:56:16.609125+00:00"
+    },
+    {
       "name": "daily.dev (Squads + Direct Posting + source feeds)",
       "url": "https://docs.daily.dev/how-to-get-featured/",
       "kind": "feed",
@@ -4390,6 +4468,25 @@
       "found_at": "2026-11-29T18:18:02.236016+00:00"
     },
     {
+      "name": "Threads API (official)",
+      "url": "https://developers.facebook.com/documentation/threads/posts",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Meta app and connect a Threads account with threads_basic and threads_content_publish. While the app is unpublished, add your own Threads profile as a tester. Create a container via POST /{threads-user-id}/threads with media_type TEXT/IMAGE/VIDEO, wait about 30 seconds, then publish via POST /{threads-user-id}/threads_publish with creation_id. On TEXT posts, pass link_attachment so the article URL shows as a link preview.",
+      "rules_and_risks": "Text posts max 500 characters; max 5 links per post (more returns THREADS_API__LINK_LIMIT_EXCEEDED since Dec 22 2025); carousels 2-20 items; profiles limited to 250 published posts per rolling 24 hours. Without advanced access approval you can only post on behalf of app testers. Follow Meta platform rules and rate limits.",
+      "why_it_works": "Official free API for programmatic posting to the owner's own profile, including link preview cards on text posts. Each article can be cross-posted with minimal effort to a text-first social audience.",
+      "evidence": [
+        "https://developers.facebook.com/documentation/threads/posts"
+      ],
+      "how_searched": [
+        "searched official free social publishing APIs",
+        "verified Meta Threads publishing documentation"
+      ],
+      "score": 23.3,
+      "found_at": "2026-12-16T12:56:17.038588+00:00"
+    },
+    {
       "name": "Bluesky starter packs + custom feeds for your niche",
       "url": "https://bsky.social/about/blog/06-26-2024-starter-packs",
       "kind": "feed",
@@ -4407,25 +4504,6 @@
       ],
       "score": 23.0,
       "found_at": "2026-10-07T18:25:25.247399+00:00"
-    },
-    {
-      "name": "Google Web Stories",
-      "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
-      "kind": "tactic",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Publish valid Web Stories on the site using the Web Stories format, ensure each story is crawlable and indexable, add the required metadata, and submit the site normally through Google Search Console.",
-      "rules_and_risks": "Stories must follow Google's Web Stories content and technical guidelines; misleading, duplicated, or spammy stories can be ignored or penalized. This is a discovery format, not a guaranteed ranking channel.",
-      "why_it_works": "Web Stories can surface on Google Discover and the Web Stories surfaces, adding a visual discovery path for a publishing site at no cost.",
-      "evidence": [
-        "https://developers.google.com/search/docs/appearance/enable-web-stories"
-      ],
-      "how_searched": [
-        "web search: Google Web Stories publisher guidelines",
-        "opened Google Search Central Web Stories documentation"
-      ],
-      "score": 22.7,
-      "found_at": "2026-12-05T18:11:10.278164+00:00"
     },
     {
       "name": "Telegram channel + official Bot API",
@@ -4870,6 +4948,24 @@
       "found_at": "2026-12-05T18:11:10.578005+00:00"
     },
     {
+      "name": "PodcastGuests.com",
+      "url": "https://www.podcastguests.com/",
+      "kind": "partnership",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Sign up for the free newsletter, then pitch relevant shows from the weekly list (about 20 podcasts per week seeking guests) with a specific topic and your credentials. Skip the optional paid directory.",
+      "rules_and_risks": "Free newsletter is the no-cost path; paid directory/placement is optional and paid. Pitch only fitting shows and avoid identical mass pitches.",
+      "why_it_works": "Shows on the list are actively looking for guests, so a relevant pitch can win earned appearances that produce links, mentions, and referral traffic. Site claims 47,000+ users.",
+      "evidence": [
+        "https://www.podcastguests.com/"
+      ],
+      "how_searched": [
+        "searched free podcast guest and expert placement newsletters"
+      ],
+      "score": 21.3,
+      "found_at": "2026-12-16T12:56:17.880164+00:00"
+    },
+    {
       "name": "Yandex Webmaster (free indexing for Russian-speaking search)",
       "url": "https://webmaster.yandex.com/",
       "kind": "search",
@@ -5000,6 +5096,25 @@
       ],
       "score": 20.7,
       "found_at": "2026-11-29T18:18:03.810252+00:00"
+    },
+    {
+      "name": "HackerNoon",
+      "url": "https://help.hackernoon.com/how-do-i-get-published",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free account, log in and Start Writing, add title, feature image, and tags, then submit for review. Editors review and may improve or reject the story; median time to publish is stated as 3-4 business days.",
+      "rules_and_risks": "Human editorial review; some stories are rejected. Review the posted rejection reasons before resubmitting. No spam or backlink-only posts.",
+      "why_it_works": "Free publishing on a large tech-community site with human editors. An accepted story carries the author's link in front of readers already on the platform, with only writing effort as cost.",
+      "evidence": [
+        "https://help.hackernoon.com/how-do-i-get-published"
+      ],
+      "how_searched": [
+        "searched free tech blogging platforms with open submissions",
+        "verified HackerNoon publishing steps"
+      ],
+      "score": 20.7,
+      "found_at": "2026-12-16T12:56:18.093247+00:00"
     },
     {
       "name": "Yandex Webmaster",
@@ -5301,6 +5416,25 @@
       "found_at": "2026-12-06T00:14:11.563581+00:00"
     },
     {
+      "name": "Telegram Bot API (own channel)",
+      "url": "https://core.telegram.org/bots/api",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a bot to obtain an API token, own a public channel, add the bot as a channel admin, then call Bot API methods over HTTPS (for example sendMessage) to post each article link to the channel.",
+      "rules_and_risks": "A bot can only post to chats/channels where it is a member/admin, so you must own the channel. Follow Telegram Bot API limits and anti-spam rules. The API publishes; building the audience is separate.",
+      "why_it_works": "Official free HTTP Bot API gives programmatic publishing to the owner's own channel, making automated link distribution possible at no cost.",
+      "evidence": [
+        "https://core.telegram.org/bots/api"
+      ],
+      "how_searched": [
+        "searched official free messaging APIs for channels",
+        "verified Telegram Bot API docs"
+      ],
+      "score": 19.3,
+      "found_at": "2026-12-16T12:56:19.662860+00:00"
+    },
+    {
       "name": "Quora: durable answers on questions your audience already asks",
       "url": "https://factors.ai/blog/increase-blog-traffic",
       "kind": "community",
@@ -5546,6 +5680,44 @@
       "found_at": "2026-12-05T18:11:12.327127+00:00"
     },
     {
+      "name": "Webmention (IndieWeb standard)",
+      "url": "https://indieweb.org/Webmention",
+      "kind": "tactic",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "When a page links to another site that supports Webmention, discover that site's endpoint and POST source and target, using tools such as webmention.app, Telegraph, or a CMS/webmention client. Add a receiver such as webmention.io or a CMS plugin to collect incoming mentions.",
+      "rules_and_risks": "Only works against sites that support Webmention; recipients verify the link and may moderate or filter as spam. It is a cross-site conversation mechanism, not bulk broadcast; do not send unsolicited mass mentions.",
+      "why_it_works": "W3C Recommendation open standard that can surface your posts as comments, likes, or responses on other sites, and lets your pages collect conversation and links at no cost.",
+      "evidence": [
+        "https://indieweb.org/Webmention"
+      ],
+      "how_searched": [
+        "searched open web interaction protocols with no account requirement",
+        "verified IndieWeb Webmention page"
+      ],
+      "score": 18.0,
+      "found_at": "2026-12-16T12:56:19.929810+00:00"
+    },
+    {
+      "name": "Google Web Stories",
+      "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Create a Web Story with a story editor or AMP, validate it is valid AMP, supply required metadata (publisher-logo-src, poster-portrait-src, title, publisher), make it self-canonical, link it from the site and add it to the sitemap, and follow Web Story content policies.",
+      "rules_and_risks": "Must be valid AMP, follow Web Story Content Policies, and not be blocked by robots.txt or noindex. Appears in Search across all regions; in Discover it is most likely in the United States, India, and Brazil.",
+      "why_it_works": "Another free Google surface beyond standard results: Web Stories can appear as a single Search result and as a Discover card, giving visual content an extra discovery path.",
+      "evidence": [
+        "https://developers.google.com/search/docs/appearance/enable-web-stories"
+      ],
+      "how_searched": [
+        "searched free Google search surface formats",
+        "verified Google Web Stories eligibility documentation"
+      ],
+      "score": 17.7,
+      "found_at": "2026-12-16T12:56:20.595128+00:00"
+    },
+    {
       "name": "Telegram public channels",
       "url": "https://telegram.org/faq",
       "kind": "feed",
@@ -5761,6 +5933,25 @@
       "found_at": "2026-11-13T00:30:57.024251+00:00"
     },
     {
+      "name": "Launch Llama free featuring",
+      "url": "https://launchllama.co/get-featured-for-free",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create an account, submit the product, and select the free option that adds the As seen on Launch Llama badge to the site; the page says free submissions are featured within 48 hours.",
+      "rules_and_risks": "Free featuring requires displaying the badge/backlink on your site; otherwise it is paid. Listings are subject to review. Audience claims are self-reported (55k+ subscribers claimed, page title says 69K+).",
+      "why_it_works": "Free launch listing in front of founders and developers in exchange for a visible badge link, with a stated 48-hour feature time.",
+      "evidence": [
+        "https://launchllama.co/get-featured-for-free"
+      ],
+      "how_searched": [
+        "searched free startup launch directories",
+        "checked Launch Llama free-featuring terms"
+      ],
+      "score": 16.7,
+      "found_at": "2026-12-16T12:56:21.193056+00:00"
+    },
+    {
       "name": "RSS/Atom feed directories (FeedBagel + rss.mobi) — incl. AI-agent discovery",
       "url": "https://feedbagel.com/submit",
       "kind": "feed",
@@ -5797,6 +5988,25 @@
       ],
       "score": 16.0,
       "found_at": "2026-12-05T18:11:12.671977+00:00"
+    },
+    {
+      "name": "Zenn (GitHub-synced publishing)",
+      "url": "https://zenn.dev/zenn/articles/connect-to-github",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a Zenn account and an empty GitHub repo (public or private), connect it from the Zenn dashboard (max 2 repos), write markdown locally with Zenn CLI, and push to the linked branch to auto-deploy. The web editor also works.",
+      "rules_and_risks": "Max 2 linked repos; delete content from the Zenn dashboard and the repo or it will redeploy. GitHub linking for Publications requires the Pro plan. Audience is mainly Japanese-speaking engineers; follow Zenn terms.",
+      "why_it_works": "Free Japanese developer community where markdown in GitHub can auto-publish as articles, letting the owner mirror content to Japanese engineers with near-zero marginal effort.",
+      "evidence": [
+        "https://zenn.dev/zenn/articles/connect-to-github"
+      ],
+      "how_searched": [
+        "searched regional developer publishing communities",
+        "verified Zenn GitHub integration docs"
+      ],
+      "score": 16.0,
+      "found_at": "2026-12-16T12:56:21.486813+00:00"
     },
     {
       "name": "Apple Podcasts (submit/claim show in Podcasts Connect)",
@@ -5872,176 +6082,6 @@
       ],
       "score": 14.0,
       "found_at": "2026-10-13T18:47:42.087271+00:00"
-    },
-    {
-      "name": "Write.as (WriteFreely) anonymous publishing API",
-      "url": "https://write.as/",
-      "kind": "platform",
-      "requires_account": false,
-      "official_free_api": true,
-      "how_to_use": "POST JSON to https://write.as/api/posts with title/body (and optional font/lang). Save the returned post id + token to update/delete later; optionally authenticate to claim posts or publish into a collection/blog. Use Markdown content and include a canonical link from your main site; share the post URL in relevant communities you already belong to.",
-      "rules_and_risks": "Anonymous posts are hard to recover if you lose the token. Don't spam low-value posts or use it for link dumps; WriteFreely API/ToS expects normal publishing. Reach is modest (mostly SEO/indexing and people you share with), not an instant audience.",
-      "why_it_works": "It gives a zero-friction, official API endpoint to publish a public, indexable page with no account setup, useful for lightweight announcements or mirrored content when you keep canonical/source links clear.",
-      "evidence": [
-        "https://developers.write.as/docs/api/#publish-a-post"
-      ],
-      "how_searched": [
-        "web search for 'free platforms with official API to publish articles and get traffic 2025 developer content distribution'",
-        "opened Write.as API docs and verified anonymous POST /api/posts and returned token behavior"
-      ],
-      "score": 14.0,
-      "found_at": "2026-12-06T00:14:11.147590+00:00"
-    },
-    {
-      "name": "TabNews (Portuguese-language developer community)",
-      "url": "https://www.tabnews.com.br/",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create an account, post a short technical write-up (in Portuguese) or a 'Pitch: I built X' post, and engage via comments; the community votes posts up/down with tabcoins and there is a public RSS feed. Ideal for the site's pt-BR pages.",
-      "rules_and_risks": "Portuguese only; self-promo must be transparent and value-first or it gets downvoted/flagged. Community is dev-focused, so non-technical marketing content will be ignored.",
-      "why_it_works": "TabNews is an active, open-source Brazilian dev community (posts and comments are public and RSS-syndicated) where build-in-public posts regularly reach the top of the 'Relevantes' feed.",
-      "evidence": [
-        "https://www.tabnews.com.br/"
-      ],
-      "how_searched": [
-        "language-targeted search for non-English dev communities",
-        "webfetch: tabnews.com.br"
-      ],
-      "score": 13.7,
-      "found_at": "2026-10-11T19:02:38.591600+00:00"
-    },
-    {
-      "name": "Curlie (human-edited web directory, DMOZ successor)",
-      "url": "https://curlie.org/docs/en/add.html",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Search the directory first, pick the single most relevant category (World/* for non-English sites), click the 'suggest URL' icon and fill the form — no account required. Once accepted, the listing propagates to partner sites that consume the weekly RDF data dump.",
-      "rules_and_risks": "Highly selective: no mirrors, redirects, affiliate-only, incomplete, or illegal sites; submission to a category without the suggestion icon is refused; submitting repeatedly or multiple related sites can get them all excluded/deleted.",
-      "why_it_works": "Long-lived curated directory whose data is redistributed weekly to DMOZ-data partners, giving a stable, editor-vetted listing and backlink that survives algorithm changes.",
-      "evidence": [
-        "https://curlie.org/docs/en/add.html"
-      ],
-      "how_searched": [
-        "websearch: alternative web directories indie search",
-        "webfetch: curlie.org add instructions"
-      ],
-      "score": 12.7,
-      "found_at": "2026-10-11T19:02:38.919789+00:00"
-    },
-    {
-      "name": "Luma (lu.ma) free event pages with Discover feed",
-      "url": "https://luma.com/",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free event (e.g. a live webinar, demo, or AMA around your tool), publish it, and it appears in Luma's public Discover feed and gets a shareable page/calendar; attendees invite others.",
-      "rules_and_risks": "Account required; event must be real (a fake recurring event to farm traffic gets reported). Discover visibility depends on category/location relevance.",
-      "why_it_works": "Luma events are openly browsable in Discover and spread through RSVP invitations, so a genuinely useful free event brings a warm audience to your site at zero cost.",
-      "evidence": [
-        "https://luma.com/"
-      ],
-      "how_searched": [
-        "websearch: free event platforms 2026",
-        "webfetch: luma.com"
-      ],
-      "score": 12.7,
-      "found_at": "2026-10-11T19:02:39.136755+00:00"
-    },
-    {
-      "name": "Echo JS (JavaScript link aggregator)",
-      "url": "https://www.echojs.com/",
-      "kind": "community",
-      "requires_account": true,
-      "how_to_use": "Register, then use /submit to post a JavaScript-related article/tool; the community votes items up/down and comments. Post the link once, with a clear title.",
-      "rules_and_risks": "JavaScript-only focus; low-quality or repeat submissions get downvoted; account required and self-promo must be occasional, not the entire submission history.",
-      "why_it_works": "A long-running focused aggregator whose front page is followed by JS developers, so a genuinely useful JS tool/library post gets direct clicks and an RSS presence.",
-      "evidence": [
-        "https://www.echojs.com/"
-      ],
-      "how_searched": [
-        "websearch: dev link aggregators beyond Hacker News",
-        "webfetch: echojs.com"
-      ],
-      "score": 12.0,
-      "found_at": "2026-10-11T19:02:41.119387+00:00"
-    },
-    {
-      "name": "Link Centre (editorial web directory, free listing)",
-      "url": "https://www.linkcentre.com/",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Submit your site via the Link Centre add-URL flow, pick the most specific category, and write a plain-English, non-keyword-stuffed description. Use the free review (expect weeks) and track submission status in a spreadsheet.",
-      "rules_and_risks": "Slow free queue and limited direct referral traffic; value is mainly citation/backlink. Wrong category or spammy descriptions get rejected. Do not mass-submit low-quality sites.",
-      "why_it_works": "Long-running, human-edited general directory with an open free submission path; a legitimate listing can add a crawlable citation/backlink for a new domain.",
-      "evidence": [
-        "https://launchdirectories.com/free-web-directories"
-      ],
-      "how_searched": [
-        "searched for free website directories with open submission (not startup-launch lists)",
-        "opened LaunchDirectories free web directory guide and verified Link Centre free submission, no reciprocal-link claim, and queue/citation caveats"
-      ],
-      "score": 10.3,
-      "found_at": "2026-12-06T00:14:12.184594+00:00"
-    },
-    {
-      "name": "Telegraph (Telegra.ph) instant publish API",
-      "url": "https://telegra.ph/",
-      "kind": "platform",
-      "requires_account": false,
-      "official_free_api": true,
-      "how_to_use": "Call createAccount via https://api.telegra.ph/createAccount to get an access_token, then createPage with title and content nodes. Publish a concise, useful page (guide, resource, changelog summary) and share its URL where appropriate; pages render cleanly and support Telegram Instant View.",
-      "rules_and_risks": "No built-in discovery/feed; reach comes from where you share it. Keep content legitimate and non-spammy. Token management is your responsibility; abusive/misleading content can be reported/removed.",
-      "why_it_works": "Official, no-login API makes publishing a fast public page trivial for sharing artifacts or lightweight docs; low effort but not a standalone traffic source.",
-      "evidence": [
-        "https://telegra.ph/api"
-      ],
-      "how_searched": [
-        "looked for simple official publishing APIs with no paywall",
-        "opened Telegraph API docs and verified createAccount/createPage methods and access model"
-      ],
-      "score": 9.3,
-      "found_at": "2026-12-06T00:14:11.457609+00:00"
-    },
-    {
-      "name": "Active Search Results (indie search engine URL submission)",
-      "url": "https://www.activesearchresults.com/",
-      "kind": "search",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Use the 'add a URL' submission form with your site URL and email (no sign-up form). Confirm via the emailed link (which activates the created account). Then wait for crawling/indexing (they state sites added by 4:00 AM US Eastern are searchable by noon).",
-      "rules_and_risks": "Very small audience versus major search engines; expect minimal traffic. Submission creates an account via email confirmation, so keep access to that email. Avoid repeated/spammy submissions.",
-      "why_it_works": "It's a free, open submission mechanism to an independent search index with a stated 24-hour crawl/index window, giving a small but real extra discovery/indexing surface.",
-      "evidence": [
-        "https://submitmystartup.com/bundles/free-directories-no-catches/"
-      ],
-      "how_searched": [
-        "used SubmitMyStartup bundle pages to find free-no-catch submission channels",
-        "opened the 'free directories no catches' bundle and extracted Active Search Results submission/confirmation/indexing details"
-      ],
-      "score": 8.0,
-      "found_at": "2026-12-06T00:14:12.003690+00:00"
-    },
-    {
-      "name": "SoMuch (human-edited free web directory)",
-      "url": "https://somuch.com/",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Choose a precise category on SoMuch and submit your site with a short, factual description (no keyword stuffing). Use it as part of a small batch of editorial directories and record the listing URL/date.",
-      "rules_and_risks": "Low direct traffic; mainly a citation. Editorial review rejects promotional/keyword-stuffed submissions. Treat as a minor SEO hygiene step, not a growth engine.",
-      "why_it_works": "Free, human-edited directory submission creates a legitimate third-party listing that can help new sites get discovered/crawled; low cost but low upside.",
-      "evidence": [
-        "https://launchdirectories.com/free-web-directories"
-      ],
-      "how_searched": [
-        "compared surviving general web directories and their free-submission conditions",
-        "opened LaunchDirectories guide and confirmed SoMuch is free/human-edited with editorial quality expectations"
-      ],
-      "score": 7.3,
-      "found_at": "2026-12-06T00:14:12.238377+00:00"
     }
   ]
 }
