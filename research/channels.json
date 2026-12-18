@@ -65,6 +65,28 @@
       "found_at": "2026-10-25T06:13:57.822602+00:00"
     },
     {
+      "name": "Google Business Profile",
+      "url": "https://business.google.com/us/business-profile/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create or claim a free Business Profile for a real local business or service-area business, verify it, and complete categories, services, hours, contact details, photos and posts. Day-to-day publishing is through the web/app; after approval, the free Business Profile APIs can manage profiles programmatically.",
+      "rules_and_risks": "Only for real local businesses or service-area businesses; verification is required and fake locations or review gating risk suspension. API access is gated: applicants need a verified, active profile for 60+ days, a business website and an approved Google Cloud project.",
+      "why_it_works": "Profiles appear for high-intent local Search and Maps queries. Google's API pricing page says the APIs are free to registered users, though access is approval-gated.",
+      "evidence": [
+        "https://business.google.com/us/business-profile/",
+        "https://support.google.com/business/answer/7039811?hl=en",
+        "https://developers.google.com/my-business/content/prereqs",
+        "https://developers.google.com/my-business/content/pricing"
+      ],
+      "how_searched": [
+        "Searched for official Google Business Profile free listing and API eligibility details",
+        "Fetched Google Business Profile pages and API prerequisite and pricing documentation"
+      ],
+      "score": 92.0,
+      "found_at": "2026-12-18T01:07:08.161807+00:00"
+    },
+    {
       "name": "Hacker News Show HN launch",
       "url": "https://news.ycombinator.com/showhn.html",
       "kind": "community",
@@ -133,6 +155,27 @@
       "found_at": "2026-10-25T06:13:58.499132+00:00"
     },
     {
+      "name": "Threads (official API)",
+      "url": "https://developers.facebook.com/documentation/threads/overview",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Threads account, create an app in the Meta developer dashboard, request threads_basic and threads_content_publish, and publish posts through the Threads API.",
+      "rules_and_risks": "API-published posts are capped at 250 per rolling 24 hours, and impressions also trigger rate limits. Follow Meta's platform rules and avoid spam; permission and app setup are required.",
+      "why_it_works": "Reaches a large general audience: 500M monthly users were reported in June 2026, and the API supports scheduled text and media publishing.",
+      "evidence": [
+        "https://developers.facebook.com/documentation/threads/overview",
+        "https://www.reuters.com/business/media-telecom/metas-threads-reaches-500-million-monthly-users-rolls-out-new-features-2026-06-16/",
+        "https://www.threads.com/@mosseri/post/DZpetuXjYRa"
+      ],
+      "how_searched": [
+        "Searched for official Threads API rate limits and the 500 million user announcement",
+        "Reviewed Meta developer documentation and news coverage"
+      ],
+      "score": 89.0,
+      "found_at": "2026-12-18T01:07:09.392493+00:00"
+    },
+    {
       "name": "LinkedIn Newsletters (individual, free)",
       "url": "https://www.linkedin.com/help/linkedin/answer/a522525",
       "kind": "platform",
@@ -195,6 +238,27 @@
       ],
       "score": 88.0,
       "found_at": "2026-10-25T06:13:59.177951+00:00"
+    },
+    {
+      "name": "Yelp Business Page",
+      "url": "https://business.yelp.com/products/business-page/",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Search for or add your business at biz.yelp.com/claim, create a free Yelp for Business account, complete phone/email verification, then fill out services, hours and photos and respond to reviews and messages.",
+      "rules_and_risks": "Free pages are for real local businesses. Yelp moderates new pages and says most are approved within about 24 hours, though verification can take longer. Paid ads or upgrades are optional, pages may show as unclaimed after 90 days of account inactivity, and review manipulation is prohibited.",
+      "why_it_works": "Yelp cites about 2.4 million daily visitors and provides free organic local discovery plus 20+ page tools, which is strong for local service and restaurant searches.",
+      "evidence": [
+        "https://business.yelp.com/products/business-page/",
+        "https://business.yelp.com/",
+        "https://biz.yelp.com/support-center/Yelp_Business_Page/Getting_Started/How-do-I-claim-a-business-page/en-US"
+      ],
+      "how_searched": [
+        "Searched for official Yelp free business listing and claim requirements",
+        "Opened Yelp for Business product and support pages"
+      ],
+      "score": 87.0,
+      "found_at": "2026-12-18T01:07:11.644408+00:00"
     },
     {
       "name": "Product Hunt launch (self-hunt, free)",
@@ -346,6 +410,27 @@
       ],
       "score": 83.0,
       "found_at": "2026-10-25T06:14:03.018544+00:00"
+    },
+    {
+      "name": "Telegram Bot API",
+      "url": "https://core.telegram.org/bots/api",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a bot with @BotFather to get a token, add the bot as an administrator of your own channel with permission to post, then call sendMessage or sendPhoto/sendMediaGroup over HTTPS with the channel @username or numeric chat_id.",
+      "rules_and_risks": "The bot must be a channel administrator with can_post_messages and cannot join a channel on its own. Respect anti-spam rules and API rate limits. There is no built-in discovery engine, so you must attract subscribers yourself; paid broadcast is available for higher throughput.",
+      "why_it_works": "Telegram reports passing 1 billion monthly active users in 2025. A channel gives direct, free broadcast distribution to subscribers, and the Bot API automates posting.",
+      "evidence": [
+        "https://core.telegram.org/bots/api",
+        "https://core.telegram.org/bots/api/methods/sendmessage",
+        "https://telegram.org/press/"
+      ],
+      "how_searched": [
+        "Searched for official Telegram channel posting requirements and current user statistics",
+        "Fetched Telegram Bot API documentation and press page"
+      ],
+      "score": 83.0,
+      "found_at": "2026-12-18T01:07:14.251452+00:00"
     },
     {
       "name": "Pinterest (visual search + pinning)",
@@ -960,6 +1045,27 @@
       "found_at": "2026-10-20T00:48:27.169317+00:00"
     },
     {
+      "name": "HackerNoon",
+      "url": "https://hackernoon.com/p/publish",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free HackerNoon account, submit a draft through the publishing flow, and respond to editor feedback. Approved stories are published on HackerNoon.",
+      "rules_and_risks": "Human editors review submissions and may edit or reject them. Content should be original and useful, without spam or undisclosed low-quality AI content. No official publishing API was found.",
+      "why_it_works": "HackerNoon has an established tech and startup audience and offers homepage, newsletter and syndication exposure. Submission is free.",
+      "evidence": [
+        "https://hackernoon.com/p/publish",
+        "https://help.hackernoon.com/more-faqs/is-it-true-that-anyone-can-submit-a-story",
+        "https://help.hackernoon.com/how-do-i-get-published"
+      ],
+      "how_searched": [
+        "Searched for HackerNoon publishing requirements and editorial review process",
+        "Opened the publish page and HackerNoon help articles"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-18T01:07:21.760352+00:00"
+    },
+    {
       "name": "Common Crawl (CCBot) AI-training inclusion",
       "url": "https://commoncrawl.org/ccbot",
       "kind": "feed",
@@ -1248,6 +1354,28 @@
       ],
       "score": 68.0,
       "found_at": "2026-11-24T06:15:14.854708+00:00"
+    },
+    {
+      "name": "G2",
+      "url": "https://sell.g2.com/create-a-profile",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Submit a B2B software product or service through G2's Product Submission Form. G2 research verifies and categorizes it, then claim the resulting profile for free and invite customers to leave reviews.",
+      "rules_and_risks": "Only B2B software and services are accepted; G2 does not accept B2C products or alpha/beta products. Profile approval takes about 3-5 business days and claim approval 1-3 business days. Vendors cannot remove user reviews. Paid plans are optional.",
+      "why_it_works": "G2 says more than 100 million B2B software and services shoppers are active on G2 each year. A free profile can capture high-intent software buyers and review-research traffic.",
+      "evidence": [
+        "https://sell.g2.com/create-a-profile",
+        "https://sell.g2.com/profiles",
+        "https://documentation.g2.com/help/docs/finding-or-listing-a-product-on-g2",
+        "https://sell.g2.com/unclaimed_profiles"
+      ],
+      "how_searched": [
+        "Searched for official G2 free vendor listing and eligibility terms",
+        "Opened G2 profile creation, FAQ, documentation and audience pages"
+      ],
+      "score": 67.0,
+      "found_at": "2026-12-18T01:07:23.672369+00:00"
     },
     {
       "name": "Google News: Publisher Center setup + Google News sitemap",
@@ -1979,6 +2107,26 @@
       "found_at": "2026-10-20T00:48:00.222275+00:00"
     },
     {
+      "name": "Eventbrite",
+      "url": "https://www.eventbrite.com/platform/api",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create an Eventbrite organizer account, publish an event page, and use the Eventbrite API to create and manage events and tickets. Free events can be published without ticketing platform fees.",
+      "rules_and_risks": "Publishing free events is free and unlimited. Paid tickets incur fees; the US pricing page lists 3.7% + $1.79 per ticket plus 2.9% per order. Organizer pricing plans are listed for the US, Canada, Australia, New Zealand, the UK and Ireland. Events must be real and follow Eventbrite policies.",
+      "why_it_works": "Event listings capture high-intent local and event demand and add ticketing, email and search distribution. Free events cost nothing to publish.",
+      "evidence": [
+        "https://www.eventbrite.com/platform/api",
+        "https://www.eventbrite.com/organizer/pricing/"
+      ],
+      "how_searched": [
+        "Searched for official Eventbrite API docs and free-event versus paid-ticket pricing",
+        "Opened Eventbrite API and organizer pricing pages"
+      ],
+      "score": 56.7,
+      "found_at": "2026-12-18T01:07:13.194884+00:00"
+    },
+    {
       "name": "Preprint and open-access research networks (SSRN, arXiv, ResearchGate)",
       "url": "https://www.ssrn.com/",
       "kind": "platform",
@@ -2215,6 +2363,26 @@
       "found_at": "2026-10-24T06:13:21.239338+00:00"
     },
     {
+      "name": "WordPress.com Reader",
+      "url": "https://wordpress.com/support/reader/topics/",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Publish on a free WordPress.com blog, add up to 15 relevant tags/categories to posts, and follow those tags in Reader so posts can appear on tag pages and in followers' feeds. WordPress.com has a REST API for publishing.",
+      "rules_and_risks": "Reader is a discovery layer, not a guarantee. Use accurate tags and avoid tag spam. The free plan includes a basic blog and Reader presence. If connecting a self-hosted site, check Jetpack/Reader eligibility and plan terms first.",
+      "why_it_works": "Combines a free hosted blog with tag-based Reader distribution, so new posts can reach readers without your own SEO authority or audience. The REST API supports automation.",
+      "evidence": [
+        "https://wordpress.com/support/reader/topics/",
+        "https://developer.wordpress.com/docs/api/"
+      ],
+      "how_searched": [
+        "Searched for WordPress.com Reader tag discovery rules and the official REST API",
+        "Opened WordPress.com Reader support and developer API documentation"
+      ],
+      "score": 54.0,
+      "found_at": "2026-12-18T01:07:14.539509+00:00"
+    },
+    {
       "name": "WebList (appli.st)",
       "url": "https://www.appli.st",
       "kind": "directory",
@@ -2283,6 +2451,26 @@
       "found_at": "2026-11-24T06:15:12.170468+00:00"
     },
     {
+      "name": "NewsBreak Creator Program",
+      "url": "https://creators.newsbreak.com/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Apply to join the NewsBreak Creator Program, then publish original local or niche news content according to its creator guidelines for distribution in the NewsBreak app. The publisher program is a separate application.",
+      "rules_and_risks": "Acceptance depends on program approval and content standards. Republishing scraped or low-quality content risks rejection or removal. The page states there is currently no platform fee for creators, but confirm current terms before relying on them. No public publishing API was found.",
+      "why_it_works": "NewsBreak is a local-news distribution app, and its creator program can place original content in front of an existing consumer audience without building an app.",
+      "evidence": [
+        "https://creators.newsbreak.com/",
+        "https://publishers.newsbreak.com"
+      ],
+      "how_searched": [
+        "Searched for the official NewsBreak creator and publisher programs",
+        "Fetched NewsBreak creator and publisher pages"
+      ],
+      "score": 52.0,
+      "found_at": "2026-12-18T01:07:15.502128+00:00"
+    },
+    {
       "name": "Microsoft Edge Add-ons extension publishing",
       "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
       "kind": "platform",
@@ -2302,6 +2490,26 @@
       ],
       "score": 51.3,
       "found_at": "2026-11-29T18:17:56.360280+00:00"
+    },
+    {
+      "name": "VK API (wall.post)",
+      "url": "https://dev.vk.ru/en/api/posts",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a VK account and community, obtain an access token with the required wall and community permissions, and publish via wall.post using the community's owner_id (negative ID) or your own wall.",
+      "rules_and_risks": "You need a real account and a community/admin token. Respect VK rate limits, community rules and anti-spam rules. The audience is primarily Russian-speaking, so it works best for Russia/CIS-relevant content.",
+      "why_it_works": "VK reports 93.4M average monthly users in Russia in Q1 2026 and 62.7M average daily users, reaching about 90% of the Russian internet audience. The free official API enables scheduled posting.",
+      "evidence": [
+        "https://dev.vk.ru/en/api/posts",
+        "https://corp.vkcdn.ru/media/files/rus_press_release_q1_2026.pdf"
+      ],
+      "how_searched": [
+        "Searched for the official VK wall.post API and Q1 2026 Russia audience statistics",
+        "Opened VK API documentation and the official press release PDF"
+      ],
+      "score": 51.3,
+      "found_at": "2026-12-18T01:07:20.683432+00:00"
     },
     {
       "name": "Apple Business (formerly Business Connect)",
@@ -2659,6 +2867,26 @@
       ],
       "score": 44.7,
       "found_at": "2026-10-20T00:48:32.756147+00:00"
+    },
+    {
+      "name": "Mastodon API",
+      "url": "https://docs.joinmastodon.org/methods/statuses/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create an account on an instance relevant to the topic, register an app, obtain an OAuth token with write:statuses, and POST statuses to /api/v1/statuses with text, media and hashtags.",
+      "rules_and_risks": "Follow the instance's rules and rate limits, and avoid cross-instance spam and automated follow churn. Discovery is weaker and active reach is limited: late-2026 statistics show about 10.3M accounts but only roughly 680k-713k active users across about 7,000 servers.",
+      "why_it_works": "A free, open API and federation let you publish across the fediverse. It is best for niche communities that value direct engagement rather than mass reach.",
+      "evidence": [
+        "https://docs.joinmastodon.org/methods/statuses/",
+        "https://api.joinmastodon.org/statistics"
+      ],
+      "how_searched": [
+        "Searched for official Mastodon posting API documentation and current instance statistics",
+        "Opened Mastodon statuses API docs and statistics API"
+      ],
+      "score": 44.7,
+      "found_at": "2026-12-18T01:07:22.684768+00:00"
     },
     {
       "name": "NewsBreak Publisher",
@@ -3584,25 +3812,6 @@
       "found_at": "2026-12-05T18:11:13.804840+00:00"
     },
     {
-      "name": "Google Business Profile",
-      "url": "https://support.google.com/business/answer/2911778?hl=en",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free Business Profile for the site's real-world business/location, verify ownership, then publish hours, services, photos, and posts. Use the official Google Business Profile Manager; no paid placement is required for the free listing.",
-      "rules_and_risks": "Eligibility is the main constraint: Google generally requires some in-person interaction with customers (or local-service delivery), so purely online businesses may be rejected. Verification can require postcard, phone, video, or documents. One listing per real location; fake addresses or keyword-stuffed names risk suspension.",
-      "why_it_works": "Puts the business in Google Search local results and Google Maps for high-intent 'near me' and branded queries at zero cost.",
-      "evidence": [
-        "https://support.google.com/business/answer/2911778?hl=en"
-      ],
-      "how_searched": [
-        "web search: add website to Google Business Profile free listing",
-        "opened Google Business Profile official eligibility documentation"
-      ],
-      "score": 27.3,
-      "found_at": "2026-12-05T18:11:07.790392+00:00"
-    },
-    {
       "name": "Substack Recommendations Network",
       "url": "https://on.substack.com/p/substacks-recommendations-network",
       "kind": "partnership",
@@ -3940,6 +4149,25 @@
       ],
       "score": 25.0,
       "found_at": "2026-11-29T18:17:59.705751+00:00"
+    },
+    {
+      "name": "Zenn",
+      "url": "https://zenn.dev/zenn/articles/zenn-cli-guide",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a Zenn account, connect a GitHub repository, install Zenn CLI, write Markdown articles, set published: true, and push to the main branch so Zenn syncs and publishes the article.",
+      "rules_and_risks": "GitHub sync and the Zenn CLI are the official publishing path; no write REST API was found. Content is aimed at Japanese-speaking developers, so follow Zenn's guidelines and avoid low-quality or spam posts.",
+      "why_it_works": "Free distribution to a Japanese developer audience with GitHub-based authoring and a platform that rewards useful technical articles.",
+      "evidence": [
+        "https://zenn.dev/zenn/articles/zenn-cli-guide"
+      ],
+      "how_searched": [
+        "Searched for the official Zenn CLI publishing workflow",
+        "Opened the Zenn CLI guide"
+      ],
+      "score": 25.0,
+      "found_at": "2026-12-18T01:07:21.347047+00:00"
     },
     {
       "name": "DevHunt",
@@ -4487,6 +4715,25 @@
       "found_at": "2026-12-16T12:56:17.038588+00:00"
     },
     {
+      "name": "JetBrains Marketplace",
+      "url": "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a JetBrains account, set up a vendor profile, and upload the plugin manually with the required metadata and EULA. Use JetBrains Marketplace tooling for later releases.",
+      "rules_and_risks": "The plugin must be functional and comply with Marketplace rules. Maximum upload size is 400 MB, and vendor details, tags and a EULA are required. No public write API was found; publishing is through the marketplace UI and tooling.",
+      "why_it_works": "Reaches JetBrains IDE users searching for tools inside their development workflow, with strong install intent and free listing.",
+      "evidence": [
+        "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html"
+      ],
+      "how_searched": [
+        "Searched for official JetBrains Marketplace plugin upload requirements",
+        "Opened the Marketplace upload guide"
+      ],
+      "score": 23.3,
+      "found_at": "2026-12-18T01:07:21.948858+00:00"
+    },
+    {
       "name": "Bluesky starter packs + custom feeds for your niche",
       "url": "https://bsky.social/about/blog/06-26-2024-starter-packs",
       "kind": "feed",
@@ -4872,6 +5119,25 @@
       "found_at": "2026-11-24T06:15:14.870808+00:00"
     },
     {
+      "name": "Instructables",
+      "url": "https://www.instructables.com/docs/publishing-an-instructable",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free account and publish an original step-by-step project using the web editor, with clear steps, photos or video, a category/channel selection and keywords.",
+      "rules_and_risks": "Projects must be original and presented step by step, with moderation and quality checks. Copyright and attribution rules apply. No official publishing API was found.",
+      "why_it_works": "A long-running DIY and education community with search traffic for how-to and project queries. Publishing is free.",
+      "evidence": [
+        "https://www.instructables.com/docs/publishing-an-instructable"
+      ],
+      "how_searched": [
+        "Searched for official Instructables publishing requirements",
+        "Opened the Instructables publishing guide"
+      ],
+      "score": 21.7,
+      "found_at": "2026-12-18T01:07:23.961865+00:00"
+    },
+    {
       "name": "Qiita API v2 — publish developer articles programmatically",
       "url": "https://qiita.com/api/v2/docs",
       "kind": "platform",
@@ -5098,25 +5364,6 @@
       "found_at": "2026-11-29T18:18:03.810252+00:00"
     },
     {
-      "name": "HackerNoon",
-      "url": "https://help.hackernoon.com/how-do-i-get-published",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free account, log in and Start Writing, add title, feature image, and tags, then submit for review. Editors review and may improve or reject the story; median time to publish is stated as 3-4 business days.",
-      "rules_and_risks": "Human editorial review; some stories are rejected. Review the posted rejection reasons before resubmitting. No spam or backlink-only posts.",
-      "why_it_works": "Free publishing on a large tech-community site with human editors. An accepted story carries the author's link in front of readers already on the platform, with only writing effort as cost.",
-      "evidence": [
-        "https://help.hackernoon.com/how-do-i-get-published"
-      ],
-      "how_searched": [
-        "searched free tech blogging platforms with open submissions",
-        "verified HackerNoon publishing steps"
-      ],
-      "score": 20.7,
-      "found_at": "2026-12-16T12:56:18.093247+00:00"
-    },
-    {
       "name": "Yandex Webmaster",
       "url": "https://webmaster.yandex.com/welcome/",
       "kind": "search",
@@ -5321,25 +5568,6 @@
       ],
       "score": 20.0,
       "found_at": "2026-12-05T18:11:11.026486+00:00"
-    },
-    {
-      "name": "Zenn",
-      "url": "https://zenn.dev/zenn/articles/connect-to-github",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a Zenn account, connect it to GitHub, and publish articles by syncing a GitHub repository. Write technical/original articles in Japanese and use Zenn's topic/feed discovery.",
-      "rules_and_risks": "Publishing is via GitHub sync rather than a standalone article API. Content must follow Zenn's guidelines; spam, low-quality, or unrelated articles can be removed. Japanese-language technical content performs best.",
-      "why_it_works": "Zenn is a well-known Japanese developer community with topic feeds and strong organic discovery among engineers.",
-      "evidence": [
-        "https://zenn.dev/zenn/articles/connect-to-github"
-      ],
-      "how_searched": [
-        "web search: Zenn publish articles GitHub sync official",
-        "opened Zenn official GitHub integration article"
-      ],
-      "score": 20.0,
-      "found_at": "2026-12-05T18:11:10.901575+00:00"
     },
     {
       "name": "Yandex Webmaster (search reach in RU/CIS)",
@@ -5874,214 +6102,6 @@
       ],
       "score": 16.7,
       "found_at": "2026-10-10T00:17:39.663371+00:00"
-    },
-    {
-      "name": "MSN Partner Hub (Microsoft Start) RSS/Atom ingest",
-      "url": "https://support.microsoft.com/en-us/msn/partner-hub/how-to-set-up-rss-and-atom-feeds-in-msn-partner-hub",
-      "kind": "feed",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Join the MSN Partner Hub program and set up an RSS or Atom feed that MSN ingests to surface your content to Microsoft Start readers.",
-      "rules_and_risks": "Access is invite/approval-gated, so you must be accepted as a partner; accounts cannot be auto-created. Feed format and editorial standards apply. Better suited to established publishers than tiny personal sites.",
-      "why_it_works": "Microsoft Start / MSN is a massive consumer news surface; approved feeds gain distribution to a very large mainstream audience.",
-      "evidence": [
-        "https://support.microsoft.com/en-us/msn/partner-hub/how-to-set-up-rss-and-atom-feeds-in-msn-partner-hub"
-      ],
-      "how_searched": [
-        "MSN Partner Hub RSS Atom feeds Microsoft Start",
-        "Microsoft Start publisher feed onboarding"
-      ],
-      "score": 16.7,
-      "found_at": "2026-10-13T18:47:41.202649+00:00"
-    },
-    {
-      "name": "F-Droid",
-      "url": "https://f-droid.org/docs/Submitting_to_F-Droid_Quick_Start_Guide/",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Publish the source of a free/open-source Android app and submit it to F-Droid following the quick-start guide (typically via the fdroiddata GitLab repository using a merge request). F-Droid builds and distributes the app.",
-      "rules_and_risks": "Only FOSS software is accepted; proprietary or non-free apps are rejected. You need a GitLab account (manual) and your app must build reproducibly from source. Only relevant if you have an open-source Android app.",
-      "why_it_works": "F-Droid is the leading free/open-source Android app repository, distributing to users who specifically look for FOSS apps, with no listing fee.",
-      "evidence": [
-        "https://f-droid.org/docs/Submitting_to_F-Droid_Quick_Start_Guide/"
-      ],
-      "how_searched": [
-        "F-Droid submit app quick start guide",
-        "publish app F-Droid free open source"
-      ],
-      "score": 16.7,
-      "found_at": "2026-10-13T18:47:41.779360+00:00"
-    },
-    {
-      "name": "Read the Docs Community",
-      "url": "https://about.readthedocs.com/choosing-a-platform/",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Sign up for a free community account, connect a public Git repository containing your Sphinx/MkDocs documentation, and build/host it. Docs are served on a public readthedocs.io subdomain and are heavily linked and indexed.",
-      "rules_and_risks": "Free tier is only for open-source projects on public repos, and hosted sites carry EthicalAds advertising. Commercial/private docs require the paid plan. Content must be genuinely open source.",
-      "why_it_works": "It is the default docs host for open-source projects, so developer audiences already search and browse it, giving documentation organic search and referral traffic.",
-      "evidence": [
-        "https://about.readthedocs.com/choosing-a-platform/"
-      ],
-      "how_searched": [
-        "websearch: free documentation hosting open source 2026",
-        "webfetch: Read the Docs choosing-a-platform page"
-      ],
-      "score": 16.7,
-      "found_at": "2026-11-13T00:30:57.024251+00:00"
-    },
-    {
-      "name": "Launch Llama free featuring",
-      "url": "https://launchllama.co/get-featured-for-free",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create an account, submit the product, and select the free option that adds the As seen on Launch Llama badge to the site; the page says free submissions are featured within 48 hours.",
-      "rules_and_risks": "Free featuring requires displaying the badge/backlink on your site; otherwise it is paid. Listings are subject to review. Audience claims are self-reported (55k+ subscribers claimed, page title says 69K+).",
-      "why_it_works": "Free launch listing in front of founders and developers in exchange for a visible badge link, with a stated 48-hour feature time.",
-      "evidence": [
-        "https://launchllama.co/get-featured-for-free"
-      ],
-      "how_searched": [
-        "searched free startup launch directories",
-        "checked Launch Llama free-featuring terms"
-      ],
-      "score": 16.7,
-      "found_at": "2026-12-16T12:56:21.193056+00:00"
-    },
-    {
-      "name": "RSS/Atom feed directories (FeedBagel + rss.mobi) — incl. AI-agent discovery",
-      "url": "https://feedbagel.com/submit",
-      "kind": "feed",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Publish an RSS/Atom feed, then: FeedBagel (free account) — paste your homepage and it auto-discovers feeds, then indexes and exposes search/feeds/entries API endpoints; rss.mobi — no account, submit the feed URL, and it exposes the whole directory as a public JSON API (api/v1/feeds) and OPML.",
-      "rules_and_risks": "FeedBagel requires sign-in to prevent spam; rss.mobi auto-retires feeds that stop responding and removes spam. Feed must be valid and kept fresh — stale feeds get dropped.",
-      "why_it_works": "Both explicitly frame feeds as discoverable by readers AND AI agents; rss.mobi checks popular feeds every 15 minutes and pages get one-tap Feedly/Inoreader links, so one submission compounds across readers.",
-      "evidence": [
-        "https://rss.mobi/"
-      ],
-      "how_searched": [
-        "websearch: submit RSS feed directories",
-        "webfetch: FeedBagel /submit and rss.mobi homepage"
-      ],
-      "score": 16.3,
-      "found_at": "2026-10-11T19:02:34.358866+00:00"
-    },
-    {
-      "name": "Raycast Store",
-      "url": "https://developers.raycast.com/basics/publish-an-extension",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Build a Raycast extension, run `npm run build`, then run `npm run publish` to authenticate with GitHub and open a pull request against the official `raycast/extensions` repository. After review and merge, it is published to the Raycast Store.",
-      "rules_and_risks": "Publishing is via a GitHub pull request, not a formal free API. Extensions must follow Raycast store guidelines and pass review; maintain the extension and merge upstream contributions.",
-      "why_it_works": "The Raycast Store reaches a concentrated audience of productivity-focused Mac users and developers, with searchable listings.",
-      "evidence": [
-        "https://developers.raycast.com/basics/publish-an-extension"
-      ],
-      "how_searched": [
-        "web search: Raycast publish extension store",
-        "opened Raycast official publish-an-extension documentation"
-      ],
-      "score": 16.0,
-      "found_at": "2026-12-05T18:11:12.671977+00:00"
-    },
-    {
-      "name": "Zenn (GitHub-synced publishing)",
-      "url": "https://zenn.dev/zenn/articles/connect-to-github",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a Zenn account and an empty GitHub repo (public or private), connect it from the Zenn dashboard (max 2 repos), write markdown locally with Zenn CLI, and push to the linked branch to auto-deploy. The web editor also works.",
-      "rules_and_risks": "Max 2 linked repos; delete content from the Zenn dashboard and the repo or it will redeploy. GitHub linking for Publications requires the Pro plan. Audience is mainly Japanese-speaking engineers; follow Zenn terms.",
-      "why_it_works": "Free Japanese developer community where markdown in GitHub can auto-publish as articles, letting the owner mirror content to Japanese engineers with near-zero marginal effort.",
-      "evidence": [
-        "https://zenn.dev/zenn/articles/connect-to-github"
-      ],
-      "how_searched": [
-        "searched regional developer publishing communities",
-        "verified Zenn GitHub integration docs"
-      ],
-      "score": 16.0,
-      "found_at": "2026-12-16T12:56:21.486813+00:00"
-    },
-    {
-      "name": "Apple Podcasts (submit/claim show in Podcasts Connect)",
-      "url": "https://podcasters.apple.com/",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Host an audio/video show with any RSS hosting provider, then sign in to Apple Podcasts Connect, 'Submit a new show' with the feed URL (or 'Claim an existing show'). Add video to the feed for extra discovery.",
-      "rules_and_risks": "Requires a real show + RSS feed and a human Apple account; can't be automated. Artwork/metadata must meet Apple's guidelines or the submission is rejected.",
-      "why_it_works": "Apple Podcasts is a default preinstalled app with huge built-in search/browse discovery; creator case studies on the page report video episodes driving ~62% audience growth, and episodes are also embeddable.",
-      "evidence": [
-        "https://podcasters.apple.com/"
-      ],
-      "how_searched": [
-        "websearch: free podcast distribution directories 2025",
-        "webfetch: podcasters.apple.com"
-      ],
-      "score": 15.7,
-      "found_at": "2026-10-11T19:02:36.753348+00:00"
-    },
-    {
-      "name": "Wikipedia / Wikidata presence (tactic)",
-      "url": "https://en.wikipedia.org/wiki/Wikipedia:Notability",
-      "kind": "tactic",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Only pursue this once you have independent coverage. Gather significant coverage in reliable, independent sources about your subject, ensure (or find) a Wikipedia article under the General Notability Guideline, and add accurate, cited facts with a neutral tone. Add/complete the matching Wikidata item; Wikidata/Wikipedia feed knowledge panels and AI answers and pass strong authority signals.",
-      "rules_and_risks": "Self-promotion is against Wikipedia policy; editing about yourself/your company triggers conflict-of-interest rules and articles lacking independent sources are deleted. Notability requires multiple independent reliable sources (not your own site/press releases). Wikipedia accounts/bots cannot be auto-created; undisclosed paid/direct editing gets banned.",
-      "why_it_works": "Wikipedia and Wikidata are among the most-cited surfaces by search engines and AI assistants, so a genuinely sourced entry produces durable, high-authority referral and citation effects — but only for topics that legitimately meet notability.",
-      "evidence": [
-        "https://en.wikipedia.org/wiki/Wikipedia:Notability"
-      ],
-      "how_searched": [
-        "websearch on canonical/authority backlink tactics",
-        "opened the Wikipedia:Notability policy page"
-      ],
-      "score": 14.7,
-      "found_at": "2026-10-10T00:17:39.708466+00:00"
-    },
-    {
-      "name": "Hugging Face Datasets (not just Spaces) as a discovery surface",
-      "url": "https://huggingface.co/datasets",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "If you publish original research, benchmarks, or scraped/open datasets, push them to a free HF dataset repo (json/csv/parquet), tag language/modality/task, and link back to your site. Datasets get their own trending/search pages and a public API/streaming URL.",
-      "rules_and_risks": "Must be a genuine dataset with a license; don't re-upload others' data without rights. HF Spaces is already known, but Datasets is a separate, searchable index — don't confuse the two or cross-spam.",
-      "why_it_works": "HF Datasets hosts 1M+ datasets with its own trending feed and full-text search, and is heavily crawled by AI/ML practitioners and model tooling; a well-tagged dataset earns inbound links and citations.",
-      "evidence": [
-        "https://huggingface.co/datasets"
-      ],
-      "how_searched": [
-        "domain recon of HF (Spaces already known)",
-        "webfetch: huggingface.co/datasets"
-      ],
-      "score": 14.7,
-      "found_at": "2026-10-11T19:02:37.050960+00:00"
-    },
-    {
-      "name": "Discourse Discover",
-      "url": "https://discover.discourse.com/",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Run a Discourse community and have it appear in the Discover directory, where people browse public Discourse forums by topic. Participation in relevant Discourse communities also links back to your project in profiles and posts.",
-      "rules_and_risks": "Listing/participation requires a manual account, and forum operators control whether their community is public/discoverable. Promotion must follow each community's rules; spamming gets you banned.",
-      "why_it_works": "Discourse Discover is a cross-community directory that surfaces active public forums, giving niche projects a way to be found by topic-interested visitors.",
-      "evidence": [
-        "https://discover.discourse.com/"
-      ],
-      "how_searched": [
-        "Discourse Discover community directory public forums"
-      ],
-      "score": 14.0,
-      "found_at": "2026-10-13T18:47:42.087271+00:00"
     }
   ]
 }

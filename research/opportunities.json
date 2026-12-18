@@ -723,6 +723,27 @@
       "found_at": "2026-12-17T16:55:19.810903+00:00"
     },
     {
+      "name": "Cheap newsletter sending platform (beehiiv-price-hike opportunity)",
+      "field": "Creator tools / email",
+      "summary": "A lean, low-cost newsletter editor + sender (own-domain sending, scheduling, stats, archive pages) pitched directly at creators fleeing beehiiv's October price rise. Idea only: new code, new brand, new design.",
+      "why_now": "beehiiv raised Lite from $109 to $139/mo at 10k subs on Oct 1 2026 and creators revolted (The Verge coverage; a sentiment scrape of 404 posts shows 78 of 233 complaints are about price, with MailCheap and self-hosting the top alternatives named). Marc Lou's MailCheap went from 0 to $4,726 MRR (Stripe-verified, 144 active subs) in under two months on exactly this pitch.",
+      "monetization": "Subscription tiers by list size/volume from ~$19/mo; MailCheap: $4,726 MRR, $8,268 all-time, 144 subs, ~$100/mo running costs (94% margin after Stripe); beehiiv Lite for comparison is $139/mo at 10k subs",
+      "evidence": [
+        "https://www.theverge.com/tech/1004133/beehiiv-price-increase-reactions",
+        "https://webhunter.io/en/stories/mailcheap",
+        "https://www.indiehackers.com/post/numbers/marc-lous-newsletter-tool-passed-4k-mrr-in-50-days-he-says-ZU8zKHvB1kAxjx0qSQAE",
+        "https://unnudged.com/catalog/beehiiv"
+      ],
+      "how_searched": [
+        "news article (price-hike backlash)",
+        "payment-verified revenue board (TrustMRR via Webhunter)",
+        "indie-hacker numbers feed",
+        "social-sentiment aggregator"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-18T00:48:03.416721+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1114,6 +1135,28 @@
       "found_at": "2026-12-16T21:53:43.240337+00:00"
     },
     {
+      "name": "Freelance job-fit scorer + proposal drafter (Upwork/Fiverr)",
+      "field": "Freelance work tools",
+      "summary": "Paste a marketplace job post; get a fit/dead-post score (client payment history, proposal count, budget realism) plus a human-review-required proposal draft. Distinct from resume graders: it targets paid marketplace bidding, not ATS job apps.",
+      "why_now": "Upwork vacancy volume is down 42% YoY (Oct 2025 188k → Oct 2026 110k new posts) while AI-written proposal flooding pushes reply rates down; Upwork's own MCP has handled ~50M agent requests. In this scarcer market, agencies pay for filtering before writing - GigRadar ($75,354 MRR, 3,000+ agencies, listed for sale at $500k) and Lancer ($19,673 MRR, 95 subs) prove it; RemJobs +4,396% and freehire +188% growth on the verified indie list.",
+      "monetization": "Subscriptions: GigRadar $75,354 MRR / $78,738 per 30 days (Stripe-verified); Lancer $19,673 MRR across 95 subscriptions; category pricing runs $8-$20/mo (solo apps) to $50-$200+/mo (pipeline automation)",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-04",
+        "https://www.sofarbot.com/stories/lancer-ivan-nedelkovski-19985-mrr",
+        "https://dev.ua/en/news/upwork-1797314368",
+        "https://tryrealo.com/indie-hacker-mrr-list",
+        "https://www.upworkxray.com/blog/gigradar-alternatives"
+      ],
+      "how_searched": [
+        "payment-verified revenue boards",
+        "freelance-market news investigation",
+        "competitor pricing/review roundups",
+        "verified indie MRR leaderboard"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-18T00:48:07.258350+00:00"
+    },
+    {
       "name": "Hub (parallel AI coding session dispatcher)",
       "field": "Developer tools / AI coding",
       "summary": "Self-hosted, open-source (Apache-2.0) dispatcher that runs 100+ Claude Code/Codex sessions in parallel, surfacing only decision cards via browser/Telegram.",
@@ -1195,6 +1238,28 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-16T01:20:40.038785+00:00"
+    },
+    {
+      "name": "Free browser event invites & RSVP pages (Partiful-style, no app install)",
+      "field": "Social / events",
+      "summary": "Create a themed invite page in the browser, share a link, guests RSVP without installing anything; text/email reminders, who's-going list, shared photo album, optional paid tickets. New code and design, not a Partiful copy.",
+      "why_now": "Partiful is the proof of demand: estimated $542K/mo revenue (+78.9%), 600K downloads/month, web traffic +73% YoY (18.3M→31.6M visits), and it only started monetizing in June 2026 (ticket cuts + premium designs). Reddit's daily 'I wish there was an app' feeds keep surfacing the same ask - lightweight organizing of dinners and birthday gatherings with friends - while Google's trending topics put Partiful at 99x+ growth.",
+      "monetization": "Ticket cut on paid events (WIRED test: host must price $57 to net $50, ~14-30% effective), premium event-page designs, $4.99/mo Plus tier; Partiful estimated $542K/mo, revenue per download ~$0.9 on 600K downloads/mo",
+      "evidence": [
+        "https://www.airbridge.io/en/app-revenue/partiful",
+        "https://www.theverge.com/report/960635/partiful-app-event-planning-data-palantir",
+        "https://www.wired.com/story/partiful-is-putting-ticket-payments-on-its-platform/",
+        "https://productlist.info/requests",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "app-store revenue intelligence (Airbridge)",
+        "forum demand feed (Reddit idea megathreads)",
+        "trend-topic tracker",
+        "news/funding coverage"
+      ],
+      "score": 75.0,
+      "found_at": "2026-12-18T00:48:09.596068+00:00"
     },
     {
       "name": "Tobira Site Agent",
@@ -1504,6 +1569,28 @@
       "found_at": "2026-12-17T16:55:25.078405+00:00"
     },
     {
+      "name": "Opponent-stream highlight finder for CS2 / Apex / Fortnite (Klips model)",
+      "field": "Gaming / creator tools",
+      "summary": "Enter your player ID; the tool finds matches where opponents were live on Twitch, locates your kills/deaths inside their saved VODs, and links the exact seconds so you watch their reaction. Klips proves it for Valorant only - rebuild for another shooter.",
+      "why_now": "Klips (Valorant-only) hit $1,804 MRR with 209 paid subs and ~5,000 users in its first three weeks, growing +1,433% on the verified indie list; meanwhile free Twitch moment-finder tools (EasyClippers, ClipsFinder, klypra) show the audience, and klypra's niche tracker shows Competitive FPS clips drawing 3.3M views/30 days - an underserved game category away from Valorant.",
+      "monetization": "Freemium subscription: Klips Plus $9.99/mo (tax incl.), free plan = 1 match/7 days; Klips $1,895 revenue last 30 days, $1,804 MRR, 209 active subscriptions (Stripe-verified)",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-17",
+        "https://klips.live/",
+        "https://tryrealo.com/indie-hacker-mrr-list",
+        "https://easyclippers.com/tools/twitch-moments",
+        "https://klypra.app/niche-finder"
+      ],
+      "how_searched": [
+        "payment-verified revenue boards",
+        "product's own live site",
+        "free-tool directory pages",
+        "Twitch niche/traffic tracker"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-18T00:48:11.955674+00:00"
+    },
+    {
       "name": "PlayRoute Guaranteed Plays",
       "field": "indie browser-game discovery",
       "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
@@ -1600,6 +1687,28 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-16T12:36:54.463753+00:00"
+    },
+    {
+      "name": "Wearable-free recovery & readiness web dashboard (Livity model)",
+      "field": "Health & fitness software",
+      "summary": "Upload or sync Apple Health/Garmin/Fitbit exports and get one daily readiness/recovery verdict (HRV, sleep debt, strain, training load) with an AI coach - Whoop/Oura-style scores with no band to buy, rebuilt as a free web app.",
+      "why_now": "Livity (iOS, one-founder) proves the 'no hardware' pitch: $110,876 MRR from 21,530 subscriptions, past EUR1M revenue in 2026, now listed for sale at $1.5M with 44 offers. Demand keeps rising around it: Whoop band searches +38% YoY and 'hume health scale' is on Next Big's trending list in the same week (Dec 14).",
+      "monetization": "Freemium subscription/lifetime: Livity Pro $9.99/mo, $99.99/yr (US App Store); $110,876 MRR, 21,530 subs, ~$5.16 ARPU, all-time $1.7M, 70% margin (per listing dossier)",
+      "evidence": [
+        "https://trustmrr.com/startup/stealth-venture-15",
+        "https://oddig.com/reports/livity-revenue-teardown",
+        "https://thesolobillion.com/founders/martynas-nar",
+        "https://trendmule.com/blog/trending-products-us-december-2026",
+        "https://nextbig.io/weekly/2026-12-14"
+      ],
+      "how_searched": [
+        "payment-verified revenue board (RevenueCat sync)",
+        "acquisition-listing dossier",
+        "founder income compilation",
+        "search-trend trackers"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-18T00:48:14.987798+00:00"
     },
     {
       "name": "Combat Sport Video Breakdown",
@@ -1869,6 +1978,26 @@
       "found_at": "2026-12-16T21:53:47.432113+00:00"
     },
     {
+      "name": "Landlord rental ledger with Schedule E export (free web)",
+      "field": "Real estate finance",
+      "summary": "CSV/bank-import bookkeeping built around rental properties: per-property income, expenses, receipts, depreciation schedules and one-click Schedule E package - the spreadsheet killer for small landlords, rebuilt as an original free web tool.",
+      "why_now": "Baselane shows the pull: 50,000+ individual investors, 900% growth since Series A, $34.4M new funding, $2B+ annual transactions running through it, and a waitlist of ~3,000 landlords in four weeks before the product existed. Exploding Topics ranks Baselane at +7,400% search growth, and the audience is structural - 14M US individual investors own ~half the country's rental supply.",
+      "monetization": "Freemium subscription (Baselane's 'Smart' automation tier is subscription on top of a free core; for a rebuild, paid pro exports/rules - revenue null for a new entrant); incumbent proof: $34.4M raised, 50k+ paying-context users, $2B annual transaction volume",
+      "evidence": [
+        "https://www.baselane.com/resources/baselane-announces-34m-in-new-funding-to-invest-in-customers",
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://alleywatch.com/2025/10/baselane-ai-landlord-bookkeping-banking-collection-rental-property-financial-management-platform-mathias-korder-fort/",
+        "https://yespress.io/mathias-korder"
+      ],
+      "how_searched": [
+        "funding/company news",
+        "search-growth tracker",
+        "founder interview / waitlist history"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-18T00:48:16.164657+00:00"
+    },
+    {
       "name": "Renovation Floor Plan Studio",
       "field": "home design",
       "summary": "Free browser tool for generating editable 2D floor plans from room descriptions, converting sketches to clean layouts, previewing simple 3D massing, and exporting DXF/PDF renovation packs.",
@@ -1943,6 +2072,25 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-17T16:55:28.202048+00:00"
+    },
+    {
+      "name": "UGC creator portfolio & media-kit builder",
+      "field": "Creator economy tools",
+      "summary": "A free web builder that turns a handful of sample videos into a brand-ready portfolio page and one-page media kit (rates, niches, usage rights, contact) - the missing storefront for the wave of new UGC sellers.",
+      "why_now": "'UGC Creator' search is up 6,000% on Exploding Topics, and the supply data shows the gap: 361,400 creator profiles but a median portfolio of just 2 pieces (38.6% show a single piece) across 10,712 published portfolios; UGC Roster counts 297,105 creators with only 25,721 portfolios live. On the demand side, Collabstr reports UGC bookings grew 133% in a year, from 15% to 35% of all marketplace campaigns.",
+      "monetization": "Freemium (free portfolio, paid custom domain/pro templates and media-kit PDF) - tool-level revenue null; adjacent pricing power shown by real UGC deals: $70/video nano-micro, $100-$300 mid-tier, $3,000-$10,000/mo managed retainers (platform hiring ledger)",
+      "evidence": [
+        "https://www.ugcroster.com/ugc-statistics",
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://www.talentir.com/whitepapers/the-new-wave-of-ugc.pdf"
+      ],
+      "how_searched": [
+        "creator-marketplace data reports",
+        "search-growth tracker",
+        "marketplace statistics pages"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-18T00:48:17.059639+00:00"
     },
     {
       "name": "PID Checkout Guard",
@@ -2083,6 +2231,27 @@
       ],
       "score": 67.0,
       "found_at": "2026-12-16T01:20:44.210553+00:00"
+    },
+    {
+      "name": "All-in hotel rate & mandatory-fee parity checker",
+      "field": "Travel",
+      "summary": "Enter a hotel and dates; get the true total (room + resort/destination fees + taxes) across booking sites and the hotel's own page, flagging drip pricing and non-cancellation traps before you pay.",
+      "why_now": "Reddit's r/PromptEngineering thread (478 upvotes) documents a prompt workflow that repeatedly beat Booking.com by $482-$587 with 'one total, all fees in' - people are doing this by hand because no consumer tool owns it. Independent audits back the pain: checkout totals ran a median 16% above displayed rates in a Nov 2026 audit, disclosed resort fees equal a median 14.9% of the nightly rate ($25-$55/night, median $50 across 15/16 Booking pages checked), and ABC News documented a booking flow where fees were 30% of the bill.",
+      "monetization": "Affiliate/referral on completed bookings plus pro alerts - revenue null for a new build; category proof of free-then-monetize tools: Underbook ships a free extension + web checker, MyFlights runs a free 'Fee Exposer'",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-12-07",
+        "https://traveltradedesk.com/articles/hotel-checkout-totals-run-16-above-displayed-rates-in-fee-audit",
+        "https://underbook.co/which-hotel-booking-sites-show-resort-fees-upfront",
+        "https://www.foxnews.com/travel/hotel-fees-draining-americans-wallets-expert-reveals-how-avoid-paying-hundreds-extra"
+      ],
+      "how_searched": [
+        "forum demand aggregator (Reddit threads)",
+        "fee-audit article",
+        "booking-site disclosure audit",
+        "consumer-news coverage"
+      ],
+      "score": 67.0,
+      "found_at": "2026-12-18T00:48:19.573156+00:00"
     },
     {
       "name": "Logo Package Express (logo export automation)",
@@ -2796,6 +2965,24 @@
       "found_at": "2026-12-17T16:55:32.136819+00:00"
     },
     {
+      "name": "Home-lab / NAS exposure self-audit wizard",
+      "field": "Cybersecurity (consumer)",
+      "summary": "A guided, browser-based checklist wizard: answer what you run (Synology/QNAP/router/ports/2FA/backups) and get a prioritized exposure verdict with exact fix steps - no scanning, just structured self-audit plus current CVE lookups.",
+      "why_now": "A single r/synology incident post (623 upvotes, 286 comments) became national tech news within a day: CVE-2026-120382 (9.8 severity) was exploited one day after its fix, and the thread shows 286 comments converging on doctrine nobody packages - 'no NAS exposed to the internet', Tailscale/Cloudflare instead of port forwarding, immutable snapshots. Tom's Hardware and multiple outlets covered it the same week, with attackers now moving patch-to-exploit within a day.",
+      "monetization": "Free core audit with paid deeper config review/export - revenue null; category monetization unproven in this run",
+      "evidence": [
+        "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+        "https://engaggit.com/blog/app-ideas-2026-12-07",
+        "https://enzosoler.com/news/synology-dsm-oauth-flaw-cve-2026-120382-exploited/"
+      ],
+      "how_searched": [
+        "security news coverage",
+        "forum demand aggregator (Reddit thread analysis)"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-18T00:48:21.008943+00:00"
+    },
+    {
       "name": "Roof takeoff & quoting tool (RoofReady model)",
       "field": "Construction / trades SaaS",
       "summary": "Web app where a roofer uploads a plan PDF or picks an address, gets AI-measured roof area, ridge/hip/valley/barge lengths and a sheet cut list, then sends a branded quote and invoice.",
@@ -2814,6 +3001,25 @@
       ],
       "score": 59.0,
       "found_at": "2026-12-13T03:00:07.182681+00:00"
+    },
+    {
+      "name": "Supplement stack & dose calculator (web)",
+      "field": "Wellness",
+      "summary": "Pick goals and supplements; get evidence-graded dose ranges, timing, stacking conflicts and a printable daily schedule - a free reference for the supplement stacks people are actively googling right now.",
+      "why_now": "'l-theanine dose for anxiety' exploded +2,731% in 3 months on Next Big's Dec 7 list with no single cause - it's spread across many related searches - while Rising Trends counts 185 supplement product types with US searches up 20%+ YoY (magnesium bisglycinate alone at 165,000 monthly searches) and Trendmule shows creatine gummies +58% YoY.",
+      "monetization": "Free with affiliate links/pro printables - revenue null; category willingness to pay shown by supplement listings: top Amazon listings do $198K-$232K/month at $25-$41 price points",
+      "evidence": [
+        "https://nextbig.io/weekly/2026-12-07",
+        "https://www.risingtrends.co/blog/trending-amazon-products",
+        "https://trendmule.com/blog/trending-products-us-december-2026"
+      ],
+      "how_searched": [
+        "weekly rising-search list",
+        "Amazon search + sales trend tracker",
+        "year-on-year search-growth analysis"
+      ],
+      "score": 59.0,
+      "found_at": "2026-12-18T00:48:22.359864+00:00"
     },
     {
       "name": "Revenue-first web analytics (DataFast-style)",
