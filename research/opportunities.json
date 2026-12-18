@@ -499,25 +499,6 @@
       "found_at": "2026-12-17T16:55:19.203200+00:00"
     },
     {
-      "name": "Faceless Documentary Pipeline",
-      "field": "video creation",
-      "summary": "Free browser workspace that turns a topic into a storyboard, research packet, voiceover script, royalty-aware footage list, captions, and an editable long-form draft that users can finish in any editor.",
-      "why_now": "GoMotion AI had $70.3k MRR verified on Nov 27, 2026; an independent report showed $73,992 MRR from 1,613 subscriptions, an $87,405 best month, and $27/$59/$107 tiers. A separate market teardown said seven long-form faceless-video tools did $189K in October 2026, with GoMotion at $87,619.",
-      "monetization": "Free script and storyboard output; paid render credits, premium footage sources, team seats, and scheduled publishing.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/gomotion-ai/",
-        "https://oddig.com/reports/gomotion-ai-revenue-teardown",
-        "https://stringers.io/en/m/043.html"
-      ],
-      "how_searched": [
-        "verified AI revenue case study",
-        "independent business report",
-        "faceless-video market teardown"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-27T19:31:53.830112+00:00"
-    },
-    {
       "name": "Wizstar (AI product video generator)",
       "field": "Video creation / e-commerce",
       "summary": "All-in-one AI video platform generating Seedance-level product videos at ~1/3 the cost; Wizstar R1 model matches Seedance 2.0 usable-output rate.",
@@ -620,6 +601,28 @@
       "found_at": "2026-12-16T12:36:42.671121+00:00"
     },
     {
+      "name": "Manuscript-to-Reel Book Marketing Studio",
+      "field": "publishing / creator marketing",
+      "summary": "Upload a book PDF and cover, automatically generate short-form promo videos (story cuts, swipe carousels, Amazon-ad cuts) scripted from the manuscript and posted to TikTok/Reels/Shorts.",
+      "why_now": "Sonder launched Sep 2026 and hit $26,903 in the last 30 days / $14,479 MRR from 163 Stripe-verified subscriptions (TrustMRR, Dec 18, 2026) while BookTok drives ~$760M in US print sales and 59M books a year — authors are desperate for organic video and paying $49–209/mo to avoid filming themselves.",
+      "monetization": "Subscription $49/$99/$209 per month with video credits + $35–$99 credit packs; ~$108 ARPU, all-time $61.9K in ~10 weeks (Stripe-verified).",
+      "evidence": [
+        "https://trustmrr.com/startup/sonder",
+        "https://makergain.com/en/cases/sonder/",
+        "https://bizpeel.com/project/sonder",
+        "https://selfpublishing.com/publishing-by-the-numbers/",
+        "https://gritdaily.com/the-publishing-industry-is-being-rebuilt/"
+      ],
+      "how_searched": [
+        "verified revenue boards (TrustMRR/MakerGain/BizPeel/ODDIG)",
+        "launch trackers",
+        "publishing-industry news & market-size reports",
+        "author marketing guides"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-18T22:57:01.302736+00:00"
+    },
+    {
       "name": "AI-Overview-free search and citation-check layer",
       "field": "Education search / digital literacy",
       "summary": "Build a free web search front end, bookmarklet, or classroom portal that strips AI Overviews, surfaces source links first, flags unreviewable claims, and gives students a citation-check checklist.",
@@ -677,25 +680,6 @@
       ],
       "score": 81.0,
       "found_at": "2026-12-16T01:20:25.321476+00:00"
-    },
-    {
-      "name": "Prompt-Guided Mastering Lab",
-      "field": "audio tools",
-      "summary": "Free web studio for prompt-guided music mastering, reference-track matching, stem separation, loudness checks, and before/after previews, with original audio processing rather than a generic music generator.",
-      "why_now": "SoundBoost.ai showed $36,059 MRR and 3,041 active subscriptions on Nov 27, 2026; an independent case study reported $35.8k MRR, about 3,000 subscriptions, $56.2k in the last 30 days, $411k all-time, $16/month and $48/year pricing, plus free LUFS, vocal-remover, and preview tools as the funnel.",
-      "monetization": "Free stem splitting, LUFS meter, and limited previews; paid unlimited mastering, reference matching, and batch exports.",
-      "evidence": [
-        "https://trustmrr.com/startup/soundboost-ai-formerly-diktatorial",
-        "https://theaireceipts.com/case-studies/soundboost/",
-        "https://theaireceipts.beehiiv.com/p/11k-mrr-on-nov-12-24k-now"
-      ],
-      "how_searched": [
-        "payment-verified revenue dashboard",
-        "AI revenue case study",
-        "AI business newsletter"
-      ],
-      "score": 80.0,
-      "found_at": "2026-11-27T19:31:54.747895+00:00"
     },
     {
       "name": "GitHub Wrapped / developer year-in-review generator",
@@ -845,6 +829,27 @@
       ],
       "score": 80.0,
       "found_at": "2026-12-18T18:58:47.932510+00:00"
+    },
+    {
+      "name": "Ad-Funded Free Unlimited AI Personal Assistant",
+      "field": "consumer AI assistants",
+      "summary": "A free, unlimited web personal AI assistant (schedule tasks, watch inbox/calendar, run errands with payment approval) paid for by small labeled in-product ads instead of subscriptions.",
+      "why_now": "Buffy by Freebuff was #1 Product of the Day on Dec 8, 2026 (670 upvotes); Freebuff just raised $15M with a $7M/yr run rate that is 92% ads, 1M users and 53K DAU — and ChatGPT/Gemini took the top two US free-app download slots for 2026, proving mass appetite for free AI.",
+      "monetization": "Labeled text ads above the composer (92% of revenue) plus future 'agentic ads'; Freebuff reports ~$7M annual run rate with 10% week-over-week growth and strong margins.",
+      "evidence": [
+        "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+        "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+        "https://www.producthunt.com/leaderboard/weekly/2026/50",
+        "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+      ],
+      "how_searched": [
+        "Product Hunt weekly/monthly leaderboards",
+        "funding news (TechCrunch)",
+        "open-startup revenue posts",
+        "app-store year-end download charts"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-18T22:57:01.701625+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -1321,6 +1326,27 @@
       "found_at": "2026-12-18T06:42:25.783002+00:00"
     },
     {
+      "name": "Browser Multi-Model Creative Studio",
+      "field": "creative tools / AI media",
+      "summary": "A free browser studio that generates images, short videos, voiceovers, music and 3D from one brief, with saved brand kits and character consistency, upsold via credit packs.",
+      "why_now": "CreativeClaw took $273K+ in the last 30 days (Polar-verified, all-time $564K) after jumping ~18x in September when it landed inside ChatGPT/Claude plugin directories — proof people will pay to make media without leaving their workflow; moneypeel/bizpeel rank it among the fastest-moving creative tools of the week.",
+      "monetization": "Prepaid credits ($10 = 1,000 credits, never expire), no subscription; ~$13K MRR from legacy plans on top of one-time top-ups; roughly 1.5–2x provider cost per generation.",
+      "evidence": [
+        "https://theaireceipts.com/case-studies/creativeclaw/",
+        "https://clownfish101.com/en/chart/articles/creativeclaw-mcp-creative-studio",
+        "https://whyitearns.com/p/creativeclaw",
+        "https://moneypeel.com/revenue"
+      ],
+      "how_searched": [
+        "payment-verified revenue boards (TrustMRR/ODDIG/Moneypeel)",
+        "independent revenue teardowns",
+        "MCP/plugin-directory ecosystem coverage",
+        "marketing trend reports"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-18T22:57:04.405285+00:00"
+    },
+    {
       "name": "Hub (parallel AI coding session dispatcher)",
       "field": "Developer tools / AI coding",
       "summary": "Self-hosted, open-source (Apache-2.0) dispatcher that runs 100+ Claude Code/Codex sessions in parallel, surfacing only decision cards via browser/Telegram.",
@@ -1567,27 +1593,6 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-18T18:58:54.787071+00:00"
-    },
-    {
-      "name": "Speak-First Language Coach",
-      "field": "education",
-      "summary": "Browser speaking-practice room that runs real conversations, corrects pronunciation and phrasing, introduces vocabulary in context, and keeps a progress journal tied to travel, exams, or work scenarios.",
-      "why_now": "Verbi had $26,417 MRR, 5,309 active subscriptions, $278,609 all-time revenue, and a 4.6/5 App Store rating with 405 ratings on Nov 27, 2026; a case study showed MRR climbing from $21.6k on Oct 24 to $26.3k on Nov 27.",
-      "monetization": "Free daily conversation and limited corrections; paid lesson packs, pronunciation deep dives, accents, exam tracks, and long-term progress history.",
-      "evidence": [
-        "https://trustmrr.com/startup/verbi",
-        "https://theaireceipts.com/case-studies/verbi/",
-        "https://apps.apple.com/us/app/verbi-speak-a-new-language/id6760734657",
-        "https://mrrwars.com/startup/verbi"
-      ],
-      "how_searched": [
-        "payment-verified revenue dashboard",
-        "AI revenue case study",
-        "App Store listing",
-        "MRR tracker"
-      ],
-      "score": 73.0,
-      "found_at": "2026-11-27T19:31:56.955047+00:00"
     },
     {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
@@ -1914,25 +1919,6 @@
       "found_at": "2026-12-18T00:48:14.987798+00:00"
     },
     {
-      "name": "Combat Sport Video Breakdown",
-      "field": "sports training",
-      "summary": "Free web uploader that analyzes boxing or MMA rounds, returns timestamped coaching notes, a skill score, recommended drills, and progress tracking without requiring a mobile app or camera-specific gear.",
-      "why_now": "Brawler had 3.3K App Store ratings at 4.8 and ranked #46 in Sports on Nov 27, 2026; app intelligence estimated $22K monthly revenue, 64K monthly downloads, and 55 active Meta ads as of Oct 2026, while recent review windows were much weaker because of trial and subscription complaints.",
-      "monetization": "Free single-round summary; paid detailed technique reports, opponent scouting, training plans, and cohort challenges.",
-      "evidence": [
-        "https://apps.apple.com/us/app/brawler-future-of-boxing/id6760366949",
-        "https://www.airbridge.io/en/app-revenue/brawler-future-of-boxing",
-        "https://appinsider.io/app/brawler-future-of-boxing-6760366949"
-      ],
-      "how_searched": [
-        "App Store listing",
-        "app-intelligence revenue teardown",
-        "app analytics tracker"
-      ],
-      "score": 71.0,
-      "found_at": "2026-11-27T19:31:57.590989+00:00"
-    },
-    {
       "name": "Renovation floor-plan generator with CAD export",
       "field": "Home renovation / real estate tools",
       "summary": "Build a free web tool that turns room requirements or sketches into editable 2D plans, offers 3D previews, and charges for high-resolution exports or CAD files used with contractors and listings.",
@@ -2220,25 +2206,6 @@
       "found_at": "2026-12-18T06:42:26.983011+00:00"
     },
     {
-      "name": "Renovation Floor Plan Studio",
-      "field": "home design",
-      "summary": "Free browser tool for generating editable 2D floor plans from room descriptions, converting sketches to clean layouts, previewing simple 3D massing, and exporting DXF/PDF renovation packs.",
-      "why_now": "BuildersHQ reported ai floor plan at 22.2K Google searches per month, 22.3K Google+Bing searches, and +125% YoY in September 2026; RankDude reported 43 AI home-design sites drew about 833,999 Google visits in October 2026, up 31% YoY, while an Indie Hackers case described an $8K/month founder project in this workflow.",
-      "monetization": "Free one-plan editor and PDF export; paid DXF export, 3D views, material takeoffs, contractor sheets, and unlimited saved projects.",
-      "evidence": [
-        "https://buildershq.net/keywords/ai-floor-plan",
-        "https://rankdude.ai/statistics/ai-home-design",
-        "https://www.indiehackers.com/post/my-eighth-project-reached-a-monthly-revenue-of-8k-just-because-im-a-real-customer-4MO7Xzu2TpNOY2BkAnVa"
-      ],
-      "how_searched": [
-        "keyword demand tool",
-        "AI home-design traffic statistics",
-        "Indie Hackers revenue story"
-      ],
-      "score": 69.0,
-      "found_at": "2026-11-27T19:31:58.025523+00:00"
-    },
-    {
       "name": "HabitKit",
       "field": "Consumer habit tracking",
       "summary": "A visual GitHub-style habit tracker with 500,000+ users, 4.8 App Store and 4.6 Google Play ratings, and a freemium model. The founder reported $602,000 revenue in 2025, and November 2026 revenue was up 39% year over year.",
@@ -2419,6 +2386,27 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-18T18:58:57.961941+00:00"
+    },
+    {
+      "name": "Self-Updating Product-Feed Ad Creative Generator",
+      "field": "e-commerce advertising",
+      "summary": "Connect a product feed once, map price/discount/badge fields onto a design template, and auto-generate and refresh branded catalog ad images for Meta/TikTok/Pinterest with rule-based promo logic.",
+      "why_now": "G-MOS took Product Hunt Launch of the Day on Dec 16, 2026 (376 points) with enterprise cases (Calzedonia +214% Meta revenue claim) while Shopify's fastest-growing apps are all ad/SEO/merchandising tools — sellers need scalable dynamic creatives for BFCM/January sales.",
+      "monetization": "SaaS from $269/mo (up to 10K SKUs) to $799/mo, 3-month minimum commitment, quarterly billing; free 14-day trial only.",
+      "evidence": [
+        "https://www.producthunt.com/products/g-mos",
+        "https://www.producthunt.com/products/g-mos/awards",
+        "https://innoviumtechnologies.com/blog/branded-meta-catalog-ads-from-your-product-feed-with-g-mos",
+        "https://www.storecensus.com/stats/fastest-growing-shopify-apps"
+      ],
+      "how_searched": [
+        "Product Hunt launch leaderboards & awards pages",
+        "vendor case-study coverage by third-party blogs",
+        "Shopify app-store install growth trackers",
+        "ad-tool review sites"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-18T22:57:05.060504+00:00"
     },
     {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
@@ -2661,6 +2649,27 @@
       "found_at": "2026-12-18T18:58:58.858651+00:00"
     },
     {
+      "name": "Multi-Channel True Profit Tracker for Sellers",
+      "field": "e-commerce analytics",
+      "summary": "Free web tool that takes revenue, COGS, shipping, platform fees, ad spend and returns across Shopify/Etsy/Amazon and shows real net profit per product and channel instead of naive margin.",
+      "why_now": "Reddit sellers asked for this 24 times in a year (7 said they'd pay) while TrueProfit alone runs on 4,000+ Shopify stores (+84.7% YoY installs, 4.9★, from $35/mo) — the pain is named constantly and incumbents are paid SaaS, leaving a free browser gap.",
+      "monetization": "Free calculator core with ads or export limits; premium multi-store sync / P&L dashboards at $15–35/mo modeled on TrueProfit's $35–200 tiers.",
+      "evidence": [
+        "https://grumbl.si/app-ideas",
+        "https://www.storecensus.com/stats/app/trueprofit",
+        "https://apps.shopify.com/trueprofit",
+        "https://trueprofit.io/"
+      ],
+      "how_searched": [
+        "Reddit demand aggregators (Grumbl 1,429-post dataset)",
+        "Shopify app install trackers (StoreCensus)",
+        "Shopify App Store listing & pricing pages",
+        "free calculator SERP survey"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-18T22:57:05.829939+00:00"
+    },
+    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -2780,25 +2789,25 @@
       "found_at": "2026-12-16T21:54:05.342004+00:00"
     },
     {
-      "name": "Usage-Priced Newsletter Console",
-      "field": "newsletter infrastructure",
-      "summary": "Free self-hostable newsletter sender and hosted web console priced by emails sent, with staged sends, bounce guards, signup forms, issue pages, and an agent-friendly API for draft-and-approve workflows.",
-      "why_now": "MailCheap showed $3,462 MRR, 122 active subscriptions, $3,748 in the last 30 days, and $5,567 all-time on Nov 27, 2026, only about six weeks after launch; ProofOfIncome reported $3,399 MRR on Nov 23, up 51.5% from Nov 2, and Indie Hackers highlighted a $19 monthly cost versus $109 on beehiiv Lite for 4,000 weekly subscribers.",
-      "monetization": "Free self-hosted edition and tiny hosted tier; paid send credits, larger plans, custom domains, and managed deliverability.",
+      "name": "All-In Hotel Total-Price Comparator",
+      "field": "travel / price comparison",
+      "summary": "No-install web page where you type one hotel + dates and get every booking site's true checkout total (taxes, resort fees) side by side with room-type matching.",
+      "why_now": "A Dec 2026 Reddit prompt thread (478 upvotes) showed travelers still reverse-engineering $482 price gaps by hand post-FTC junk-fee rule; Underbook/Hotel Ninja are gaining users while NYC research projects $46–67M/yr in search-time savings from upfront all-in pricing — demand persists because sites still drip taxes.",
+      "monetization": "Affiliate commissions on bookings plus a free extension/web checker tier; comparable tools already hold 2K+ extension users.",
       "evidence": [
-        "https://trustmrr.com/startup/mailcheap",
-        "https://www.proofofincomeai.com/case-mailcheap",
-        "https://www.indiehackers.com/post/tech/marc-lou-says-ai-bills-made-his-newsletter-tool-his-first-unprofitable-product-irCgb7dhykbqxOik9U2j",
-        "https://printcashwithai.com/stacks/newsletter-platform-priced-per-email-mailcheap/"
+        "https://engaggit.com/blog/app-ideas-2026-12-07",
+        "https://underbook.co/compare-one-hotel-no-install",
+        "https://chromewebstore.google.com/detail/hotel-ninja-compare-booki/jdmfbjbmabnleofpjeckeeihjifegini",
+        "https://nealemahoney.substack.com/p/nyc-hotel-junk-fee-crackdown-will"
       ],
       "how_searched": [
-        "payment-verified revenue dashboard",
-        "independent proof checker",
-        "Indie Hackers newsroom",
-        "AI stack directory"
+        "Reddit demand feeds (Engaggit daily scan)",
+        "free tool / Chrome Web Store listings",
+        "regulatory economics research",
+        "travel comparison product pages"
       ],
-      "score": 64.0,
-      "found_at": "2026-11-27T19:31:59.258168+00:00"
+      "score": 65.0,
+      "found_at": "2026-12-18T22:57:07.198396+00:00"
     },
     {
       "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
@@ -3044,6 +3053,27 @@
       "found_at": "2026-12-07T22:07:08.615139+00:00"
     },
     {
+      "name": "Browser 3D Device Mockup & Launch Visual Studio",
+      "field": "design / go-to-market visuals",
+      "summary": "Turn a screenshot or screen recording into premium 3D device mockups and short animated launch videos in the browser — no Blender/Figma 3D skills needed.",
+      "why_now": "Ultramock's V3 hit #2 Product of the Day on Dec 6, 2026 (317 upvotes) as shipping AI/SaaS products weekly became normal; its Stripe-verified revenue sits at $2,710/30d with 286 active subs on a $10–20/mo plan, showing indie devs will pay for launch visuals.",
+      "monetization": "Freemium: free watermarked 720p exports (5 images + 1 video/week); Pro $20/mo or $120/yr for 4K, no watermark, transparent video, MCP control.",
+      "evidence": [
+        "https://www.producthunt.com/products/ultramock",
+        "https://vibecrowd.ai/projects/ultramock",
+        "https://www.ultramock.io/",
+        "https://hunted.space/product/ultramock"
+      ],
+      "how_searched": [
+        "Product Hunt launch leaderboards",
+        "payment-verified revenue trackers (VibeCrowd/DealMRR)",
+        "vendor pricing pages",
+        "launch review roundups"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-18T22:57:08.298368+00:00"
+    },
+    {
       "name": "SyncSignature",
       "field": "Email signature SaaS",
       "summary": "A free email signature generator with paid team management, directory sync, and banner campaigns. TrustMRR shows $2,829 MRR, 136 active subscriptions, $4,772 in the last 30 days, and about 40,000 users.",
@@ -3140,6 +3170,26 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-12T11:12:58.875552+00:00"
+    },
+    {
+      "name": "Anti-Subscription Solo Invoicing Suite",
+      "field": "freelance fintech",
+      "summary": "Dead-simple free web invoicing for solo operators: create/send/track invoices and chase clients with no signup for core use, sold as a cheap one-time or flat lifetime unlock instead of monthly rent.",
+      "why_now": "49 separate Reddit requests (29 would pay) for non-subscription invoicing in the last year, 'free invoice sheets' pulls ~143K US searches/mo, and 4 of 5 top App Store pain points in a 165-review audit are pricing — subscription fatigue is peaking as indie makers ship $29–$49 lifetime alternatives.",
+      "monetization": "Free unlimited watermarked invoices; $29–$49 one-time lifetime or low flat annual fee; optional payment-processing partnerships later.",
+      "evidence": [
+        "https://grumbl.si/app-ideas",
+        "https://www.indiehackers.com/post/i-built-a-small-invoice-follow-up-app-for-solo-freelancers-looking-for-honest-feedback-not-a-victory-lap-oP4UssvBCJEqsDllev1H",
+        "https://www.indiehackers.com/post/why-im-charging-49-once-instead-of-a-subscription-for-my-desktop-app-aabcd91ddb"
+      ],
+      "how_searched": [
+        "Reddit request aggregators (Grumbl/ReachFront)",
+        "App-store review pain-point audits (MonetScope)",
+        "Indie Hackers builder threads",
+        "Google search-volume snapshots"
+      ],
+      "score": 61.0,
+      "found_at": "2026-12-18T22:57:09.016165+00:00"
     },
     {
       "name": "CanIVibecodeIt",
@@ -3513,6 +3563,25 @@
       ],
       "score": 57.0,
       "found_at": "2026-12-12T11:12:59.548329+00:00"
+    },
+    {
+      "name": "Rotating ADHD Accountability Coach",
+      "field": "health & productivity",
+      "summary": "Free web daily coach that hands you a different 'voice'/persona each morning to drag you through executive-dysfunction tasks, using novelty (variable-ratio reinforcement) instead of the fixed reminders people tune out.",
+      "why_now": "The originating r/adhdwomen thread hit 3,225 upvotes and 340 comments in Oct 2026 (highest-scoring demand post in a multi-month scan), and ADHD-routine apps keep topping Reddit wishlists — the mechanism (rotating authority) is the opposite of every ignored static reminder.",
+      "monetization": "Freemium: free daily nudge + streak; pro unlocks custom personas, body-double focus rooms and calendar sync ($5–8/mo); light contextual ads on free tier.",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-10-12",
+        "https://reachfront.ai/blog/app-ideas-from-reddit",
+        "https://grumbl.si/app-ideas"
+      ],
+      "how_searched": [
+        "Reddit demand feeds with upvote/comment counts",
+        "app-idea research roundups",
+        "ADHD subreddit pain-pattern analyses"
+      ],
+      "score": 57.0,
+      "found_at": "2026-12-18T22:57:10.113148+00:00"
     },
     {
       "name": "AI answer / citation visibility auditor (AEO Engine-style)",
