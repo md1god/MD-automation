@@ -1201,6 +1201,27 @@
       "found_at": "2026-11-30T00:41:06.603221+00:00"
     },
     {
+      "name": "Farcaster via Neynar free API",
+      "url": "https://docs.neynar.com/reference/what-are-the-rate-limits-on-neynar-apis",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Farcaster identity in an official client first (the docs' programmatic registration requires about $10 of ETH, so the free path is client signup), create an approved signer, then POST an approved signer cast with a URL embed using the Neynar v2 cast endpoint and its free API key.",
+      "rules_and_risks": "Casts allow at most 2 embeds of up to 256 bytes. Neynar Free plan (June 2026) is 600 RPM per endpoint with 10M credits/month, but requires an API key and approved signer. Above 1000 casts per 24h needs 20% of past-day volume in available storage. No bought engagement.",
+      "why_it_works": "Neynar's documented Free plan now includes Write APIs at the former Growth rate limits, so official free programmatic posting is possible without paying for the API.",
+      "evidence": [
+        "https://docs.neynar.com/reference/what-are-the-rate-limits-on-neynar-apis",
+        "https://docs.farcaster.xyz/developers/guides/writing/casts",
+        "https://docs.farcaster.xyz/developers/guides/basics/hello-world"
+      ],
+      "how_searched": [
+        "websearch query: Farcaster developer API free publish casts 2026 official docs",
+        "read Neynar rate limits, Farcaster casts guide and hello-world content returned by search"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-18T06:48:45.328153+00:00"
+    },
+    {
       "name": "Medium (free publishing + import tool with canonical links)",
       "url": "https://help.medium.com/hc/en-us/articles/214550207-Importing-a-post-to-Medium",
       "kind": "platform",
@@ -1286,6 +1307,27 @@
       "found_at": "2026-10-23T18:31:20.416217+00:00"
     },
     {
+      "name": "Uneed",
+      "url": "https://www.uneed.best/how-it-works",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Start at /submit-a-tool with name and URL (no account needed to scrape), then sign up to save, complete category/tags/description/media, and join the free waiting line from your dashboard. An agent guide at /launch.txt documents /api/v1/products and /api/v1/launch-dates with tier free; the API returns payment URLs only for optional paid tiers.",
+      "rules_and_risks": "Free submissions are moderated; free line assigns a date at least 50 days out and needs an upvote score of 10 to stay published and 20 for a do-follow backlink. One scheduled free launch at a time. Fake model names or third-party impersonation get 400/422. No fake upvotes.",
+      "why_it_works": "Up to 50 free launches go live on the homepage daily at 12:00 AM PST, and each tool keeps a permanent page; submitters can use a documented free API.",
+      "evidence": [
+        "https://www.uneed.best/how-it-works",
+        "https://www.uneed.best/launch.txt",
+        "https://help.uneed.best/getting-started/how-to-submit-your-first-product"
+      ],
+      "how_searched": [
+        "websearch query: Uneed.app submit product free listing official rules",
+        "read uneed.best/how-it-works, launch.txt and help center content returned by search"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-18T06:48:46.816950+00:00"
+    },
+    {
       "name": "Visual Studio Code Marketplace",
       "url": "https://code.visualstudio.com/api/working-with-extensions/publishing-extension",
       "kind": "platform",
@@ -1354,6 +1396,27 @@
       ],
       "score": 68.0,
       "found_at": "2026-11-24T06:15:14.854708+00:00"
+    },
+    {
+      "name": "Kaggle public datasets",
+      "url": "https://www.kaggle.com/docs/api",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a free Kaggle account, generate an API token, then use kaggle datasets init and kaggle datasets create -p . --public with a dataset-metadata.json containing title, slug, license and description; add tags and a description linking back to your site.",
+      "rules_and_risks": "Title 6 to 50 characters, slug 3 to 50, exactly one license entry, 200GB dataset cap and 50 top-level files. Default creation is private, so pass --public. No sensitive or unauthorized data, no spam listing.",
+      "why_it_works": "Kaggle documents a public API and CLI with dataset_versions.create permission used to create datasets, and public datasets are browsable and usable in notebooks that can cite the source.",
+      "evidence": [
+        "https://www.kaggle.com/docs/api",
+        "https://github.com/Kaggle/kaggle-api/blob/main/docs/tutorials.md",
+        "https://www.kaggle.com/docs/datasets?u="
+      ],
+      "how_searched": [
+        "websearch query: Kaggle datasets API free publish dataset official documentation",
+        "read Kaggle API docs, tutorials.md and datasets docs content returned by search"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-18T06:48:49.839615+00:00"
     },
     {
       "name": "G2",
@@ -1460,6 +1523,27 @@
       ],
       "score": 66.0,
       "found_at": "2026-10-23T18:31:21.894019+00:00"
+    },
+    {
+      "name": "Yandex Webmaster API",
+      "url": "https://yandex.com/dev/webmaster/doc/en/reference/hosts-add-site",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Register a Yandex OAuth client application and wait for confirmation, get the user id via GET /v4/user, POST /v4/user/{user-id}/hosts with host_url, then verify ownership with a meta tag, HTML file or DNS TXT and use the Webmaster data endpoints alongside IndexNow.",
+      "rules_and_risks": "OAuth token owner must match the user-id or you get INVALID_USER_ID. Site list limit is 1703. You must control the site; unverified sites cannot be managed. No fake verification or evasion.",
+      "why_it_works": "Yandex documents the API specifically as a way to let clients submit a site for indexing immediately after creation and verify rights, which is a programmatic free discovery route into Yandex search.",
+      "evidence": [
+        "https://yandex.com/dev/webmaster",
+        "https://yandex.com/dev/webmaster/doc/en/reference/hosts-add-site",
+        "https://yandex.com/dev/webmaster/doc/en/concepts/verification"
+      ],
+      "how_searched": [
+        "websearch query: Yandex Webmaster API free add site official documentation",
+        "read Yandex Webmaster API overview, hosts-add-site and verification docs returned by search"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-18T06:48:52.425344+00:00"
     },
     {
       "name": "Hugging Face Hub public repos (models, datasets, Spaces, buckets)",
@@ -1786,24 +1870,46 @@
       "found_at": "2026-10-15T19:03:14.359534+00:00"
     },
     {
-      "name": "Zenodo",
-      "url": "https://zenodo.org/",
-      "kind": "platform",
+      "name": "Baidu Search Resource Platform",
+      "url": "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
+      "kind": "search",
       "requires_account": true,
       "official_free_api": true,
-      "how_to_use": "Sign in with ORCID iD or GitHub. Upload datasets, software, PDFs, slides, multimedia up to 50GB per record — free. Every record gets a DOI plus a 'concept DOI' tracking versions. Enable the GitHub integration to auto-archive releases: each software version tag gets its own citable DOI. Full REST API available.",
-      "rules_and_risks": "Content must be research/educational/informational; Zenodo is not a general file host. Licenses matter — CC BY / MIT etc. for maximum reuse. CERN/EU context means research-adjacent material performs best.",
-      "why_it_works": "CERN-hosted, commissioned by the European Commission, indexed by OpenAIRE and Google Scholar. Free persistent DOIs make your data/software citable in papers and retrieved by research AI tools — durable authority and backlinks no startup directory provides.",
+      "how_to_use": "Create a Baidu account, verify the site with an HTML tag or root file, get the 16-character token from the API push tool, and POST new URLs as text/plain to data.zz.baidu.com/urls?site=...&token=... immediately on publication; sitemap and manual submission are fallbacks.",
+      "rules_and_risks": "Since 2023 real-name verification in the Baidu app is required or site verification and sitemap/API access can be lost; overseas EU numbers are not accepted per a 2026 guide. Max 2000 URLs per API call, daily quota varies, only verified same-site URLs count, repeated old links lower your quota. Submission does not guarantee indexing.",
+      "why_it_works": "Baidu's own docs call API push the fastest submission method, shortening discovery time for new pages, and it is free for registered verified sites.",
       "evidence": [
-        "https://openscience.cern/doi/",
-        "https://zenodo.org/",
-        "https://sis.web.cern.ch/submit-and-publish/how-and-where-submit/data-code-software"
+        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
+        "https://ziyuan.baidu.com/college/articleinfo?id=3329",
+        "https://indexinchina.com/baidu/webmaster-tools/"
       ],
       "how_searched": [
-        "searched free DOI repositories; opened CERN Open Science DOI page, Zenodo homepage, and CERN SIS submission guide"
+        "websearch query: Baidu Webmaster platform free site submission API official ziyan.baidu.com",
+        "read Baidu Search Resource Platform course and guide pages returned by search"
       ],
       "score": 62.0,
-      "found_at": "2026-10-20T00:48:36.118438+00:00"
+      "found_at": "2026-12-18T06:48:56.752630+00:00"
+    },
+    {
+      "name": "Internet Archive",
+      "url": "https://archive.org/developers/ias3.html",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create an archive.org account and get S3-like API keys, then PUT files to s3.us.archive.org with x-archive-auto-make-bucket and x-archive-meta headers, or use the ia CLI: ia upload IDENTIFIER files --metadata=mediatype:texts --metadata=title:... ; set descriptive metadata and a URL to your site, then let the item appear in advancedsearch.php results.",
+      "rules_and_risks": "Item mediatype cannot be changed after upload; default collection is opensource and uploads default to data if not specified. Identifiers must be globally unique. The API is public but no spam, malware, or unauthorized redistribution.",
+      "why_it_works": "A PUT creates a public item with a details page, and the Archive exposes free Advanced Search and scraping APIs over item metadata, so uploaded material becomes discoverable without payment.",
+      "evidence": [
+        "https://archive.org/developers/ias3.html",
+        "https://archive.org/developers/internetarchive/cli.html",
+        "https://archive.org/help/aboutsearch.htm"
+      ],
+      "how_searched": [
+        "websearch query: Internet Archive advanced search API upload item free official documentation",
+        "read archive.org IAS3, CLI and search docs content returned by search"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-18T06:48:57.399268+00:00"
     },
     {
       "name": "Yandex Webmaster and Naver Search Advisor sitemap submission",
@@ -1962,27 +2068,6 @@
       ],
       "score": 60.0,
       "found_at": "2026-10-20T00:48:31.666434+00:00"
-    },
-    {
-      "name": "Mastodon",
-      "url": "https://mastodon.social/",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Join a topic-relevant instance, complete your profile, opt into profile discovery, and post with 2-3 specific hashtags. Use the free API for cross-posting and engage in replies rather than broadcasting only links.",
-      "rules_and_risks": "Each instance enforces its own rules; no mass posting, automated following, or spam. Discovery is hashtag- and boost-driven, and the total audience is small compared with mainstream networks.",
-      "why_it_works": "Mastodon has roughly 750,000-800,000 monthly active users in 2026, and its hashtag discovery, profile directory, and federated boosts can reach highly engaged niche communities.",
-      "evidence": [
-        "https://techcrunch.com/2026/02/18/mastodon-a-decentralized-alternative-to-x-plans-to-target-creators-with-new-features/",
-        "https://docs.joinmastodon.org/user/discoverability/",
-        "https://docs.joinmastodon.org/api/"
-      ],
-      "how_searched": [
-        "Searched 2026 Mastodon user statistics and opened TechCrunch's reporting.",
-        "Opened Mastodon's official discoverability and API documentation."
-      ],
-      "score": 60.0,
-      "found_at": "2026-10-23T18:31:22.984683+00:00"
     },
     {
       "name": "SourceForge",
@@ -2198,6 +2283,27 @@
       "found_at": "2026-11-29T18:17:55.598879+00:00"
     },
     {
+      "name": "Homebrew",
+      "url": "https://docs.brew.sh/Adding-Software-to-Homebrew",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Choose formula for open-source CLI/library software or cask for macOS binaries, fork homebrew/core or homebrew/cask, use brew create URL, test with HOMEBREW_NO_INSTALL_FROM_API=1 brew install, run brew lgtm --online, and open a PR following the contribution template.",
+      "rules_and_risks": "Notability thresholds apply, normally at least 30 forks/watchers or 75 stars, or 90/90/225 for a self-submission by the repo owner; repo younger than 30 days is usually ineligible. Need working livecheck, stable tagged versions, immutable versioned URLs and SHA-256 where applicable. No sponsored placements or spam.",
+      "why_it_works": "Homebrew documents an open PR-based path into its official taps, and its package acceptance policy explicitly rewards discoverability and searchability for accepted packages.",
+      "evidence": [
+        "https://docs.brew.sh/Adding-Software-to-Homebrew",
+        "https://docs.brew.sh/Package-Acceptance-Policy",
+        "https://docs.brew.sh/How-To-Open-a-Homebrew-Pull-Request"
+      ],
+      "how_searched": [
+        "websearch query: Homebrew Adding Software to Homebrew pull request official docs formula cask",
+        "read Homebrew docs pages returned by search"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-18T06:48:58.707523+00:00"
+    },
+    {
       "name": "Opera add-ons",
       "url": "https://help.opera.com/en/extensions/publishing-guidelines/",
       "kind": "platform",
@@ -2280,6 +2386,27 @@
       ],
       "score": 55.0,
       "found_at": "2026-11-27T00:46:38.893178+00:00"
+    },
+    {
+      "name": "Open VSX Registry",
+      "url": "https://github.com/eclipse-openvsx/openvsx/wiki/Publishing-Extensions",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create an Eclipse account and a GitHub-linked open-vsx.org account, sign the Publisher Agreement, generate an access token, create the namespace with npx ovsx create-namespace name -p token, then publish with npx ovsx publish -p token; the registry also exposes POST /api/-/publish for vsix upload.",
+      "rules_and_risks": "Publisher Agreement and a declared license are mandatory; namespace names cannot be typosquatted, secret scanning can reject uploads, and an unsigned agreement blocks publishing. No fees to publish or consume; no fake or stolen namespaces.",
+      "why_it_works": "The Eclipse Foundation FAQ states there are no fees associated with publishing or consuming content, and the registry exposes a documented free publish API used by the ovsx CLI, reaching users of VS Code compatible IDEs.",
+      "evidence": [
+        "https://github.com/eclipse-openvsx/openvsx/wiki/Publishing-Extensions",
+        "https://www.eclipse.org/legal/open-vsx-registry-faq/",
+        "https://github.com/eclipse-openvsx/openvsx/blob/a1aab006/server/src/main/java/org/eclipse/openvsx/RegistryAPI.java"
+      ],
+      "how_searched": [
+        "websearch query: Open VSX Registry publish extension free official documentation API",
+        "read Open VSX wiki, Eclipse FAQ and RegistryAPI source content returned by search"
+      ],
+      "score": 55.0,
+      "found_at": "2026-12-18T06:48:59.842662+00:00"
     },
     {
       "name": "SmartNews (free publisher distribution via SmartFormat RSS)",
@@ -2381,6 +2508,26 @@
       ],
       "score": 54.0,
       "found_at": "2026-12-18T01:07:14.539509+00:00"
+    },
+    {
+      "name": "Mastodon",
+      "url": "https://docs.joinmastodon.org/methods/statuses/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Pick an instance matching your topic, register a free account (email confirmation; cannot be auto-created legitimately), register an OAuth app, get a token with write:statuses, POST /api/v1/statuses with visibility public and a link to your page plus relevant hashtags. Boost/reply from that account to enter federated timelines; set Idempotency-Key on retries.",
+      "rules_and_risks": "Public posts appear in search, trending and live feeds; quiet public/unlisted is hidden from search and explore. Default 500 characters. Each instance has its own rules and can suspend you; no mass-posting, no automation of signups, no spam.",
+      "why_it_works": "The API returns a Status with a public permalink, and public posts enter home feeds and are boostable; being part of the fediverse means one post can federate to other servers.",
+      "evidence": [
+        "https://docs.joinmastodon.org/methods/statuses/",
+        "https://docs.joinmastodon.org/user/posting/"
+      ],
+      "how_searched": [
+        "websearch query: Mastodon API documentation official free account 2026 publish posts",
+        "read docs.joinmastodon.org/methods/statuses/ and /user/posting/ content returned by search"
+      ],
+      "score": 53.3,
+      "found_at": "2026-12-18T06:48:44.199423+00:00"
     },
     {
       "name": "WebList (appli.st)",
@@ -2702,6 +2849,26 @@
       "found_at": "2026-11-27T00:46:31.605953+00:00"
     },
     {
+      "name": "Nostr",
+      "url": "https://github.com/nostr-protocol/nips/blob/master/01.md",
+      "kind": "platform",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "Generate a secp256k1 keypair (no signup), build a signed kind:1 event whose content contains your URL, and send [\"EVENT\", event] over a WebSocket to several public relays using the NIP-01 protocol; also publish kind:0 metadata pointing to your site. Clients such as Primal/Njump render the notes for readers.",
+      "rules_and_risks": "No account gate, but every relay sets its own policy and can reject or drop events; relays return OK true/false. Do not flood relays, impersonate keys, or use automation for fake identities.",
+      "why_it_works": "Identity is a keypair, not a permissioned account, and notes are portable across relays and clients; the spec explicitly defines publish and subscribe messages.",
+      "evidence": [
+        "https://github.com/nostr-protocol/nips/blob/master/01.md",
+        "https://github.com/nostr-protocol/nostr/blob/master/README.md"
+      ],
+      "how_searched": [
+        "websearch query: Nostr NIP-01 relays publish notes official docs no account",
+        "read nostr-protocol/nips 01.md and README content returned by search"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-18T06:48:44.890650+00:00"
+    },
+    {
       "name": "Apple Business Connect — claim your location on Apple Maps",
       "url": "https://businessconnect.apple.com/",
       "kind": "platform",
@@ -2810,6 +2977,26 @@
       "found_at": "2026-11-27T00:46:33.006609+00:00"
     },
     {
+      "name": "Google Dataset Search",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Add schema.org Dataset JSON-LD to each page describing a dataset: required name and description (50 to 5000 characters), recommended identifier, license, sameAs, and distribution.contentUrl for downloads. Validate with Rich Results Test, add a sitemap, and allow recrawling; Search Console sitemap submission is optional.",
+      "rules_and_risks": "Markup must describe a real dataset with genuine name/description, not generic marketing pages; textual properties are truncated at 5000 characters. Do not add misleading sameAs/identifier values; pages must not be blocked by robots.txt or login.",
+      "why_it_works": "Google states dataset discovery uses schema.org Dataset or DCAT markup from pages, and its Dataset Search provider guide says to add markup, verify, submit a sitemap and wait for recrawl. No account is required to publish the markup.",
+      "evidence": [
+        "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+        "https://datasetsearch.research.google.com/help"
+      ],
+      "how_searched": [
+        "websearch query: Google Dataset Search dataset markup official developer documentation submit dataset",
+        "read Google Search Central dataset docs and Dataset Search help content returned by search"
+      ],
+      "score": 46.7,
+      "found_at": "2026-12-18T06:48:49.102065+00:00"
+    },
+    {
       "name": "Connectively (HARO's successor — new facts on the free plan)",
       "url": "https://docs.connectively.us/en/articles/15233722-what-s-included-with-connectively-s-free-plan",
       "kind": "partnership",
@@ -2887,6 +3074,26 @@
       ],
       "score": 44.7,
       "found_at": "2026-12-18T01:07:22.684768+00:00"
+    },
+    {
+      "name": "Zenodo",
+      "url": "https://developers.zenodo.org/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Register a free Zenodo account, create a personal access token with deposit:write and deposit:actions, POST /api/deposit/depositions with metadata, upload files, add related identifiers/URLs to your site in the description, then POST /actions/publish to get a DataCite DOI.",
+      "rules_and_risks": "All API calls are authenticated HTTPS. Published depositions cannot be deleted. Open/embargoed access requires a license; metadata is CC0. Intended for research outputs, not generic promotional pages; no spam uploads.",
+      "why_it_works": "Publishing registers a DOI in DataCite and returns a public record_url, giving a persistent citable link that aggregators and scholars can find.",
+      "evidence": [
+        "https://developers.zenodo.org/",
+        "https://help.zenodo.org/docs/deposit/"
+      ],
+      "how_searched": [
+        "websearch query: Zenodo developers API free deposit DOI official documentation",
+        "read developers.zenodo.org and help.zenodo.org content returned by search"
+      ],
+      "score": 44.0,
+      "found_at": "2026-12-18T06:48:49.927715+00:00"
     },
     {
       "name": "NewsBreak Publisher",
@@ -3028,6 +3235,26 @@
       ],
       "score": 42.7,
       "found_at": "2026-11-29T18:18:02.516815+00:00"
+    },
+    {
+      "name": "PeerTube",
+      "url": "https://docs.joinpeertube.org/api/rest-getting-started",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Register on an instance, GET /api/v1/oauth-clients/local for client_id/secret, POST /api/v1/users/token for a bearer token, then POST /api/v1/videos/upload with name, channelId, tags and a description containing your URL; resumable upload is documented for large files and URL import is supported.",
+      "rules_and_risks": "Requires an activated account; upload filters can return 403, quotas return 413 with quota_reached. Instance-specific limits and rules apply. No spam, no automated account creation.",
+      "why_it_works": "Video pages federate between instances, and the API is free and documented with OAuth2, so one upload can be reachable across the network without ads or payment.",
+      "evidence": [
+        "https://docs.joinpeertube.org/api/rest-getting-started",
+        "https://docs.joinpeertube.org/api-rest-reference/api/video-upload.html"
+      ],
+      "how_searched": [
+        "websearch query: PeerTube API documentation upload video official",
+        "read PeerTube REST quick start and video-upload reference content returned by search"
+      ],
+      "score": 42.7,
+      "found_at": "2026-12-18T06:48:53.540398+00:00"
     },
     {
       "name": "Mastodon (fediverse, fully documented free API)",
@@ -3298,6 +3525,26 @@
       "found_at": "2026-10-07T04:19:39.269491+00:00"
     },
     {
+      "name": "Windows Package Manager (winget)",
+      "url": "https://learn.microsoft.com/en-us/windows/package-manager/package/repository",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Write a multi-file manifest, run winget validate and test in Windows Sandbox, fork github.com/microsoft/winget-pkgs, add manifests under manifests/letter/publisher/app/version, and open a PR against main; after validation and moderator review the app appears in the winget catalog.",
+      "rules_and_risks": "One package version per PR and manifest files only; installers must come from the publisher site, install silently and uninstall cleanly; multi-file schema with headers required. Microsoft's CLA bot must be satisfied and Microsoft can refuse any submission. No malware.",
+      "why_it_works": "Microsoft documents that a validated PR adds the app to the public-facing repository so it can be discovered by the winget client, giving high-intent install discovery.",
+      "evidence": [
+        "https://learn.microsoft.com/en-us/windows/package-manager/package/repository",
+        "https://github.com/microsoft/winget-pkgs/blob/master/doc/FirstContribution.md"
+      ],
+      "how_searched": [
+        "websearch query: winget-pkgs submit manifest GitHub PR official Microsoft docs 2026",
+        "read Microsoft Learn repository doc and winget-pkgs FirstContribution content returned by search"
+      ],
+      "score": 38.7,
+      "found_at": "2026-12-18T06:48:57.945935+00:00"
+    },
+    {
       "name": "Nostr NIP-23 long-form publishing",
       "url": "https://nostr.blog/study/nostr-long-form-content",
       "kind": "platform",
@@ -3365,6 +3612,26 @@
       ],
       "score": 37.3,
       "found_at": "2026-12-16T12:56:19.874160+00:00"
+    },
+    {
+      "name": "Flathub",
+      "url": "https://docs.flathub.org/docs/for-app-authors/submission",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Fork flathub/flathub with all branches, create a branch from new-pr, add the app-id.json/yml manifest and required metainfo, build with org.flatpak.Builder, run flatpak-builder-lint, and open a PR against the new-pr base branch; comment bot, build for a test build and respond to volunteer reviewers.",
+      "rules_and_risks": "GUI desktop apps only; console software, minimal scripts and simple web wrappers are rejected. License must permit redistribution, no network access during build, no source code or binaries in the PR. Spammy or heavily AI-generated PRs can be closed and lead to a ban. 2FA on GitHub required after approval.",
+      "why_it_works": "Flathub is the main Linux app distribution hub and documents a free, fully open GitHub submission process with permanent listing and a Publish step within 1 to 2 hours after merge.",
+      "evidence": [
+        "https://docs.flathub.org/docs/for-app-authors/submission",
+        "https://docs.flathub.org/docs/for-app-authors/requirements"
+      ],
+      "how_searched": [
+        "websearch query: Flathub submit app free official documentation GitHub pull request",
+        "read Flathub submission and requirements docs returned by search"
+      ],
+      "score": 37.3,
+      "found_at": "2026-12-18T06:48:58.370595+00:00"
     },
     {
       "name": "Wiby",
@@ -3502,26 +3769,6 @@
       ],
       "score": 35.3,
       "found_at": "2026-11-24T06:15:23.350836+00:00"
-    },
-    {
-      "name": "Uneed",
-      "url": "https://www.uneed.best/submit-a-tool",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Open the submission page; you can start without an account, then create one to save and manage the listing. Submit tagline, URL, and visuals, follow moderation, and choose the free waiting-line launch rather than paid skip options.",
-      "rules_and_risks": "Free queue can mean a long wait and the free launch depends on enough community upvotes to stay published. Do not solicit fake or purchased votes; paid fast-track options exist and cost money.",
-      "why_it_works": "Free product listing on a tool-discovery site gives a permanent page and a possible launch-day traffic bump; the free path is confirmed in independent directory coverage.",
-      "evidence": [
-        "https://www.uneed.best/submit-a-tool",
-        "https://thecleansite.com/software-directories/"
-      ],
-      "how_searched": [
-        "searched free launch directories",
-        "checked Uneed submission page and directory comparison coverage"
-      ],
-      "score": 34.7,
-      "found_at": "2026-12-16T12:56:20.903802+00:00"
     },
     {
       "name": "Micro.blog Discover",
@@ -4076,25 +4323,6 @@
       "found_at": "2026-10-16T13:02:17.848672+00:00"
     },
     {
-      "name": "Homebrew",
-      "url": "https://docs.brew.sh/Adding-Software-to-Homebrew",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Fork homebrew/core for open-source formulae or homebrew/cask for native macOS apps, run `brew create URL`, write and test the formula or cask, then open a pull request. A merged entry is installable with `brew install`.",
-      "rules_and_risks": "Homebrew has an acceptance policy; not every project qualifies. Formulae should build from source, while proprietary or binary-only apps belong in casks. PRs can be rejected for duplicates, poor build quality, or policy violations.",
-      "why_it_works": "Homebrew's docs describe accepting formulae and casks through pull requests, and a merged item becomes part of the package set that Homebrew users install from the command line.",
-      "evidence": [
-        "https://docs.brew.sh/Adding-Software-to-Homebrew"
-      ],
-      "how_searched": [
-        "web search: Homebrew add software formula cask official",
-        "fetched Homebrew adding-software docs"
-      ],
-      "score": 25.3,
-      "found_at": "2026-11-10T18:18:16.746057+00:00"
-    },
-    {
       "name": "Fanvaiy",
       "url": "https://fanvaiy.com",
       "kind": "feed",
@@ -4395,25 +4623,6 @@
       ],
       "score": 24.0,
       "found_at": "2026-10-18T18:34:11.288513+00:00"
-    },
-    {
-      "name": "Flathub",
-      "url": "https://docs.flathub.org/docs/for-app-authors/submission",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Build and test the app locally with Flatpak, run the Flathub linter, fork flathub/flathub, and open a pull request against the `new-pr` branch. Reply to reviewer comments; after approval a test build is started with `bot, build`.",
-      "rules_and_risks": "Submissions can be rejected at any stage or recalled after merge. Reviewers may close PRs that ignore the template, contain excessive AI-generated content, or waste reviewer time, and repeated spam can lead to a ban. Permissions must be explained.",
-      "why_it_works": "Flathub's docs say submissions are managed through GitHub pull requests and, once approved, are merged into a Flathub repository and published to the store, where Linux users install apps.",
-      "evidence": [
-        "https://docs.flathub.org/docs/for-app-authors/submission"
-      ],
-      "how_searched": [
-        "web search: Flathub app submission official docs",
-        "fetched Flathub submission docs"
-      ],
-      "score": 24.0,
-      "found_at": "2026-11-10T18:18:16.876341+00:00"
     },
     {
       "name": "SchemaStore.org catalog (JSON schema PR)",
@@ -5889,25 +6098,6 @@
       "found_at": "2026-10-10T00:17:39.481134+00:00"
     },
     {
-      "name": "Baidu Search Resource Platform",
-      "url": "https://ziyuan.baidu.com/college/articleinfo?id=3329",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Register a Baidu account, verify site ownership in Baidu Search Resource Platform, then submit URLs via manual submission, sitemap, or the free link-submission API. Keep content accessible to Baidu's crawler.",
-      "rules_and_risks": "Requires site verification and compliance with Chinese content/search regulations; submission quotas and API limits apply. Content must be relevant to Chinese-language users and legally permitted.",
-      "why_it_works": "Baidu is the dominant search engine in China, and the official platform provides free indexing-acceleration mechanisms.",
-      "evidence": [
-        "https://ziyuan.baidu.com/college/articleinfo?id=3329"
-      ],
-      "how_searched": [
-        "web search: Baidu search resource platform URL submission API",
-        "opened Baidu official submission documentation"
-      ],
-      "score": 18.0,
-      "found_at": "2026-12-05T18:11:12.327127+00:00"
-    },
-    {
       "name": "Webmention (IndieWeb standard)",
       "url": "https://indieweb.org/Webmention",
       "kind": "tactic",
@@ -5925,183 +6115,6 @@
       ],
       "score": 18.0,
       "found_at": "2026-12-16T12:56:19.929810+00:00"
-    },
-    {
-      "name": "Google Web Stories",
-      "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
-      "kind": "search",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Create a Web Story with a story editor or AMP, validate it is valid AMP, supply required metadata (publisher-logo-src, poster-portrait-src, title, publisher), make it self-canonical, link it from the site and add it to the sitemap, and follow Web Story content policies.",
-      "rules_and_risks": "Must be valid AMP, follow Web Story Content Policies, and not be blocked by robots.txt or noindex. Appears in Search across all regions; in Discover it is most likely in the United States, India, and Brazil.",
-      "why_it_works": "Another free Google surface beyond standard results: Web Stories can appear as a single Search result and as a Discover card, giving visual content an extra discovery path.",
-      "evidence": [
-        "https://developers.google.com/search/docs/appearance/enable-web-stories"
-      ],
-      "how_searched": [
-        "searched free Google search surface formats",
-        "verified Google Web Stories eligibility documentation"
-      ],
-      "score": 17.7,
-      "found_at": "2026-12-16T12:56:20.595128+00:00"
-    },
-    {
-      "name": "Telegram public channels",
-      "url": "https://telegram.org/faq",
-      "kind": "feed",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a free Telegram account, create a channel, set a public username so it gets a t.me/yourname web page, and post. Share the t.me link. Developers can use the free Bot API to publish programmatically.",
-      "rules_and_risks": "Account creation requires a phone number and manual verification — it cannot be automated. Public t.me pages are crawlable, but discovery is mostly driven by you sharing the link; large channels may show Telegram's own ads. Spam/illegal content is removed.",
-      "why_it_works": "Telegram has over a billion users and channels broadcast to unlimited audiences; a public t.me page can be indexed and shared widely at no cost.",
-      "evidence": [
-        "https://telegram.org/faq"
-      ],
-      "how_searched": [
-        "websearch: Telegram public channel free reach 2026",
-        "webfetch: Telegram official FAQ"
-      ],
-      "score": 17.7,
-      "found_at": "2026-11-13T00:30:56.892825+00:00"
-    },
-    {
-      "name": "Speaker Deck public slide decks",
-      "url": "https://speakerdeck.com/llms.txt",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Sign up free, export a presentation to PDF, upload it at /new, add a descriptive title and tags, then share the public deck URL and embed code from relevant site pages.",
-      "rules_and_risks": "Account required: yes; automatic account creation: no. Signup is free with no credit card, uploads are PDF-only, free accounts have a 150MB file limit, 10 decks per day and 100 decks total, and there is no official publishing API.",
-      "why_it_works": "Public decks are embeddable via oEmbed and are discoverable through categories, Atom feeds and a sitemap index.",
-      "evidence": [
-        "https://speakerdeck.com/llms.txt"
-      ],
-      "how_searched": [
-        "webfetch: opened official Speaker Deck llms.txt"
-      ],
-      "score": 17.7,
-      "found_at": "2026-11-30T00:41:12.142671+00:00"
-    },
-    {
-      "name": "Microsoft Edge Add-ons",
-      "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Register a free Microsoft Edge developer account through Partner Center using a Microsoft account, then submit an extension through the Edge Add-ons dashboard after building it.",
-      "rules_and_risks": "There is no registration fee. Individual verification is shorter; company accounts require business verification. Extensions must comply with store policies and pass review, and submissions are manual rather than via a free publishing API.",
-      "why_it_works": "The Edge Add-ons store gives an extension durable discovery to Edge users at zero registration cost.",
-      "evidence": [
-        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account"
-      ],
-      "how_searched": [
-        "web search: Microsoft Edge extension developer account fee",
-        "opened Microsoft Learn Edge publishing documentation"
-      ],
-      "score": 17.3,
-      "found_at": "2026-12-05T18:11:12.437030+00:00"
-    },
-    {
-      "name": "Lobsters: invite-tree link aggregator for computing topics",
-      "url": "https://lobste.rs/about",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Get an invite through the site's invite tree (ask in the community chat or find a member willing to vouch — accounts cannot be self-registered), then submit stories with accurate topical tags and participate in threads before ever submitting your own domain.",
-      "rules_and_risks": "The About page states new accounts cannot submit previously unseen domains for roughly 70 days, self-promotion should stay under about 25 percent of your activity, stories must be computing-related, and moderation is strict; invites must be earned, not farmed or bought, so automated signup is not an option.",
-      "why_it_works": "A small but high-signal technical audience: front-page stories bring qualified referral traffic, and links from long-lived Lobsters threads are the kind of editorial citations that other dev and tech blogs then pick up.",
-      "evidence": [
-        "https://lobste.rs/about"
-      ],
-      "how_searched": [
-        "webfetch: lobste.rs/about"
-      ],
-      "score": 17.3,
-      "found_at": "2026-10-07T04:19:39.697402+00:00"
-    },
-    {
-      "name": "Nostr free public relays",
-      "url": "https://nostr-relays.com/free-nostr-relays",
-      "kind": "community",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Generate a Nostr keypair in any client, publish notes to several free public relays such as nos.lol, relay.damus.io, or relay.primal.net, and publish a NIP-65 relay list so others can find you. No relay signup or payment is required.",
-      "rules_and_risks": "Free relays may prune old notes and some apply spam filters, proof-of-work, or web-of-trust rules. Writing to several relays protects against one dropping data. Relays cannot post as you, but all notes are public and signed by your key.",
-      "why_it_works": "The relay directory says these public relays accept notes from anyone with no payment and no NIP-42 authentication, and lists relays with thousands of users, giving direct access to the Nostr social graph.",
-      "evidence": [
-        "https://nostr-relays.com/free-nostr-relays"
-      ],
-      "how_searched": [
-        "web search: free Nostr relays no signup",
-        "fetched Nostr Relays free relay directory"
-      ],
-      "score": 17.3,
-      "found_at": "2026-11-10T18:18:19.941980+00:00"
-    },
-    {
-      "name": "Google Scholar author publication pages",
-      "url": "https://scholar.google.com/intl/en/scholar/inclusion.html",
-      "kind": "search",
-      "requires_account": {
-        "needed": false,
-        "automatic_creation": "not_applicable",
-        "details": "Inclusion is based on publicly crawlable author/institution pages and PDFs, not a Scholar account."
-      },
-      "official_free_api": {
-        "available": false,
-        "mechanism": "Open web inclusion guidance; no submission API relied on.",
-        "automatic_account_creation": "not_applicable"
-      },
-      "how_to_use": "If the site has genuine research output, upload each paper PDF to the site, create a clear publications page linking to those PDFs, and make the pages crawlable with stable metadata.",
-      "rules_and_risks": "Only applies to real papers; avoid misleading metadata, duplicate thin pages, or hosting material without rights.",
-      "why_it_works": "Google Scholar guidance says authors can make work visible by placing PDFs on their websites and linking from publications pages, which can bring highly qualified academic traffic to the site.",
-      "evidence": [
-        "https://scholar.google.com/intl/en/scholar/inclusion.html"
-      ],
-      "how_searched": [
-        "websearch: free academic discovery channels for websites 2026",
-        "webfetch: Google Scholar inclusion guidelines"
-      ],
-      "score": 17.0,
-      "found_at": "2026-11-24T06:15:23.388383+00:00"
-    },
-    {
-      "name": "itch.io",
-      "url": "https://itch.io/docs/creators/getting-indexed",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free account, upload your game/asset/tool, set visibility to Public, add a cover image and downloadable or playable files, and tag it accurately. Published projects appear in Search/Browse and Devlogs are indexed too.",
-      "rules_and_risks": "No cover image or empty/placeholder pages will not be indexed; new sellers' first paid project goes through a human review queue. Abusing tags, faking views, or circumventing indexing (alt accounts, deleting/recreating pages) can get you deindexed.",
-      "why_it_works": "itch.io is a large destination for indie games and tools; browse/tag pages and devlog email digests give free discovery to new creators.",
-      "evidence": [
-        "https://itch.io/docs/creators/getting-indexed"
-      ],
-      "how_searched": [
-        "websearch: itch.io free publishing indexing 2026",
-        "webfetch: itch.io getting indexed docs"
-      ],
-      "score": 16.7,
-      "found_at": "2026-11-13T00:30:57.162918+00:00"
-    },
-    {
-      "name": "LaunchFree.io 'The Runway' free launch listing",
-      "url": "https://launchfree.io/submit",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Fill the ~3-minute multi-step submission form (launch name, URL, tagline, category, 100+ char description, origin story, screenshots, your name/email/bio, optional socials) and pass the human-verification challenge. No account or card required; a human reviews within ~24h, you get a permanent listing page, a free dofollow backlink, and a feature in the Runway Radar newsletter.",
-      "rules_and_risks": "Every listing is manually reviewed; the site stresses legitimacy (real founders, real purpose), so fake/duplicate/low-effort launches are rejected. It is a young directory (claims ~2,495 launches), so reach per listing is modest. Terms require accurate info.",
-      "why_it_works": "Free, permanent, dofollow-indexed listing page plus a weekly newsletter feature and an auto-email confirmation — low effort for a durable backlink and discovery, with a stated commitment to keep the core listing free.",
-      "evidence": [
-        "https://launchfree.io/submit"
-      ],
-      "how_searched": [
-        "websearch: 'free startup launch directories 2026 submit your product no cost list'",
-        "opened https://launchfree.io/submit and read the form/rules"
-      ],
-      "score": 16.7,
-      "found_at": "2026-10-10T00:17:39.663371+00:00"
     }
   ]
 }

@@ -145,6 +145,27 @@
       "found_at": "2026-12-16T21:53:40.155058+00:00"
     },
     {
+      "name": "Daybook Photo-Book Layout Studio",
+      "field": "consumer print commerce / AI design",
+      "summary": "A free browser flow that imports phone photos, clusters them by date and place, auto-lays out a gift-ready photo book, and hands off to print without an app install.",
+      "why_now": "Tangible did $13,563 in 30 days and $16,298 all-time by Dec 18, 2026; ODDIG saw +98.4% 30-day growth and a $5,899 November versus $215 in October; photobook has 27,000 average monthly US searches, 320,000 worldwide, a 42,000 December peak, and a commercial $4.77 CPC.",
+      "monetization": "Free layout preview, print margin, premium covers, express shipping, photo-tool affiliate revenue.",
+      "evidence": [
+        "https://trustmrr.com/startup/tangible",
+        "https://oddig.com/reports/tangible-revenue-teardown",
+        "https://www.kwstrends.com/keywords/us/photobook",
+        "https://trustmrr.com/newsletter/a-voyage-planner-grew-1-098-and-made-11k"
+      ],
+      "how_searched": [
+        "verified revenue database",
+        "independent revenue teardown",
+        "keyword demand report",
+        "revenue newsletter"
+      ],
+      "score": 88.0,
+      "found_at": "2026-12-18T06:42:22.658383+00:00"
+    },
+    {
       "name": "GaugeFit Pattern Printer",
       "field": "crochet, knitting and sewing pattern utilities",
       "summary": "A free web tool that turns a maker's swatch gauge and body measurements into a printable crochet/sewing pattern with row counts, increases, decreases, a test square and tiled PDF output.",
@@ -393,6 +414,25 @@
       ],
       "score": 84.0,
       "found_at": "2026-12-17T16:55:17.470104+00:00"
+    },
+    {
+      "name": "Existing-Footage Reskin Studio",
+      "field": "AI video editing / marketing creatives",
+      "summary": "A web tool that takes a short uploaded clip and plain-language edits to swap products, outfits, backgrounds, and styles while preserving motion, framing, duration, and audio; free low-res preview, paid HD export.",
+      "why_now": "Aisma Lab had $11,950 in 30-day revenue, $17,282 all-time, and 118 active subscriptions by Dec 18, 2026; Clueso AI ranked first on the Dec 17 Product Hunt day with 264 upvotes; Exploding Topics puts AI Video Generator search growth at 6,400%.",
+      "monetization": "Credit packs, weekly plans, 720p and 1080p credit tiers, team seats, branded presets.",
+      "evidence": [
+        "https://trustmrr.com/startup/aisma-lab",
+        "https://hunted.space/product-hunt-launch-history/2026/December",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "verified revenue database",
+        "launch leaderboard",
+        "trend research"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-18T06:42:23.089002+00:00"
     },
     {
       "name": "Free browser habit tracker (New Year reset)",
@@ -744,6 +784,25 @@
       "found_at": "2026-12-18T00:48:03.416721+00:00"
     },
     {
+      "name": "AI-Answer Fixed-Panel Drift Monitor",
+      "field": "AI search visibility / local B2B SaaS",
+      "summary": "A free dashboard that tracks a fixed set of buyer questions across ChatGPT and Google AI answers each month, shows mention and source drift, and suggests concrete page fixes; kept distinct from broad AEO tools by the fixed-panel reporting workflow.",
+      "why_now": "Frontshelf was reported at a $10,000/month pace in 10 days and charges $2,500/month for three months for 50 monthly questions; Wellows 2.0 ranked first on the Dec 2 Product Hunt day; Answer Engine Optimization has 5,400% five-year search growth and exploding status despite overlap with already-known AEO ideas.",
+      "monetization": "Free 10-question monthly score, paid fixed panels, drift alerts, client-ready reports, competitor panels.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/a-founder-helps-businesses-get-mentioned-by-chatgpt-he-says-he-hit-10k-a-month-in-10-days-ddJhoq3oNO8reu9vHWrx",
+        "https://hunted.space/product-hunt-launch-history/2026/December",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "indie founder revenue reporting",
+        "launch leaderboard",
+        "trend research"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-18T06:42:23.879260+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -990,6 +1049,25 @@
       "found_at": "2026-12-16T01:20:37.768011+00:00"
     },
     {
+      "name": "PassageEstimate Marine Voyage Planner",
+      "field": "maritime SaaS / route calculators",
+      "summary": "A free calculator that takes two ports and returns distance, ETA, canal and strait transits, piracy zones, and emission-control zones; paid exports are planning estimates only, not navigation.",
+      "why_now": "Naviboss had $10,935 in 30-day revenue, $13,080 all-time, 145 active subscriptions, and $1,004 MRR by Dec 18, 2026; its weekly report showed $11,220 and 1,098% growth; MRR Wars shows an estimated 80% 30-day profit margin.",
+      "monetization": "Free basic route estimate, paid ECDIS-style export files, route alerts, fleet workspaces,broker/agency reports.",
+      "evidence": [
+        "https://trustmrr.com/startup/naviboss",
+        "https://trustmrr.com/newsletter/a-voyage-planner-grew-1-098-and-made-11k",
+        "https://mrrwars.com/startup/naviboss"
+      ],
+      "how_searched": [
+        "verified revenue database",
+        "revenue newsletter",
+        "SaaS metrics aggregator"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-18T06:42:24.847277+00:00"
+    },
+    {
       "name": "Boat (agent cloud computers)",
       "field": "Developer infrastructure / AI agents",
       "summary": "Rents full Ubuntu VMs (SSH, Docker, desktop, persistent disk) to AI agents by the second at $0.036/hr, ~9-13x cheaper than E2B/Daytona/Modal.",
@@ -1155,6 +1233,25 @@
       ],
       "score": 76.0,
       "found_at": "2026-12-18T00:48:07.258350+00:00"
+    },
+    {
+      "name": "GBP Recovery And Citation Resilience Desk",
+      "field": "local SEO / small-business operations",
+      "summary": "A free checker that diagnoses Google Business Profile access, verification, suspension, and citation risks and produces a plain-language recovery checklist plus backup-directory map, without guarantees or bypass tactics.",
+      "why_now": "KeywordProbe analysis found 92,000+ monthly GBP-related searches, including 20,640 verification-problem and 4,110 suspension/appeal searches; GBP Sherpa found 31.6% of 7,879 September 2026 GBP forum threads were suspension-related; Local SEO Bot had $9,927 MRR and 68 active subscriptions.",
+      "monetization": "Free diagnostic, paid audit pack, citation consistency monitoring, recovery timeline tracker, agency white-label reports.",
+      "evidence": [
+        "https://business.theeveningleader.com/theeveningleader/article/abnewswire-2026-1-16-search-query-data-reveals-local-businesses-losing-faith-in-google-business-profile",
+        "https://gbpsherpa.com/reports/gbp-suspension-analysis",
+        "https://trustmrr.com/startup/local-seo-bot"
+      ],
+      "how_searched": [
+        "keyword demand analysis",
+        "forum/thread data analysis",
+        "verified revenue database"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-18T06:42:25.783002+00:00"
     },
     {
       "name": "Hub (parallel AI coding session dispatcher)",
@@ -1591,6 +1688,25 @@
       "found_at": "2026-12-18T00:48:11.955674+00:00"
     },
     {
+      "name": "Deadline-First Freelancer Document Prep Pack",
+      "field": "finance workflow / freelancer tools",
+      "summary": "A free web organizer that turns receipts, invoices, and mileage into an accountant-ready export and deadline checklist; it avoids filing, legal advice, and regulated tax submission.",
+      "why_now": "TAXX reached $316,010 in 30-day revenue by Dec 14, 2026 after a $47,889 weekly jump; its product page later showed $349k last-30-day revenue, $233k in November, and $621k in December 2025 around a Dec 31 filing deadline; Buildin30 described it as Stripe-verified at $96K/month and top 11% of 2,819 businesses.",
+      "monetization": "Free document checklist, paid export pack, deadline reminders, accountant handoff folder, recurring quarterly organizer.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "https://www.indiehackers.com/product/taxx",
+        "https://buildin30.com/en/fikirler/taxx-lu"
+      ],
+      "how_searched": [
+        "indie revenue weekly analysis",
+        "verified product revenue page",
+        "revenue aggregator"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-18T06:42:26.263842+00:00"
+    },
+    {
       "name": "PlayRoute Guaranteed Plays",
       "field": "indie browser-game discovery",
       "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
@@ -1998,6 +2114,25 @@
       "found_at": "2026-12-18T00:48:16.164657+00:00"
     },
     {
+      "name": "Dayline Visual Planner Canvas",
+      "field": "productivity / neurodivergent planning",
+      "summary": "A free browser visual daily timeline that combines calendar blocks, tasks, notes, and recurring templates with clean export; positioned as a timeline planner rather than a habit tracker.",
+      "why_now": "Woday did $39,267 in 30-day revenue with 694% growth in the Dec 14 weekly report; Tiimo saw about 68x downloads and 66% ARR growth in two months, with roughly 55% of users identifying as neurodivergent; Indie Hackers highlighted the hidden risk of annual cohorts that cancel on day one but still count toward ARR.",
+      "monetization": "Free daily canvas, paid cloud sync, calendar imports, template library, export and printable planning packs.",
+      "evidence": [
+        "https://trustmrr.com/newsletter/a-voyage-planner-grew-1-098-and-made-11k",
+        "https://www.revenuecat.com/blog/growth/tiimo-app-of-the-year",
+        "https://www.indiehackers.com/post/numbers/a-planner-app-s-arr-jumped-66-in-two-months-now-comes-the-scary-math-of-renewals-oECq5gFG7YGNvrPjD6pL"
+      ],
+      "how_searched": [
+        "revenue newsletter",
+        "app-store growth case study",
+        "indie product analysis"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-18T06:42:26.983011+00:00"
+    },
+    {
       "name": "Renovation Floor Plan Studio",
       "field": "home design",
       "summary": "Free browser tool for generating editable 2D floor plans from room descriptions, converting sketches to clean layouts, previewing simple 3D massing, and exporting DXF/PDF renovation packs.",
@@ -2252,6 +2387,25 @@
       ],
       "score": 67.0,
       "found_at": "2026-12-18T00:48:19.573156+00:00"
+    },
+    {
+      "name": "Feed Rules Ad Creative Refresher",
+      "field": "ecommerce marketing operations",
+      "summary": "A free catalog-feed template tool that generates product-aware creatives and discount badges with rules for sale dates and product groups; bulk cross-channel sync is the paid layer.",
+      "why_now": "G-MOS ranked first on the Dec 16 Product Hunt day with 373 upvotes in the Hunted calendar; Hooked was listed at $6.8k 30-day revenue; Adspirer showed $54,684 MRR and 742 active subscriptions, though its Stripe data was last updated Jun 29, 2026.",
+      "monetization": "Free single-SKU template, paid bulk feed rules, scheduled refresh, channel exports, agency workspaces.",
+      "evidence": [
+        "https://hunted.space/product-hunt-launch-history/2026/December",
+        "https://trustmrr.com/newsletter/a-voyage-planner-grew-1-098-and-made-11k",
+        "https://trustmrr.com/startup/adspirer"
+      ],
+      "how_searched": [
+        "launch leaderboard",
+        "revenue newsletter",
+        "verified revenue database"
+      ],
+      "score": 67.0,
+      "found_at": "2026-12-18T06:42:27.343419+00:00"
     },
     {
       "name": "Logo Package Express (logo export automation)",
