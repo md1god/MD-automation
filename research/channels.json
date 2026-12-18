@@ -1222,6 +1222,28 @@
       "found_at": "2026-12-18T06:48:45.328153+00:00"
     },
     {
+      "name": "Flipboard Magazines and publisher program",
+      "url": "https://about.flipboard.com/forpublishers/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a free Flipboard profile and a Magazine; add stories from your site with the bookmarklet or populate a Magazine from an RSS feed. For publisher distribution, apply through Flipboard's publisher program and follow the RSS guidelines.",
+      "rules_and_risks": "Publisher approval is editorial; RSS feeds must follow Flipboard guidelines, and spam or duplicated content should be avoided. A free account exists, but publisher features and approval are not guaranteed and can vary by region. The account must be created manually.",
+      "why_it_works": "Magazines can be followed by readers and shared across Flipboard's federated ecosystem; Flipboard says it drives traffic back to publishers, and its 2026 publisher/social-web expansion broadens distribution.",
+      "evidence": [
+        "https://publisherinabox.com/flipboard-for-publishers-2026",
+        "https://flipboard.helpshift.com/hc/en/1-flipboard/faq/638-what-is-flipboard/?l=en&p=ios&s=rss-publishing",
+        "https://about.flipboard.com/forpublishers/",
+        "https://about.flipboard.com/rss-guidelines/"
+      ],
+      "how_searched": [
+        "searched for Flipboard publisher submission and RSS guidelines",
+        "fetched Flipboard publisher pages, RSS help page, and 2026 publisher overview"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-18T19:15:51.835953+00:00"
+    },
+    {
       "name": "Medium (free publishing + import tool with canonical links)",
       "url": "https://help.medium.com/hc/en-us/articles/214550207-Importing-a-post-to-Medium",
       "kind": "platform",
@@ -1326,6 +1348,28 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-18T06:48:46.816950+00:00"
+    },
+    {
+      "name": "Mastodon API with tags.pub hashtag relay",
+      "url": "https://docs.joinmastodon.org/methods/statuses/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Mastodon account on a server that allows your use, obtain an app token with the write:statuses scope, and POST statuses to /api/v1/statuses. Follow @tag@tags.pub and use relevant public hashtags; if you run a server, opt it in to tags.pub's hashtag relay.",
+      "rules_and_risks": "Respect instance rules and rate limits. The API requires a manually created account and app token. tags.pub boosts only public tagged posts, never followers-only posts or DMs, and requires either follow-back or server opt-in; edits and deletes propagate, and #NoTagsPub opts out. Do not mass-tag or spam.",
+      "why_it_works": "An open API supports automated and scheduled posting, while tags.pub is a nonprofit hashtag server that relays public posts network-wide for discovery beyond your own followers.",
+      "evidence": [
+        "https://docs.joinmastodon.org/methods/statuses/",
+        "https://tags.pub/",
+        "https://docs.joinmastodon.org/user/discoverability/",
+        "https://docs.joinmastodon.org/admin/relays/"
+      ],
+      "how_searched": [
+        "searched Mastodon status posting API and hashtag relay options",
+        "fetched Mastodon API docs, tags.pub, discoverability docs, and relay docs"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-18T19:15:52.294524+00:00"
     },
     {
       "name": "Visual Studio Code Marketplace",
@@ -2409,6 +2453,26 @@
       "found_at": "2026-12-18T06:48:59.842662+00:00"
     },
     {
+      "name": "Kagi Small Web",
+      "url": "https://github.com/kagisearch/smallweb/",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Open a pull request on GitHub adding your personal blog; include two other not-yet-listed sites in the same commit; keep the submission sorted and follow the Small Web inclusion rules. Readers can browse Small Web through Kagi's dedicated surfaces and browser/mobile apps.",
+      "rules_and_risks": "Personal blogs only; English only; a recent post within 12 months; no ads or undisclosed affiliate links; no popups or newsletter/cookie overlays; no auto-generated or LLM content. YouTube channels need fewer than 100k subscribers and at most two posts per week. Curators can reject submissions, and the GitHub account must be created manually.",
+      "why_it_works": "Human-curated index with dedicated Kagi search surfacing plus browser and mobile apps; small personal sites get discovery without competing in general web rankings.",
+      "evidence": [
+        "https://github.com/kagisearch/smallweb/",
+        "https://blog.kagi.com/small-web-updates"
+      ],
+      "how_searched": [
+        "searched for Kagi Small Web submission rules",
+        "fetched the GitHub repository and Kagi blog announcement"
+      ],
+      "score": 54.7,
+      "found_at": "2026-12-18T19:15:50.580950+00:00"
+    },
+    {
       "name": "SmartNews (free publisher distribution via SmartFormat RSS)",
       "url": "https://about.smartnews.com/en/press/publishers.html",
       "kind": "feed",
@@ -3257,6 +3321,26 @@
       "found_at": "2026-12-18T06:48:53.540398+00:00"
     },
     {
+      "name": "Nostr relay list protocol (NIP-65)",
+      "url": "https://github.com/nostr-protocol/nips/blob/master/65.md",
+      "kind": "platform",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "Generate a Nostr keypair locally in a Nostr client, publish a kind 10002 relay list with read/write markers via NIP-65, and post from the client to roughly 3–6 relays that accept your content.",
+      "rules_and_risks": "No signup is required, but the keypair is the sole credential and cannot be recovered if lost. Relays can rate-limit, reject, block, or charge for access; popular relays nostr.wine and eden.nostr.land require paid membership. Avoid spraying duplicate spam across many relays.",
+      "why_it_works": "An open, gatekeeper-free protocol; the outgoing relay-list model helps clients discover where to find your notes, and multiple relays provide resilient distribution.",
+      "evidence": [
+        "https://github.com/nostr-protocol/nips/blob/master/65.md",
+        "https://nostr-tools.com/nostr-relays"
+      ],
+      "how_searched": [
+        "searched Nostr relay discovery and NIP-65 rules",
+        "fetched NIP-65 specification and 2026 relay list guide"
+      ],
+      "score": 42.7,
+      "found_at": "2026-12-18T19:15:52.840985+00:00"
+    },
+    {
       "name": "Mastodon (fediverse, fully documented free API)",
       "url": "https://docs.joinmastodon.org/methods/statuses/",
       "kind": "community",
@@ -3477,6 +3561,27 @@
       "found_at": "2026-12-16T12:56:18.459928+00:00"
     },
     {
+      "name": "PRLog and openPR free press release hosting",
+      "url": "https://www.prlog.org/",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create an account and submit a genuine news release to PRLog's free tier. Alternatively, use openPR's free submission with a plain-text body of at least 1,700 characters, at most five links, full company postal address and contact details, and at most one free release per 30 days; add an image if available.",
+      "rules_and_risks": "PRLog's free page includes a hosted release, PDF, location/industry/tag listings, video, body links, and RSS feeds. openPR rejects free email domains such as Gmail, spam, duplicates, automated submissions, adult or pill/supplement content, and intellectual-property violations. An Essentras audit dated 2026-11-04 found 15 of 35 sites still offered free publishing, but all were self-hosted pages and none distributed to newsrooms; expect limits, ads, and nofollow links. Accounts must be created manually.",
+      "why_it_works": "A free hosted release can be indexed and syndicated through RSS and search feeds, giving a new site an official announcement page with links and basic distribution.",
+      "evidence": [
+        "https://www.prlog.org/",
+        "https://www.openpr.com/news/submit.html",
+        "https://essentras.com/free-press-release-distribution"
+      ],
+      "how_searched": [
+        "searched for free press release distribution sites with self-submission",
+        "fetched PRLog, openPR submission rules, and a 2026 free-PR-site audit"
+      ],
+      "score": 40.0,
+      "found_at": "2026-12-18T19:15:57.091599+00:00"
+    },
+    {
       "name": "Apple Business / Apple Business Connect local listing",
       "url": "https://support.apple.com/guide/business/sign-up-and-verify-your-organization-axm402206497/web",
       "kind": "directory",
@@ -3634,23 +3739,24 @@
       "found_at": "2026-12-18T06:48:58.370595+00:00"
     },
     {
-      "name": "Wiby",
-      "url": "https://wiby.me/",
-      "kind": "search",
+      "name": "ooh.directory",
+      "url": "https://ooh.directory/suggest/",
+      "kind": "directory",
       "requires_account": false,
       "official_free_api": false,
-      "how_to_use": "Go to wiby.me/submit/ and submit a single page URL. No account required. Pages must be simple HTML, non-commercial, light on scripts/CSS for cosmetic effect; no intrusive ads; no portal-only pages. Only the submitted page is usually crawled.",
-      "rules_and_risks": "Commercial sites, heavy-JS/SPA pages, intrusive ads, and multi-page bulk submissions from one person are rejected or ignored. Angelfire/Tripod pages no longer grandfathered due to ad intrusiveness.",
-      "why_it_works": "Dedicated index of the classic, hobbyist, text-first web — the exact kind of personal site Google stopped surfacing. Small but real audience of indie-web enthusiasts; free permanent inclusion with zero friction.",
+      "how_to_use": "Submit the blog's front-page URL, optionally choose a category, and complete the CAPTCHA; wait for human review before expecting a listing.",
+      "rules_and_risks": "The suggestion form asks for the blog's front-page URL rather than a feed. CAPTCHA is required, review is slow because of submission volume, and acceptance is not guaranteed. No account is needed.",
+      "why_it_works": "A human-curated directory of roughly 2,390 blogs organized by category, giving independent blogs exposure to readers browsing those categories.",
       "evidence": [
-        "https://www.wiby.me/submit/",
-        "https://wiby.me/"
+        "https://ooh.directory/suggest/",
+        "https://ooh.directory/"
       ],
       "how_searched": [
-        "searched Wiby and Marginalia as independent search engines; opened Wiby submit page directly"
+        "searched for free blog directories accepting suggestions",
+        "fetched the ooh.directory homepage and suggestion page"
       ],
-      "score": 36.7,
-      "found_at": "2026-10-20T00:48:33.372356+00:00"
+      "score": 37.3,
+      "found_at": "2026-12-18T19:15:54.037607+00:00"
     },
     {
       "name": "Slack Marketplace app submission",
@@ -3721,6 +3827,26 @@
       ],
       "score": 36.0,
       "found_at": "2026-10-09T06:45:27.909409+00:00"
+    },
+    {
+      "name": "HN Personal Websites Directory (HNPWD)",
+      "url": "https://hnpwd.github.io/",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Submit a GitHub pull request to hnpwd/hnpwd adding your site to pwd.lisp in alphabetical order with a trailing slash and a short third-person bio; verify the current README guidelines before submitting.",
+      "rules_and_risks": "Rules surfaced for the list include English-only personal sites, no company or community sites, no Medium/Substack/Blogspot-hosted blogs, no AI-generated content or AI blogspam, and a preference for five or more original articles. Bios must be third-person and under 80 characters. A GitHub account must be created manually, and the fetched README content was partly truncated, so confirm exact wording first.",
+      "why_it_works": "A curated directory of 162 personal websites plus an OPML list, exposing sites to directory visitors and OPML subscribers.",
+      "evidence": [
+        "https://hnpwd.github.io/",
+        "https://github.com/hnpwd/hnpwd"
+      ],
+      "how_searched": [
+        "searched for curated personal website directories",
+        "fetched HNPWD and its GitHub repository"
+      ],
+      "score": 36.0,
+      "found_at": "2026-12-18T19:15:54.584392+00:00"
     },
     {
       "name": "Zenodo research/dataset/software deposits (DOI + OpenAIRE/DataCite/OAI-PMH reach)",
@@ -3868,6 +3994,26 @@
       "found_at": "2026-10-24T18:20:11.566773+00:00"
     },
     {
+      "name": "Fazier",
+      "url": "https://fazier.com/submit",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create an account, submit your product or site on the free Basic plan, place the required backlink on your homepage or footer, and wait up to 30 days for review; featured homepage placement is possible if selected.",
+      "rules_and_risks": "The free listing requires a backlink. Paid tiers are Lite $29/$39, Premium $49/$69, and Super $99/$139. Review can take up to 30 days, selection for featuring is not guaranteed, and the account must be created manually.",
+      "why_it_works": "A startup directory with a free launch option and possible homepage feature, which can send early-adopter traffic to a new site.",
+      "evidence": [
+        "https://fazier.com/submit",
+        "https://gtmchik.com/blog/betalist-vs-microlaunch-vs-fazier"
+      ],
+      "how_searched": [
+        "searched for free startup directories and submission requirements",
+        "fetched Fazier's submit page and a 2026 comparison of launch directories"
+      ],
+      "score": 30.7,
+      "found_at": "2026-12-18T19:15:55.355601+00:00"
+    },
+    {
       "name": "Eventbrite free events (free event pages that rank in search)",
       "url": "https://www.eventbrite.com/organizer/pricing/",
       "kind": "partnership",
@@ -3904,6 +4050,26 @@
       ],
       "score": 30.0,
       "found_at": "2026-10-16T13:02:16.638357+00:00"
+    },
+    {
+      "name": "SearchMySite",
+      "url": "https://searchmysite.net/pages/website-search-tool/",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create an account, add your site at /admin/add/, and verify ownership by file upload or DNS TXT record. Use the one-month free Full listing trial and then the free Basic listing if your site is a personal site eligible for it.",
+      "rules_and_risks": "The free Full listing trial lasts one month; afterward eligible personal sites can remain on a free Basic listing. A Full listing costs £12 per year. Ownership verification is required, and public search inclusion is intended for personal websites only. The account must be created manually; verify current terms before submitting because policies can change.",
+      "why_it_works": "An independent search engine focused on personal websites, providing another discovery surface outside major search engines.",
+      "evidence": [
+        "https://searchmysite.net/pages/website-search-tool/",
+        "https://searchmysite.net/"
+      ],
+      "how_searched": [
+        "searched for independent search engines accepting personal site submissions",
+        "fetched SearchMySite's homepage and website-search-tool page"
+      ],
+      "score": 30.0,
+      "found_at": "2026-12-18T19:15:56.034877+00:00"
     },
     {
       "name": "Apple Business Connect",
@@ -4039,24 +4205,24 @@
       "found_at": "2026-10-11T19:02:38.298118+00:00"
     },
     {
-      "name": "ooh.directory",
-      "url": "https://ooh.directory/suggest/",
-      "kind": "directory",
+      "name": "WebSub",
+      "url": "https://www.w3.org/TR/websub/",
+      "kind": "tactic",
       "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Submit the blog's front-page URL through the suggestion form, choose a category, and provide author/country details. This is a free suggestion form, not a guaranteed listing.",
-      "rules_and_risks": "The site requires an RSS or Atom feed, accepts only English-language blogs at present, prefers recently updated blogs, and explicitly calls entries 'suggestions' rather than submissions. Review is manual and can take a long time; newsletters are excluded.",
-      "why_it_works": "ooh.directory is a curated directory of independent blogs, so inclusion can expose a site to readers specifically seeking personal and small-web content.",
+      "official_free_api": true,
+      "how_to_use": "Advertise feed discovery through Link headers or link elements with rel=hub and rel=self, then after each update send a form-encoded POST to the hub with hub.mode=publish and hub.url set to the exact feed URL.",
+      "rules_and_risks": "W3C Recommendation dated 02 June 2026. Multiple hubs are allowed, and the hub must verify publisher intent. A wrong rel=self URL causes failures. It benefits existing subscribers and aggregators but is not itself a discovery directory. No account is required.",
+      "why_it_works": "A standard publish-subscribe mechanism that pushes feed updates to subscribers and aggregators with less polling lag.",
       "evidence": [
-        "https://ooh.directory/suggest/",
-        "https://ooh.directory/about/faq/"
+        "https://www.w3.org/TR/websub/",
+        "https://indieweb.org/How_to_publish_and_consume_WebSub"
       ],
       "how_searched": [
-        "web search: ooh.directory suggest blog",
-        "opened ooh.directory suggestion page and FAQ"
+        "searched for open feed publishing protocols",
+        "fetched the W3C WebSub recommendation and IndieWeb implementation guide"
       ],
       "score": 28.0,
-      "found_at": "2026-12-05T18:11:13.804840+00:00"
+      "found_at": "2026-12-18T19:15:56.474348+00:00"
     },
     {
       "name": "Substack Recommendations Network",
@@ -5019,24 +5185,6 @@
       "found_at": "2026-10-16T13:02:18.990077+00:00"
     },
     {
-      "name": "Curlie",
-      "url": "https://curlie.org",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Browse to relevant category, click 'Suggest a site' icon (when category open for suggestions), fill form. Or report issues on existing listings. Volunteer editors review. No account needed to suggest.",
-      "rules_and_risks": "Human-edited, volunteer-run. Review timeline varies. Successor to DMOZ/ODP (100% free since 2017). Dofollow links from trusted, aged directory. No guarantee of acceptance.",
-      "why_it_works": "Largest human-edited web directory. Dofollow backlink from high-trust source. Categories for every niche. Listing signals quality to search engines. Still active with volunteer editors.",
-      "evidence": [
-        "https://www.curlie.org/about.html"
-      ],
-      "how_searched": [
-        "websearch for 'open web directory independent sites submission free 2024 2025'"
-      ],
-      "score": 22.7,
-      "found_at": "2026-10-18T18:34:13.285599+00:00"
-    },
-    {
       "name": "Unsplash",
       "url": "https://help.unsplash.com/en/articles/2610243-upload-a-photo-to-unsplash",
       "kind": "platform",
@@ -5760,25 +5908,6 @@
       "found_at": "2026-11-10T18:18:19.082694+00:00"
     },
     {
-      "name": "Figma Community",
-      "url": "https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free Figma account, publish an original design file, plugin, or widget to the Figma Community, and tag it clearly so designers can find it through Community search and profiles.",
-      "rules_and_risks": "Publishing is done through the Figma UI, not a free public submission API. Content must be original and comply with Community guidelines; plugins/widgets may be reviewed. Do not republish others' work.",
-      "why_it_works": "Figma Community is a large design audience with search and profile discovery, and free resources can attract durable referral traffic.",
-      "evidence": [
-        "https://help.figma.com/hc/en-us/articles/360040035974-Publish-files-to-the-Figma-Community"
-      ],
-      "how_searched": [
-        "web search: publish to Figma Community free",
-        "opened Figma official publish help article"
-      ],
-      "score": 20.0,
-      "found_at": "2026-12-05T18:11:11.026486+00:00"
-    },
-    {
       "name": "Yandex Webmaster (search reach in RU/CIS)",
       "url": "https://webmaster.yandex.com/welcome/",
       "kind": "search",
@@ -5929,25 +6058,6 @@
       "found_at": "2026-12-05T18:11:11.047990+00:00"
     },
     {
-      "name": "Kagi Small Web",
-      "url": "https://github.com/kagisearch/smallweb",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Open a pull request to add your blog's RSS/Atom feed to smallweb.txt. Rules require you to also add at least 2 other non-owned sites not yet in the list in the same commit. Approved feeds surface in Kagi search and the Small Web RSS feed.",
-      "rules_and_risks": "Strict eligibility: English only, personal (single-author) blog, a post newer than 12 months, no ads/undisclosed affiliate links, no popups, no LLM-generated/spam content; multi-author and commercial blogs are rejected. A GitHub account is required.",
-      "why_it_works": "Kagi deliberately boosts small, human-written sites in its search results and RSS feed, giving personal blogs visibility they would not get from mainstream engines.",
-      "evidence": [
-        "https://github.com/kagisearch/smallweb"
-      ],
-      "how_searched": [
-        "websearch: Kagi Small Web submit blog 2026",
-        "webfetch: kagisearch/smallweb GitHub repository"
-      ],
-      "score": 18.3,
-      "found_at": "2026-11-13T00:30:56.503205+00:00"
-    },
-    {
       "name": "Crunchbase free company profile",
       "url": "https://support.crunchbase.com/hc/en-us/articles/115011823988-How-do-I-create-a-Crunchbase-profile",
       "kind": "directory",
@@ -6021,100 +6131,6 @@
       ],
       "score": 18.3,
       "found_at": "2026-10-18T18:34:29.106361+00:00"
-    },
-    {
-      "name": "Quire50",
-      "url": "https://alias-ij.xyz",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Open submit page, enter URL, choose 1 of 22 sections (drawers). Description auto-filled from site if blank. Free, human-reviewed. Corrections via re-submission with note. No fee ever.",
-      "rules_and_risks": "Every submission read by a person before filing. Periodic re-checks remove dead sites. 120k+ cards across 22 sections. Commercial and independent sites both accepted if clear purpose.",
-      "why_it_works": "Hand-filed catalogue (not algorithmic). Organized by semantic sections — related sites sit together. Human curation = trust signal. No fees, no premium tiers. Living reference, not a link farm.",
-      "evidence": [
-        "https://alias-ij.xyz/"
-      ],
-      "how_searched": [
-        "websearch for 'open web directory independent sites submission free 2024 2025'"
-      ],
-      "score": 18.3,
-      "found_at": "2026-10-18T18:34:31.387338+00:00"
-    },
-    {
-      "name": "Lobsters (invite-only computing community)",
-      "url": "https://lobste.rs/",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Get to know the community (chat/profile) and request an invite from a recognized user; after the 70-day new-user period and with a real history, submit on-topic stories occasionally. When you share your own work, make it a minority of your activity (<~1/4), write a factual title/tag it well, and engage in comments.",
-      "rules_and_risks": "Invite required; new users cannot self-promote. Off-topic, promotional, or brigading behavior is poorly received and can lead to flags/bans. No official posting API for promotion; do not automate submissions/comments.",
-      "why_it_works": "Highly relevant, high-signal developer audience; a genuinely useful technical writeup can bring real visits and feedback, but only when it fits strict topicality and self-promo limits.",
-      "evidence": [
-        "https://lobste.rs/about"
-      ],
-      "how_searched": [
-        "searched for niche high-signal communities with clear rules",
-        "opened Lobsters about page and verified invitation tree, new-user/self-promo limits, tagging and flagging rules"
-      ],
-      "score": 18.3,
-      "found_at": "2026-12-06T00:14:11.823717+00:00"
-    },
-    {
-      "name": "Wiby submit — indie search engine for simple web pages",
-      "url": "https://wiby.me/submit/",
-      "kind": "search",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Open wiby.me/submit/, enter your page URL, choose the worksafe flag, solve the image CAPTCHA (cookies must be enabled) and submit — no account, no email, no API key required. Official indexing guidance: 'Pages must be simple in design. Simple HTML, non-commercial sites are preferred. Pages should not use much scripts/css for cosmetic effect.'",
-      "rules_and_risks": "Designed against the modern ad-heavy web: no intrusive ads (ads over content), don't use Wiby as 'a portal to other bloated websites', avoid submitting many pages from one site ('In most cases, only the page you submit will be crawled'), pages with no text or using frames need a meta description tag, Angelfire/Tripod pages are no longer grandfathered because their ads are too intrusive. The CAPTCHA inherently blocks automated submission, and heavy commercial or script-laden sites simply won't be indexed — this channel only fits lean, non-commercial pages.",
-      "why_it_works": "Wiby deliberately surfaces lightweight, independent pages that Google buries under ad-heavy results; its users are exactly the small-web audience that tends to link, bookmark and community-share indie sites, so inclusion delivers qualified, culture-aligned discovery even at modest volume.",
-      "evidence": [
-        "https://wiby.me/submit/"
-      ],
-      "how_searched": [
-        "websearch (earlier in run): 'Wiby submit' — found free form submission",
-        "webfetch wiby.me/submit/ (form fields, CAPTCHA requirement and full indexing rules)"
-      ],
-      "score": 18.0,
-      "found_at": "2026-10-07T18:25:31.665402+00:00"
-    },
-    {
-      "name": "Baidu Search Resource Platform (free indexing for Chinese search)",
-      "url": "https://ziyuan.baidu.com/",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Register a Baidu account, add and verify your site, then use 普通收录 (normal indexing submission) and 快速抓取 (fast crawl) plus sitemap and robots tools; monitor index volume and query traffic. All of these tools are presented as free.",
-      "rules_and_risks": "Baidu account creation typically needs a Chinese phone number, and verification can be hard from outside China; content must comply with Chinese regulations or it is removed. Only worth it if you target Chinese-language readers. No public write API confirmed here.",
-      "why_it_works": "Baidu is the dominant search engine in China; these submit/index tools open the largest non-Western search market that most sites never tap.",
-      "evidence": [
-        "https://ziyuan.baidu.com/"
-      ],
-      "how_searched": [
-        "websearch: 'new search engines submit website free 2026'",
-        "opened https://ziyuan.baidu.com/"
-      ],
-      "score": 18.0,
-      "found_at": "2026-10-10T00:17:39.481134+00:00"
-    },
-    {
-      "name": "Webmention (IndieWeb standard)",
-      "url": "https://indieweb.org/Webmention",
-      "kind": "tactic",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "When a page links to another site that supports Webmention, discover that site's endpoint and POST source and target, using tools such as webmention.app, Telegraph, or a CMS/webmention client. Add a receiver such as webmention.io or a CMS plugin to collect incoming mentions.",
-      "rules_and_risks": "Only works against sites that support Webmention; recipients verify the link and may moderate or filter as spam. It is a cross-site conversation mechanism, not bulk broadcast; do not send unsolicited mass mentions.",
-      "why_it_works": "W3C Recommendation open standard that can surface your posts as comments, likes, or responses on other sites, and lets your pages collect conversation and links at no cost.",
-      "evidence": [
-        "https://indieweb.org/Webmention"
-      ],
-      "how_searched": [
-        "searched open web interaction protocols with no account requirement",
-        "verified IndieWeb Webmention page"
-      ],
-      "score": 18.0,
-      "found_at": "2026-12-16T12:56:19.929810+00:00"
     }
   ]
 }

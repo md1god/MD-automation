@@ -435,6 +435,27 @@
       "found_at": "2026-12-18T06:42:23.089002+00:00"
     },
     {
+      "name": "Browser Family Command Center (shared calendar + chores + meals + kid routines)",
+      "field": "Family/household productivity",
+      "summary": "A free web hub where a household sees one color-coded week, assigns chores, plans dinners into a shopping list, and lets kids tick off routines. Original web app only: no screen, no hardware, no app install.",
+      "why_now": "Zenframe's Stripe-verified collections jumped from $893 in July to $64,497 in November 2026 and $72.4K in the 30 days to Dec 8; adjacent category leader Skylight reported on Sep 30 that its business doubled, reaching 12M customers and 1.7M Calendar households, with >$500M annual revenue cited in a Jul 31 profile.",
+      "monetization": "Zenframe: €8.99/mo Family subscription after a free first year, tied to €329–€379 screens; Skylight: $79/yr subscription after a successful $39→$79 price test, with subscriptions ~half of profit.",
+      "evidence": [
+        "https://www.indiehackers.com/product/zenframe",
+        "https://www.indiehackers.com/post/numbers/zenframes-side-experiment-became-a-wall-screen-and-a-64-497-november-jn16Zk6SC01agkICmlgh",
+        "https://thenewthings.com/p/the-screen-that-saved-my-family",
+        "https://markets.ft.com/data/announce/full?dockey=600-202609300900PR_NEWS_USPRX____NY59980-1",
+        "https://www.zenframe.no/what-is-zenframe"
+      ],
+      "how_searched": [
+        "open-startup revenue page (Indie Hackers Stripe-verified)",
+        "news/press release (FT markets, WSJ profile)",
+        "product website feature/pricing read"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-18T18:58:46.691039+00:00"
+    },
+    {
       "name": "Free browser habit tracker (New Year reset)",
       "field": "Consumer productivity / habits",
       "summary": "A minimalist daily habit tracker with streaks, a 30-day grid, and gentle restarts, built as a free web app.",
@@ -803,6 +824,29 @@
       "found_at": "2026-12-18T06:42:23.879260+00:00"
     },
     {
+      "name": "Checkout Attribution Micro-Survey Widget for Shopify",
+      "field": "E-commerce CRO / zero-party data",
+      "summary": "One-question on-site and thank-you-page surveys ('What almost stopped you from buying?', 'How did you hear about us?') whose answers are tied to the real order and synced to email/CRM. Rebuilt as a free embeddable widget with an honest free tier.",
+      "why_now": "Zigpoll reports ~$125K MRR (up ~44% in H1 2026) serving 20,000+ stores with a claimed 50% average response rate; StartupRollcall lists it among the top solo-founder earners, and its founder attributes 14% of signups to AI-tool referrals.",
+      "monetization": "$125K MRR as of Jun 2026 (~$1.5M run rate), free plan at 50 responses/mo, paid from $39/mo; agency operators are the fastest-growing segment.",
+      "evidence": [
+        "https://www.indiehackers.com/post/tech/hitting-125k-mrr-as-a-solo-founder-by-doubling-down-on-the-right-segment-c4o2Tfs6mjdpip5yZhaO",
+        "https://www.zigpoll.com/",
+        "https://www.linkedin.com/posts/jason-zigelbaum_june-closed-at-125000-in-monthly-recurring-activity-7478072931307196416-4fO1",
+        "https://startuprollcall.com/top-indie-startups",
+        "https://www.systemaic.com/teardowns/zigpoll"
+      ],
+      "how_searched": [
+        "indie-founder revenue interview",
+        "vendor site and app-store-style proof",
+        "open-startup leaderboard",
+        "founder social post",
+        "traffic/acquisition teardown"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-18T18:58:47.932510+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1066,6 +1110,29 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-18T06:42:24.847277+00:00"
+    },
+    {
+      "name": "Backend-Free Form Endpoint for Static Sites",
+      "field": "Developer tools",
+      "summary": "Paste an HTML form action plus an access key; submissions arrive by email with no PHP, server or database. A free web tool can offer the same one-endpoint flow with spam controls and copy-paste templates.",
+      "why_now": "Web3Forms went from $5,905 MRR (Dec 2025) to $10,232 (Mar 2026) to a Paddle-verified $44,757 MRR with 3,249 subscriptions on Nov 17, 2026 (+5.6% over 30 days), despite ~345K monthly visits; it reports ~412,000 users.",
+      "monetization": "$44,757 verified MRR, $47,879 collected in Oct 2026, $377,409 all-time; free 250 submissions/mo, Pro ~$149/yr, ~95% displayed margin.",
+      "evidence": [
+        "https://trustmrr.com/startup/web3forms",
+        "https://mrrtrack.com/saas/web3forms.com",
+        "https://webhunter.io/en/stories/web3forms",
+        "https://startuprollcall.com/top-indie-startups",
+        "https://willitship.app/apps/web3forms"
+      ],
+      "how_searched": [
+        "payment-verified revenue dashboard",
+        "traffic estimator",
+        "founder story / press interview",
+        "indie-startup leaderboard",
+        "revenue-tracking aggregator"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-18T18:58:52.278849+00:00"
     },
     {
       "name": "Boat (agent cloud computers)",
@@ -1480,6 +1547,26 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-17T16:55:23.980363+00:00"
+    },
+    {
+      "name": "Amazon FBA Product-Research and Ads Dashboard",
+      "field": "Marketplace seller tools",
+      "summary": "Keyword/niche/ASIN research with market grades, supplier and profit checks, rank tracking and Sponsored Products diagnostics, delivered as a web dashboard plus a free-for-everyone research report.",
+      "why_now": "Launch Fast hit $10K MRR by day 30, $21.8K by day 90 and a founder-reported $30K MRR with 330 active paying users by Jun 2026; an independent reconstruction notes ~827 sellers using it by Oct 2026. The pain was 20–30 hours of copy-pasting seller data into spreadsheets.",
+      "monetization": "$30K MRR (self-reported, Jun 2026); $49/$89/$199 per month tiers, three card-backed research reports free; ~$91 MRR per active payer is consistent with the mix.",
+      "evidence": [
+        "https://www.indiehackers.com/post/tech/building-a-product-in-48-hours-and-hitting-30k-mrr-as-a-non-technical-founder-wWtWIH5tmwASUbxKaLT9",
+        "https://www.indiehackers.com/product/launch-fast",
+        "https://www.sofarbot.com/stories/launch-fast-hasaam-bhatti-30000-mrr",
+        "https://horizontal.one/cases/launchfast-hasaam-bhatti-cursor/"
+      ],
+      "how_searched": [
+        "indie-founder interview and product revenue page",
+        "independent case-study reconstruction",
+        "current pricing/workflow documentation"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-18T18:58:54.787071+00:00"
     },
     {
       "name": "Speak-First Language Coach",
@@ -2311,6 +2398,29 @@
       "found_at": "2026-12-07T22:07:04.449197+00:00"
     },
     {
+      "name": "TikTok Shop Product and Creator Research Desk",
+      "field": "Social commerce analytics",
+      "summary": "Free web dashboard to spot rising products, vet creators by actual sales, and inspect competitor shops/livestreams — the core job FastMoss sells to sellers.",
+      "why_now": "Exploding Topics (updated Dec 16, 2026) puts 'Fastmoss' at +5,600% search growth; FastMoss claims 4.7M+ seller/creator users and 620M+ products tracked, while Third-party traffic estimates put it at 728,740 visits in Nov 2026. Note the honest counter-signal: those visits were down 3.5% MoM and 65% YoY.",
+      "monetization": "Published Global plans $69/$109/$159 per month (90/180/1,500 days of history); GetLatka estimates ~$3.7M annual revenue (Jul 2025 estimate, not verified); an independent model suggests $2.9K–$218K monthly revenue.",
+      "evidence": [
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://www.similarweb.com/website/fastmoss.com/",
+        "https://mrrtrack.com/saas/fastmoss.com",
+        "https://www.fastmoss.com/",
+        "https://getlatka.com/companies/fastmoss.com",
+        "https://ecomtoolbench.com/fastmoss-alternatives/"
+      ],
+      "how_searched": [
+        "search-trend tool",
+        "traffic estimator",
+        "revenue estimate database",
+        "vendor site and competitor comparison review"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-18T18:58:57.961941+00:00"
+    },
+    {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
       "field": "Video creation / creator tools",
       "summary": "Upload a raw talking-head take; AI keeps the best take, cuts silences, stumbles and flubs, and exports a clean cut with captions - aimed at educators, founders and podcasters.",
@@ -2527,6 +2637,28 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-17T16:55:29.504283+00:00"
+    },
+    {
+      "name": "Car Size & Fit Comparison Visualizer",
+      "field": "Automotive shopping",
+      "summary": "Pick two cars and see them scaled side-by-side from front, side and rear with real dimensions against a street/parking context — a pure browser tool with no dealer or licence needed.",
+      "why_now": "Exploding Topics (Dec 16, 2026) records +1,029% search growth for 'Carsized'; Semrush measured 1.85M visits in Nov 2026 with ~10 pages per visit, and the site claims 2.3M+ comparison combinations back to 1908. Traffic did dip ~10% MoM, so this is popular rather than accelerating in visits.",
+      "monetization": "Advertising: HypeStat estimates ~$732/day (~$695K site value), an estimate not a disclosed figure. 'car size comparison tool' ranks #1 with 1,300 US searches/mo.",
+      "evidence": [
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://www.semrush.com/website/carsized.com/overview/",
+        "https://www.similarweb.com/website/carsized.com/",
+        "https://hypestat.com/compare/carsized.com/carwow.co.uk",
+        "https://news.ycombinator.com/item?id=34448576"
+      ],
+      "how_searched": [
+        "search-trend ranking",
+        "SEO traffic analytics",
+        "domain traffic/revenue estimator",
+        "community feedback thread"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-18T18:58:58.858651+00:00"
     },
     {
       "name": "Ticket resale sell-or-hold price tracker",
@@ -2767,6 +2899,28 @@
       ],
       "score": 64.0,
       "found_at": "2026-12-15T05:25:19.784468+00:00"
+    },
+    {
+      "name": "Table-Side D&D Rules and Character-Sheet Coach",
+      "field": "Tabletop RPG / games",
+      "summary": "A free web helper that answers 'where is my modifier?' by reading a pasted character sheet and surfacing the exact rule/spell line at the table, so a casual player doesn't have to memorize the PHB.",
+      "why_now": "An r/DnD thread surfaced Dec 11, 2026 hit 1,432 upvotes and 280 comments around players not knowing that a check is d20+modifier even though it is printed on their sheet; Hasbro's Q2 2026 call says D&D Beyond has 30M+ registered accounts and reaches 3 in 4 hobby RPG gamers, and Q3 2026 tabletop revenue rose 39%.",
+      "monetization": "D&D Beyond charges $2.99–$5.99/mo (Hero/Master) and was bought for ~$146M in 2022; Roll20's marketplace takes 30% of creator sales with 10M+ registered users. Rebuild monetization would be ads or optional pro features, not copyrighted rule text.",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-12-11",
+        "https://easyalmanac.com/blog/how-many-people-play-dnd/",
+        "https://www.enworld.org/threads/hasbro-financial-call-3-out-of-4-d-d-players-using-beyond-with-30-million-registered-accounts.720073/",
+        "https://investor.hasbro.com/node/38481/pdf",
+        "https://www.thepaladinforge.com/articles/has-dd-become-a-digital-business/"
+      ],
+      "how_searched": [
+        "community demand-signal feed with linked Reddit thread",
+        "public-company earnings call/filing",
+        "player-statistics compilation",
+        "competitor pricing and acquisition research"
+      ],
+      "score": 64.0,
+      "found_at": "2026-12-18T18:59:03.180232+00:00"
     },
     {
       "name": "SaaS Competitor Change Monitor (Spyfolio-style)",
@@ -3266,6 +3420,26 @@
       ],
       "score": 58.0,
       "found_at": "2026-12-16T12:37:15.629693+00:00"
+    },
+    {
+      "name": "Prompt-to-Editable-Slide-Deck Studio",
+      "field": "Presentations / productivity",
+      "summary": "Turn a topic, PDF, URL or video into an editable presentation, exported to Google Slides or PowerPoint, with a free tier and per-task tool pages for 'PDF to PPT' and 'URL to PPT'.",
+      "why_now": "MagicSlides reports ~2.6M users and 10M+ presentations created; its Stripe-verified all-time revenue is $739,505 with $8,916 MRR on Dec 18, 2026. Be harsh on direction: MRR has been falling (~$11K in Sep to ~$8.9K in Dec), and the founder says Google updates cut organic clicks 78% YoY — this is very popular, not currently rising.",
+      "monetization": "$8,916 MRR, 681 active subscriptions, $6,639 collected in the last 30 days; $8/$16/$29 per month (or $80/$149/$279 yearly), $99+ for custom decks; listed for sale at a $700K asking price.",
+      "evidence": [
+        "https://trustmrr.com/startup/magicslides-app",
+        "https://makergain.com/en/cases/magicslides/",
+        "https://theaireceipts.com/case-studies/magicslides/",
+        "https://makergain.com/en/makers/sanskar-tiwari/"
+      ],
+      "how_searched": [
+        "payment-verified revenue dashboard",
+        "revenue-history tracker",
+        "product/marketing retrospective"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-18T18:59:04.538897+00:00"
     },
     {
       "name": "eBay sold-listings price research API (SoldComps-style)",
