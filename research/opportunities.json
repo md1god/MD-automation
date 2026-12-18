@@ -3611,6 +3611,24 @@
       "found_at": "2026-12-02T11:02:55.011209+00:00"
     },
     {
+      "name": "Agent-ready web page reader with Markdown, JSON and MCP",
+      "field": "Developer tools / AI data infrastructure",
+      "summary": "Build a hosted URL-to-clean-Markdown/JSON API with search, map, crawl, batch, schema extraction, JavaScript rendering and an MCP connector for Claude, ChatGPT, Cursor and VS Code.",
+      "why_now": "AppSumo's current Webclaw listing showed 1,147 bought, 34 reviews and $59 lifetime access. Buyer reviews include 15 side-by-side Firecrawl tests and call it a default scraper, while also reporting bot-challenge and YouTube failures; the gap is predictable pricing and compatibility, not zero competition.",
+      "monetization": "Credit-based API plans, lifetime deals, local/self-hosted open core with paid cloud rendering, team seats and higher-concurrency tiers.",
+      "evidence": [
+        "https://appsumo.com/products/webclaw/ — 1,147 bought, 34 reviews, $59 once, up to 125,000 monthly credits, six output formats, one credit per page including JS rendering and AI extraction, Firecrawl /v2 compatibility.",
+        "https://appsumo.com/products/webclaw/reviews/ — Dec 17 buyer review ran 15 side-by-side Firecrawl tests; static pages, JS pages, retail listings and Reddit worked, while G2 and YouTube cases failed."
+      ],
+      "how_searched": [
+        "AppSumo product and reviews",
+        "vendor comparison documentation",
+        "MCP integration scan"
+      ],
+      "score": 50.7,
+      "found_at": "2026-12-18T14:00:59.562641+00:00"
+    },
+    {
       "name": "Consumer restock and price-drop watch",
       "field": "Consumer shopping utilities",
       "summary": "Consumer-facing watchlist where shoppers paste product URLs or search a catalog and get email or push alerts for restocks, price drops and coupon stacking, explicitly not a Shopify merchant panel. Store Stock Checker shows willingness to pay with $29,335 MRR, 3,806 active subscriptions, $37,782 all-time revenue, roughly 17,000 users and $5 to $20 monthly tiers after launching in October 2026; TrustMRR last updated the data on Nov 27 2026.",
