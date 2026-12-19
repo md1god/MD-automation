@@ -1,28 +1,6 @@
 {
   "items": [
     {
-      "name": "TikTok slideshow remixer for app marketers",
-      "field": "Short-form marketing / social content",
-      "summary": "Build a free browser studio that finds viral TikTok slideshow patterns, turns them into editable product-focused slide decks, and schedules drafts; charge for team workspaces, extra saved research, and publishing integrations.",
-      "why_now": "TrustMRR shows slideshow at $18,728 in the last 30 days on Nov 28, 2026, verified by Stripe, with $249 one-time pricing and a November 2026 launch; Starter Story shows the run-rate rising from $8.3K/mo on Oct 25 to $18K/mo on Nov 27; Indie Hackers covered it briefly topping Marc Lou's $100K Hackathon board, then self-disqualifying over pre-contest code, which is a caveat but also confirms the demand spike.",
-      "monetization": "Free remix editor and viral-pattern search; paid credits for bulk research, AI image redraws, multi-account scheduling, team seats, and a one-time lifetime tier.",
-      "evidence": [
-        "https://trustmrr.com/startup/slideshow",
-        "https://www.starterstory.com/businesses/slideshow/revenue",
-        "https://www.indiehackers.com/post/numbers/a-mac-app-for-tiktok-marketers-tops-marc-lous-hackathon-board-by-5-xzBkx5UdK7QmCS7Iv5KE",
-        "https://www.indiehackers.com/post/news/second-place-in-marc-lous-hackathon-disqualifies-himself-over-old-code-Gvc0jUUkOsjIkqXnhfPj",
-        "https://slideshow.sh/"
-      ],
-      "how_searched": [
-        "Indie Hackers November 2026 hackathon revenue board TikTok slideshow app",
-        "TrustMRR slideshow Stripe verified revenue November 28 2026",
-        "Starter Story slideshow revenue run-rate November 2026",
-        "Product Hunt and launch-board searches for recent social-media tools"
-      ],
-      "score": 90.0,
-      "found_at": "2026-11-28T11:49:11.597442+00:00"
-    },
-    {
       "name": "Daily rare-answer trivia game (Krillion model)",
       "field": "Consumer games / social web",
       "summary": "A free browser game with a handful of daily prompts where you score points for correct but uncommon answers, then compare results with friends. It turns a 3-minute habit into a shareable social ritual.",
@@ -42,25 +20,6 @@
       ],
       "score": 90.0,
       "found_at": "2026-12-12T11:11:54.125819+00:00"
-    },
-    {
-      "name": "Local-business website prospector and pitch-page generator",
-      "field": "B2B sales / web design agencies",
-      "summary": "Build a free web tool that finds local businesses with weak or missing websites, generates a few editable sample pages, and produces outreach messages and a simple sales pipeline for agencies.",
-      "why_now": "TrustMRR shows webdesign.so at $17,949 in the last 30 days on Nov 28, 2026, verified by Stripe, founded November 2026, with $219 lifetime and $29/month plans; Indie Hackers reported it led Marc Lou's hackathon board at $17,052 on Nov 27 after the slideshow entry exited.",
-      "monetization": "Free limited prospect list and one sample site; paid credits per generated site, Google Maps prospecting, outreach sequences, Cloudflare publishing, and agency workspaces.",
-      "evidence": [
-        "https://trustmrr.com/startup/webdesign-so",
-        "https://www.indiehackers.com/post/news/second-place-in-marc-lous-hackathon-disqualifies-himself-over-old-code-Gvc0jUUkOsjIkqXnhfPj",
-        "https://www.indiehackers.com/post/numbers/a-mac-app-for-tiktok-marketers-tops-marc-lous-hackathon-board-by-5-xzBkx5UdK7QmCS7Iv5KE"
-      ],
-      "how_searched": [
-        "Marc Lou $100K Hackathon leaderboard local-business site builder",
-        "TrustMRR webdesign.so revenue November 2026",
-        "November 2026 B2B lead generation website builder launch"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-28T11:49:11.835941+00:00"
     },
     {
       "name": "Local Data-Broker Opt-Out Desk",
@@ -287,25 +246,6 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-12T11:11:56.166688+00:00"
-    },
-    {
-      "name": "LinkedIn post-performance auditor and voice-matched content planner",
-      "field": "B2B marketing / creator tools",
-      "summary": "Build a browser tool where a user imports public posts or analytics, sees which formats beat their own average, gets ideas backed by those numbers, and drafts posts in their own voice with human approval before publishing.",
-      "why_now": "Depost AI launched Nov 27, 2026, reached Product Hunt #2 Product of the Day with 216 upvotes and 38 comments, prices at $399 lifetime or $59/month, and reports a 52-post audit finding behind-the-scenes posts at 1.28x the user's average versus teaching posts at 0.75x; a Nov 28 Indie Hackers MRR roundup shows adjacent done-for-you LinkedIn tool Redak up 68% to $16.2k/mo.",
-      "monetization": "Free single-profile audit; paid team workspaces, monthly idea packs, graphics, scheduling, reply drafting, and per-brand voice memory.",
-      "evidence": [
-        "https://hunted.space/product/depost-ai",
-        "https://depost.ai/blog/depost-ai-black-friday",
-        "https://www.indiehackers.com/post/5-startups-that-spiked-in-mrr-this-week-plus-3-specific-gaps-you-can-build-this-weekend-554OIfe23ORBYCkQDlEm"
-      ],
-      "how_searched": [
-        "Product Hunt November 27 2026 LinkedIn AI agent voice matching",
-        "Depost AI Black Friday pricing and launch details",
-        "Indie Hackers fastest-growing LinkedIn tools November 2026 MRR"
-      ],
-      "score": 85.0,
-      "found_at": "2026-11-28T11:49:12.030886+00:00"
     },
     {
       "name": "Tattoo stencil generator (Stencil AI model)",
@@ -685,26 +625,6 @@
       "found_at": "2026-12-18T22:57:01.302736+00:00"
     },
     {
-      "name": "AI-Overview-free search and citation-check layer",
-      "field": "Education search / digital literacy",
-      "summary": "Build a free web search front end, bookmarklet, or classroom portal that strips AI Overviews, surfaces source links first, flags unreviewable claims, and gives students a citation-check checklist.",
-      "why_now": "TideRank shows 'how to get rid of ai overview' as a new breakout on Nov 11, 2026, peaking at about 625% of GPTs with an overall score of 95.6, and 'how to disable ai overview' at 56.3; WIRED reports Google is refusing schools an off switch next year and that only about 42% of AI Overviews could be fully verified from their citations; NPR reports parents and educators angry that schools lose Google Search unless they accept AI Overviews.",
-      "monetization": "Free consumer web layer; paid teacher dashboards, district licensing, policy reports, and citation-verification credits.",
-      "evidence": [
-        "https://tiderank.tech/en/ai-trends-rank",
-        "https://www.wired.com/story/google-is-forcing-ai-overviews-in-classrooms-schools-are-searching-for-a-way-out/",
-        "https://www.npr.org/2026/11/13/nx-s1-6029408/google-ai-search-schools"
-      ],
-      "how_searched": [
-        "Google Trends AI tools November 2026 how to get rid of AI Overview",
-        "WIRED November 2026 Google AI Overviews schools way out",
-        "NPR November 13 2026 schools Google Search AI Overviews",
-        "AI-overview blocker demand and school workarounds"
-      ],
-      "score": 81.0,
-      "found_at": "2026-11-28T11:49:13.722437+00:00"
-    },
-    {
       "name": "Shopify Preorder and Back-in-Stock Control Panel",
       "field": "ecommerce operations",
       "summary": "A lightweight merchant web app for preorders, back-in-stock alerts, quantity limits, scheduled discounts, and BFCM surge handling with clear conflict detection.",
@@ -933,6 +853,25 @@
       ],
       "score": 80.0,
       "found_at": "2026-12-19T08:07:54.811315+00:00"
+    },
+    {
+      "name": "Stella",
+      "field": "Consumer AI / wellness audio",
+      "summary": "An app that generates personalized \"manifestation\" audio—short future-self audio dramas built from a 20+ question profile—and sells a weekly subscription.",
+      "why_now": "Launched Jan 2026; ~$270K revenue in the last 30 days and 400K registered users by mid-Dec 2026. Third-party app trackers put current revenue at roughly $160K-$340K/month, confirming real scale rather than a one-off spike.",
+      "monetization": "$6.99/week after a 7-day trial. Founder reported 12,000 paying customers and ~$340K MRR in July 2026; company-reported 400K registered users by December 2026.",
+      "evidence": [
+        "https://global.baijingapp.com/article/ai-manifestation-audio-app-stella-270k-monthly-revenue-sarah-perl",
+        "https://eu.36kr.com/en/p/4116357178820865",
+        "https://www.starterstory.com/stories/she-built-this-300k-month-app-in-60-days"
+      ],
+      "how_searched": [
+        "search engine",
+        "news / founder interview",
+        "app-store revenue estimator"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-19T14:25:17.387041+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -1495,6 +1434,26 @@
       "found_at": "2026-12-18T22:57:04.405285+00:00"
     },
     {
+      "name": "Solvely",
+      "field": "Education / AI study tools",
+      "summary": "AI homework and study app that cross-checks answers across multiple models and sells weekly, monthly and annual unlimited plans.",
+      "why_now": "4.53M web visits in Oct 2026 (+134% MoM), 2.86M MAU (+120%), and an estimated $3.12M/month in subscription revenue. Independent app-store estimates put iOS+Android revenue at roughly $230K-$330K/month, with 10M+ claimed students.",
+      "monetization": "In-app subscriptions from $6.99/week to $46.99/year; estimated $230K-$330K/month from app stores and $3.12M/month across subscription channels.",
+      "evidence": [
+        "https://ffcap.cn/en/research/the-global-ai-product-subscription",
+        "https://peekly.app/apps/533f0706-340f-4512-923a-83a38f912100",
+        "https://uniquebase.ai/news/46480bfc-08c2-41a5-a7b5-a17c2d56af74"
+      ],
+      "how_searched": [
+        "search engine",
+        "AI product revenue ranking",
+        "app-store revenue estimator",
+        "news"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-19T14:25:25.884900+00:00"
+    },
+    {
       "name": "Hub (parallel AI coding session dispatcher)",
       "field": "Developer tools / AI coding",
       "summary": "Self-hosted, open-source (Apache-2.0) dispatcher that runs 100+ Claude Code/Codex sessions in parallel, surfacing only decision cards via browser/Telegram.",
@@ -2006,6 +1965,27 @@
       "found_at": "2026-12-19T08:08:14.701548+00:00"
     },
     {
+      "name": "ParakeetAI",
+      "field": "Productivity / real-time AI assistant",
+      "summary": "Real-time AI call copilot that listens to interviews, sales calls and meetings and surfaces suggested answers while the conversation is happening.",
+      "why_now": "Bootstrapped to more than $1M MRR and 1.5M+ users in under two years, with roughly 1B organic video views per month. It is still growing through short-form video, and the controversy around interview use is itself part of distribution.",
+      "monetization": "Paid from day one: $78/week, $149.90/month, $599.90/year, plus credit packs. Founder reports >$1M monthly revenue and profitability; figures are self-reported.",
+      "evidence": [
+        "https://www.indiehackers.com/post/tech/from-weekend-project-to-1m-mrr-in-two-years-YRaa1QlGTjaqh0XgzWkc",
+        "https://newsletter.aistartup.co/p/ten-failures-one-weekend-build-1m-a-month-in-ai-revenue",
+        "https://makergain.com/en/reports/parakeetai-profile/",
+        "https://aihustletracker.com/en/cases/parakeetai-jure-sotosek/"
+      ],
+      "how_searched": [
+        "search engine",
+        "Indie Hackers / founder interview",
+        "revenue case-study site",
+        "newsletter"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-19T14:25:26.808430+00:00"
+    },
+    {
       "name": "PlayRoute Guaranteed Plays",
       "field": "indie browser-game discovery",
       "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
@@ -2145,25 +2125,6 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-19T08:08:16.188157+00:00"
-    },
-    {
-      "name": "Renovation floor-plan generator with CAD export",
-      "field": "Home renovation / real estate tools",
-      "summary": "Build a free web tool that turns room requirements or sketches into editable 2D plans, offers 3D previews, and charges for high-resolution exports or CAD files used with contractors and listings.",
-      "why_now": "A Nov 26, 2026 Indie Hackers post reports Floor Plan AI reached $8K monthly revenue after adding an editor, 2D-to-3D conversion, rendering, and DXF/DWG export; its site shows plans from $19.99/month or $199/year, 600 monthly credits on the professional tier, and claims 3M+ users; Indie Hackers also lists newly started PlanCaliber from November 2026 offering browser 2D/3D CAD and AI sketch-to-CAD from $9 one-time.",
-      "monetization": "Free credits for basic plans; paid credit packs, 4K renders, 3D walkthroughs, DXF/DWG/PDF export, and agent or real-estate team workspaces.",
-      "evidence": [
-        "https://www.indiehackers.com/post/my-eighth-project-reached-a-monthly-revenue-of-8k-just-because-im-a-real-customer-4MO7Xzu2TpNOY2BkAnVa",
-        "https://floor-plan.ai/",
-        "https://www.indiehackers.com/product/plancaliber"
-      ],
-      "how_searched": [
-        "Indie Hackers November 26 2026 floor plan AI $8K monthly revenue",
-        "floor-plan.ai pricing DXF DWG 3D features",
-        "Indie Hackers products browser 2D 3D floor plan CAD started November 2026"
-      ],
-      "score": 71.0,
-      "found_at": "2026-11-28T11:49:18.358324+00:00"
     },
     {
       "name": "Chat-native group expense splitter (no app install for friends)",
@@ -2699,6 +2660,26 @@
       "found_at": "2026-12-19T08:08:17.222839+00:00"
     },
     {
+      "name": "Adspirer",
+      "field": "Marketing / AI ad operations",
+      "summary": "An MCP-native AI agent that plans, builds and audits paid campaigns across Google, Meta, LinkedIn and TikTok from inside ChatGPT, Claude or other assistants.",
+      "why_now": "A solo founder went from $1,073 in verified receipts in Feb 2026 to $54.7K MRR and 742 subscriptions by June 2026, and kept shipping connectors through Nov 2026. The payment sync is now stale, but the documented growth slope and product expansion are strong.",
+      "monetization": "Freemium: 15 tasks/month free; paid tiers roughly $40-$167/month or $485-$2,000/year; 742 active subscriptions at the last verified sync.",
+      "evidence": [
+        "https://trustmrr.com/startup/adspirer",
+        "https://theaireceipts.com/case-studies/adspirer/",
+        "https://saasdistribution.io/startups/adspirer"
+      ],
+      "how_searched": [
+        "search engine",
+        "verified revenue directory",
+        "distribution teardown",
+        "case-study site"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-19T14:25:27.633867+00:00"
+    },
+    {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
       "field": "Video creation / creator tools",
       "summary": "Upload a raw talking-head take; AI keeps the best take, cuts silences, stumbles and flubs, and exports a clean cut with captions - aimed at educators, founders and podcasters.",
@@ -2958,6 +2939,27 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-18T22:57:05.829939+00:00"
+    },
+    {
+      "name": "Tripo AI",
+      "field": "3D / game-development creative",
+      "summary": "Text, image and sketch-to-3D generation studio producing game-engine-ready assets for Unity, Unreal, Blender and Maya.",
+      "why_now": "Estimated $43.26M monthly subscription revenue in Oct 2026, 6.22M MAU (+117.6% MoM) and 14.1M visits (+56.1%). Company-reported $12M ARR and 10M+ users mid-2026, with 90K+ enterprise developers; 3D is one of the few AI creative categories with clear paid conversion.",
+      "monetization": "Credit and subscription plans plus enterprise deals; estimated $43.26M/month subscription revenue and $12M reported ARR; 90K+ enterprise developers.",
+      "evidence": [
+        "https://ffcap.cn/en/research/the-global-ai-product-subscription",
+        "https://www.cnbc.com/2026/03/04/cnbc-china-connection-newsletter-ai-startups-global-expansion-nvidia-warning-tripo-isales.html",
+        "https://www.scmp.com/tech/tech-trends/article/3338202/china-founded-tripo-ai-updates-3d-content-creation-platform-users-more-double",
+        "https://yinji3d.com/en/news/tripo-ai-funding-2026/"
+      ],
+      "how_searched": [
+        "search engine",
+        "AI product revenue ranking",
+        "business news",
+        "funding coverage"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-19T14:25:30.396307+00:00"
     },
     {
       "name": "Ticket resale sell-or-hold price tracker",
@@ -3382,6 +3384,27 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-19T08:08:18.245124+00:00"
+    },
+    {
+      "name": "G-MOS",
+      "field": "E-commerce / ad creative automation",
+      "summary": "Feed-driven creative editor that turns a product catalog into branded, price-aware ad images and XML image feeds for Meta, TikTok, Pinterest and ChatGPT.",
+      "why_now": "Won #1 Product of the Day on Product Hunt on Dec 16, 2026, and already sells live pricing tiers. It addresses a concrete pain: catalog ads all look the same, and hand-designing thousands of SKU images does not scale.",
+      "monetization": "SaaS at $79-$799/month per module based on exported SKU volume; $199/month bundle; 3-month minimum after a 2-week free trial. Revenue not disclosed.",
+      "evidence": [
+        "https://www.producthunt.com/products/g-mos?embed=true",
+        "https://g-mos.com/pricing",
+        "https://innoviumtechnologies.com/blog/branded-meta-catalog-ads-from-your-product-feed-with-g-mos",
+        "https://freshweights.com/launch/g-mos-self-updating-ad-creatives-from-a-product-feed/"
+      ],
+      "how_searched": [
+        "Product Hunt",
+        "vendor pricing page",
+        "independent review",
+        "launch tracker"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-19T14:25:31.043841+00:00"
     },
     {
       "name": "SyncSignature",
@@ -4056,24 +4079,6 @@
       "found_at": "2026-12-19T02:29:02.356743+00:00"
     },
     {
-      "name": "Browser SVG-to-embroidery digitizer",
-      "field": "Creator tools / embroidery workflow",
-      "summary": "Build a free web digitizer that converts SVG artwork to stitches, previews thread paths, exports common embroidery formats, and offers paid machine profile packs and cloud project storage.",
-      "why_now": "ZigZag hit 743 Hacker News points and 260 comments, was #1 Show HN on Nov 12 with 724 Launch Index points, gained 669 GitHub stars and shipped 4 releases in 72 hours; Launch Index ties the launch to a $300 machine and $12/month required app, while Etsy search data shows 'embroidered shirt' up 238% with 37,324 estimated 30-day sales in the week to Nov 22, 2026.",
-      "monetization": "Free browser preview and basic exports; paid high-quality stitch presets, bulk conversion, uncommon machine formats, shared project links, and commercial-use design tooling.",
-      "evidence": [
-        "https://launchindex.ai/breakouts/zigzag",
-        "https://www.emarketinsight.com/reports/trending-on-etsy"
-      ],
-      "how_searched": [
-        "Show HN November 2026 $300 embroidery machine subscription app",
-        "Launch Index ZigZag breakout November 2026",
-        "Etsy trending embroidered shirt sales November 2026"
-      ],
-      "score": 55.3,
-      "found_at": "2026-11-28T11:49:12.849249+00:00"
-    },
-    {
       "name": "AI resume builder and ATS optimizer (Rezi-style)",
       "field": "Career tools / job search",
       "summary": "A web app that builds ATS-friendly resumes, scores them, targets job-description keywords and generates cover letters.",
@@ -4128,6 +4133,27 @@
       ],
       "score": 55.0,
       "found_at": "2026-12-19T08:08:19.024077+00:00"
+    },
+    {
+      "name": "BookWitch",
+      "field": "Publishing / AI writing",
+      "summary": "AI novel-writing studio with a persistent Story Bible so characters, plot and voice stay consistent across a long manuscript, with diff-style edits and KDP-ready export.",
+      "why_now": "Revenue went from under $362/month through Sep 2026 to $2,804 in Nov and about $3.2K MRR by Dec 18, 2026 (+176% in 30 days), on 109,500 visitors in 30 days. A rare breakout for a two-year-old product.",
+      "monetization": "$19 first month, then $14, then $9/month; $99/year; $9/month chat-only plan; 246 active subscriptions at about $13 average revenue per user.",
+      "evidence": [
+        "https://trustmrr.com/startup/bookwitch",
+        "https://oddig.com/reports/bookwitch-revenue-teardown",
+        "https://tryrealo.com/s/bookwitch",
+        "https://makergain.com/en/cases/bookwitch/"
+      ],
+      "how_searched": [
+        "verified revenue directory",
+        "revenue teardown",
+        "indie revenue tracker",
+        "product dossier"
+      ],
+      "score": 55.0,
+      "found_at": "2026-12-19T14:25:33.648300+00:00"
     },
     {
       "name": "InboxClean Sender",
@@ -4273,6 +4299,25 @@
       ],
       "score": 50.0,
       "found_at": "2026-12-02T11:02:55.363081+00:00"
+    },
+    {
+      "name": "Free Game Claimer",
+      "field": "Gaming / consumer utility",
+      "summary": "Browser extension that aggregates and claims free game giveaways from Epic, Steam, GOG and Prime Gaming in one place.",
+      "why_now": "Added about 51K users in 7 days (+567%) and about 55K in 30 days, reaching 60K users with 1,997 ratings at 4.98 and +1,819 ratings in a single week—one of the strongest Chrome Web Store spikes of December 2026.",
+      "monetization": "Free extension; monetization is not disclosed in the sources opened, so revenue is unknown. Likely affiliate or referral upside.",
+      "evidence": [
+        "https://www.chromeextensions.org/trending/",
+        "https://chrome-stats.com/chrome",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "Chrome Web Store analytics",
+        "extension trend tracker",
+        "ratings-growth tracker"
+      ],
+      "score": 50.0,
+      "found_at": "2026-12-19T14:25:33.917392+00:00"
     },
     {
       "name": "Synthetic-persona usability tester",
@@ -4701,6 +4746,24 @@
       "found_at": "2026-12-09T05:58:00.761192+00:00"
     },
     {
+      "name": "Conductor",
+      "field": "Developer tools / accounting API",
+      "summary": "REST, SDK and MCP API that lets developers read and write QuickBooks Desktop and Enterprise data without fighting Web Connector, qbXML and SOAP.",
+      "why_now": "$58.8K-$59.1K MRR from 429-430 subscriptions as of Dec 19, 2026, up roughly 18-28% in 30 days. It has grown for 11 consecutive months with a reported 95% margin, proving developers will pay to avoid legacy integration pain.",
+      "monetization": "$49/month per active company file in production; free development/testing; enterprise pricing. 429 paying subscriptions at last check.",
+      "evidence": [
+        "https://trustmrr.com/startup/conductor",
+        "https://whyitearns.com/answers/ai-developer-tools-revenue"
+      ],
+      "how_searched": [
+        "verified revenue directory",
+        "SaaS teardown",
+        "AI developer-tools revenue analysis"
+      ],
+      "score": 40.0,
+      "found_at": "2026-12-19T14:25:31.568511+00:00"
+    },
+    {
       "name": "Audio Twin finder",
       "field": "Social / music",
       "summary": "Free, no-signup screenshot matcher for Spotify Wrapped Audio Twin: users upload up to five screenshots, opt in, and get connected only on mutual consent. Privacy-first with one-tap delete.",
@@ -4786,6 +4849,23 @@
       ],
       "score": 38.7,
       "found_at": "2026-12-19T02:29:01.117231+00:00"
+    },
+    {
+      "name": "dassi",
+      "field": "Browser automation / AI agents",
+      "summary": "AI agent Chrome extension that automates browser tasks and can serve as a browser-automation layer for other agents.",
+      "why_now": "Grew from roughly 100K to 400K users in a week (+200-300%), making it one of the fastest-rising Chrome extensions in December 2026, with a 4.8 rating.",
+      "monetization": "Freemium extension; paid pricing and revenue were not confirmed in the sources opened, so revenue is unknown.",
+      "evidence": [
+        "https://chrome-stats.com/chrome",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "Chrome Web Store analytics",
+        "extension trend tracker"
+      ],
+      "score": 38.7,
+      "found_at": "2026-12-19T14:25:31.777532+00:00"
     },
     {
       "name": "AI-free web directory and de-AI browser filter",
