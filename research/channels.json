@@ -758,6 +758,28 @@
       "found_at": "2026-11-30T00:41:05.327022+00:00"
     },
     {
+      "name": "NoonLaunch free weekly launch + unauthenticated public MCP submission",
+      "url": "https://noonlaunch.com/mcp",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Call the public streamable-HTTP MCP server at the URL with no key/account: check-product (with the real public URL), then submit-product; it returns a claim link a human opens. Or sign in with Google at /submit. Free Standard launches enter the admin-reviewed queue for the next open week, Monday-Sunday voting, winners get permanent dofollow; optional badge sends your own visitors to vote.",
+      "rules_and_risks": "A human must claim/approve - submission alone publishes nothing. Google sign-in creates the account but needs a real Google login; not auto-creatable. Live public website required. Free links are nofollow unless top 3 that week; only free launches can win; relaunching an already-listed site requires a paid plan.",
+      "why_it_works": "Its llms.txt reports 2,490+ products, 2,890+ founders, 14,810 visitors in 30 days (Google Analytics), DR60 (Ahrefs), and a permanent indexed directory page per launch; public MCP with tools search-directory, get-product, list-launch-directories, check-product, submit-product, check-status.",
+      "evidence": [
+        "https://noonlaunch.com/llms.txt",
+        "https://noonlaunch.com/submit",
+        "https://noonlaunch.com/login"
+      ],
+      "how_searched": [
+        "webfetch llms.txt for agent-facing machine-readable facts",
+        "webfetch /mcp (405 on GET, confirming POST-only MCP) and /submit -> Google login",
+        "delegated agent discovery of free launch platforms with MCP endpoints"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-19T18:51:58.773242+00:00"
+    },
+    {
       "name": "IndexNow: instant URL notifications to Bing, Naver, Seznam, Yandex & Yep",
       "url": "https://www.indexnow.org/",
       "kind": "search",
@@ -2613,6 +2635,26 @@
       "found_at": "2026-10-18T18:34:10.264019+00:00"
     },
     {
+      "name": "Baidu Search Resource Platform - 普通收录 API push",
+      "url": "https://ziyuan.baidu.com/linksubmit/index",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Verify site ownership in the platform, then from the API-push tool copy the 16-character token and POST newline-separated URLs: curl -H 'Content-Type:text/plain' --data-binary @urls.txt \"http://data.zz.baidu.com/urls?site=www.example.com&token=...\". Push new pages immediately on publish; alternatively submit a txt/xml sitemap (<=50,000 URLs, <10MB, UTF-8/GBK) or manual URLs. Response gives success, remain, not_same_site, not_valid.",
+      "rules_and_risks": "Account + site verification is manual; no guarantee of crawl or index. Max 2,000 URLs per call; only verified-site URLs; quotas are quality-based and get cut for duplicate/low-quality submissions or repeated old-URL pushes (can lose API rights). Sitemap-index files are no longer processed; avoid Chinese characters in submitted URLs.",
+      "why_it_works": "Official docs say API push shortens the time Baidu's crawler discovers new links, so fresh original pages can be found before copies; Baidu is China's dominant search engine.",
+      "evidence": [
+        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
+        "https://ziyuan.baidu.com/linksubmit/index"
+      ],
+      "how_searched": [
+        "websearch for Baidu webmaster URL push API official docs 2026",
+        "webfetch of ziyuan.baidu.com platform tool manual in Chinese"
+      ],
+      "score": 53.3,
+      "found_at": "2026-12-19T18:51:55.718538+00:00"
+    },
+    {
       "name": "Wikidata entity item",
       "url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
       "kind": "feed",
@@ -2933,6 +2975,46 @@
       "found_at": "2026-12-18T06:48:44.890650+00:00"
     },
     {
+      "name": "StartupBase free launch queue + permanent product page",
+      "url": "https://startupbase.io/about.md",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Sign in with Google/LinkedIn/X (account created on first OAuth) at /submit, add product details, then choose the free queue; you are told the day before going live. Put the StartupBase badge on your site to move to the front of the free queue. Each launch gets a permanent product page linked from topics, collections, daily/weekly/monthly/yearly rankings and archives.",
+      "rules_and_risks": "Manual human OAuth; cannot be created fully automatically. Working website/product required - placeholder pages, agencies without products, resold software and thin listings are rejected. One free launch queued at a time, no promised date. Free link is dofollow only if the launch finishes in the day's top three; paid tiers give dofollow/date choice.",
+      "why_it_works": "Official about page reports 5.4K+ listings since 2017, DR77 site, and a weekly newsletter to 24.1K+ subscribers; pages stay public, indexed and linked long after launch.",
+      "evidence": [
+        "https://startupbase.io/about.md",
+        "https://startupbase.io/submit"
+      ],
+      "how_searched": [
+        "webfetch /about.md and /submit (sign-in page)",
+        "delegated agent directory/launch-platform research cluster"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-19T18:51:59.257312+00:00"
+    },
+    {
+      "name": "Waze place suggestion / volunteer Map Editor listing",
+      "url": "https://support.google.com/waze/answer/6262592?hl=en",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "In the Waze app: menu > Place > take an exterior photo > enter name and category > add house number; volunteer editors review and email the decision. For full control, sign in with your Waze account at waze.com/editor and add the place yourself (locked segments need a local editor). Only add a genuine business/public place or residential address tied to the site.",
+      "rules_and_risks": "Account needed for app/editor; creation is manual. Clear exterior photo only - no blurry/dark images, multiple buildings, readable plates, faces or interior shots (limited exceptions). False/deceptive info or spam gets rejected; place-add flow is not supported in CarPlay/Android Auto/AAOS. Excessive reporting can trigger 24h/7d/30d blocks.",
+      "why_it_works": "Waze's own About page states 200M+ drivers worldwide, 500,000+ volunteer Map Editors and 2B+ edits annually; an approved place is surfaced to drivers navigating to the area.",
+      "evidence": [
+        "https://support.google.com/waze/answer/6262592?hl=en",
+        "https://www.waze.com/about"
+      ],
+      "how_searched": [
+        "websearch Waze add place official help and map editor rules",
+        "webfetch Google Waze Help add-a-place page and waze.com/about FAQ"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-19T18:51:59.851081+00:00"
+    },
+    {
       "name": "Apple Business Connect — claim your location on Apple Maps",
       "url": "https://businessconnect.apple.com/",
       "kind": "platform",
@@ -2973,6 +3055,26 @@
       ],
       "score": 48.0,
       "found_at": "2026-10-11T19:02:36.595547+00:00"
+    },
+    {
+      "name": "Pixelfed federated photo posts via official Mastodon-compatible REST API",
+      "url": "https://developers.pixelfed.org/api/statuses",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create an account on a Pixelfed instance (e.g. pixelfed.social), get a user token with write scope, then POST https://<instance>/api/v1/statuses with {\"status\":\"...\",\"media_ids\":[...],\"visibility\":\"public\"}; or upload image and caption in one call with POST /api/v1.1/status/create (multipart file, status, description). Add alt text, link to your page in the caption, and use /api/v1/tags/.../timelines for hashtag discovery.",
+      "rules_and_risks": "Instance signup is manual and per-instance rules/moderation/rate limits apply; admins can disable features (config endpoint). Docs show 500-character status cap, duplicate idempotency-key rejection and account size limits. No mass-posting; ActivityPub means one bad post propagates widely.",
+      "why_it_works": "Official API docs confirm federated public posting with real URLs (e.g. /p/dansup/<id>); FediDB tracked ~105K monthly active Pixelfed accounts across 614 servers in Dec 2026, with pixelfed.social alone at ~66.9K MAU.",
+      "evidence": [
+        "https://developers.pixelfed.org/api/statuses",
+        "https://fedidb.com/software/pixelfed"
+      ],
+      "how_searched": [
+        "webfetch official Pixelfed API statuses reference",
+        "delegated agent websearch for Pixelfed official API and FediDB network statistics"
+      ],
+      "score": 48.0,
+      "found_at": "2026-12-19T18:52:00.537565+00:00"
     },
     {
       "name": "LaunchFree.io",
@@ -3099,6 +3201,27 @@
       ],
       "score": 45.3,
       "found_at": "2026-11-27T00:46:33.255231+00:00"
+    },
+    {
+      "name": "Foursquare Places 'Suggest a New Place' API / Placemaker",
+      "url": "https://docs.foursquare.com/fsq-developers-places/reference/places-suggest-place",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Either use the Placemaker 'Add a New Place' form or POST https://places-api.foursquare.com/places/suggest/place with Authorization: Bearer <service key> and X-Places-Api-Version: 2025-06-17, passing name (required), categories, address, locality, region, postcode, country_code, latitude/longitude, tel, website, hours, attributes. use dry_run=true to test. The API first matches an existing Foursquare place, then creates a suggestion if none exists.",
+      "rules_and_risks": "Requires a developer/service key (manual account creation). Check for duplicates first; naming, category and address rules apply and community review can resolve or reject edits. Free allowance is documented inconsistently across official pages (pricing says up to 10,000 free Pro calls; another official changelog says 500 free Pro calls from 2026-06-01) - verify your key's quota before relying on it.",
+      "why_it_works": "Foursquare's place database powers location surfaces and its Placemaker docs report tens of thousands of place edits created and resolved daily; the suggest endpoint is an official programmatic submission path with a website field.",
+      "evidence": [
+        "https://docs.foursquare.com/fsq-developers-places/reference/places-suggest-place",
+        "https://foursquare.com/pricing/"
+      ],
+      "how_searched": [
+        "webfetch Foursquare Places API OpenAPI definition",
+        "webfetch foursquare.com/pricing for free-call limits",
+        "delegated agent Foursquare Placemaker research"
+      ],
+      "score": 45.3,
+      "found_at": "2026-12-19T18:52:02.369511+00:00"
     },
     {
       "name": "Homebrew Cask",
@@ -4280,6 +4403,25 @@
       "found_at": "2026-10-24T06:13:20.807723+00:00"
     },
     {
+      "name": "AppSumo partner launch (free to apply, no upfront fee)",
+      "url": "https://sell.appsumo.com/",
+      "kind": "partnership",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Open the 5-minute application at the URL, describe the working product/team/support plan. If accepted (~10%), agree price/deal terms, then the deal goes live to a 1.5M-buyer email list plus paid ads and 20K affiliates; Radar campaigns run ~90 days. Revenue share only: 90% for buyers new to AppSumo arriving via your own link, 25-50% on other sales.",
+      "rules_and_risks": "Human application and vetting; account required. Working, stable product only - no pre-launch/vaporware, no consumer-only entertainment apps, must have a support plan. ~10% acceptance. Radar currently requires a lifetime deal, 60-day refund window, payout two full months after the sales month.",
+      "why_it_works": "Official page states 1.5M entrepreneurs on the list, 20K affiliates/creators, $113M+ paid to partners, ~40% of partner revenue from email, and Google/Meta ads up to $25K for top performers.",
+      "evidence": [
+        "https://sell.appsumo.com/"
+      ],
+      "how_searched": [
+        "webfetch official sell.appsumo.com application and FAQ text",
+        "delegated agent websearch for free launch partnership marketplaces"
+      ],
+      "score": 27.3,
+      "found_at": "2026-12-19T18:51:53.913840+00:00"
+    },
+    {
       "name": "SSRN free working-paper submission",
       "url": "https://blog.ssrn.com/2025/11/20/welcome-to-ssrn/",
       "kind": "platform",
@@ -4489,6 +4631,44 @@
       "found_at": "2026-10-16T13:02:17.848672+00:00"
     },
     {
+      "name": "PyPI package pages + OIDC Trusted Publishing",
+      "url": "https://docs.pypi.org/publishing/publishing-to-pypi/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a PyPI account with verified email, build with python -m build, then either configure a pending Trusted Publisher and publish from GitHub Actions with pypa/gh-action-pypi-publish (tokenless OIDC, recommended) or create a project-scoped API token (username __token__, password pypi-...) and run twine upload dist/*. Upload API: POST https://upload.pypi.org/legacy/. TestPyPI is available for dry runs.",
+      "rules_and_risks": "Account creation and email verification are manual; no automatic account creation. Use project-scoped tokens, never account-wide. Valid metadata and filenames required; released versions are effectively immutable. Don't publish secrets/PII.",
+      "why_it_works": "PyPI is the canonical Python package index; every release yields a permanent, search-engine-indexed project page and becomes installable via pip, which is durable discovery for technical audiences.",
+      "evidence": [
+        "https://docs.pypi.org/publishing/publishing-to-pypi/"
+      ],
+      "how_searched": [
+        "websearch official PyPI publishing/Trusted Publishing docs 2026",
+        "webfetch docs.pypi.org publishing guide"
+      ],
+      "score": 25.3,
+      "found_at": "2026-12-19T18:51:58.826208+00:00"
+    },
+    {
+      "name": "npm public registry publish (CLI + publish API, staged/OIDC)",
+      "url": "https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Sign up for an npm user account, create package.json via npm init, add a README, then npm publish from the package root (unscoped is always public; scoped public needs --access public). Direct publish requires 2FA or a granular access token with bypass-2FA; CI can use tokenless trusted publishing on GitHub Actions/GitLab CI/CircleCI. Staged route: npm stage publish, then npm stage approve <id> with 2FA. API: PUT /{escapedPackageName}. Each package gets https://npmjs.com/package/<name>.",
+      "rules_and_risks": "Manual account signup/2FA, so no automatic account creation. Remove secrets, PII and keys before publishing; name/scope disputes and version conflicts fail; package versions are effectively permanent.",
+      "why_it_works": "Default JS registry; public package pages are crawlable and the package becomes installable/discoverable across the entire npm ecosystem.",
+      "evidence": [
+        "https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/"
+      ],
+      "how_searched": [
+        "websearch official npm publish docs 2026",
+        "webfetch npm docs page including staged publishing and OIDC notes"
+      ],
+      "score": 25.3,
+      "found_at": "2026-12-19T18:51:58.878233+00:00"
+    },
+    {
       "name": "Fanvaiy",
       "url": "https://fanvaiy.com",
       "kind": "feed",
@@ -4695,6 +4875,25 @@
       ],
       "score": 24.3,
       "found_at": "2026-11-29T18:18:01.722453+00:00"
+    },
+    {
+      "name": "Applebot allowlisting for Apple Search / Siri / Safari answer citations",
+      "url": "https://support.apple.com/en-us/119829",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "No console or submission API: the free open mechanism is robots.txt and meta/header directives. Ensure Applebot is allowed (User-agent: Applebot / Allow: /); if Applebot is unmentioned but Googlebot is mentioned, Apple follows Googlebot rules. Don't block JS/CSS/XHR or Applebot cannot render the page. Use <meta name=\"applebot\" content=\"nosnippet\"> only to opt out of AI-answer context, X-Robots-Tag: applebot: nosnippet for non-HTML, and isAccessibleForFree in JSON-LD for paywalls. Verify via reverse DNS *.applebot.apple.com or the Applebot IP CIDRs JSON.",
+      "rules_and_risks": "No URL submission or performance reporting. Blocking Applebot removes you from Spotlight/Siri/Safari; blocking Applebot-Extended only opts out of foundation-model training, not search. nosnippet prevents web answers and AI context. No ranking guarantee; Apple lists engagement, relevance, links, location and page design as ranking factors.",
+      "why_it_works": "Apple's official doc (published 2026-09-04) says crawled data powers search in Spotlight, Siri and Safari and may provide up-to-date context when AI models generate answers that include links to sources.",
+      "evidence": [
+        "https://support.apple.com/en-us/119829"
+      ],
+      "how_searched": [
+        "websearch Applebot webmaster guidelines submit site Siri Spotlight 2026",
+        "webfetch Apple Support doc 119829 full text"
+      ],
+      "score": 24.3,
+      "found_at": "2026-12-19T18:52:00.076109+00:00"
     },
     {
       "name": "Hacker News: Show HN and story submissions",
@@ -5109,6 +5308,44 @@
       "found_at": "2026-12-18T01:07:21.948858+00:00"
     },
     {
+      "name": "Open VSX Registry free extension publishing (ovsx CLI)",
+      "url": "https://github.com/eclipse/openvsx/wiki/Publishing-Extensions",
+      "kind": "directory",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create an eclipse.org account, sign in to open-vsx.org with GitHub, link Eclipse and sign the Publisher Agreement, generate an access token, then npx ovsx create-namespace <name> -p <token> and npx ovsx publish <file.vsix> -p <token> (or npx ovsx publish -p <token> from source). Each extension gets a public open-vsx.org listing usable by VS Code-compatible editors; a GitHub Action also exists.",
+      "rules_and_risks": "Manual account creation and legal agreement, so no automatic account creation. Namespace must be claimed/verified for a verified badge. Automatic scanning rejects leaked secrets, blocklisted file hashes and typosquatting-similar names; false positives need inline ignore markers.",
+      "why_it_works": "Open VSX is the Eclipse-Foundation-managed public registry for VS Code-compatible extensions and is an open alternative to the marketplace; publishing is free and gives a permanent indexed listing.",
+      "evidence": [
+        "https://github.com/eclipse/openvsx/wiki/Publishing-Extensions"
+      ],
+      "how_searched": [
+        "websearch Open VSX publishing official wiki 2026",
+        "webfetch GitHub wiki publishing guide including scanning rules"
+      ],
+      "score": 23.3,
+      "found_at": "2026-12-19T18:52:00.969783+00:00"
+    },
+    {
+      "name": "Nostr open protocol (keypair + WebSocket relays, no account)",
+      "url": "https://github.com/nostr-protocol/nips/blob/master/01.md",
+      "kind": "platform",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "Generate a secp256k1 keypair locally (no signup), build a signed kind-1 note per NIP-01, open a WebSocket to relays and send [\"EVENT\", <signed event>]; discover relay metadata with NIP-11 (Accept: application/nostr+json). Use REQ filters with #t hashtags to find topical conversations and publish links to your pages. Long-form is kind 30023.",
+      "rules_and_risks": "No central account, but each relay sets its own policy and can return OK false with blocked/rate-limited/restricted/invalid reasons; relay bans and IP rate limits are common. Key compromise = identity loss. Spam gets ignored by clients. Do not automate fake identities or bulk post.",
+      "why_it_works": "NIP-01 is a public, mandatory protocol spec implemented by many relays and clients, so a single signed event propagates to any participating relay without platform approval or fees.",
+      "evidence": [
+        "https://github.com/nostr-protocol/nips/blob/master/01.md"
+      ],
+      "how_searched": [
+        "websearch Nostr NIPs official protocol docs",
+        "webfetch raw NIP-01 spec for EVENT/REQ/OK mechanics"
+      ],
+      "score": 23.3,
+      "found_at": "2026-12-19T18:52:01.343411+00:00"
+    },
+    {
       "name": "Bluesky starter packs + custom feeds for your niche",
       "url": "https://bsky.social/about/blog/06-26-2024-starter-packs",
       "kind": "feed",
@@ -5240,6 +5477,25 @@
       ],
       "score": 22.3,
       "found_at": "2026-10-07T04:19:33.873872+00:00"
+    },
+    {
+      "name": "PerplexityBot allowlisting for Perplexity search citations",
+      "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "No submission API or console: add User-agent: PerplexityBot / Allow: / in robots.txt and permit the published IPs from https://www.perplexity.ai/perplexitybot.json in your WAF (Cloudflare custom rule with UA+IP match and action Skip, placed above blocking rules; AWS WAF IP set + UA string match with Allow). Keep the IP JSON synced. Use nosnippet-style controls only if you want to opt out of answer context.",
+      "rules_and_risks": " robots.txt changes can take up to 24h to take effect. Perplexity-User is user-triggered and generally ignores robots.txt. Cloudflare Bot Fight Mode cannot be skipped by custom rules. No index/ranking guarantee; allowlisting is necessary, not sufficient.",
+      "why_it_works": "Perplexity's docs state PerplexityBot is designed to surface and link websites in Perplexity search results and is not used for foundation-model training, and explicitly recommend allowing it plus its IP ranges.",
+      "evidence": [
+        "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+      ],
+      "how_searched": [
+        "websearch Perplexity publisher/crawler docs 2026",
+        "webfetch docs.perplexity.ai crawler reference and WAF instructions"
+      ],
+      "score": 22.3,
+      "found_at": "2026-12-19T18:52:02.481804+00:00"
     },
     {
       "name": "Spotify for Creators (free podcast hosting + Spotify discovery)",
@@ -5495,6 +5751,25 @@
       "found_at": "2026-12-18T01:07:23.961865+00:00"
     },
     {
+      "name": "Misskey federated notes via official HTTP API",
+      "url": "https://misskey-hub.net/en/docs/for-developers/api/token/",
+      "kind": "community",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Register manually on a Misskey instance, issue a token in Settings > API (or via MiAuth/OAuth), then POST https://<instance>/api/notes/create with JSON {\"i\":\"<token>\",\"text\":\"...\"} or header Authorization: Bearer <token>. All HTTP API calls are POST with JSON; use notes/timeline and hashtag/antenna features to find and join topical threads, linking back to your pages.",
+      "rules_and_risks": "Account signup is manual and instance-specific; no automatic creation. Instance rules, moderation and defederation vary; keep tokens confidential. API is not REST; rate limits and content policies are per-server. Don't mass-post into others' spaces.",
+      "why_it_works": "Misskey is ActivityPub-compatible and federates notes across instances; the official docs provide a complete token + endpoint model (notes/create, streaming API, webhooks) for programmatic publishing.",
+      "evidence": [
+        "https://misskey-hub.net/en/docs/for-developers/api/token/"
+      ],
+      "how_searched": [
+        "websearch Misskey official API docs 2026",
+        "webfetch Misskey token/API usage page"
+      ],
+      "score": 21.7,
+      "found_at": "2026-12-19T18:52:02.557317+00:00"
+    },
+    {
       "name": "Qiita API v2 — publish developer articles programmatically",
       "url": "https://qiita.com/api/v2/docs",
       "kind": "platform",
@@ -5587,6 +5862,25 @@
       ],
       "score": 21.3,
       "found_at": "2026-12-16T12:56:17.880164+00:00"
+    },
+    {
+      "name": "JSR registry with tokenless GitHub Actions OIDC publishing",
+      "url": "https://jsr.io/docs/publishing-packages",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a scope and package at jsr.io/new, add jsr.json with name/version/exports, write ESM TypeScript, verify with npx jsr publish --dry-run, then publish locally with browser approval or from GitHub Actions by linking the repo and using permissions: id-token: write plus `npx jsr publish` (no secrets/tokens). Other CI: create a Publish token and pass --token.",
+      "rules_and_risks": "Manual JSR account and browser OAuth approval; not auto-creatable. ESM only, cross-platform filenames, import resolution at publish time, no slow types by default. Scope/package names have length/similarity rules; versions are immutable. Tokenless OIDC only on GitHub Actions; token publishing generates no provenance.",
+      "why_it_works": "JSR gives each package auto-generated docs and a public page importable from Deno, Node.js and other tools; its 2026 GitHub Actions OIDC flow removes credential handling entirely and provides provenance.",
+      "evidence": [
+        "https://jsr.io/docs/publishing-packages"
+      ],
+      "how_searched": [
+        "websearch JSR publishing official docs 2026",
+        "webfetch jsr.io/docs/publishing-packages (page timestamp 2026/12/19)"
+      ],
+      "score": 21.3,
+      "found_at": "2026-12-19T18:52:02.676029+00:00"
     },
     {
       "name": "Yandex Webmaster (free indexing for Russian-speaking search)",
@@ -5851,286 +6145,6 @@
       ],
       "score": 20.0,
       "found_at": "2026-10-18T06:24:28.679220+00:00"
-    },
-    {
-      "name": "FreePublicAPIs",
-      "url": "https://www.freepublicapis.com/new",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Paste API documentation URL at /new. Bot reads docs, verifies free tier, finds open endpoints, tests each one. Working endpoints listed automatically. Re-tested daily. Listed APIs get dedicated pages with live endpoint inspector.",
-      "rules_and_risks": "Must have genuine free tier (dev/learning), at least one keyless endpoint, working docs, HTTPS+CORS. No paid-only APIs, no duplicates. Automated — no human review queue.",
-      "why_it_works": "Developer-focused discovery: 1000+ free APIs indexed. Automated validation means listed APIs actually work. Daily re-tests catch breakage. Live inspector lets devs try before integrating. High-intent developer audience.",
-      "evidence": [
-        "https://www.freepublicapis.com/new"
-      ],
-      "how_searched": [
-        "websearch for 'free directory submission website 2024 2025 no account required open API'"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-18T18:34:13.852502+00:00"
-    },
-    {
-      "name": "Blogroll.org",
-      "url": "https://blogroll.org",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Submit blog via form on blogroll.org. Hand-curated blogroll across every topic. Free listing with dofollow link in directory built for readers rediscovering independent writing.",
-      "rules_and_risks": "Human-curated. Personal blogs only. No commercial/spam. Dofollow on acceptance. Review timeline not published.",
-      "why_it_works": "Reader-focused blog directory. Dofollow link from curated, topic-organized blogroll. Traffic from readers actively seeking independent blogs. Part of blog revival movement.",
-      "evidence": [
-        "https://www.submission.directory/category/indieweb"
-      ],
-      "how_searched": [
-        "websearch for 'open web directory independent sites submission free 2024 2025'"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-18T18:34:29.786812+00:00"
-    },
-    {
-      "name": "Goodreads Author Program",
-      "url": "https://www.goodreads.com/author/program",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a Goodreads account, find your book by ISBN, ASIN, or title, open your author profile, and click 'Is this you? Let us know!' to submit the application. After approval, use giveaways, connect your blog, and answer reader questions with Ask the Author.",
-      "rules_and_risks": "The book must already be in the Goodreads database and the application must be approved, normally within two business days. Fake reviews, rating manipulation, or spam violate author guidelines and can get the profile restricted.",
-      "why_it_works": "Goodreads says any author worldwide can join for free with a published or soon-to-be-published book in its database, and approval adds the official Author badge plus profile, giveaway, blog, and Ask the Author tools.",
-      "evidence": [
-        "https://www.goodreads.com/author/program"
-      ],
-      "how_searched": [
-        "web search: Goodreads Author Program claim profile free",
-        "fetched Goodreads Author Program page"
-      ],
-      "score": 20.0,
-      "found_at": "2026-11-10T18:18:19.082694+00:00"
-    },
-    {
-      "name": "Yandex Webmaster (search reach in RU/CIS)",
-      "url": "https://webmaster.yandex.com/welcome/",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Add and verify each host (HTML file/meta tag/DNS, including www/non-www), submit the Sitemap (up to 10 manual refreshes per host), configure main mirror and GET parameters, optionally use Webmaster API v4 (OAuth) for summaries/recrawls, and monitor SQI, diagnostics and recommendations.",
-      "rules_and_risks": "Manual Yandex account + site verification required; interface/API labels change over time; sitemap processing can take up to two weeks; paid broadcast equivalents are not applicable; Yandex-specific rules differ from Google.",
-      "why_it_works": "Yandex dominates search in Russia and CIS and offers a fully free webmaster console plus an official API v4 for indexing visibility and SQI tracking. Evidence opened: Yandex sitemap support docs.",
-      "evidence": [
-        "https://yandex.com/support/webmaster/en/indexing-options/sitemap"
-      ],
-      "how_searched": [
-        "Yandex Webmaster help pages fetched in this run; verified free console, sitemap submission, verification methods and API v4"
-      ],
-      "score": 19.7,
-      "found_at": "2026-10-16T13:02:21.433022+00:00"
-    },
-    {
-      "name": "Baidu Search Resource Platform API push",
-      "url": "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Verify the site in Baidu Search Resource Platform, obtain the API token, POST one URL per line to the data.zz.baidu.com/urls endpoint with site and token parameters, or submit a txt/xml sitemap for periodic discovery.",
-      "rules_and_risks": "Account and site verification required: yes; automatic account creation: no. API push allows at most 2000 URLs per request, daily quota depends on newly valuable links, repeated old links waste quota and can reduce it, and sitemap files are limited to 50,000 URLs and 10MB with no sitemap-index support.",
-      "why_it_works": "Baidu says API push is the fastest submission method and shortens crawler discovery time for newly published pages.",
-      "evidence": [
-        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2"
-      ],
-      "how_searched": [
-        "webfetch: opened Baidu official 普通收录 documentation"
-      ],
-      "score": 19.3,
-      "found_at": "2026-11-30T00:41:11.183544+00:00"
-    },
-    {
-      "name": "LibHunt",
-      "url": "https://www.libhunt.com/site/project_submit",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Find an existing LibHunt project relevant to yours, click 'Suggest alternative', and submit your GitHub or GitLab repository URL in the simple form. No account is required.",
-      "rules_and_risks": "Only open-source projects with a GitHub or GitLab repository are accepted, and the project must be suggested as an alternative to an existing one. Irrelevant, closed-source, or spam submissions can be ignored or removed.",
-      "why_it_works": "LibHunt tracks mentions of open-source projects and libraries across developer communities and shows alternatives; a listed project becomes discoverable to developers comparing tools.",
-      "evidence": [
-        "https://www.libhunt.com/site/project_submit"
-      ],
-      "how_searched": [
-        "web search: LibHunt submit project open source",
-        "fetched LibHunt project submission page"
-      ],
-      "score": 19.3,
-      "found_at": "2026-11-10T18:18:19.196461+00:00"
-    },
-    {
-      "name": "Mastodon server communities (Fediverse) via official app/API",
-      "url": "https://joinmastodon.org/servers",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Pick a relevant, well-moderated server from joinmastodon.org/servers, create an account manually, complete profile, and participate in local/topic timelines. Post useful updates, native short posts, and replies (not just links) using the server's web/app or the official Mastodon API from your own tools; use hashtags sparingly and follow local norms.",
-      "rules_and_risks": "Account creation is manual per server and subject to moderation/approval. Each server has its own rules; link-dumping, unsolicited promo, and automation that behaves like spam can get limited or banned. Reach depends on server fit and reputation, not posting volume.",
-      "why_it_works": "Federated servers provide niche, opt-in communities with chronological/local discovery; genuine participation can drive real followers and referral visits without ads.",
-      "evidence": [
-        "https://joinmastodon.org/servers"
-      ],
-      "how_searched": [
-        "reviewed non-obvious social/community channels beyond those already known",
-        "opened Mastodon servers directory to confirm independent server ecosystem and discovery entry point"
-      ],
-      "score": 19.3,
-      "found_at": "2026-12-06T00:14:11.563581+00:00"
-    },
-    {
-      "name": "Telegram Bot API (own channel)",
-      "url": "https://core.telegram.org/bots/api",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a bot to obtain an API token, own a public channel, add the bot as a channel admin, then call Bot API methods over HTTPS (for example sendMessage) to post each article link to the channel.",
-      "rules_and_risks": "A bot can only post to chats/channels where it is a member/admin, so you must own the channel. Follow Telegram Bot API limits and anti-spam rules. The API publishes; building the audience is separate.",
-      "why_it_works": "Official free HTTP Bot API gives programmatic publishing to the owner's own channel, making automated link distribution possible at no cost.",
-      "evidence": [
-        "https://core.telegram.org/bots/api"
-      ],
-      "how_searched": [
-        "searched official free messaging APIs for channels",
-        "verified Telegram Bot API docs"
-      ],
-      "score": 19.3,
-      "found_at": "2026-12-16T12:56:19.662860+00:00"
-    },
-    {
-      "name": "Quora: durable answers on questions your audience already asks",
-      "url": "https://factors.ai/blog/increase-blog-traffic",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Find questions in your area of expertise, write thoughtful and specific answers in your own voice, and link to a relevant blog post only when the link directly completes the answer (the retrieved guide calls Quora 'SEO with fewer gatekeepers' and notes answers can rank on Google and send referral traffic for years). Answer consistently rather than in bursts.",
-      "rules_and_risks": "A Quora account must be created manually. Community norms apply: link-dropping without a substantive answer gets downvoted or collapsed, and answers should disclose material affiliation. Prioritize genuinely answering — the retrieved guide's core instruction is to link only if it directly adds value.",
-      "why_it_works": "Questions are intent-matched demand that persists; because answers are indexed independently they can rank for long-tail queries and keep sending referral traffic long after publication — the retrieved guide explicitly says these answers can push consistent referral traffic for years.",
-      "evidence": [
-        "https://factors.ai/blog/increase-blog-traffic"
-      ],
-      "how_searched": [
-        "websearch: free organic traffic channels / Q&A site tactics",
-        "webfetch: factors.ai how-to-increase-traffic guide"
-      ],
-      "score": 18.7,
-      "found_at": "2026-10-07T04:19:39.470808+00:00"
-    },
-    {
-      "name": "Hugging Face Spaces (free hosting + AI community discovery)",
-      "url": "https://huggingface.co/docs/huggingface_hub/guides/manage-spaces",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a free HF account (manual), then use the official huggingface_hub API to programmatically create a repo (api.create_repo(repo_id=..., repo_type='space', space_sdk='static')) and upload your HTML/JS (api.upload_folder). Embed the Space URL on your site or vice-versa. Semantic search and Space pages put your app in front of the ML/AI community; Static Spaces are free for everyone.",
-      "rules_and_risks": "Account and API token cannot be auto-created. Gradio/Docker Spaces on free cpu-basic hardware now REQUIRE a PRO/Team subscription (HTTP 402) — use Static Spaces to stay free. Abusing compute, crypto-mining, or spammy Spaces gets them removed/suspended.",
-      "why_it_works": "Hugging Face is where the ML/AI community looks for demos; a free Space gives your project a discoverable page in the Hub's search plus an embeddable, indexed URL, and the hub API is genuinely free for creating/uploading.",
-      "evidence": [
-        "https://huggingface.co/docs/huggingface_hub/guides/manage-spaces"
-      ],
-      "how_searched": [
-        "websearch: 'Hugging Face Spaces free hosting SEO discoverability 2026'",
-        "opened https://huggingface.co/docs/huggingface_hub/guides/manage-spaces"
-      ],
-      "score": 18.7,
-      "found_at": "2026-10-10T00:17:36.097591+00:00"
-    },
-    {
-      "name": "Perplexity Publishers Program",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program",
-      "kind": "partnership",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Apply to the Perplexity Publishers Program as a content publisher. If accepted, Perplexity can surface and cite the site's content in its answer engine according to program terms.",
-      "rules_and_risks": "It is an application/partnership program, not an open self-serve submission API. Acceptance, revenue terms, and content requirements are controlled by Perplexity; no fee is stated, but participation is not guaranteed.",
-      "why_it_works": "AI answer engines increasingly mediate discovery, and an official publisher relationship can improve citation and referral opportunities.",
-      "evidence": [
-        "https://www.perplexity.ai/hub/blog/introducing-the-perplexity-publishers-program"
-      ],
-      "how_searched": [
-        "web search: Perplexity Publishers Program official",
-        "opened Perplexity official publishers-program announcement"
-      ],
-      "score": 18.7,
-      "found_at": "2026-12-05T18:11:11.047990+00:00"
-    },
-    {
-      "name": "Crunchbase free company profile",
-      "url": "https://support.crunchbase.com/hc/en-us/articles/115011823988-How-do-I-create-a-Crunchbase-profile",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Register a free Crunchbase account, complete social authentication (Google/LinkedIn) — mandatory for profile creation — search to avoid duplicates, then Resources -> Create Profile, fill logo, founded date, website & socials, descriptions (3rd person, no marketing puffery) and Save All Edits; claim/edit an existing stub if one exists.",
-      "rules_and_risks": "No free write API (data API is paid); account can't be auto-created and needs social auth. Writing in 1st person or marketing language ('best', 'most comprehensive') is against their best-practice guidelines and may be rejected/edited. Low direct traffic for non-funded startups.",
-      "why_it_works": "Crunchbase is a canonical, high-authority company database that journalists, investors and analysts search; a free indexed profile adds a credible backlink and helps discovery and brand verification.",
-      "evidence": [
-        "https://support.crunchbase.com/hc/en-us/articles/115011823988-How-do-I-create-a-Crunchbase-profile"
-      ],
-      "how_searched": [
-        "websearch: 'Crunchbase free company profile create register startup listing'",
-        "retrieved Crunchbase help-center create-profile article"
-      ],
-      "score": 18.3,
-      "found_at": "2026-10-10T00:17:36.241334+00:00"
-    },
-    {
-      "name": "OpenStreetMap free business/location data (feeds maps and apps)",
-      "url": "https://www.openstreetmap.org/about",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a free OSM account, then add or edit your business/venue (name, address, hours, website, phone, category) via the in-browser iD editor or JOSM. Changes go live on OSM and propagate to thousands of apps, maps and services that consume OSM data (including many 'near me' and navigation apps). Add your website URL as a tag. Contribute accurate, verifiable data; include opening hours and contact details.",
-      "rules_and_risks": "Edits must be verifiable on the ground and not promotional; spammy or incorrect edits are reverted by the community and can lead to blocks. ODbL license: downstream users must attribute OSM. Account required to edit; anonymous viewing only. Best for physical locations.",
-      "why_it_works": "OSM is open data consumed by thousands of websites, mobile apps and hardware devices; a correct listing with your website URL propagates across the OSM ecosystem and local discovery. Official about page confirms community-driven, open-licensed data and free account creation.",
-      "evidence": [
-        "https://www.openstreetmap.org/about"
-      ],
-      "how_searched": [
-        "web search for OpenStreetMap add business free",
-        "fetched official about page"
-      ],
-      "score": 18.3,
-      "found_at": "2026-10-18T06:24:29.023311+00:00"
-    },
-    {
-      "name": "Wikimedia Commons free media upload (image-search SEO)",
-      "url": "https://commons.wikimedia.org/wiki/Commons:Upload",
-      "kind": "platform",
-      "requires_account": false,
-      "official_free_api": true,
-      "how_to_use": "Upload original, freely licensed or public-domain media (photos, diagrams, screenshots of free software) via the Upload Wizard at commons.wikimedia.org (account encouraged but not mandatory). Add detailed descriptions, categories, author, source and license. Include your website in the description/source field. Media is reused across Wikipedia and indexed by Google Image search, driving referral traffic and backlinks.",
-      "rules_and_risks": "Only freely licensed/public-domain content; fair use not allowed. Files not meeting criteria are deleted. No copyrighted screenshots/logos unless license permits. Account not required but recommended for tracking and credibility. Spam/self-promotional uploads removed.",
-      "why_it_works": "Wikimedia Commons is the media repository behind Wikipedia and is heavily indexed by Google Image search; well-categorized original media gets reused in articles and surfaces in image results, sending targeted traffic. Official upload page documents the free Upload Wizard and licensing rules.",
-      "evidence": [
-        "https://commons.wikimedia.org/wiki/Commons:Upload"
-      ],
-      "how_searched": [
-        "web search for Wikimedia Commons upload free",
-        "fetched official upload page"
-      ],
-      "score": 18.3,
-      "found_at": "2026-10-18T06:24:29.053109+00:00"
-    },
-    {
-      "name": "POSSE Party",
-      "url": "https://posseparty.com",
-      "kind": "tactic",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Have an RSS/Atom feed (WordPress, Squarespace, Medium, Ghost, etc.). Sign up at posseparty.com (email waitlist). Connect social accounts (X, Threads, Mastodon, Bluesky; Facebook/LinkedIn/Instagram coming). Set and forget — new feed items auto-crosspost to connected platforms. Customize per-platform formatting via posse:post feed elements.",
-      "rules_and_risks": "Requires accounts on target platforms (X, Threads, Mastodon, Bluesky). POSSE Party is the syndication layer only. Free tier planned; may have limits. Not a discovery channel itself — amplifies your content to where audiences already are.",
-      "why_it_works": "POSSE (Publish Own Site, Syndicate Elsewhere) without manual effort. Write once on your site → reach followers on 4+ platforms automatically. RSS-based = platform-agnostic. Planned: AI translation, feed directory, web hosting for feed-less users.",
-      "evidence": [
-        "https://posseparty.com/index.html"
-      ],
-      "how_searched": [
-        "websearch for 'POSSE Party cross-posting RSS syndication free'"
-      ],
-      "score": 18.3,
-      "found_at": "2026-10-18T18:34:29.106361+00:00"
     }
   ]
 }

@@ -874,6 +874,21 @@
       "found_at": "2026-12-19T14:25:17.387041+00:00"
     },
     {
+      "name": "SpacePlanner",
+      "field": "Home & interior design / browser floor-plan tool",
+      "summary": "Free, no-signup browser editor for drawing floor plans and homes to scale, then lifting them into 3D with walkthroughs, photoreal AI renders, electrical layouts, roofs/stairs, 350+ textures, 31 templates and PDF or DXF export. Rebuild as an original browser-first 2D/3D space planner whose free tier does everything and whose paid tier sells render/export credits.",
+      "why_now": "Demand is creator-led and still compounding: the live site shows 16.2M Instagram Reels views across 3 creators (9M combined followers), and the founder reported 114,077 users in September with a 25,105-user best day after an unpaid creator video passed 424K views (Shipped & Paid, citing his posts). The product launched its new Kitchen Builder in November 2026, and TrustMRR had it at $747 all-time on Oct 21; by Dec 19 TrustMRR showed $2,198 all-time and $608 in the last 30 days. Absolute revenue is still small, but pull is unusually strong for a solo-built free tool.",
+      "monetization": "Proven: $9 packs of 10 credits for paid extras (photoreal AI renders at 1-4 credits, exports) plus a tip jar. Rebuild plan: keep drawing, 3D, templates and basic PDF free with no signup; charge credit packs for photoreal renders, 4K output, pro DXF/PDF exports and cloud-synced projects; later add agency/team seats and localized template packs. Funnel is organic social plus SEO, so the free tier must be genuinely complete.",
+      "evidence": [
+        "https://spaceplanner.co/",
+        "https://shippedandpaid.com/cases/spaceplanner-browser-floor-plan-tool-711-month-claude-code/",
+        "https://trustmrr.com/startup/spaceplanner-co"
+      ],
+      "how_searched": "Reviewed Shipped & Paid's verified-revenue case index, then cross-checked TrustMRR's live startup page and the live SpacePlanner site for pricing, usage counters and distribution proof.",
+      "score": 80.0,
+      "found_at": "2026-12-19T18:43:43.426594+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -3407,25 +3422,6 @@
       "found_at": "2026-12-19T14:25:31.043841+00:00"
     },
     {
-      "name": "SyncSignature",
-      "field": "Email signature SaaS",
-      "summary": "A free email signature generator with paid team management, directory sync, and banner campaigns. TrustMRR shows $2,829 MRR, 136 active subscriptions, $4,772 in the last 30 days, and about 40,000 users.",
-      "why_now": "The product grew 225% over the last 30 days and now serves 1,200+ companies. A free generator is a strong SEO wedge into higher-priced team and enterprise plans.",
-      "monetization": "Free generator, Solo at $6/month, Teams at $15/month for five users then $2 per extra user, plus agency and custom pricing.",
-      "evidence": [
-        "https://trustmrr.com/startup/syncsignature",
-        "https://syncsignature.com",
-        "https://mrrwars.com/startup/syncsignature"
-      ],
-      "how_searched": [
-        "TrustMRR verified revenue database",
-        "MRR Wars startup stats",
-        "SyncSignature pricing and feature page"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-06T07:40:44.742133+00:00"
-    },
-    {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
       "field": "E-commerce / B2B wholesale",
       "summary": "Web tool that adds a request-a-quote button and hides prices/add-to-cart for B2B or wholesale catalogs, then converts accepted quotes into orders. Rebuild as an original free quote-request page builder.",
@@ -4498,6 +4494,20 @@
       "found_at": "2026-12-16T12:36:54.878942+00:00"
     },
     {
+      "name": "NotFair",
+      "field": "Ad-tech / B2B marketing automation",
+      "summary": "AI agent that connects to a business's Google Ads account, finds wasted spend, recommends bid/keyword changes and executes them only after approval; it now also claims Meta, X, LinkedIn, Reddit and TikTok ad management. Rebuild as a free web 'wasted ad spend audit' that accepts a Google Ads CSV and outputs an action plan, with a paid monitoring/apply tier for agencies and SMBs.",
+      "why_now": "TrustMRR (synced Dec 19, 2026) shows $14,593 MRR from 122 active subscriptions, $89,717 all-time and $13,969 collected in the last 30 days; The AI Receipts labelled it Rising (+42.2% calendar-month totals) on Dec 17. Growth was fast after an April 2026 founding (May 2026 $5,300 in its first full month, August $15,100 best month). Caveats: the founder listed it for sale on Oct 20, 2026 with a $1.5M asking price, and the 2,700+ connected ad accounts, $500M connected budget and ~95% margin are seller claims, not verified.",
+      "monetization": "Proven: free plan as lead magnet, Growth plan ~$79/month billed annually (TrustMRR). Rebuild plan: free no-login audit from a CSV upload (or read-only OAuth) that quantifies wasted spend and produces negative-keyword/bid changes; paid $49-99/month for scheduled re-audits, one-click approval/execution, agency multi-account dashboard and PDF client reports. Start with CSV import to avoid Google API review friction; add OAuth later.",
+      "evidence": [
+        "https://trustmrr.com/startup/notfair",
+        "https://theaireceipts.com/case-studies/notfair/"
+      ],
+      "how_searched": "Scanned The AI Receipts case-study and leaderboard pages for rising AI SaaS, then verified current MRR, subscriptions and pricing on TrustMRR.",
+      "score": 46.0,
+      "found_at": "2026-12-19T18:43:43.914233+00:00"
+    },
+    {
       "name": "AI social-deduction party game",
       "field": "Casual social games",
       "summary": "Free web and mobile party game where players pass a phone, see prompts, bluff and vote, with a paid tier for AI-generated categories, party mode and online rooms. Imposter AI is at $20,765 MRR, 5,701 active subscriptions and $266,776 all-time revenue, founded December 2025 and bootstrapped, with 4.6 stars from about 2,040 App Store ratings and growth driven by TikTok, Instagram and ASO.",
@@ -4660,6 +4670,20 @@
       "found_at": "2026-12-06T07:40:43.615670+00:00"
     },
     {
+      "name": "SoundBoost.ai",
+      "field": "AI audio / music production",
+      "summary": "Browser and mobile AI music mastering steered with plain-language prompts or a Spotify reference, plus stem splitting, vocal removal and an AI music-video generator; free tools (LUFS meter, vocal remover, free mastering preview/stem splitter) feed paid subscriptions. Rebuild as a free browser mastering-preview and stem-splitter web tool with paid unlimited mastering credits.",
+      "why_now": "Revenue is payment-verified: $40.6k MRR from 3,200 subscriptions and $467k all-time on Dec 17, 2026, with a record $60.5k month in November (+21.1% vs October) and $76k collected in the last 30 days; MRR rose from $35.0k on Nov 22 to $40.6k on Dec 17. It has real scale (729,706+ masterings, ~250k-300k users, web + iOS + Android) and a stated word-of-mouth plus free-SEO-tools acquisition loop, though growth took roughly three years.",
+      "monetization": "Proven: cheap unlimited subscriptions (Unlimited $16/month or $48/year; Unlimited Plus $24/month or $72/year; Pro $4.99/month) plus cross-sold music-video credits. Rebuild plan: make the LUFS meter, vocal remover, stem splitter and a watermarked or length-limited mastering preview free and indexable ('free vocal remover', 'LUFS meter'); charge $9-19/month or credit packs for full-length WAV masters, unlimited renders and stem exports; add lyric/music-video generation as an upsell once audio conversion works.",
+      "evidence": [
+        "https://theaireceipts.com/case-studies/soundboost/",
+        "https://mrrwithai.com/cases/soundboost/"
+      ],
+      "how_searched": "Found via The AI Receipts AI SaaS comparisons and MRRwithAI's Dec 13 case, then cross-checked revenue, pricing and the free-tool funnel on both pages.",
+      "score": 43.3,
+      "found_at": "2026-12-19T18:43:44.185926+00:00"
+    },
+    {
       "name": "Text and image to 3D asset generator",
       "field": "AI 3D content creation",
       "summary": "Web tool that turns text, images or sketches into game-ready 3D models with export to Unity, Unreal and Blender. Tripo AI shows the demand with 6.5M plus creators, 90,000 plus developers, nearly 100M 3D assets generated, more than $1M monthly revenue and a $50M round backed by Alibaba and Baidu Ventures, with about 90 percent of users outside China.",
@@ -4710,6 +4734,20 @@
       ],
       "score": 42.0,
       "found_at": "2026-12-19T02:28:59.689913+00:00"
+    },
+    {
+      "name": "PocketDPE",
+      "field": "Aviation exam prep / vertical AI education",
+      "summary": "iPhone/iPad app that simulates the oral portion of an FAA checkride with a voice-based AI examiner, three examiner personas, ACS-aligned questions, readiness scoring, progress debriefs and flashcards. Rebuild as a free browser-based oral-exam trainer (text or voice) for student pilots, with paid unlimited simulations and progress analytics.",
+      "why_now": "Fast, steady small-scale growth: MakerGain's Dec 19, 2026 pull shows MRR rising from $6,696 on Dec 4 to $7,744 on Dec 19 (+15.6% in 15 days), with $10,686 collected in the last 30 days and $32,375 cumulative. The App Store shows 4.6/5 from 44 ratings. TrustMRR (Dec 19) shows $7,804 MRR, 309 subscriptions, founded June 2026, one person, bootstrapped, with $19.99/week, $39.99/month and $129.99/year IAP. It proves willingness to pay for high-stakes oral exam prep that generalizes to CFI, A&P, instrument, commercial and other oral exams.",
+      "monetization": "Proven: auto-renewable IAP at $19.99/week, $39.99/month or $129.99/year (about $25/month revenue per subscriber). Rebuild plan: free web tier with one sample oral per ACS area and a basic text/voice examiner; paid tiers for unlimited voice mock orals, all examiner personas, scenario bank, scorecards and weak-area drills; later target other oral exams (CFI, A&P, marine, nursing OSCE). Watch variable TTS/STT costs: meter voice minutes or use browser speech APIs.",
+      "evidence": [
+        "https://trustmrr.com/startup/pocketdpe",
+        "https://makergain.com/en/cases/pocketdpe/"
+      ],
+      "how_searched": "Found while scanning TrustMRR rankings for vertical consumer AI apps, then pulled MakerGain's daily revenue history and App Store/pricing notes.",
+      "score": 42.0,
+      "found_at": "2026-12-19T18:43:44.835807+00:00"
     },
     {
       "name": "Investor pre-round deal-flow radar",
@@ -4868,6 +4906,48 @@
       "found_at": "2026-12-19T14:25:31.777532+00:00"
     },
     {
+      "name": "SyncSignature",
+      "field": "Email signature / team branding SaaS",
+      "summary": "Free email-signature generator (100+ templates) with paid team deployment and management for Gmail, Outlook and Apple Mail, priced per seat with Google Workspace/Microsoft 365 sync. Rebuild as a free no-signup signature generator that ranks for high-intent queries and upsells team-wide deployment, consistency and campaign banners.",
+      "why_now": "The SEO moat and user base are real: ODDIG (Dec 2026) shows SyncSignature ranks #1 for 'best email signature generator', #2 for 'free email signature maker' and across 3,008 ranked keywords, while TrustMRR lists ~40,000 users and 136 paying subscriptions. But cash is volatile: ODDIG's Dec 4 report showed $4,840/30d and $4,678 for November after $5,997 in June, $2,173 in October and $474 in February, and its live Dec 19 banner puts 30-day revenue at $1,332, down 72.5% since Dec 4. Demand is durable; revenue is not yet stable.",
+      "monetization": "Proven: free generator as the SEO entry point; Solo $6/month; Teams $15/month for up to 5 users, then about $2/user/month; custom agency pricing. Rebuild plan: free single-signature builder for SEO; paid team admin (central template deployment via Google Workspace/Microsoft 365, auto-update on join/leave, rotating banners, click tracking) at $2-3/seat/month with a 5-seat minimum; add an agency/reseller plan and comparison pages for 'best email signature generator' style intent.",
+      "evidence": [
+        "https://trustmrr.com/startup/syncsignature",
+        "https://oddig.com/reports/syncsignature-revenue-teardown"
+      ],
+      "how_searched": "Pulled from TrustMRR while scanning verified micro-SaaS with SEO/team-pricing models, then checked ODDIG's SyncSignature revenue teardown for keyword ranks, monthly volatility and its live alert.",
+      "score": 38.0,
+      "found_at": "2026-12-19T18:43:46.819932+00:00"
+    },
+    {
+      "name": "CutUGC",
+      "field": "Creator tools / mobile video editing",
+      "summary": "Mobile AI editor for talking-head UGC videos: film with retakes and it keeps the best take of each line, removes dead air, adds captions, and offers scripts, a teleprompter, delivery rating and hook variations. Rebuild as a free browser teleprompter plus retake-based auto-editor with captions and hook variants, sold via credits.",
+      "why_now": "Launched Sep 16, 2026 and reached 330 subscriptions and ~$8k MRR in about three months, with 4.8/5 from 103 US App Store ratings and ~8,000 users (founder-entered, with 'top of page SEO on Google and App Store' as the stated discovery channel). But November revenue fell 50.9% from October ($8,193 vs $16,675), and the seller listed it on TrustMRR on Dec 14 at $370,000, says the hard part is the editing engine, and claims competitors do '600k/m'. Strong demand signal, unstable trajectory.",
+      "monetization": "Proven: credit subscriptions from $17.99/month (Starter 100 credits, Creator 300, Studio unlimited), weekly/monthly/yearly, with a 3-day free trial; about $24 revenue per subscription. Rebuild plan: free web teleprompter plus one free watermarked edit, then $12-20/month credit packs for retake selection, caption styles and hook A/B variants; skip a full editing engine at launch by using browser MediaRecorder, speech-to-text and deterministic silence removal; land clients through SEO pages for 'teleprompter app' and 'remove bad takes'.",
+      "evidence": [
+        "https://trustmrr.com/startup/cutugc",
+        "https://theaireceipts.com/case-studies/cutugc/"
+      ],
+      "how_searched": "Found via The AI Receipts AI mobile app case lists and TrustMRR rankings, then verified monetization and trajectory on both pages.",
+      "score": 37.3,
+      "found_at": "2026-12-19T18:43:47.401595+00:00"
+    },
+    {
+      "name": "My Game Closet",
+      "field": "Browser multiplayer casual games",
+      "summary": "Free browser collection of 228 card, board, word, party and solo games: play solo, against bots, or open one room link and play with friends on their own phones; no ads, no signup, offline-capable and now an iOS app. Rebuild as an original multi-game room platform (public-domain card/board games, bots, one shared room link, offline play) monetized without ads.",
+      "why_now": "Launched December 2026 and already at 228 games (76 card, 75 board/dice, 18 party, 59 solo), 161 games with online rooms, five languages and an iOS app per its December 2026 press page; StillUp.to's tracker shows a Reddit-sourced launch on Dec 7 and live snapshots through Dec 18. The founder's Dec 16 r/buildinpublic post (content visible only in search indexing of the rssamp mirror; direct fetch returned HTTP 402, so treat as founder-reported) claims ~115k games played in week one, ~7,000 players/day and 1,200+ pieces of feedback averaging 4.7/5. Demand and virality are strong; monetization is almost nonexistent today.",
+      "monetization": "Current: only a 'buy Jordan a coffee' tip jar — no ads, no purchases, no accounts. Rebuild plan: keep games and rooms free; monetize optional cosmetics (card decks, board themes, avatars), private/streamer rooms with larger group limits, cloud saves and a family/community subscription ($3-5/month); add a tip jar and localized editions. Ads would break the explicit no-ads promise, so avoid them and test tips plus cosmetics first.",
+      "evidence": [
+        "https://mygamecloset.com/press",
+        "https://stillup.to/project/8438"
+      ],
+      "how_searched": "Spotted in a Dec 2026 r/buildinpublic launch-post round-up via RSSAmp search indexing, then checked the official press page and StillUp.to's independent launch/snapshot tracker.",
+      "score": 36.7,
+      "found_at": "2026-12-19T18:43:47.907225+00:00"
+    },
+    {
       "name": "AI-free web directory and de-AI browser filter",
       "field": "Privacy / anti-AI consumer tools",
       "summary": "A directory of non-AI alternatives plus a light browser layer that hides AI sidebars, removes AI inserts and helps users rebuild a tool stack without generative AI.",
@@ -4886,6 +4966,20 @@
       "found_at": "2026-12-12T11:13:02.271443+00:00"
     },
     {
+      "name": "Audn.AI",
+      "field": "AI security / agent red-teaming",
+      "summary": "Autonomous black-box pentesting and red-teaming for AI agents, voice bots and public endpoints: an attacker agent probes with prompt injection, data exfiltration and social engineering, a defender-side agent scores and patches, and the loop retests. Rebuild as a free developer-facing 'agent red-team self-test' that runs adversarial scenarios against an agent endpoint and returns a reproducible risk report; sell continuous monitoring and custom attack packs. Distinct from the known Agent Eval & Replay Workbench: this is offense/attack automation and continuous adversarial re-testing, not eval tracing/replay.",
+      "why_now": "Verified revenue jumped from under $1.4k/month until July 2026 to $14.8k in August, $20.2k in September and $53.4k in October, holding at $53.9k in November; MRR rose from $27.3k on Nov 3 to $45.2k on Dec 3. As of Dec 19, TrustMRR shows $42,145 MRR from 100 subscriptions, $207,215 all-time, $999/month unlimited pricing and, per The AI Receipts citing TrustMRR, 12,300 Google Search impressions and 890 visitors in 30 days. Caveats: revenue is lumpy ($77k last 30 days includes large one-offs), November was flat, the company is VC-backed, and its promotion of an 'unrestricted' model release is a reputational risk.",
+      "monetization": "Proven: B2B subscription at $999/month unlimited (average realized ~$410/subscription), sold on security trust and continuous testing. Rebuild plan: free self-serve scan (bring your own agent endpoint/API key, a focused adversarial scenario set, downloadable report) as top of funnel; paid $99-499/month for scheduled red-team runs, prompt-injection and data-exfiltration suites, CI/CD webhook, regression tracking and a 'tested' badge; add vertical packs (voice agents, support bots, RAG apps). Must verify endpoint ownership and require explicit authorization to avoid abuse.",
+      "evidence": [
+        "https://trustmrr.com/startup/audn-ai",
+        "https://theaireceipts.com/case-studies/audn-ai/"
+      ],
+      "how_searched": "Found Audn in The AI Receipts AI SaaS comparison tables, then opened its full case study and TrustMRR listing to check revenue quality, pricing and traffic.",
+      "score": 36.0,
+      "found_at": "2026-12-19T18:43:48.414504+00:00"
+    },
+    {
       "name": "Verified AI-free software directory",
       "field": "Software directory and consumer tools",
       "summary": "A curated directory of software that is verifiably AI-free, with migration guides for people leaving AI-heavy tools.",
@@ -4901,6 +4995,34 @@
       ],
       "score": 34.7,
       "found_at": "2026-12-19T02:29:04.086526+00:00"
+    },
+    {
+      "name": "7Running",
+      "field": "AI fitness / running training plans",
+      "summary": "AI running coach that generates a race-specific training plan and recalibrates it weekly around the runner's actual progress and schedule. Rebuild as a free one-race plan generator in the browser (goal race, date, current fitness/history, weekly availability) outputting a week-by-week plan, with paid ongoing weekly recalibration and unlimited races.",
+      "why_now": "Verified but tiny revenue: TrustMRR (synced Dec 19, 2026) shows $567 MRR from 56 active subscriptions, $7,396 all-time and $907 collected in the last 30 days; AI Biz Post's Dec 19 snapshot repeats the same figure and rates source credibility 3/5. Pricing is simple: €49 one-time for one race, €107/year unlimited, with ~500 users. Calendar timing is favorable for a New Year resolution and spring-race surge (my inference, not sourced data), and the product is cheap to build, but $567 MRR gives no proof of retention or scalable acquisition.",
+      "monetization": "Proven: €49 one-time per race plan, €107/year unlimited plans. Rebuild plan: free single-race plan (PDF/calendar export) to capture search traffic; paid €39-49 for adaptive weekly recalibration and race-day pacing; €99/year unlimited races plus a coach dashboard for running clubs; upsell strength/mobility plans or race-specific blocks. Integrate with Strava/Garmin later for automatic plan adjustments.",
+      "evidence": [
+        "https://trustmrr.com/startup/7running",
+        "https://aibizpost.com/en/news/625"
+      ],
+      "how_searched": "Scanned AI Biz Post's Dec 19, 2026 revenue dispatches for small bootstrapped AI apps, then verified the numbers and pricing on TrustMRR.",
+      "score": 33.3,
+      "found_at": "2026-12-19T18:43:49.760765+00:00"
+    },
+    {
+      "name": "GoMotion AI",
+      "field": "AI video generation / YouTube automation",
+      "summary": "Turns a script or prompt into a finished long-form faceless YouTube documentary: AI voiceover in 14 languages, real footage matched sentence by sentence, captions, motion graphics and music; credit plans priced per finished 15-minute video. Rebuild as a free browser long-form script-to-storyboard and voiceover/caption tool using licensed or user-supplied footage, selling render credits.",
+      "why_now": "Explosive early growth then a pullback: verified revenue went from $18.4k in August 2026 to $47.7k in September and $87.6k in October, but November was flat at $86.7k (-0.8%) and MRR fell from a $75.9k peak on Nov 14 to $56.8k on Dec 17 and $55.8k-$56.8k on Dec 19. TrustMRR shows 1,263-1,300 subscriptions, $278k-$283.9k all-time and $72.8k-$75.5k collected in the last 30 days; pricing is $27/$59/$107 per month for about 12/30/60 videos. Big caveat: its terms say footage is pulled from public web sources without clearing rights, and YouTube's 'inauthentic content' rule threatens customer monetization, a legal/platform risk that undermines durability.",
+      "monetization": "Proven: subscription credit plans sized by finished 15-minute videos (Creator $27/month ~12 videos, Studio $59 ~30, Agency $107 ~60; about $45 revenue per subscription). Rebuild plan: free browser script beat-sheet/storyboard plus limited voiceover preview; sell credits for full voiceover, auto-matched licensed stock/public-domain footage, captions and 1080p renders. Source footage only from licensed stock APIs, public-domain/CC archives or user uploads, and add a YouTube monetization-safety checklist to avoid the platform-policy risk.",
+      "evidence": [
+        "https://theaireceipts.com/case-studies/gomotion-ai/",
+        "https://trustmrr.com/startup/iker"
+      ],
+      "how_searched": "Found on The AI Receipts fastest-growing and case-study pages, then verified current MRR, subscriptions, pricing and the recent decline on TrustMRR.",
+      "score": 32.0,
+      "found_at": "2026-12-19T18:43:50.314917+00:00"
     }
   ]
 }
