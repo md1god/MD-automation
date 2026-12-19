@@ -166,6 +166,26 @@
       "found_at": "2026-12-18T06:42:22.658383+00:00"
     },
     {
+      "name": "Watch-based recovery and readiness coach (Livity model)",
+      "field": "Health and fitness",
+      "summary": "A free web tool that turns HRV, resting heart rate and sleep data (manual entry or Apple Health export) into a daily recovery/readiness score and a push, maintain or rest recommendation, like WHOOP without the band.",
+      "why_now": "Livity reached $110.8K MRR and 21.5K active subscriptions with $1.67M all-time revenue (RevenueCat-verified, Dec 2026) and stayed above $90K/month all year, while revenue is now drifting down, leaving room for a free alternative.",
+      "monetization": "Livity charges $9.99/month or $99.99/year in-app (about $5.16 per subscription per month) and collected about $100K in the last 30 days; a free web rebuild could monetize with premium coaching or affiliate links.",
+      "evidence": [
+        "https://clownfish101.com/en/chart/articles/livity-recovery-coach-no-hardware",
+        "https://oddig.com/reports/livity-revenue-teardown",
+        "https://trustmrr.com/startup/stealth-venture-15",
+        "https://apps.apple.com/us/app/livity-sleep-health-tracker/id6498938838"
+      ],
+      "how_searched": [
+        "verified-revenue and open-startup trackers (TrustMRR, ODDIG, Clownfish)",
+        "Apple App Store listing",
+        "founder case-study interviews"
+      ],
+      "score": 88.0,
+      "found_at": "2026-12-19T02:28:50.876306+00:00"
+    },
+    {
       "name": "GaugeFit Pattern Printer",
       "field": "crochet, knitting and sewing pattern utilities",
       "summary": "A free web tool that turns a maker's swatch gauge and body measurements into a printable crochet/sewing pattern with row counts, increases, decreases, a test square and tiled PDF output.",
@@ -454,6 +474,27 @@
       ],
       "score": 84.0,
       "found_at": "2026-12-18T18:58:46.691039+00:00"
+    },
+    {
+      "name": "Virtual message tree (Color My Tree / Deco My Tree model)",
+      "field": "Social and seasonal consumer web",
+      "summary": "A free browser app where you create a virtual Christmas, birthday or Valentine tree, share one link, and friends hang ornaments hiding messages that stay sealed until the chosen day.",
+      "why_now": "decomytree.link drew about 1.1M visits in Nov 2026 versus 9 in Oct (SiteData), and the Korean original Color My Tree drew 1.8M users in four days and still takes over Korean X every Dec 1.",
+      "monetization": "Freemium: Pro is a one-time $0.99 to $3.99 purchase (remove ads, read messages early, extra ornaments); the free version runs ads, and 1.1M monthly visits shows scale.",
+      "evidence": [
+        "https://sitedata.dev/fastest-growing-websites",
+        "https://decomytree.link/deco-my-tree",
+        "https://insideseoul.app/magazine/color-my-tree-korea-december-x-digital-ritual",
+        "https://mywishtree.link/deco-my-tree-alternative"
+      ],
+      "how_searched": [
+        "traffic estimators (SiteData)",
+        "product site",
+        "culture and news coverage",
+        "comparison sites"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-19T02:28:52.307576+00:00"
     },
     {
       "name": "Free browser habit tracker (New Year reset)",
@@ -1056,6 +1097,27 @@
       "found_at": "2026-12-17T16:55:21.849555+00:00"
     },
     {
+      "name": "Personalized elf-caught-on-camera video maker (Elf Watch model)",
+      "field": "Family and seasonal entertainment",
+      "summary": "A web tool that turns a photo of a family's Elf on the Shelf plus a room photo into short hidden-camera-style videos of the elf misbehaving.",
+      "why_now": "Elf Watch hit No.1 on the UK App Store Top Downloaded Entertainment chart on Dec 1, 2026, has about 30K Android installs (+75%/month) and is estimated at $10K to $50K/month; it sold 9,000 packs in its first 10 days last season.",
+      "monetization": "Sells video-credit packs from 4.99 to 39.99 pounds (roughly 3 to 50 videos) with no subscription; Searvia estimates $10K to $50K/month gross across 25 countries.",
+      "evidence": [
+        "https://www.newswire.com/newsroom/en/computers-technology-and-internet/essex-mums-christmas-app-elf-watch-goes-to-no.1-in-the-app-stores-uk-en-1548714",
+        "https://storetally.com/android/watch.elf",
+        "https://searvia.com/apps/6753828872-elf-watch-christmas-magic",
+        "https://elf.watch/terms"
+      ],
+      "how_searched": [
+        "press releases",
+        "app-store trackers",
+        "revenue estimators",
+        "product terms"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-19T02:28:54.195261+00:00"
+    },
+    {
       "name": "Agent Eval & Replay Workbench",
       "field": "AI developer tools",
       "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
@@ -1593,6 +1655,26 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-18T18:58:54.787071+00:00"
+    },
+    {
+      "name": "Tile-match, mahjong and sort-puzzle browser game",
+      "field": "Casual gaming",
+      "summary": "A free instant-play browser puzzle game in the mahjong-tile-match, color-sort or tidy-room genre.",
+      "why_now": "Several such apps are among December 2026's fastest growing: Mahjong Tile Match +1,294.9% ratings (+8,491 ratings), SoPure Mahjong +781% and Pyramid Mahjong +583%, while Block Out! holds 431.8K ratings and Tidy Room! adds about 56.7K ratings per month.",
+      "monetization": "The genre monetizes with ads and in-app purchases; per-app revenue is often modest (many under $5K/month in AppGazers estimates) but installs are large, so a free web build can run ads.",
+      "evidence": [
+        "https://appgazers.com/reports/fastest-growing-apps",
+        "https://peekly.app/reports/fastest-growing-apps",
+        "https://appstanding.in/insights/breakouts-and-movers/",
+        "https://www.appstro.dev/rising-apps"
+      ],
+      "how_searched": [
+        "app-store growth trackers",
+        "breakout reports",
+        "ratings-velocity rankings"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-19T02:28:56.911010+00:00"
     },
     {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
@@ -2206,6 +2288,27 @@
       "found_at": "2026-12-18T06:42:26.983011+00:00"
     },
     {
+      "name": "Free-game giveaway aggregator and auto-claimer",
+      "field": "Gaming utilities",
+      "summary": "A browser tool that tracks weekly free giveaways across Epic, Steam, GOG, IndieGala and Prime Gaming and claims them, or just lists them, automatically.",
+      "why_now": "Free Game Claimer grew from about 5K to 50K Chrome users in roughly a month (+45K in 30 days), holds 5.0 from 1,787 ratings with +1,647 new ratings in one week, and is a top Chrome trending listing.",
+      "monetization": "The reference tool is free, ad-free and open source (GPL-3.0), so revenue is unproven; a rebuild can monetize with affiliate links, ads or a Pro tier. Demand, not revenue, is the evidence.",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://chrome-stats.com/d/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://extops.dev/extensions/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://extensiontracker.com/extension/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://svitspindler.com/free-game-claimer"
+      ],
+      "how_searched": [
+        "Chrome Web Store",
+        "extension stat trackers",
+        "developer site"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-19T02:28:57.563641+00:00"
+    },
+    {
       "name": "HabitKit",
       "field": "Consumer habit tracking",
       "summary": "A visual GitHub-style habit tracker with 500,000+ users, 4.8 App Store and 4.6 Google Play ratings, and a freemium model. The founder reported $602,000 revenue in 2025, and November 2026 revenue was up 39% year over year.",
@@ -2407,6 +2510,26 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-18T22:57:05.060504+00:00"
+    },
+    {
+      "name": "Browser side-panel automation agent (dassi model)",
+      "field": "Productivity and AI agents",
+      "summary": "A free or bring-your-own-key browser extension that reads the current page and performs multi-step tasks in sites you are already logged into, such as forms, data extraction and drafting, pausing before it sends.",
+      "why_now": "dassi is a top Chrome Web Store riser this week and sells plans from $10 (BYOK) to $300/month; the extension is rated 4.8 and the company reports 30K+ users.",
+      "monetization": "$10 BYOK, then $25, $50, $100, $200 and $300 monthly tiers billed through Stripe; a free tier with one-time credits.",
+      "evidence": [
+        "https://www.dassi.ai/",
+        "https://www.dassi.ai/pricing/",
+        "https://chromewebstore.google.com/detail/dassi-ai-agent-for-chrome/bjcngahpcjeililljmfegmlanlpgibdi",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "product site and pricing",
+        "Chrome Web Store",
+        "extension trend trackers"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-19T02:28:58.259525+00:00"
     },
     {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
@@ -3192,6 +3315,25 @@
       "found_at": "2026-12-18T22:57:09.016165+00:00"
     },
     {
+      "name": "AI ad-management agent (Adspirer model)",
+      "field": "Marketing and B2B SaaS",
+      "summary": "A web or MCP tool that connects to Google, Meta, Amazon and TikTok ad accounts so an AI assistant can audit campaigns, find wasted spend and create paused campaigns.",
+      "why_now": "Adspirer reached $54.7K MRR and 742 active subscriptions with $70.2K collected in 30 days (Stripe-verified June 2026), growing from about $1K in February 2026.",
+      "monetization": "Free 15 tool calls/month, then $49, $99 and $199 per month for 150, 600 and 3,000 calls; the whole subscription fee is revenue. Revenue data stops June 2026 because the Stripe key expired.",
+      "evidence": [
+        "https://trustmrr.com/startup/adspirer",
+        "https://aiolum.com/story/adspirer/",
+        "https://www.adspirer.com/docs/introduction"
+      ],
+      "how_searched": [
+        "TrustMRR verified-revenue listing",
+        "revenue case studies",
+        "product documentation"
+      ],
+      "score": 61.0,
+      "found_at": "2026-12-19T02:29:00.164542+00:00"
+    },
+    {
       "name": "CanIVibecodeIt",
       "field": "AI app-replacement directory",
       "summary": "A free directory that rates 1,093 apps on whether AI can rebuild them, monetized with ten $1,000/month sponsor slots. The Indie Hackers Money Sheet reports $15,120 in November sponsor revenue and $41,794.82 total November revenue for founder Rob Hallam.",
@@ -3688,6 +3830,24 @@
       ],
       "score": 56.0,
       "found_at": "2026-12-16T01:20:24.758319+00:00"
+    },
+    {
+      "name": "Automatic coupon and promo-code finder (Pricescout model)",
+      "field": "Shopping",
+      "summary": "A free browser tool that automatically finds, ranks and applies the best coupon or promo code at checkout across many stores.",
+      "why_now": "Pricescout is a fast-rising shopping extension in December 2026 with +177 new ratings in 30 days, about a 4.9 rating and support for 100,000+ stores.",
+      "monetization": "Free to users; the standard model is affiliate commissions and retailer partnerships on applied codes.",
+      "evidence": [
+        "https://pricescout.online",
+        "https://www.chromeextensions.org/trending/",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "Chrome Web Store trend trackers",
+        "product site"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-19T02:29:02.356743+00:00"
     },
     {
       "name": "Browser SVG-to-embroidery digitizer",
@@ -4265,6 +4425,23 @@
       "found_at": "2026-12-11T21:04:30.462925+00:00"
     },
     {
+      "name": "Bring-your-own-key multi-model AI chat (TypingMind model)",
+      "field": "AI productivity",
+      "summary": "A free web chat frontend where users plug in their own OpenAI, Anthropic or Google keys, chat with multiple models and keep data local.",
+      "why_now": "TypingMind grew about 100.8% month over month to about 516.7K visits in December 2026 and reports 20,641+ paying customers on a one-time lifetime license.",
+      "monetization": "TypingMind sells a one-time lifetime license (50% off today) instead of a subscription; a free rebuild can monetize with an optional hosted or team tier.",
+      "evidence": [
+        "https://www.typingmind.com",
+        "https://startupsintel.com/traffic-rankings/2026/12/trending"
+      ],
+      "how_searched": [
+        "traffic-growth rankings",
+        "product site"
+      ],
+      "score": 42.0,
+      "found_at": "2026-12-19T02:28:59.689913+00:00"
+    },
+    {
       "name": "Investor pre-round deal-flow radar",
       "field": "B2B venture tooling",
       "summary": "Dashboard that surfaces young startups before announced rounds using public signals such as launch posts, hiring and investor attention, then enriches founder and company data with outreach drafts. Frontrun is at $12,545 MRR, 114 subscriptions and $50,086 all-time revenue, founded February 2026, with $99 and $199 monthly plans and a published claim of 10,000 plus tracked accounts.",
@@ -4369,6 +4546,23 @@
       "found_at": "2026-12-16T21:54:05.646360+00:00"
     },
     {
+      "name": "Etsy coloring-page and seamless-pattern generator",
+      "field": "Design and creator tools",
+      "summary": "A free web studio that generates printable coloring pages or seamless patterns for Etsy and print-on-demand sellers.",
+      "why_now": "On Etsy, mindfulness coloring book page-one views are up 37%, dragon coloring pages +29% and mushroom seamless pattern +79% versus four weeks earlier, while patterns and blueprints are the top-selling digital type with 600 new reviews in a week.",
+      "monetization": "Sellers already pay for tools like Pattern Studio and Coloring Book Studio and sell files at a median of about $5 to $6; a free web generator can monetize with premium exports or ads.",
+      "evidence": [
+        "https://www.optimsy.com/en/etsy-trends",
+        "https://listimize.io/en/best-selling-digital-products-on-etsy"
+      ],
+      "how_searched": [
+        "Etsy trend and momentum trackers",
+        "marketplace best-seller data"
+      ],
+      "score": 38.7,
+      "found_at": "2026-12-19T02:29:01.117231+00:00"
+    },
+    {
       "name": "AI-free web directory and de-AI browser filter",
       "field": "Privacy / anti-AI consumer tools",
       "summary": "A directory of non-AI alternatives plus a light browser layer that hides AI sidebars, removes AI inserts and helps users rebuild a tool stack without generative AI.",
@@ -4385,6 +4579,23 @@
       ],
       "score": 36.0,
       "found_at": "2026-12-12T11:13:02.271443+00:00"
+    },
+    {
+      "name": "Verified AI-free software directory",
+      "field": "Software directory and consumer tools",
+      "summary": "A curated directory of software that is verifiably AI-free, with migration guides for people leaving AI-heavy tools.",
+      "why_now": "Anti-AI sentiment is producing recurring Reddit demand, including an AI-free stack directory idea in December 2026, and Chrome extensions that hide AI sidebars are rising (Remove Google Sidebar +5K users).",
+      "monetization": "Unclear; likely affiliate links, featured listings or a paid verification badge.",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-12-11",
+        "https://extops.dev/extensions/trending"
+      ],
+      "how_searched": [
+        "Reddit idea scanners",
+        "Chrome extension trends"
+      ],
+      "score": 34.7,
+      "found_at": "2026-12-19T02:29:04.086526+00:00"
     }
   ]
 }
