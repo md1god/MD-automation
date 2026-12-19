@@ -1,3 +1,4 @@
 {"cycle":12,"predicted":0.6666666666666666,"outcome":true,"history_len":1}
 {"cycle":13,"predicted":0.75,"outcome":true,"history_len":2}
 {"cycle":14,"predicted":0.8,"outcome":false,"history_len":3}
+{"cycle":15,"predicted":0.6666666666666666,"outcome":false,"history_len":4}
