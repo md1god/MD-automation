@@ -497,6 +497,27 @@
       "found_at": "2026-12-19T02:28:52.307576+00:00"
     },
     {
+      "name": "Year-end travel recap map-video studio (web)",
+      "field": "Consumer video / travel content",
+      "summary": "Free web tool that turns trip photos, GPS/Google Maps links and GPX tracks into auto-camera 3D fly-over route videos for Reels/TikTok/Shorts, charging per export instead of subscription.",
+      "why_now": "Category is exploding right now: Mult.dev revenue up 12x this week with 449K organic video views and US Video top-grossing #107-#100 (Dec 17-18), FlyCut entered this week's breakout list, MapAnim is a June-2026 launch already at ~$2.1K/mo, and Android daily installs for Mult.dev went 116→1,271 in a week as year-end travel-recap season peaked.",
+      "monetization": "Token/pay-per-export packs: Mult.dev 5 clips $7.99 / 25 $19.99 / 100 $59.99, est. $6.7K/mo (Stringers) to $20K/mo (Peekly); rival Cine Route est. $61K/mo; MapAnim est. $2.1K/mo; TravelBoast has 10.56M lifetime installs as category anchor.",
+      "evidence": [
+        "https://theappfuel.com/breakout-apps",
+        "https://peekly.app/apps/d84de270-2d1c-4136-b7cd-8aabba77d013",
+        "https://stringers.io/en/news/googleplay-dev.mult.html",
+        "https://peekly.app/apps/8d1c5e77-6895-4af7-b1b4-cf91c94c3e8d"
+      ],
+      "how_searched": [
+        "app-analytics breakout charts",
+        "app revenue trackers",
+        "trade deep-dive news",
+        "search engine product query"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-19T08:07:53.966277+00:00"
+    },
+    {
       "name": "Free browser habit tracker (New Year reset)",
       "field": "Consumer productivity / habits",
       "summary": "A minimalist daily habit tracker with streaks, a 30-day grid, and gentle restarts, built as a free web app.",
@@ -893,6 +914,27 @@
       "found_at": "2026-12-18T22:57:01.701625+00:00"
     },
     {
+      "name": "Reseller crosslisting & auto-delist engine",
+      "field": "E-commerce / secondhand resale",
+      "summary": "List-once cross-posting tool for Vinted, Depop, eBay, Mercari, Poshmark etc. that writes the listing from photos, prices per-site fees, and removes the item everywhere else the moment it sells.",
+      "why_now": "Secondhand resale SaaS is scaling now: Stripe-verified DropPop hit $27.8K MRR / 1,334 subscriptions (Aug 2026), ControlResell $22.7K MRR, Flipify $18.7K MRR with 690 subs, Offload AI hit #21 US Shopping Top Grossing in Nov, while Vinted searches grew +277% to 2.4M/month on the Next Big Pulse.",
+      "monetization": "SaaS subscriptions: DropPop Stripe-verified $27.8K MRR ($57,350 all-time); TagSpread $14.99-$29.99/mo; Klork Pro €15/mo; FillSell free tier + paid plans; Lista ~$1K MRR.",
+      "evidence": [
+        "https://ponicorn.com/startups/droppop",
+        "https://stringers.io/en/o/003.html",
+        "https://nextbig.io/pulse/rankings",
+        "https://fillsell.app/en"
+      ],
+      "how_searched": [
+        "indie revenue dashboards",
+        "reseller trade analysis",
+        "search-trend index",
+        "competitor product sites"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-19T08:07:54.811315+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -932,6 +974,28 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-16T01:20:28.267439+00:00"
+    },
+    {
+      "name": "Retro film-look photo studio (web)",
+      "field": "Photo editing / consumer AI",
+      "summary": "Browser photo editor that reproduces film-stock and digicam looks (grain, light leaks, date stamps, per-camera color science) on uploads, free web tier with paid presets.",
+      "why_now": "Analogue-imperfection wave is peaking this month: Dazz Cam est. $659K/mo on 2.8M downloads/mo, OldRoll ~$100K/mo (+1008% in 90 days), Kapi Cam at 56M lifetime downloads with 175K installs/week, AaronFilm broke out this week at $2.4K/day with 1.2M organic video views, and Mint ran a trend piece on 18 Dec 2026.",
+      "monetization": "Freemium subscriptions/IAP: Dazz Cam est. $659K/mo (Peekly); OldRoll $4.49-$19.99 IAP tiers at ~$100K/mo; 101cam $4.99/mo or $13.99/yr; AaronFilm $2.4K/day run-rate.",
+      "evidence": [
+        "https://peekly.app/apps/c408d046-766d-44e8-aa6c-23d5a86148ab",
+        "https://www.airbridge.io/en/app-revenue/oldroll",
+        "https://www.livemint.com/mint-lounge/business-of-life/imperfect-analogue-photography-trends-11797264398639.html",
+        "https://theappfuel.com/breakout-apps",
+        "https://www.huxiu.com/article/4914378.html?f=rss"
+      ],
+      "how_searched": [
+        "app revenue trackers",
+        "news feature trend piece",
+        "breakout charts",
+        "industry analysis"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-19T08:07:56.554870+00:00"
     },
     {
       "name": "Browser Embroidery Digitizing Studio",
@@ -1200,6 +1264,28 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-18T18:58:52.278849+00:00"
+    },
+    {
+      "name": "Baby first-foods & weaning planner (web)",
+      "field": "Parenting / health-adjacent consumer",
+      "summary": "Free web companion for starting solids: age-staged food database with choking/allergen guidance, 7-day meal plans, allergen-exposure log and merged grocery list.",
+      "why_now": "Solid Starts alone est. $703-809K/mo (Peekly/Airbridge) after $1M+ months, 36kr documented the niche on 22 Oct, and this week BTF broke out with 3.2M organic video views while happyhug revenue rose 26x week-over-week.",
+      "monetization": "Subscriptions: Solid Starts $19.99/mo or $99.99/yr (est. $703K/mo, ~$350K AppStore-only per OutEarn); Happy Eaters est. $3.7K/mo; Nibbles/Nica new2026 launches already charting grossing.",
+      "evidence": [
+        "https://peekly.app/apps/c4a9dc0f-0d9c-4d5d-9674-ab459e4a7940",
+        "https://www.airbridge.io/en/app-revenue/solid-starts",
+        "https://eu.36kr.com/en/p/4035677847163784",
+        "https://theappfuel.com/breakout-apps",
+        "https://www.socialgrowthengineers.com/the-app-made-for-babies-that-hit-1m-mrr-and-1-billion-views"
+      ],
+      "how_searched": [
+        "app revenue trackers",
+        "ad-spend teardowns",
+        "niche news analysis",
+        "breakout charts"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-19T08:07:58.546314+00:00"
     },
     {
       "name": "Boat (agent cloud computers)",
@@ -1677,6 +1763,25 @@
       "found_at": "2026-12-19T02:28:56.911010+00:00"
     },
     {
+      "name": "Pro reseller sourcing & bookkeeping desk",
+      "field": "E-commerce SaaS (B2B pro tier)",
+      "summary": "Inventory, profit bookkeeping and real-time deal-spotting alerts for full-time Vinted/eBay/Facebook Marketplace flippers - the €30-300/month professional tier rather than consumer listing apps.",
+      "why_now": "Stringers documented the €80-300 pro-tier migration on 3 Dec 2026 with verified curves: ControlResell $22.7K MRR/473 subs, an anonymous deal-alert product at ~€11.5K/month, Flipify $18.7K MRR/690 subs; Vinted search demand +277% YoY (2.4M/month) feeds the whole seller base.",
+      "monetization": "Monthly SaaS: ControlResell €29.99/59.99/119.99 per month ($27.7K 30-day revenue, +6%); deal-alert product €79/129/299 (Aug-Oct ~€11.5K/mo); Flipify $5-10/mo × 697 subs.",
+      "evidence": [
+        "https://stringers.io/en/o/003.html",
+        "https://nextbig.io/pulse/rankings",
+        "https://printcashwithai.com/guides/ai-business-ideas-for-resellers/"
+      ],
+      "how_searched": [
+        "verified-indie-revenue aggregator",
+        "marketplace search trends",
+        "reseller business guides"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-19T08:07:58.925005+00:00"
+    },
+    {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
       "field": "SMB productivity / accounts receivable",
       "summary": "Web tool that watches a small business inbox for unpaid invoices and unanswered follow-ups, drafts polite chasers, and sends only after one-click approval. Rebuild as a narrow original free invoice-chasing tool.",
@@ -1881,6 +1986,26 @@
       "found_at": "2026-12-18T06:42:26.263842+00:00"
     },
     {
+      "name": "Daily devotional practice companion (web)",
+      "field": "Faith / religion-tech",
+      "summary": "Free web daily-practice app: verse-of-the-day with plain-English commentary, prayer/aarti audio with on-screen lyrics, digital altar + streak, panchang/festival reminders and an AI scripture Q&A.",
+      "why_now": "Religion-tech is having a moment: Times Now (19 Dec 2026) counts 951 India religion-tech startups and Sri Mandir at 40M downloads with revenue +84% to ₹129 cr FY26; Diya launched in 2026 and is already est. $25-32.9K/mo, Aarti est. $26.3K/mo with revenue up 8.1x in week 50.",
+      "monetization": "Freemium subscriptions: Diya est. $25K/mo (Peekly) / $32.9K/mo (Pheme); Aarti Premium est. $26.3K/mo (Pheme); Khushu (Muslim prayer-lock sibling) $2.5K MRR with 100K+ installs.",
+      "evidence": [
+        "https://peekly.app/apps/6be38ec8-7b19-49c6-897e-a3be65141d7f",
+        "https://www.timesnownews.com/astrology/2026-the-year-india-took-its-faith-digital-article-156695041",
+        "https://theappfuel.com/breakout-apps/2026-w50"
+      ],
+      "how_searched": [
+        "app revenue trackers",
+        "chart-rank research tools",
+        "news feature",
+        "weekly breakout charts"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-19T08:08:14.701548+00:00"
+    },
+    {
       "name": "PlayRoute Guaranteed Plays",
       "field": "indie browser-game discovery",
       "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
@@ -1999,6 +2124,27 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-18T00:48:14.987798+00:00"
+    },
+    {
+      "name": "SFW AI character & story chat (web)",
+      "field": "AI companion / interactive fiction",
+      "summary": "Free web roleplay and interactive-story chat with original characters and persistent story state, subscription or ad funded, positioned as creative-writing/PG rather than romance-adult.",
+      "why_now": "Category revenue nearly doubled in one year: AI character-chat + companion apps took $355M Jan-Oct 2026 (+177% YoY, AppMagic), October alone a record $60.7M (3x Oct 2025), top-100 Q3 revenue ~$127M vs $64M Q1, and Exploding Topics ranks AI Girlfriend +4,200% / AI Boyfriend +4,400% search growth.",
+      "monetization": "In-app purchase/subscription: Tipsy $53M Jan-Oct 2026 (>$13M in October alone), zeta ~$17M Q3, PolyBuzz ~$12.5M Q3, Whispy AI best week $952K (Nov 30-Dec 6); web-first peers report $120-221M annualized run-rates.",
+      "evidence": [
+        "https://www.diariobitcoin.com/ia/gasto-en-apps-de-chats-con-la-ia-casi-se-triplica-en-2026-con-tipsy-y-whispy-ai-al-frente/",
+        "https://eu.36kr.com/en/p/4066662158799748",
+        "https://aicompanionsindex.com/guides/biggest-ai-companion-apps",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "app-intelligence market reports",
+        "news analysis of court filings",
+        "trend-topic index",
+        "search-trend tools"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-19T08:08:16.188157+00:00"
     },
     {
       "name": "Renovation floor-plan generator with CAD export",
@@ -2530,6 +2676,27 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-19T02:28:58.259525+00:00"
+    },
+    {
+      "name": "Local-first 2FA & account-security dashboard (web)",
+      "field": "Cybersecurity / productivity",
+      "summary": "Privacy-first browser security desk: TOTP codes generated and stored locally with encrypted export, plus a checklist that audits which accounts have 2FA and flags weak/reused secrets - no cloud, no ads.",
+      "why_now": "Authenticator apps are surging: 2Stable's Authenticator App est. $594.8K/mo (+16% in 30 days), Authenticator App broke out in week 50 with revenue up 20x, ShowBuild scores the niche 87/100 opportunity with demand 98/100, and TechRadar ran a 17 Dec 2026 exposé on sketchy paid 2FA apps after a 500K-download listing vanished.",
+      "monetization": "Paid upgrade for backup/audit features: Authenticator App IAP ladder $4.99-$99.99 at est. $594.8K/mo; category pool est. $182K-$935K/mo across weak giants (ShowBuild).",
+      "evidence": [
+        "https://www.vibecodeapp.com/discover/apps/app-authenticator-app-id1538761576",
+        "https://theappfuel.com/breakout-apps/2026-w50",
+        "https://www.techradar.com/computing/cyber-security/chinese-2fa-app-promotes-use-with-us-and-uk-government-portals",
+        "https://showbuild.co/ios/niches/password-2fa-vaults/"
+      ],
+      "how_searched": [
+        "app revenue trackers",
+        "weekly breakout charts",
+        "security news investigation",
+        "niche opportunity index"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-19T08:08:17.222839+00:00"
     },
     {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
@@ -3197,6 +3364,26 @@
       "found_at": "2026-12-18T22:57:08.298368+00:00"
     },
     {
+      "name": "Learn-while-you-type translation compose box (web)",
+      "field": "Language learning / productivity",
+      "summary": "Web compose area where you type in your native language and live English (or other target language) appears as you write; tap words to save them, and nightly review cards/quiz are built from what you typed.",
+      "why_now": "Keyla, a Sep-2026 keyboard app with this exact loop, is the #1 breakout app this week at $2.1K/day (up from near zero), est. $127K/mo by SpawnRadar, having grown via Spanish-language short-video ads to US Hispanics; a dozen-plus copycats launched Sep-Nov 2026 after iOS 26 made on-device translation free.",
+      "monetization": "Subscription after one-time free translation quota: Keyla Pro $9.99 US IAP; AppFuel est. $2.1K/day; estimates range $3.4K/mo (Peekly) to $127K/mo (SpawnRadar), at least $10K/mo (Stringers).",
+      "evidence": [
+        "https://theappfuel.com/breakout-apps",
+        "https://stringers.io/en/apps/ios_6790119094.html",
+        "https://www.spawnradar.com/apps/6790119094",
+        "https://peekly.app/apps/b5616b0a-342f-4425-aea6-02d733c383ad"
+      ],
+      "how_searched": [
+        "weekly breakout charts",
+        "app chart/revenue intelligence",
+        "app teardown analysis"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-19T08:08:18.245124+00:00"
+    },
+    {
       "name": "SyncSignature",
       "field": "Email signature SaaS",
       "summary": "A free email signature generator with paid team management, directory sync, and banner campaigns. TrustMRR shows $2,829 MRR, 136 active subscriptions, $4,772 in the last 30 days, and about 40,000 users.",
@@ -3332,6 +3519,25 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-19T02:29:00.164542+00:00"
+    },
+    {
+      "name": "Conversational ad-account waste auditor (read-only)",
+      "field": "MarTech / AI agents",
+      "summary": "Chat-native tool that connects read-only to Google/Meta/TikTok ad accounts and returns a prioritized fix list - wasted search terms, creative fatigue, broken conversion tracking, competitor ads - without touching budgets.",
+      "why_now": "Adspirer, a solo-founder MCP agent doing exactly this, grew from $1K to $54.7K MRR in ~7 months (+30% MoM, 742 subscriptions) and IdeaWave re-verified $54.7K on 16 Dec 2026; it now sits in ChatGPT's app store and Claude's plugin directory, showing assistants-as-storefront is a live distribution channel this quarter.",
+      "monetization": "Per-tool-call subscriptions: $49/$99/$199 per month (150/600/3,000 calls), $70,229 collected in last 30 days at last Stripe sync, ~82% claimed margin; free tier 15 calls/month.",
+      "evidence": [
+        "https://ideawave.io/startup/adspirer",
+        "https://openai.com/business/plugins/adspirer-advertising-agents/",
+        "https://aiolum.com/story/adspirer/"
+      ],
+      "how_searched": [
+        "verified MRR leaderboards",
+        "platform plugin directories",
+        "revenue teardown profiles"
+      ],
+      "score": 61.0,
+      "found_at": "2026-12-19T08:08:18.752776+00:00"
     },
     {
       "name": "CanIVibecodeIt",
@@ -3903,6 +4109,25 @@
       ],
       "score": 55.0,
       "found_at": "2026-12-13T03:00:08.556488+00:00"
+    },
+    {
+      "name": "AI-slop & topic feed filter (extension/web)",
+      "field": "Browser utilities / content curation",
+      "summary": "Browser extension that hides AI-written filler, off-topic politics or doom from Hacker News, Reddit and YouTube feeds with a one-line reason on every hidden item, plus show-only learning mode and reader-written filters.",
+      "why_now": "Demand is documented and unpaid-for: a crawl of 39,219 HN posts found 17 distinct users asking for this (3 explicit would-pay, one offering $9/mo) - verified by opening the threads on 11 Sep 2026 and 22 Jun 2026 - and no general product exists yet; keyword blockers can't judge meaning or filler.",
+      "monetization": "No incumbent revenue found (null); planned $4/$8/$14 per month tiers modelled at 82-93% gross margin, break-even at 39-154 paying readers.",
+      "evidence": [
+        "https://ravoid.com/ideas/ai-slop-feed-filter/",
+        "https://news.ycombinator.com/item?id=49655883",
+        "https://news.ycombinator.com/item?id=48628116"
+      ],
+      "how_searched": [
+        "forum demand crawl (HN)",
+        "thread-by-thread verification",
+        "micro-SaaS plan analysis"
+      ],
+      "score": 55.0,
+      "found_at": "2026-12-19T08:08:19.024077+00:00"
     },
     {
       "name": "InboxClean Sender",
