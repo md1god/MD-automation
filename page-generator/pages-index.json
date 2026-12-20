@@ -8638,5 +8638,13 @@
     "audio": "theme-calm.mp3",
     "date": "2026-12-20T14:06:53.110Z",
     "file": "pages/page-1080.html"
+  },
+  {
+    "id": "page-1081",
+    "title": "ميزان العدالة المالية",
+    "image": "scale-balance.jpg",
+    "audio": "theme-tech.mp3",
+    "date": "2026-12-20T19:05:36.523Z",
+    "file": "pages/page-1081.html"
   }
 ]
