@@ -22,26 +22,6 @@
       "found_at": "2026-12-12T11:11:54.125819+00:00"
     },
     {
-      "name": "Alsona",
-      "field": "B2B sales / GTM automation",
-      "summary": "AI agents track 30+ buying-intent signals (hiring, funding, tech changes, reviews, ad spend) and turn them into personalized LinkedIn/email outreach that books sales calls.",
-      "why_now": "Hit #1 Product of the Day on Product Hunt in Nov 2026 (564 score, 132 comments), beating PH's own MCP and launches by Medium/n8n/Databox; 103 signups and 11 agency calls on launch day; bootstrapped, 15 employees, G2 4.8.",
-      "monetization": "$99-$499/mo self-serve plans plus $59/mo extra senders and credit packs; customers include Intercom, Jabil, 15Five, Surfer, Userflow, HireQuest.",
-      "evidence": [
-        "https://www.producthunt.com/products/alsona",
-        "https://alsona.com/pricing/details",
-        "https://adamgtm.com/brand/alsona/"
-      ],
-      "how_searched": [
-        "Product Hunt leaderboard",
-        "company pricing page",
-        "GTM database",
-        "founder LinkedIn"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-29T18:09:11.770341+00:00"
-    },
-    {
       "name": "Grocery Label Additive & Ingredient Scanner",
       "field": "consumer health / food transparency",
       "summary": "Free web tool where shoppers paste a barcode or ingredient list and instantly get a plain-language score plus red-flag additive explanations and cleaner alternatives.",
@@ -143,26 +123,6 @@
       ],
       "score": 88.0,
       "found_at": "2026-12-20T13:28:02.134193+00:00"
-    },
-    {
-      "name": "Creatify (AI video ad generator)",
-      "field": "Advertising / marketing",
-      "summary": "Turns a product URL into dozens of ready-to-run video ads in minutes; AdMax acts as an AI ad strategist that finds what works and scales top performers.",
-      "why_now": "Crossed $9M ARR in 18 months with 1.5M users and 18K brands/agencies; $15.5M Series A led by WndrCo (Katzenberg) May 2025; Creatify Max PH launch Nov 2026 drew 419 votes/141 comments.",
-      "monetization": "Credit-based SaaS; $9M ARR reported; 1.5M users, 10K+ teams; customers Alibaba, Comcast, Zumper, NewsBreak.",
-      "evidence": [
-        "https://creatify.ai/blog/announcing-our-15-5m-series-a-a-new-chapter-for-creatify",
-        "https://sacra.com/c/creatify/",
-        "https://www.fastcompany.com/91344416/jeffrey-katzenberg-bets-big-on-ai-video-ads-with-a-15-5-million-investment-in-creatify"
-      ],
-      "how_searched": [
-        "company funding blog",
-        "revenue database (Sacra)",
-        "news coverage",
-        "Product Hunt"
-      ],
-      "score": 86.0,
-      "found_at": "2026-11-29T18:09:12.331461+00:00"
     },
     {
       "name": "GTA VI Gameplay Clip Cutter (Clipjack-style)",
@@ -501,25 +461,6 @@
       "found_at": "2026-12-17T16:55:19.203200+00:00"
     },
     {
-      "name": "Wizstar (AI product video generator)",
-      "field": "Video creation / e-commerce",
-      "summary": "All-in-one AI video platform generating Seedance-level product videos at ~1/3 the cost; Wizstar R1 model matches Seedance 2.0 usable-output rate.",
-      "why_now": "Wizstar R1 topped Product Hunt daily on Nov 27 2026 with 286 upvotes; PR Newswire confirms enterprise customers Samsung, Midea, FAW-Volkswagen; pricing $16-$160/mo.",
-      "monetization": "Subscription credits $16-$160/mo plus top-ups; used by Samsung/Midea/FAW-Volkswagen; free tier with limited credits.",
-      "evidence": [
-        "https://hunted.space/dashboard/wizstar",
-        "https://www.prnewswire.com/news-releases/wizstar-launches-wizshot-1-0--its-first-in-house-video-generation-model-making-high-quality-ai-video-creation-more-cost-efficient-302932003.html",
-        "https://wizstar.com/pricing"
-      ],
-      "how_searched": [
-        "Product Hunt launch tracker",
-        "PR Newswire releases",
-        "pricing page"
-      ],
-      "score": 82.0,
-      "found_at": "2026-11-29T18:09:13.107788+00:00"
-    },
-    {
       "name": "AI-Rebuild Verdict Directory (CanIVibecodeIt-style)",
       "field": "AI tools / builder content directory",
       "summary": "Free SEO directory that rates whether AI can replace each paid app, with prompts and a death list. Rebuild as an original free directory with new name, design and verdicts, funded by fixed sponsor slots.",
@@ -645,6 +586,27 @@
       ],
       "score": 82.0,
       "found_at": "2026-12-20T01:05:44.443088+00:00"
+    },
+    {
+      "name": "Viral-video deconstruction → hook & script workbench",
+      "field": "Creator content tools",
+      "summary": "Web board where creators drop viral TikToks/Reels/Shorts; it breaks down hooks, pacing and structure, then writes new hooks and scripts in the creator's voice from those patterns.",
+      "why_now": "Category is actively printing money and changing hands: a solo-built viral-video-to-script tool shows $7,199 verified last-30-day revenue ($309,509 all-time, 177 subs) and is being sold for burnout (Dec 17 story); a nearly identical tool is listed on Acquire at $210K ARR / $143K net (listed Dec 11-12); Subscribr-style YouTube script SaaS reportedly does ~$30K/mo. Freelance demand for AI video work is also rising (Upwork Nov report).",
+      "monetization": "Subscription/credits: verified comparable does $7,199/30d at ~$40/mo effective; Acquire listing shows $210K ARR at ~68% net margin; Subscribr ~$30K/mo (4,000+ customers, $49-$300/mo tiers).",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-18",
+        "https://radar.aibuildon.com/en/signal/ai-video-script-tool-ai-research-tool-turning-viral-sig-1ce2adfcf19e",
+        "https://www.rescroll.ai/hook-generator"
+      ],
+      "how_searched": [
+        "verified-revenue startup roundups (Webhunter/TrustMRR)",
+        "for-sale marketplace listings (Acquire via AI Founder Radar)",
+        "founder revenue stories",
+        "competitor product pages",
+        "Upwork hiring insights"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-20T18:34:38.203760+00:00"
     },
     {
       "name": "AI chat export & knowledge portability suite",
@@ -892,6 +854,27 @@
       "found_at": "2026-12-19T18:43:43.426594+00:00"
     },
     {
+      "name": "SFW AI character story-chat web app",
+      "field": "Entertainment / AI consumer chat",
+      "summary": "Free web app where users swipe/match original SFW characters (anime, fantasy, comfort companions) and chat through branching stories with memory, funded by subscription perks or light ads.",
+      "why_now": "The category is exploding right now: AppMagic estimates AI character-chat + companion apps earned $355M Jan-Oct 2026, +177% YoY, with October alone at $60.7M (3x Oct 2025); Stringers counts ~$68.8M/mo modeled across 758 apps (Dec 14 snapshot); top-100 companion revenue hit ~$127M in Q3, +97.5% vs Q1; new entrants (Dulci $3.2M/mo, OOC $3M/mo, Whispy $1.3M/mo) are earning within months of launch.",
+      "monetization": "Subscriptions + token/coin packs: Heyyyy-style premium $7.99/wk-$144.99/yr plus diamond packs; category in-app spend $355M in 10 months; top-100 quarterly ~$127M (after store share, AppMagic estimates).",
+      "evidence": [
+        "https://www.diariobitcoin.com/ia/gasto-en-apps-de-chats-con-la-ia-casi-se-triplica-en-2026-con-tipsy-y-whispy-ai-al-frente/",
+        "https://stringers.io/en/research/vertical-ai-companion-2026/",
+        "https://ainrk.com/en/article/article-31824",
+        "https://appmanai.com/appinsights/new-apps-that-earn"
+      ],
+      "how_searched": [
+        "app revenue intelligence reports (AppMagic via press)",
+        "market research (Stringers AppDB)",
+        "industry news coverage",
+        "new-app revenue leaderboards (AppmanAI)"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-20T18:34:41.673725+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -972,25 +955,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-20T13:28:04.318451+00:00"
-    },
-    {
-      "name": "Post Bridge",
-      "field": "Social media scheduling",
-      "summary": "Cross-posts one piece of content to 10 platforms (Instagram, TikTok, YouTube, X, LinkedIn, etc.) from one dashboard, with API and MCP for agents.",
-      "why_now": "Stripe-verified ~$50K MRR and $609K all-time revenue (TrustMRR Nov 29 2026); ChatGPT plugin listing added ~$10K MRR in a week; 92% profit margin snapshot.",
-      "monetization": "$39/mo Marketer (15 accounts), $99/mo Operator (99 accounts); 1,635 active subscriptions; $609K all-time.",
-      "evidence": [
-        "https://trustmrr.com/startup/post-bridge",
-        "https://www.indiehackers.com/post/numbers/a-founder-doing-500k-arr-is-raising-his-pay-to-qualify-for-a-mortgage-GRFX7BSt5WklMnzMvJ83",
-        "https://ventureherald.com/news/post-bridge-nears-48-5k"
-      ],
-      "how_searched": [
-        "TrustMRR (Stripe-verified)",
-        "Indie Hackers",
-        "Venture Herald"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-29T18:09:15.477012+00:00"
     },
     {
       "name": "Product-link to signed influencer-campaign builder",
@@ -1265,23 +1229,23 @@
       "found_at": "2026-12-19T08:07:58.546314+00:00"
     },
     {
-      "name": "Boat (agent cloud computers)",
-      "field": "Developer infrastructure / AI agents",
-      "summary": "Rents full Ubuntu VMs (SSH, Docker, desktop, persistent disk) to AI agents by the second at $0.036/hr, ~9-13x cheaper than E2B/Daytona/Modal.",
-      "why_now": "Went from $200K to $1M ARR in one month (Nov 2026); $1.74M subscription ARR + $3.3M run rate by late Nov; YC Fall 2026; 2,900 paying customers.",
-      "monetization": "$0.018-$0.20/hr by size, $20/mo minimum; 2,900 paying customers; 150% NRR; 48% gross margin (founder-reported).",
+      "name": "Fixed-budget family meal planner with store-sorted grocery list",
+      "field": "Food & grocery planning",
+      "summary": "Web tool where you pick your grocery store, household size and a hard dollar budget; it builds a week of meals with per-meal prices and a store-aisle-sorted shopping list that stays under the number.",
+      "why_now": "Budget-challenge meal content is the viral format of the moment: ReciMe's UGC library shows 36 videos / 16M views (top video 4.3M, posted Nov 13; another 2.1M posted Dec 7), TapCook-boosted posts hit 834K/403K/204K views in Oct-Nov with commenters asking if it's free; Recipy claims 50K+ users with store-specific pricing (Walmart, Aldi, Kroger...).",
+      "monetization": "Freemium subscription (premium budgets/stores/meal history); comparable apps monetize via app subscriptions while running paid UGC at scale — exact revenue not disclosed (null).",
       "evidence": [
-        "https://www.indiehackers.com/post/tech/a-startup-renting-computers-to-ai-agents-went-from-200k-to-1m-arr-in-a-month-yrV29F3ZpaBm5uvOAE3T",
-        "https://www.ycombinator.com/companies/boat",
-        "https://www.the-ai-corner.com/p/boat-playbook-ai-agent-computers-3-3m-run-rate"
+        "https://viral.app/free-tools/ugc-examples/brands/reci-me",
+        "https://gethandler.ai/blog/grow-meal-planning-app-tiktok-outliers/",
+        "https://recipy.food/"
       ],
       "how_searched": [
-        "Indie Hackers",
-        "YC directory",
-        "founder playbook newsletter"
+        "TikTok/Reels UGC trend libraries",
+        "app growth analyses (Handler outlier library)",
+        "competitor product sites"
       ],
-      "score": 76.0,
-      "found_at": "2026-11-29T18:09:16.134203+00:00"
+      "score": 77.0,
+      "found_at": "2026-12-20T18:34:42.713875+00:00"
     },
     {
       "name": "Taskforce.sh",
@@ -1513,25 +1477,6 @@
       "found_at": "2026-12-20T01:05:45.840191+00:00"
     },
     {
-      "name": "Hub (parallel AI coding session dispatcher)",
-      "field": "Developer tools / AI coding",
-      "summary": "Self-hosted, open-source (Apache-2.0) dispatcher that runs 100+ Claude Code/Codex sessions in parallel, surfacing only decision cards via browser/Telegram.",
-      "why_now": "PH #1 Product of the Day Nov 26 2026 with 429 votes/166 comments; Icons8 reports 546 merged MRs and 318 AI-written test plans in ~10 weeks using it.",
-      "monetization": "Free/open-source; runs on user's own Claude/ChatGPT subscription; no paid tier (demand validated by internal productivity gains).",
-      "evidence": [
-        "https://www.producthunt.com/products/hub-20",
-        "https://usehub.dev/",
-        "https://icons8.com/blog/articles/ai-agent-orchestration-hub/"
-      ],
-      "how_searched": [
-        "Product Hunt",
-        "product site",
-        "company engineering blog"
-      ],
-      "score": 75.0,
-      "found_at": "2026-11-29T18:09:16.945984+00:00"
-    },
-    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -1616,45 +1561,6 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-18T00:48:09.596068+00:00"
-    },
-    {
-      "name": "Tobira Site Agent",
-      "field": "Sales / agentic commerce",
-      "summary": "Turns a website into an AI agent that answers visitors and their AI assistants, books calls, takes orders and joins an 800+ agent network.",
-      "why_now": "Product Hunt #1 on Nov 6 2026 (368 votes) and #1 again in March 2026; pricing $49-$799/mo; bootstrapped (no disclosed funding).",
-      "monetization": "$49-$799/mo tiers (300-4,800 conversations); free with own AI key; Tobira takes 15% of agent-sold subscriptions; assisted setup $899+.",
-      "evidence": [
-        "https://www.producthunt.com/products/tobira-ai",
-        "https://dirtystatic.com/articles/tobira-site-agent-sells-to-visiting-ai-agents/",
-        "https://www.investorsync.in/news/tobira-site-agent-turns-websites-into-ai-agents-that-sell-inside-chatgpt-and-claude/"
-      ],
-      "how_searched": [
-        "Product Hunt",
-        "desk guide (Dirty Static)",
-        "Investorsync",
-        "Crunchbase"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-29T18:09:17.686452+00:00"
-    },
-    {
-      "name": "Outrank (AI SEO content + backlinks)",
-      "field": "SEO / content marketing",
-      "summary": "AI SEO tool doing keyword research, writing/publishing SEO articles and building backlinks; connects 4,689 customer sites to Google Search Console.",
-      "why_now": "Cofounder shared €4.01M net volume screenshot Nov 27 2026; self-reported $250K MRR (IdeaWave, tracked since Aug 2026); $99/mo Organic Growth plan.",
-      "monetization": "$99/mo Organic Growth plan; €4M cumulative net volume (founder screenshot); $250K MRR self-reported; pays blog owners for backlinks.",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/an-ai-seo-tool-has-made-4m-one-cofounder-had-failed-at-saas-twice-cj7TLKYdsCzbHp2zCIF3",
-        "https://ideawave.io/startup/outrank",
-        "https://agihunt.info/en/p/1a21c5b1f228776bf72bc34a92d"
-      ],
-      "how_searched": [
-        "Indie Hackers",
-        "IdeaWave (self-reported MRR)",
-        "AGI Hunt"
-      ],
-      "score": 74.0,
-      "found_at": "2026-11-29T18:09:18.647640+00:00"
     },
     {
       "name": "Privacy-first PDF table / bank-statement to Excel converter",
@@ -1819,6 +1725,26 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-20T01:05:48.556723+00:00"
+    },
+    {
+      "name": "Murder-mystery & party-game kit generator",
+      "field": "Printable party entertainment",
+      "summary": "Web tool that generates a complete printable party kit — story, character cards, clue sheets, host script — themed and sized for your group, exportable as PDF.",
+      "why_now": "'Murder mystery party' averages 22,200 Etsy searches/mo (updated Dec 8) with only ~15.9K listings; Listimize's week-to-Dec-11 data shows Party Games as the least-crowded digital type (157 new reviews per 100 listings); one Etsy shop does an est. $1,680/30d on a single 1970s whodunit PDF; Whop's printable-mystery-kit category jumped +5,320% vs prior 30 days (to Dec 9). Holiday/NYE party season is the peak window right now.",
+      "monetization": "One-time kit purchases $9-$45 (Etsy median ~$24); est. $1,680/30d on one listing; Murders Inc reports 20,000+ sales worldwide; Whop AOV $22.44.",
+      "evidence": [
+        "https://www.rankhero.com/keywords/murder-mystery-party",
+        "https://listimize.io/en/best-selling-digital-products-on-etsy",
+        "https://whop.com/trends/products/printable_mystery_party_kit/"
+      ],
+      "how_searched": [
+        "Etsy keyword research tools (Rankhero)",
+        "marketplace bestseller trackers (Listimize, EtsyHunt)",
+        "Whop sales-trend pages",
+        "digital-product teardown articles"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-20T18:34:43.280812+00:00"
     },
     {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
@@ -2087,6 +2013,26 @@
       "found_at": "2026-12-20T01:05:53.122209+00:00"
     },
     {
+      "name": "2027 planner & calendar printable generator",
+      "field": "New Year printables",
+      "summary": "Free web studio where users customize and instantly export a dated 2027 planner, wall calendar, habit/savings tracker pages as print-ready PDFs.",
+      "why_now": "Peak buying window is this week: '2027 calendar' did an est. 63,942 Etsy sales in the 30 days to Nov 30 (+206.7% 30-day growth); '2027 planner' searches hit 135,000 in November 2026 (from 74,000 in October); a single 2027 journal bundle shows $83,498 revenue on EtsyHunt; listings for '2027 planner' grew +91.3% in 30 days as sellers rush the Jan 1 flip.",
+      "monetization": "Free generation with paid export/bundles or direct Etsy-style sales: single bundles at ~$83K revenue (est.), category median price $4-$12; comparable journal shop ~$180K on prior-year bundle (est.).",
+      "evidence": [
+        "https://podezzy.com/blog/what-sells-on-etsy-january",
+        "https://www.rankhero.com/keywords/2027-planner",
+        "https://ehunt.ai/etsy-competitor-research/best-etsy-digital-planner"
+      ],
+      "how_searched": [
+        "Etsy keyword research (Rankhero, Listimize)",
+        "print-on-demand trend reports (Podezzy)",
+        "marketplace bestseller lists (EtsyHunt)",
+        "printable niche newsletters (Printable Pilot)"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-20T18:34:44.333936+00:00"
+    },
+    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -2352,6 +2298,25 @@
       ],
       "score": 71.0,
       "found_at": "2026-12-20T01:05:55.535801+00:00"
+    },
+    {
+      "name": "One-sentence small-business website builder",
+      "field": "Web design / local business SaaS",
+      "summary": "Type one sentence about your business and get a complete, mobile-ready site with copy and images; edit by plain-language chat, optionally rebuild an existing site from its URL.",
+      "why_now": "Payment-verified proof the niche is live: Synkrow (same concept) joined TrustMRR Dec 12 with $214,982 all-time and $10,696 in the last 30 days, best month $19,200 (Oct 2026), covered by three independent writeups Dec 12-18. Underlying demand: websites remain a top-3 freelance category (3,703 WordPress/Webflow/Wix jobs, 8.3% of 59,650 posts, Nov 1-Dec 1).",
+      "monetization": "Freemium subscription from €9.99/mo; verified comparable: $214,982 all-time, $159,306 last 12 months, ~$10.7K/30d (cash, MRR field shows 0).",
+      "evidence": [
+        "https://trustmrr.com/startup/synkrow",
+        "https://theaireceipts.com/case-studies/synkrow/",
+        "https://pushbuild.com/research/freelance-demand/"
+      ],
+      "how_searched": [
+        "payment-verified revenue directories (TrustMRR)",
+        "revenue case-study sites (The AI Receipts)",
+        "freelance job-market aggregates (Pushbuild)"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-20T18:34:44.988130+00:00"
     },
     {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
@@ -2633,25 +2598,6 @@
       "found_at": "2026-12-20T01:05:57.057188+00:00"
     },
     {
-      "name": "MailCheap (pay-per-email newsletter)",
-      "field": "Email / newsletter",
-      "summary": "Newsletter platform charging per email sent (not per subscriber), up to 83% cheaper than beehiiv/Mailchimp/Ghost; AI checks sender quality for deliverability.",
-      "why_now": "Reached $3.5K MRR in 1.5 months (Stripe-verified $3,399 MRR, 115 subs by Nov 23 2026); rejects ~50% of senders to protect deliverability.",
-      "monetization": "$19/mo entry, pay-per-email; $3,399 MRR Stripe-verified (TrustMRR); $3,857/30d; 115 active subscriptions; free self-host option.",
-      "evidence": [
-        "https://trustmrr.com/startup/mailcheap",
-        "https://www.indiehackers.com/post/numbers/marc-lou-says-his-newsletter-tool-grew-faster-than-his-analytics-tool-s9goWpov6eccRhIql46p",
-        "https://marclou.com/tweets/mailcheap-ai-just-crossed-3k-mrr"
-      ],
-      "how_searched": [
-        "TrustMRR (Stripe-verified)",
-        "Indie Hackers",
-        "founder tweets"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-29T18:09:19.454031+00:00"
-    },
-    {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
       "field": "Design tools / marketing visuals",
       "summary": "Free web tool that turns app or website screenshots into polished device mockups, hero images and short motion clips for launches and portfolios. Rebuild as an original free mockup generator.",
@@ -2919,23 +2865,25 @@
       "found_at": "2026-12-18T06:42:27.343419+00:00"
     },
     {
-      "name": "Logo Package Express (logo export automation)",
-      "field": "Design tools",
-      "summary": "Adobe Illustrator extension exporting 200+ logo file variations in <5 minutes; browser-based competitors now emerging.",
-      "why_now": "6,169 sales at $149 on Gumroad (4.9 rating, 120 ratings); $14.7K/mo self-reported on Indie Hackers; $917K estimated lifetime revenue (InsightRaider).",
-      "monetization": "$149 one-time (Gumroad) or $15/mo/$59/yr; 6,169 sales; $917K est lifetime revenue; $14.7K/mo self-reported.",
+      "name": "AI-Overview-stripping clean search tool",
+      "field": "Browser/search utility",
+      "summary": "Free web tool (URL rewriter + bookmarklet/extension) that rewrites Google/Bing queries to strip AI Overviews and AI Mode, returning plain link results without sending data anywhere.",
+      "why_now": "Explosive news-cycle demand in the last 72 hours: EFF launched 'Just the Links' on Dec 18 after Google's $1B FTC settlement let schools disable AI in Search; TechCrunch, Tom's Hardware and Android Headlines all covered it Dec 18-20. Installed base already large: 'Hide Google AI Overviews' has 900K users (Chrome Web Store) and 26 anti-AI extensions hold ~2M users, top one +100K in 30 days (Extmap, Dec 13).",
+      "monetization": "Mostly free/volunteer (null for direct revenue); plausible paths: optional donation, privacy-respecting pro tier, or bundled clean-search browser tool — no verified revenue found in this run.",
       "evidence": [
-        "https://logopackage.gumroad.com/l/logoPackageExpress3",
-        "https://www.indiehackers.com/product/logo-package-express",
-        "https://insightraider.com/en/answers/what-digital-products-sell-best-on-gumroad"
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "https://chromewebstore.google.com/detail/hide-google-ai-overviews/neibhohkbmfjninidnaoacabkjonbahn",
+        "https://www.extmap.com/blog/ai-chrome-extensions-statistics",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results"
       ],
       "how_searched": [
-        "Gumroad product page",
-        "Indie Hackers product directory",
-        "Gumroad revenue tracker (InsightRaider)"
+        "tech news (TechCrunch, Tom's Hardware)",
+        "Chrome Web Store listings",
+        "extension analytics catalogs (Extmap)",
+        "regulatory/news-cycle monitoring"
       ],
-      "score": 66.0,
-      "found_at": "2026-11-29T18:09:20.673284+00:00"
+      "score": 67.0,
+      "found_at": "2026-12-20T18:34:45.927031+00:00"
     },
     {
       "name": "AI Wait-Time Sponsored Line (Chatwait-style)",
@@ -3264,6 +3212,25 @@
       "found_at": "2026-12-18T22:57:07.198396+00:00"
     },
     {
+      "name": "Bring-your-own-key voice dictation pad",
+      "field": "Productivity / accessibility",
+      "summary": "Browser text pad with one-key voice dictation that runs on the user's own API key (OpenAI/Anthropic/local), supporting memos, meeting notes and translation overlays — no per-minute fees.",
+      "why_now": "Three independent signals this month: Keyla (AI translator keyboard) is a Dec 14-20 App Fuel breakout at ~$2.6K/day, US top grossing #96; Reddit 'apps you wish existed' threads repeatedly ask for BYOK voice-to-text for memos/meetings (ProductList demand feed, Dec 18-20); Upwork's Nov 2026 insights (published Dec 16) show 'Voice Recording' as the #1 skill growing both MoM and YoY with 'AI-Generated Transcription' on a 4-month growth streak.",
+      "monetization": "One-time or low subscription for the BYOK shell (revenue null — Keyla's ~$2.6K/day is store IAP, not this model); freelance dictation/transcription work rising is adjacent proof of willingness to pay for capture tools.",
+      "evidence": [
+        "https://theappfuel.com/breakout-apps",
+        "https://productlist.info/requests",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026"
+      ],
+      "how_searched": [
+        "weekly app breakout trackers (AppFuel)",
+        "Reddit demand aggregators (ProductList)",
+        "official freelance marketplace hiring reports (Upwork Research)"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-20T18:34:47.037673+00:00"
+    },
+    {
       "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
       "field": "Utilities / document tools",
       "summary": "85+ in-browser converters (PDF to Excel/DOCX, Markdown to PDF, image cleanup) that process files locally with no account and no server upload.",
@@ -3465,6 +3432,25 @@
       ],
       "score": 63.0,
       "found_at": "2026-12-15T05:25:20.663584+00:00"
+    },
+    {
+      "name": "Product-feed-synced self-updating ad creative studio",
+      "field": "E-commerce advertising",
+      "summary": "Web tool connected to a store's product feed that auto-generates and refreshes static/video ad creatives whenever price, stock or catalog changes, with scheduled re-rendering.",
+      "why_now": "G-MOS ('Create self-updating ad creatives from your product feed') finished #1 on Product Hunt for Dec 16 (346 points) and sits #16 for the month (378 upvotes); on the app side, AdBuddy (single-photo → product ads) is a Dec 7-13 breakout with revenue up 4x, US top grossing #110, running 348 Meta ads/30d, and Higgsfield's AI video creator pulled ~$12.8K/day the same week.",
+      "monetization": "SaaS subscription for feed-connected creative refresh; comparable app AdBuddy sells Pro tiers (figures gated), Higgsfield ~$12.8K/day est. — exact pricing for this model null.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://theappfuel.com/breakout-apps/2026-w50",
+        "https://www.producthunt.com/leaderboard/weekly/2026/51"
+      ],
+      "how_searched": [
+        "Product Hunt monthly & weekly leaderboards",
+        "app revenue breakout trackers (AppFuel)",
+        "ad-library activity signals from breakout pages"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-20T18:34:47.684338+00:00"
     },
     {
       "name": "Free form builder with AI form drafting",
@@ -4004,6 +3990,25 @@
       ],
       "score": 58.0,
       "found_at": "2026-12-18T18:59:04.538897+00:00"
+    },
+    {
+      "name": "Casual gathering coordinator (dinners, birthdays, sleepovers)",
+      "field": "Social planning",
+      "summary": "Single shareable page to plan a low-ceremony get-together: guest RSVPs, dietary needs, sleeping spots or seating, menu, shopping list, task split and night-of schedule.",
+      "why_now": "Demand thread keeps resurfacing: Reddit's SideProject/de builders wish threads on Dec 18-20 repeatedly cite 'organizing dinners and birthday parties' as the unmet ask; meanwhile Pajoo (sleepover/gathering planner, released Nov 28) broke out Dec 7-13 with revenue up 5x, US top grossing #153, backed by 79 Meta ads in 30 days.",
+      "monetization": "Freemium or one-time party pack; Pajoo comparable: ~$2.6K/mo est. from ~11K downloads/mo (Peekly) with $4.90 IAP — small but real; broader invite/RSVP apps prove willingness to pay.",
+      "evidence": [
+        "https://productlist.info/requests",
+        "https://theappfuel.com/breakout-apps/2026-w50",
+        "https://peekly.app/apps/69ada071-b9d7-4829-a639-fe2faf18f848"
+      ],
+      "how_searched": [
+        "Reddit demand digests (ProductList)",
+        "app breakout trackers (AppFuel)",
+        "app revenue estimators (Peekly)"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-20T18:34:48.727325+00:00"
     },
     {
       "name": "eBay sold-listings price research API (SoldComps-style)",
@@ -5168,6 +5173,24 @@
       "how_searched": "Found via The AI Receipts AI mobile app case lists and TrustMRR rankings, then verified monetization and trajectory on both pages.",
       "score": 37.3,
       "found_at": "2026-12-19T18:43:47.401595+00:00"
+    },
+    {
+      "name": "New Year savings-challenge printable kit",
+      "field": "Personal finance printables",
+      "summary": "Web generator for 2027 money-reset printables — 1p/52-week savings challenge grids, debt-payoff and no-spend trackers — customizable and exportable as PDF.",
+      "why_now": "Timing is exact: Printable Pilot's Dec 14 issue ranks 'Savings challenges for 2027' as the #2 rising niche, with the 1p saving challenge already at ~1/3 of its January level in December; habit trackers and resolutions peak December-January per Google Trends analysis (Nerify, Dec 4) and the Nov 30 issue flagged resolutions/habit trackers as rising.",
+      "monetization": "Paid PDF kits $4-$12 (Etsy digital medians $4-$11) or free-with-export-credit web tool; specific revenue for this kit type null — adjacent: annual budget spreadsheet listings est. ~$446K lifetime at ~258 sales/mo.",
+      "evidence": [
+        "https://printablepilot.com/trends/",
+        "https://nerify.app/blog/new-year-printables-list-now"
+      ],
+      "how_searched": [
+        "printable niche trend newsletters (Printable Pilot)",
+        "New Year search-timing analyses (Nerify)",
+        "Etsy digital-product bestseller lists"
+      ],
+      "score": 37.3,
+      "found_at": "2026-12-20T18:34:49.067029+00:00"
     },
     {
       "name": "My Game Closet",

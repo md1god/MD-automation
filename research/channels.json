@@ -1921,27 +1921,6 @@
       "found_at": "2026-10-09T06:45:17.423751+00:00"
     },
     {
-      "name": "Glama MCP registry",
-      "url": "https://glama.ai/mcp/faq",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Glama auto-indexes public open-source MCP servers from GitHub. To control the listing, add a glama.json at the repo root with maintainers and run the Claim ownership flow (or sign in with the GitHub account that owns the repo). If it is not listed yet, use Add Server on glama.ai/mcp/servers. Listing is free; boosted placement is paid. Programmatic access: glama.ai/mcp/reference.",
-      "rules_and_risks": "Must be a real, buildable server (automated build/test); servers whose inferred Docker build fails are hidden from search, categories and recommendations. Only GitHub-hosted servers today. Ownership is verified via write/admin repo access, so do not submit repos you do not control.",
-      "why_it_works": "Glama is a superset of the official registry (~96k servers, ~214k visits/month, DR~75), and its derived behavioural data feeds AI assistants and best-tool answers.",
-      "evidence": [
-        "https://glama.ai/mcp/faq",
-        "https://glama.ai/mcp/methodology",
-        "https://www.agentlaun.ch/blogs/how-to-list-mcp-server-on-glama"
-      ],
-      "how_searched": [
-        "web_search: 'Glama MCP server directory submit free listing 2026'",
-        "opened Glama FAQ and methodology pages"
-      ],
-      "score": 62.0,
-      "found_at": "2026-10-10T12:40:02.871132+00:00"
-    },
-    {
       "name": "npm and PyPI package pages as SEO/AI discovery",
       "url": "https://docs.npmjs.com/about-package-readme-files/",
       "kind": "platform",
@@ -6168,6 +6147,22 @@
       ],
       "score": 20.3,
       "found_at": "2026-10-16T13:02:19.941344+00:00"
+    },
+    {
+      "name": "Glama MCP Registry",
+      "url": "https://glama.ai/mcp/servers",
+      "kind": "directory",
+      "requires_account": "yes — account for API key/claim (Sign In/Sign Up shown); server source should be public on GitHub",
+      "official_free_api": "yes — documented MCP Directory API with API key, 100 requests/second; attribution and link-back required; no fee stated on the reference page",
+      "how_to_use": "Fit: your website is an MCP server/tool for AI assistants. Publish source publicly (and to npm/PyPI if relevant), use 'Add Server'/community submission on the MCP servers page and claim the listing; the directory also uses automated discovery and manual curation from sources such as GitHub and the official MCP Registry. Use the API to query or display listings.",
+      "rules_and_risks": "The directory is huge (148,873 servers at fetch time), so visibility is competitive and quality/maintenance grades are shown. API data is licensed, not public domain: every page using it must credit Glama prominently and link each listing back without nofollow/sponsored/ugc. The API allows 100 requests/second per IP; ten consecutive rejections earn a temporary ban, and persistent 403s require support. No listing fee is stated on the fetched pages.",
+      "why_it_works": "Listing an MCP server in an AI-developer directory with usage/download signals can drive installs and site visits from developers actively looking for tools, and the official API enables further distribution.",
+      "evidence": [
+        "https://glama.ai/mcp/servers/add — Add Server view and sign-in links; search view for author:add"
+      ],
+      "how_searched": "Direct webfetch of the Glama servers page, add page, and MCP directory API reference on 2026-12-20.",
+      "score": 15.0,
+      "found_at": "2026-12-20T18:53:11.247908+00:00"
     }
   ]
 }
