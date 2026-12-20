@@ -1266,6 +1266,32 @@
       "found_at": "2026-12-18T19:15:51.835953+00:00"
     },
     {
+      "name": "Bing Webmaster Tools URL Submission API (Bing/Copilot/DDG/Yahoo ecosystem)",
+      "url": "https://learn.microsoft.com/en-us/bingwebmaster/",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "1) Create a Bing Webmaster Tools account and verify your site (DNS/file/meta). 2) In BWT go to Settings > API Access and copy your API key. 3) Check daily quota with GetUrlSubmissionQuota. 4) Submit single URLs via POST to https://ssl.bing.com/webmaster/api.svc/json/SubmitUrl?apikey=YOUR_KEY with JSON {\"siteUrl\":\"https://example.com\",\"url\":\"https://example.com/page\"} (or use SubmitUrlBatch for up to 500 URLs per call / within quota). 5) Automate from your CMS/CI on publish (WordPress: official Bing URL Submissions plugin). 6) Monitor submission/indexing status in BWT URL Submission/URL Inspection.",
+      "rules_and_risks": "Only submit URLs from a verified site you own; daily submission quota is limited and varies by site. Microsoft's Bing Webmaster API docs (accessed 2026-12-20) note legacy SOAP/POX APIs will be retired on 2026-08-31 and direct migration to REST APIs; confirm the current supported endpoint in your BWT dashboard before building automation. Don't resubmit the same URLs repeatedly (wastes quota). Submission speeds discovery but does not guarantee indexing/ranking.",
+      "why_it_works": "Bing's official API pushes your new/updated URLs directly for crawl consideration instead of waiting for discovery; Bing ecosystem also powers other surfaces (e.g., DuckDuckGo/Yahoo/Ecosia results share Bing signals in practice, and Bing data is used by some AI/search products). In a zero-budget case study, Bing/IndexNow manual submissions produced early non-Google search visits after day-one setup.",
+      "evidence": [
+        "https://learn.microsoft.com/en-us/bingwebmaster/",
+        "https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi.submiturl?view=bing-webmaster-dotnet",
+        "https://learn.microsoft.com/en-us/dotnet/api/microsoft.bing.webmaster.api.interfaces.iwebmasterapi.submiturlbatch?view=bing-webmaster-dotnet",
+        "https://learn.microsoft.com/en-us/bingwebmaster/api-protocols",
+        "https://github.com/microsoft/bing-wordpress-url-submission-plugin",
+        "https://bakingai.com/blog/submit-urls-google-bing-perplexity/",
+        "https://gregciupek.com/how-to-get-traffic-to-a-new-website/"
+      ],
+      "how_searched": [
+        "Web search: 'Bing Webmaster Tools URL Submission API documentation free submit URLs programmatically 2025'",
+        "Opened Microsoft Learn API docs and GitHub plugin README to confirm endpoint, quota, and auth method",
+        "Cross-checked with independent implementation guide and zero-budget case study"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-20T06:42:41.313376+00:00"
+    },
+    {
       "name": "Medium (free publishing + import tool with canonical links)",
       "url": "https://help.medium.com/hc/en-us/articles/214550207-Importing-a-post-to-Medium",
       "kind": "platform",
@@ -1610,6 +1636,29 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-18T06:48:52.425344+00:00"
+    },
+    {
+      "name": "Baidu Search Resource Platform (Ziyuan) - API push for Baidu indexing",
+      "url": "https://ziyuan.baidu.com/linksubmit/index",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "1) Register a Baidu account and add/verify your site in Baidu Ziyuan (file/meta/CNAME verification). 2) Open 资源提交 > 普通收录 (normal indexing) > API提交 to get your site token and push endpoint. 3) Push new URLs immediately on publish via HTTP POST (Content-Type: text/plain), one URL per line, e.g. curl -H 'Content-Type:text/plain' --data-binary @urls.txt \"http://data.zz.baidu.com/urls?site=https://example.com&token=YOUR_TOKEN\". 4) Optionally also submit sitemap and use manual submit for small batches. 5) Check returned JSON (success/remain/not_valid/not_same_site) and monitor quota/status in the dashboard.",
+      "rules_and_risks": "Account/site verification required; cannot be fully automated without a Baidu account. Submit only canonical URLs from the verified site (http/https must match verified property); daily quota is site-specific and can drop if you repeatedly submit old/low-value URLs. Baidu states submission speeds discovery but does not guarantee crawl or indexing. 'Fast crawl' (快速收录) is a separate, eligibility/VIP-gated quota. Interface and docs are primarily in Chinese.",
+      "why_it_works": "For audiences reachable via Baidu, direct API push is the fastest official discovery path (Baidu docs: 'most rapid submission method'). It reduces crawler discovery lag for newly published pages; Baidu also provides feedback codes to debug bad submissions.",
+      "evidence": [
+        "https://ziyuan.baidu.com/linksubmit/index",
+        "https://ziyuan.baidu.com/college/courseinfo?id=267&page=2",
+        "https://ziyuan.baidu.com/college/articleinfo?id=1107",
+        "https://ziyuan.baidu.com/college/articleinfo?id=1475",
+        "https://ziyuan.baidu.com/college/articleinfo?id=3329"
+      ],
+      "how_searched": [
+        "Web search: 'Baidu Webmaster Tools submit URL API free how to use 2025 official docs'",
+        "Opened Baidu Ziyuan official help pages and tool page to confirm API endpoint, token auth, limits, and rules"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-20T06:42:50.487793+00:00"
     },
     {
       "name": "Hugging Face Hub public repos (models, datasets, Spaces, buckets)",
@@ -2370,6 +2419,29 @@
       "found_at": "2026-12-18T06:48:58.707523+00:00"
     },
     {
+      "name": "Seznam Webmaster (Czech search) - reindex API + IndexNow notifications",
+      "url": "https://o-seznam.cz/napoveda/vyhledavani/seznambot/protokol-indexnow/",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "1) Create a Seznam account and add/verify your site at https://reporter.seznam.cz/wm (meta tag or verification file in root). 2) For guaranteed index-consideration path (if page is indexable): in Webmaster use URL add/reindex or call API POST /web/document/reindex?url=... with your per-site API key (write permission); limit 500 URLs/day. 3) For change notifications at scale: generate an IndexNow key file (8-128 chars) at site root and submit changed URLs via GET https://search.seznam.cz/indexnow?url=...&key=... or POST JSON batches (up to 10,000 URLs) to /indexnow. 4) Use GET /web/document?url=... to check status.",
+      "rules_and_risks": "Account and site verification required; API key is per account+site and regenerating it invalidates the old key. Reindex API is capped (500/day, 5 req/s, 100/min per user+site) and requires write permission. IndexNow only notifies of changes and does not guarantee crawl/indexing. Seznam is primarily relevant for Czechia/Slovakia audiences; newly added sites may show empty stats until data refreshes.",
+      "why_it_works": "Seznam (a major Czech search engine) provides an official, free, documented reindex API that Seznam says adds indexable URLs with minute-level delay (up to 500/day), plus IndexNow for bulk change signals. A 2026 practitioner report showed 687/2400 submitted URLs indexed within 9 days across new sites.",
+      "evidence": [
+        "https://o-seznam.cz/napoveda/vyhledavani/seznambot/protokol-indexnow/",
+        "https://o-seznam.cz/napoveda/vyhledavani/seznam-webmaster/",
+        "https://reporter.seznam.cz/wm",
+        "https://blog.seznam.cz/2021/12/seznam-cz-vyhledavani-se-zapoji-do-protokolu-indexnow/",
+        "https://www.converso.cz/seznam-webmaster/"
+      ],
+      "how_searched": [
+        "Web search: 'Seznam Webmaster tools URL submission API free official documentation 2025'",
+        "Opened Seznam official Webmaster/IndexNow help pages, Webmaster app, Seznam blog, and a 2026 implementation case study to confirm limits and API behavior"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-20T06:42:53.076462+00:00"
+    },
+    {
       "name": "Opera add-ons",
       "url": "https://help.opera.com/en/extensions/publishing-guidelines/",
       "kind": "platform",
@@ -2594,6 +2666,29 @@
       ],
       "score": 54.0,
       "found_at": "2026-12-18T01:07:14.539509+00:00"
+    },
+    {
+      "name": "Naver Search Advisor (Korean search) - sitemap/RSS + IndexNow submission",
+      "url": "https://searchadvisor.naver.com/guide/request-feed",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "1) Create a Naver account, register and verify site ownership in Naver Search Advisor (webmaster tools). 2) Generate and host an XML sitemap (or sitemap index) and/or RSS feed on the same verified domain; submit it in Request > Sitemap submission / RSS. 3) For immediate change notifications, implement IndexNow: host key file at site root and send GET https://searchadvisor.naver.com/indexnow?url=...&key=... or POST JSON batches (up to 10,000 URLs) to /indexnow. 4) Confirm robots.txt allows Naver bot and monitor collection/index reports in Search Advisor.",
+      "rules_and_risks": "Account and site ownership verification required. Sitemap/RSS must be on the same verified domain; sitemap <10MB and <50,000 URLs per sitemap (use sitemap index for more); RSS <10MB. IndexNow requires a valid key and correct host/key match; 200/202 responses mean received, not indexed. Naver's crawl-request submit API exists but is partner-approved (not freely self-serve) with daily limits. Main value is for Korean-market visibility.",
+      "why_it_works": "Naver is Korea's dominant search engine; Search Advisor provides official free channels (sitemap/RSS/IndexNow) to expose your canonical URLs directly to Naver's crawler, reducing discovery delay versus passive crawling. Official docs explicitly recommend sitemap submission when content exposure is low.",
+      "evidence": [
+        "https://searchadvisor.naver.com/guide/request-feed",
+        "https://searchadvisor.naver.com/guide/indexnow-request",
+        "https://searchadvisor.naver.com/guide/indexnow-about",
+        "https://help.naver.com/service/30010/contents/17629?lang=ko&osType=PC",
+        "https://searchadvisor.naver.com/start"
+      ],
+      "how_searched": [
+        "Web search: 'Naver Search Advisor URL submission API free official documentation how to submit site 2025'",
+        "Opened Naver Search Advisor official guides/help pages to verify free submission methods, limits, and IndexNow endpoint"
+      ],
+      "score": 54.0,
+      "found_at": "2026-12-20T06:42:58.457212+00:00"
     },
     {
       "name": "Mastodon",
@@ -3820,6 +3915,29 @@
       ],
       "score": 38.0,
       "found_at": "2026-11-24T06:15:22.032815+00:00"
+    },
+    {
+      "name": "Webmention (W3C) + webmention.io for legitimate peer-to-peer mention traffic",
+      "url": "https://www.w3.org/TR/webmention/",
+      "kind": "tactic",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "1) Add a Webmention endpoint to your site (self-host or sign in at https://webmention.io/ with your domain and add <link rel=\"webmention\" href=\"https://webmention.io/username/webmention\">). 2) Publish useful posts that genuinely cite/link to specific articles or tools that accept webmentions. 3) After publishing, send a webmention by POSTing source=YOUR_PAGE&target=THEIR_PAGE to the target's discovered endpoint (or use open tools like webmention.app/Telegraph for manual/CLI sending). 4) Receive and moderate mentions; optionally display them or use them to start real conversations/collaborations.",
+      "rules_and_risks": "Only send webmentions for pages that actually contain a real link/citation to the target (receivers must verify the link). Do not mass-send or spam endpoints; abuse/moderation/verification rules apply (W3C spec). Account needed only if you use a hosted receiver like webmention.io (domain sign-in), not for the protocol itself. Reach is niche (works best in IndieWeb/blog/dev communities) and yields modest but real referral/relationship traffic, not viral scale.",
+      "why_it_works": "Webmention is an open W3C Recommendation: when your page meaningfully references another site, the owner gets a verifiable notification they can display or respond to, creating earned referral visits and relationships. It is legitimate, free, and automatable; webmention.io gives any site a no-cost receiving endpoint.",
+      "evidence": [
+        "https://www.w3.org/TR/webmention/",
+        "https://webmention.io/",
+        "https://indieweb.org/Webmention",
+        "https://newsletter.ownyourweb.site/archive/issue-14/",
+        "https://home.hedy.dev/posts/webmentions/"
+      ],
+      "how_searched": [
+        "Web search: 'IndieWeb Webmention protocol how to get free traffic and backlinks legitimate 2024 2025 documentation'",
+        "Opened W3C Recommendation, webmention.io, IndieWeb wiki, and implementation write-ups to confirm protocol, setup, and abuse/verification rules"
+      ],
+      "score": 38.0,
+      "found_at": "2026-12-20T06:43:01.226250+00:00"
     },
     {
       "name": "Mastodon (open network + REST API)",
@@ -6050,101 +6168,6 @@
       ],
       "score": 20.3,
       "found_at": "2026-10-16T13:02:19.941344+00:00"
-    },
-    {
-      "name": "Marginalia Search — independent-web index submission",
-      "url": "https://github.com/MarginaliaSearch/submit-site-to-marginalia-search",
-      "kind": "search",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Four official routes per the repo README: (A) search 'site:yoursite.com' on Marginalia's search page — if the domain is already known, a button appears to add it manually; (B) fork the submit-site-to-marginalia-search repo, add your URL to sites.txt, open a PR (applied when the next crawl runs, 'a month or more — be patient'); (B1/2) open a GitHub issue with your URL; (C) email the URL to contact@marginalia-search.com (no reply expected). Separately, for 'random exploration' discovery, use the 'suggest' button under your site's screenshot. Only route C needs no account at all; GitHub routes need a GitHub account (human signup).",
-      "rules_and_risks": "Manual submission is deliberate anti-abuse friction — 'Adding obstacles makes this much harder. Otherwise it would be possible to use the search engine's crawler essentially as a weapon'. Expect slow inclusion (a month+ until crawl cycle) and no email confirmation. Marginalia is tiny versus Google, so treat it as incremental indie-web discovery and link equity from a genuinely independent index, not a traffic flood. Don't mass-submit hundreds of URLs — that's exactly what the friction is designed against.",
-      "why_it_works": "Marginalia indexes the small/indie web that commercial engines under-crawl; inclusion gets your pages into a crawler that actively promotes independent sites, earning you visibility (and a backlink-adjacent presence) among readers deliberately seeking non-corporate content.",
-      "evidence": [
-        "https://github.com/MarginaliaSearch/submit-site-to-marginalia-search"
-      ],
-      "how_searched": [
-        "websearch (earlier in run): 'Marginalia Search submission' — found site:-button, GitHub issue/PR and contact@marginalia-search.com routes",
-        "webfetch github.com/MarginaliaSearch/submit-site-to-marginalia-search (all four submission options verbatim)"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-07T18:25:30.704703+00:00"
-    },
-    {
-      "name": "Brave Search URL submission",
-      "url": "https://search.brave.com/submit-url",
-      "kind": "search",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Open the public Submit URL page and submit your canonical pages (homepage, key category/content pages); no account needed. Ensure robots.txt allows Bravebot and that pages are crawlable by Googlebot (Brave gates crawling on Googlebot-crawlability), then monitor manually.",
-      "rules_and_risks": "Submission is a discovery/re-fetch request, not a guarantee of indexing; there is no Brave webmaster console, sitemap ingestion, or API, and Brave ignores robots.txt for de-indexing (use noindex). Spammy/low-quality pages still won't surface.",
-      "why_it_works": "Brave runs its own independent index and its search results feed Claude's web search, so being indexed in Brave is a cheap route to visibility in an AI answer engine as well as Brave/AI-browser users.",
-      "evidence": [
-        "https://search.brave.com/submit-url"
-      ],
-      "how_searched": [
-        "websearch: 'new search engines submit website free 2026 Brave Mojeek Bing webmaster'",
-        "opened the official https://search.brave.com/submit-url page"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-10T00:17:35.774007+00:00"
-    },
-    {
-      "name": "Farcaster publishing via Neynar API",
-      "url": "https://docs.neynar.com/reference/publish-cast",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a Farcaster (Warpcast) account and a signer, then use the Neynar API's publish-cast endpoint to post casts (including embeds/links) programmatically into the Farcaster social graph.",
-      "rules_and_risks": "You must sign up manually and register a signer/key; the official API exists for real posting. Do not mass-post or run bots that spam — Farcaster clients and communities police abuse. Free API tiers have rate limits.",
-      "why_it_works": "Farcaster is an open social protocol where content from independent developers and writers can spread across clients and channels, giving discoverable distribution beyond a personal site.",
-      "evidence": [
-        "https://docs.neynar.com/reference/publish-cast"
-      ],
-      "how_searched": [
-        "Farcaster publish cast API free",
-        "Neynar publish cast docs"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-13T18:47:34.628243+00:00"
-    },
-    {
-      "name": "ORCID researcher profile (free persistent ID + public API)",
-      "url": "https://orcid.org/about",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a free ORCID iD and record at orcid.org; add your name, affiliations, works (publications, datasets, software, preprints), and links to your website/GitHub. Set visibility to 'Everyone' for public discoverability. Use the free public API (api.orcid.org) to read public records and embed your iD/badge on your site. Connect ORCID to publishers, repositories (Zenodo, Figshare) and funders so contributions auto-populate.",
-      "rules_and_risks": "Free for researchers; member API (write) requires institutional membership. Records must represent real people; duplicate/fake records violate terms. Privacy settings control what is public. ORCID is research-focused; not a fit for non-academic sites.",
-      "why_it_works": "ORCID is the standard researcher identifier used across publishers, funders and repositories; a public record with linked works and your website URL is indexed and cited. Official about page states iD and record are free, APIs available, and data downloadable under CC0. ORCID data also feeds Google Scholar and discovery layers.",
-      "evidence": [
-        "https://orcid.org/about"
-      ],
-      "how_searched": [
-        "web search for ORCID free profile API",
-        "fetched official ORCID about page"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-18T06:24:28.625283+00:00"
-    },
-    {
-      "name": "Figshare free research repository (up to 20GB, DataCite DOI)",
-      "url": "https://info.figshare.com/about/",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Register free at figshare.com. Upload research outputs (papers, datasets, code, media, posters) up to 20GB per item for free with a CC license. Figshare mints a DataCite DOI, makes metadata machine-readable, and exposes an open documented API plus OAI-PMH for aggregators. Add your website URL and ORCID. Embargo options available. Use for original research, benchmarks, tools and datasets that attract citations and backlinks.",
-      "rules_and_risks": "Free tier caps at 20GB per item; larger deposits need Figshare Plus (one-time Data Publishing Charge). Content must be scholarly research outputs; spam/low-quality uploads removed. Commercial code (figshare is commercial) but free for individuals. License choice is permanent-ish; pick an open license for reach.",
-      "why_it_works": "Figshare.com is free for individual researchers and has 8M+ openly available outputs with DOIs; it is indexed by Google Dataset Search and aggregators, giving durable, citable landing pages that drive referral traffic and AI citations. Official about page documents free 20GB, open API, DataCite DOI minting and no vendor lock-in.",
-      "evidence": [
-        "https://info.figshare.com/about/"
-      ],
-      "how_searched": [
-        "web search for Figshare free upload DOI",
-        "fetched official about page"
-      ],
-      "score": 20.0,
-      "found_at": "2026-10-18T06:24:28.679220+00:00"
     }
   ]
 }
