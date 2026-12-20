@@ -22,25 +22,6 @@
       "found_at": "2026-12-12T11:11:54.125819+00:00"
     },
     {
-      "name": "Local Data-Broker Opt-Out Desk",
-      "field": "privacy tools",
-      "summary": "A free web tool that builds a personalized data-broker opt-out and deletion-request checklist, tracks sent requests, and exports proof/history locally without uploading personal data.",
-      "why_now": "A November 26, 2026 Show HN post reached 245 points, 55 comments, and 1,080 GitHub stars with +1,080 in 7 days; Security.org reports only 6% of U.S. adults have used data-removal services and 12% of non-users are highly likely to start within a year; TechList estimates DeleteMe at $21M annual revenue and 754.2K monthly visits.",
-      "monetization": "Free guided opt-outs; paid monitoring, recurring re-checks, PDF reports, and referrals to paid removal services. Security.org reports typical spend of $15-$20/month or $120-$150/year; TechList estimates $21M annual revenue for DeleteMe.",
-      "evidence": [
-        "https://ossradar.net/hacker-news",
-        "https://www.security.org/resources/data-removal-service-usage-study/",
-        "https://techlist.ai/joindeleteme.com"
-      ],
-      "how_searched": [
-        "Hacker News/OSS Radar last-30-day repo leaderboard",
-        "consumer privacy survey",
-        "traffic and revenue estimator search"
-      ],
-      "score": 88.0,
-      "found_at": "2026-11-28T20:06:08.691060+00:00"
-    },
-    {
       "name": "Alsona",
       "field": "B2B sales / GTM automation",
       "summary": "AI agents track 30+ buying-intent signals (hiring, funding, tech changes, reviews, ad spend) and turn them into personalized LinkedIn/email outreach that books sales calls.",
@@ -625,23 +606,26 @@
       "found_at": "2026-12-18T22:57:01.302736+00:00"
     },
     {
-      "name": "Shopify Preorder and Back-in-Stock Control Panel",
-      "field": "ecommerce operations",
-      "summary": "A lightweight merchant web app for preorders, back-in-stock alerts, quantity limits, scheduled discounts, and BFCM surge handling with clear conflict detection.",
-      "why_now": "Shoplist's week of November 23, 2026 ranks Preorder, Back In Stock - STOQ first with +342 net stores over 28 days; CareCart says Black Friday is November 27, Cyber Monday is November 30, and Adobe expects $47.5B in U.S. online Cyber Week spending; Sappsy reports 2,765 Shopify app launches in October, 5.0x year over year.",
-      "monetization": "Free basic alerts and preorder buttons; paid tiers for bulk orders, SMS/email notifications, analytics, and multi-store syncing. Comparable BFCM apps in the CareCart guide charge $9.99-$29.99/month.",
+      "name": "AI meeting participant that speaks for your agent",
+      "field": "AI agents / meetings",
+      "summary": "A drop-in bot/agent that joins Google Meet, Zoom or Teams on behalf of a coding or work agent, listens live and answers by voice in the call's language, then hands tasks back to the agent.",
+      "why_now": "Category exploded in weeks: Agentcall hit Product Hunt #2 on Dec 18 2026 (402 pts) and #1-adjacent on Dec 19; Anthropic opened Claude Meetings beta Nov 12; market reports put AI meeting assistants at ~$3.4B in 2026 growing ~22% CAGR; Recode (Dec 18) and AVNetwork (Dec 14) both cover the shift from notetakers to active meeting participants.",
+      "monetization": "Usage metering: Agentcall lists free ~6h audio bot then $0.35–0.50/hr bot + $3–5/hr realtime voice, Pro $29/mo; segment is large (Zoom AI Companion paid MAU +184% YoY; Otter >$100M ARR reported).",
       "evidence": [
-        "https://shoplist.co/shopify-apps/rankings",
-        "https://carecart.io/best-shopify-apps-bfcm-2026/",
-        "https://www.sappsy.com/state/2026-11"
+        "https://www.producthunt.com/leaderboard/daily/2026/12/18",
+        "https://dev.to/paullovelace/agentcall-puts-your-ai-agent-in-meet-zoom-and-teams-speaking-45gf",
+        "https://www.factmr.com/report/ai-meeting-assistants-market",
+        "https://recodenews.com/granola-rival-fireflies-is-betting-meeting/",
+        "https://www.avnetwork.com/news/when-the-meeting-ends-ai-agents-keep-working"
       ],
       "how_searched": [
-        "Shopify app install-change rankings",
-        "BFCM 2026 ecommerce guide",
-        "Shopify App Store state report"
+        "launch leaderboard",
+        "tech news",
+        "market-size report",
+        "developer tutorial blog"
       ],
-      "score": 81.0,
-      "found_at": "2026-11-28T20:06:09.264746+00:00"
+      "score": 82.0,
+      "found_at": "2026-12-20T01:05:44.443088+00:00"
     },
     {
       "name": "AI chat export & knowledge portability suite",
@@ -952,26 +936,6 @@
       "found_at": "2026-12-19T08:07:56.554870+00:00"
     },
     {
-      "name": "Browser Embroidery Digitizing Studio",
-      "field": "creative fabrication",
-      "summary": "A free web-based SVG/PNG-to-embroidery digitizer with stitch preview, stitch-type editing, and exports to PES, DST, EXP, JEF, and VP3, without requiring a paid app subscription.",
-      "why_now": "ZigZag was the #3 Show HN post of November 2026 with 743 points and 260 comments, and OSS Radar shows 1,194 stars with +190 in 7 days; reporting around ZigZag highlights Brother Artspira+ at C$17.99/month, limited free tools, and Hatch costing over $1,000.",
-      "monetization": "Free tracing and basic stitch editing; paid cloud projects, high-resolution exports, batch conversion, and machine-profile presets. Existing paid alternatives justify willingness to pay: Artspira+ C$17.99/month and Hatch over $1,000.",
-      "evidence": [
-        "https://bestofshowhn.com/2026/11",
-        "https://ossradar.net/hacker-news",
-        "https://itsfoss.com/news/zigzag-embroidery-software/",
-        "https://heynomade.com/blog/embroidery-machine-subscription"
-      ],
-      "how_searched": [
-        "Show HN monthly top posts",
-        "Hacker News/OSS Radar repo leaderboard",
-        "home-embroidery subscription reporting"
-      ],
-      "score": 78.0,
-      "found_at": "2026-11-28T20:06:10.142568+00:00"
-    },
-    {
       "name": "Post Bridge",
       "field": "Social media scheduling",
       "summary": "Cross-posts one piece of content to 10 platforms (Instagram, TikTok, YouTube, X, LinkedIn, etc.) from one dashboard, with API and MCP for agents.",
@@ -1134,6 +1098,27 @@
       ],
       "score": 78.0,
       "found_at": "2026-12-19T02:28:54.195261+00:00"
+    },
+    {
+      "name": "Chat-native multi-platform ads agent",
+      "field": "Adtech / AI SaaS",
+      "summary": "Type a product URL and manage Google/Meta/LinkedIn/TikTok campaigns from one chat: creative, budgets, bidding and reporting handled by an agent instead of five ad UIs.",
+      "why_now": "Adspirer (solo, US) shows payment-verified ~$54.7k MRR / ~740 subs at last sync and sits #3 on the live indie-MRR board (+30%); Gojiberry-style signal buyers raised $4M seed Dec 9 2026 and Shopify/merchant ad spend keeps rising; Product Hunt marketing launches (G-MOS, KADS, Helix GTM) cluster in the same week.",
+      "monetization": "Tiered SaaS: Adspirer free → $485/$999/$2,000 per year (742 subs at last verified MRR $54,684); adjacent agent-ad tools pricing $49–$300/mo.",
+      "evidence": [
+        "https://trustmrr.com/startup/adspirer",
+        "https://tryrealo.com/indie-hacker-mrr-list",
+        "https://theaireceipts.com/case-studies/adspirer/",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/18"
+      ],
+      "how_searched": [
+        "open-startup revenue board",
+        "payment-verified MRR directory",
+        "case-study teardown",
+        "launch leaderboard"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-20T01:05:45.351303+00:00"
     },
     {
       "name": "Agent Eval & Replay Workbench",
@@ -1469,6 +1454,27 @@
       "found_at": "2026-12-19T14:25:25.884900+00:00"
     },
     {
+      "name": "Paste-the-mess → visual plan tree",
+      "field": "Productivity / planning",
+      "summary": "Paste notes, a voice dump or a ChatGPT answer and get a branching goal→task plan you can view as tree, list or board, share by link, and drive via MCP from chat agents.",
+      "why_now": "LayerPx took Product Hunt Product of the Day on Dec 17 2026 with ~593–604 upvotes and stayed #1 into the week board; same week Claude Duet, Bond and Layer-class planners crowded the top 10 — flat to-do lists are losing to whole-plan visual structures.",
+      "monetization": "Free forever solo; teams $29/mo flat (LayerPx Office) — planner SaaS with per-seat alternatives already at scale (Monday/Notion adjacent).",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/weekly/2026/51",
+        "https://www.producthunt.com/products/layer-4",
+        "https://layerpx.com/",
+        "https://www.launchpact.io/product-hunt-launches/december-2026"
+      ],
+      "how_searched": [
+        "weekly launch leaderboard",
+        "product page",
+        "official site pricing",
+        "launch aggregator"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-20T01:05:45.840191+00:00"
+    },
+    {
       "name": "Hub (parallel AI coding session dispatcher)",
       "field": "Developer tools / AI coding",
       "summary": "Self-hosted, open-source (Apache-2.0) dispatcher that runs 100+ Claude Code/Codex sessions in parallel, surfacing only decision cards via browser/Telegram.",
@@ -1756,6 +1762,27 @@
       "found_at": "2026-12-19T08:07:58.925005+00:00"
     },
     {
+      "name": "Screenshot → cinematic 3D device mockup studio",
+      "field": "Design / marketing assets",
+      "summary": "Drop app or site screenshots (or a short screen recording) and export polished 3D device mockups and animated launch visuals in the browser, with free watermarked tier and paid clean export.",
+      "why_now": "Ultramock returned to Product Hunt Dec 6 2026 and finished #2/#10-tier on the weekly board (289–337 upvotes); third-party trackers estimate ~$47–56k/mo revenue from a $20/mo Pro + credit model; launch-week demand from indie makers shipping every week.",
+      "monetization": "$20/mo or $120/yr Pro, one-time $29.99 launch offers, credit packs for watermark-free export; estimated ~$46.8–55.5k/mo (estimate, not audited).",
+      "evidence": [
+        "https://www.producthunt.com/products/ultramock",
+        "https://successcopycat.com/apps/ultramock/",
+        "https://freestack.co.uk/community/inside-ultramock-remote-edits-and-browser-renders",
+        "https://www.producthunt.com/leaderboard/weekly/2026/51"
+      ],
+      "how_searched": [
+        "launch leaderboard",
+        "revenue estimate aggregator",
+        "design-community review",
+        "weekly PH board"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-20T01:05:48.556723+00:00"
+    },
+    {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
       "field": "SMB productivity / accounts receivable",
       "summary": "Web tool that watches a small business inbox for unpaid invoices and unanswered follow-ups, drafts polite chasers, and sends only after one-click approval. Rebuild as a narrow original free invoice-chasing tool.",
@@ -2001,6 +2028,27 @@
       "found_at": "2026-12-19T14:25:26.808430+00:00"
     },
     {
+      "name": "Local pre-prompt secret scrubber for AI chats",
+      "field": "Privacy / browser utility",
+      "summary": "On-device Chrome (and web) shield that detects SSNs, keys, patient/student IDs and financials as you paste into ChatGPT/Claude/Gemini or the address bar, then masks or blocks before the prompt leaves the machine.",
+      "why_now": "Cloakworks went from ~1k to ~4k Chrome users in 7 days (Ext Ops, Dec 19 2026) at 5.0★; sibling DataBlur (screen-share redaction) also +1k/week; Reddit demand threads on hiding private info before screen share and not pasting secrets into AI keep recurring in Dec 2026 digests.",
+      "monetization": "Freemium extension + $100/seat/yr fleet plan (Cloakworks pricing); privacy utilities convert via Pro unlock and team policy tiers.",
+      "evidence": [
+        "https://extops.dev/extensions/trending",
+        "https://chromewebstore.google.com/detail/cloakworks-by-mugatuai-ai/dcilidgjmhmlloccfhhfelabhnjbplaa",
+        "https://redcopilot.certifiedkarma.com/blog/chrome-extension-ideas/",
+        "https://crx.windseed.app/growth"
+      ],
+      "how_searched": [
+        "Chrome Web Store growth tracker",
+        "extension listing",
+        "Reddit demand digest",
+        "extension growth leaderboard"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-20T01:05:53.122209+00:00"
+    },
+    {
       "name": "PlayRoute Guaranteed Plays",
       "field": "indie browser-game discovery",
       "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
@@ -2142,6 +2190,25 @@
       "found_at": "2026-12-19T08:08:16.188157+00:00"
     },
     {
+      "name": "One phone video → live one-page business site",
+      "field": "Website builders",
+      "summary": "Film your shop or café on a phone, speak what you do; AI watches the footage, upscales stills and builds an editable one-page site that AI search can crawl.",
+      "why_now": "Snap by Brila launched on Product Hunt Dec 18 2026 (#6 day, 258+ pts); parent Brila previously hit Product of Day/Week/Month with 1,300+ pts and 2,000+ sites generated in three weeks, 59 organic paid conversions — video-to-site is proving distribution.",
+      "monetization": "Free static page hosting with paid custom-domain/upgrade path; conversion data: 59 paid in first three weeks at Brila (founder-reported).",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/daily/2026/12/18",
+        "https://www.producthunt.com/products/snap-by-brila/awards",
+        "https://klmln.com/work/brila"
+      ],
+      "how_searched": [
+        "daily launch leaderboard",
+        "product awards page",
+        "maker case study"
+      ],
+      "score": 72.0,
+      "found_at": "2026-12-20T01:05:53.572784+00:00"
+    },
+    {
       "name": "Chat-native group expense splitter (no app install for friends)",
       "field": "Social fintech / bill splitting",
       "summary": "Add a bot to WhatsApp/Telegram/iMessage or open a link, type 'I paid $300 for Airbnb', AI records, splits (by person, item or receipt photo) and nudges settle-up - no Splitwise account needed.",
@@ -2246,6 +2313,26 @@
       ],
       "score": 71.0,
       "found_at": "2026-12-16T21:53:45.610743+00:00"
+    },
+    {
+      "name": "Google AI Mode sidebar & search-clutter remover",
+      "field": "Browser extension / search UX",
+      "summary": "One-click utility that hides Google's new left-rail AI Mode sidebar (and optional AI Overview chrome) on homepage and SERPs, with rules that auto-update when Google renames CSS hooks.",
+      "why_now": "Google rolled the sidebar worldwide Nov 19 2026 with no off-switch; Remove Google Sidebar hit 7K users / 47 ratings by mid-Dec; multiple independent fix guides (eezypost Dec 2, windowsdigitals, g-aesthetics Nov 27) and new competitor extensions shipped the same month.",
+      "monetization": "Free extension with tips/pro unlock; traffic → newsletter or related utilities; category proven by 7K users in ~1 month.",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/remove-google-sidebar-%E2%80%93-h/nddckjagiefjfamdocmfhlgbpeagpgje",
+        "https://eezypost.com/remove-google-ai-mode-sidebar/",
+        "https://www.g-aesthetics.com/blog/remove-google-sidebar",
+        "https://www.windowsdigitals.com/remove-google-search-left-sidebar-chrome/"
+      ],
+      "how_searched": [
+        "Chrome Web Store listing",
+        "search-SEO fix guides",
+        "rollout news/blog"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-20T01:05:55.535801+00:00"
     },
     {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
@@ -2507,6 +2594,26 @@
       "found_at": "2026-12-18T00:48:17.059639+00:00"
     },
     {
+      "name": "Conversion-tracking break watchdog",
+      "field": "Marketing analytics",
+      "summary": "Watches GA4/Meta/Google Ads/TikTok pixels and purchase events 24/7, alerts Slack the hour a tag stops firing, and estimates spend burned while bidding ran blind.",
+      "why_now": "r/PPC ask scored 11 pts / 41 comments in Nov–Dec 2026 micro-SaaS digests; multiple commercial tools (TagEasy, PPC Sherpa, Taglert, Trackingplan) shipping same-week pages; Shopify app benchmarks show analytics/ops apps averaging $8.8k MRR with top quartile $13.3k.",
+      "monetization": "SaaS per site or per client seat: free 1-site tier → paid plans (TagEasy free forever 1 site + 14d business trial; PPC Sherpa nightly checks on all plans); Shopify-app median $8,769/mo is the floor benchmark.",
+      "evidence": [
+        "https://certifiedkarma.com/blog/micro-saas-ideas",
+        "https://www.tageasy.io/",
+        "https://ppcsherpa.com/features/conversion-tracking/",
+        "https://prys.io/learn/how-much-do-shopify-apps-make"
+      ],
+      "how_searched": [
+        "Reddit demand digest",
+        "competitor product sites",
+        "Shopify app revenue benchmarks"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-20T01:05:57.057188+00:00"
+    },
+    {
       "name": "PID Checkout Guard",
       "field": "EU customs compliance for e-commerce sellers",
       "summary": "A free CSV and listing auditor that checks M-PID, NS-PID and S-PID/GTIN fields before carriers reject EU-bound shipments, with exception-code guidance for products without barcodes.",
@@ -2693,6 +2800,27 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-19T14:25:27.633867+00:00"
+    },
+    {
+      "name": "AI face-rating & glow-up routine coach",
+      "field": "Consumer AI / beauty",
+      "summary": "Web/app face scan scores jawline, symmetry and skin, ranks you, then sells a daily routine + AI coach with progress streaks.",
+      "why_now": "Dailyglowup holds RevenueCat-verified ~$15.4–16.8k MRR / ~1.7k subs (Dec 19 2026) on 4.8★ from ~2.3k App Store ratings; UMAX-style looksmax wave still converting on TikTok/Meta ads at claimed 2–3× ROAS; listed for sale at $450k with 8 offers shows active M&A interest.",
+      "monetization": "IAP subscriptions $9.99–$59.99 (avg ~$9/mo ARPU); ~$144k all-time RevenueCat revenue; ad-fed free install → sub conversion.",
+      "evidence": [
+        "https://trustmrr.com/startup/dailyglowup",
+        "https://oddig.com/reports/dailyglowup-revenue-teardown",
+        "https://apps.apple.com/us/app/dailyglowup-maximize-looks/id6757117065",
+        "https://tryrealo.com/indie-hacker-mrr-list"
+      ],
+      "how_searched": [
+        "payment-verified MRR board",
+        "revenue teardown report",
+        "App Store listing",
+        "indie MRR leaderboard"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-20T01:05:58.917764+00:00"
     },
     {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
@@ -2975,6 +3103,26 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-19T14:25:30.396307+00:00"
+    },
+    {
+      "name": "Free-to-keep game claim radar with library sync",
+      "field": "Gaming / deals",
+      "summary": "Aggregates Epic, Steam, GOG, Prime, itch and mobile free-to-keep giveaways with exact expiry countdowns, price history and one-tap claim deep-links (optionally auto-claim).",
+      "why_now": "Free Game Claimer extension was Chrome's #1 trending add-on the week of Dec 19 (+51k users, 1.8k new ratings); Steamletter logged 31 December giveaways worth ~$140 and FreeGameLoot listed 33 live free-to-keep titles worth ~$262 on Dec 19; GamerPower showed 26 simultaneous giveaways.",
+      "monetization": "Ad-supported free lists (existing trackers monetize display), affiliate store links, optional pro auto-claim/watchlists; demand proven by 50k+ extension installs in 7 days.",
+      "evidence": [
+        "https://chrome-stats.com/chrome",
+        "https://steamletter.com/free-games/december-2026",
+        "https://evoseedbox.com/freegameloot/",
+        "https://www.gamerpower.com/all/free-games"
+      ],
+      "how_searched": [
+        "Chrome Web Store trend report",
+        "giveaway tracker sites (multiple)",
+        "deal aggregator"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-20T01:05:59.937897+00:00"
     },
     {
       "name": "Ticket resale sell-or-hold price tracker",
@@ -4632,6 +4780,23 @@
       ],
       "score": 44.0,
       "found_at": "2026-12-11T21:04:23.945937+00:00"
+    },
+    {
+      "name": "Disposable link sandbox for suspicious URLs",
+      "field": "Security / consumer privacy",
+      "summary": "One-click web sandbox that opens any sketchy link in an isolated remote browser so malware can't touch your machine, with a plain-language verdict and no local residue.",
+      "why_now": "r/cybersecurity thread 'How to safely open any link?' (33 upvotes, 50 comments) mapped five pro tools no consumer UI stitches together; Engaggit's Dec 16 2026 Reddit digest ranked it a top buildable gap; remote-browser-isolation remains enterprise-priced.",
+      "monetization": "Freemium daily free scans → Pro for unlimited sandboxes, file detonation and team share links; security utilities convert on fear moments (phishing spikes during holidays).",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-12-16",
+        "https://productlist.info/requests"
+      ],
+      "how_searched": [
+        "Reddit demand digest (two windows)",
+        "product-request aggregator"
+      ],
+      "score": 44.0,
+      "found_at": "2026-12-20T01:06:01.533970+00:00"
     },
     {
       "name": "Hands-on Excel and spreadsheet skills trainer",
