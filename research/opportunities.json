@@ -126,23 +126,23 @@
       "found_at": "2026-12-19T02:28:50.876306+00:00"
     },
     {
-      "name": "GaugeFit Pattern Printer",
-      "field": "crochet, knitting and sewing pattern utilities",
-      "summary": "A free web tool that turns a maker's swatch gauge and body measurements into a printable crochet/sewing pattern with row counts, increases, decreases, a test square and tiled PDF output.",
-      "why_now": "Alura's November 26 Etsy trend page shows 'crochet ornaments pattern pdf' at 28,346 searches/month (+231%) and 'crochet christmas decor pdf' at 32,358 (+206%); app estimates put YarnPal at $116.5K-$889.6K gross in-app spend in the last 30 days and Appto says the open angle is calculating patterns for the user's own measurements instead of reselling pattern libraries.",
-      "monetization": "Free one-pattern generator; charge $5-$12 per expanded pattern pack, $6-$12/month for unlimited patterns, project storage and print history.",
+      "name": "Photo-to-Resale Price Scout",
+      "field": "Resale pricing and listing tools",
+      "summary": "A free browser and mobile tool where a seller uploads a secondhand-item photo and gets item identification, recent sold-price comparisons, and a ready listing draft; paid reports and bulk scans can support resellers.",
+      "why_now": "Underpriced AI reached $5,212 in the last 30 days, $28,031 from Jan-Sep 2026, about 350 paying subscribers and 9,900 accounts; an earlier Stripe-verified report showed $589 MRR, 36 subscribers, 842 users and 66% gross margin at week 5.",
+      "monetization": "Free limited scans, paid detailed comp reports, scan packs, low-cost reseller subscriptions, premium listing exports, and partnerships with thrift or estate-sale operators.",
       "evidence": [
-        "https://www.alura.io/tools/what-to-sell-on-etsy",
-        "https://appto.store/ideas/crochet-app",
-        "https://appgazers.com/reports/apps/ios-6738537088"
+        "https://www.indiehackers.com/post/case-studies/reaching-4-500-mrr-by-running-an-ai-product-alone-alongside-a-day-job-UPu4T4Psz1m8E7nwdd6I",
+        "https://aipaidme.com/stories/underpriced-ai-reseller-pricing-app-frank-kratzer-5k-month/",
+        "https://shippedandpaid.com/cases/underpriced-ai-reseller-pricing-tool-5-2k-month-claude-code/"
       ],
       "how_searched": [
-        "Etsy marketplace trend tool",
-        "App Store revenue estimation report",
-        "app niche teardown with launch-date and ranking data"
+        "Indie Hackers Dec 2026 case study $4,500 MRR AI product alongside day job",
+        "AI Paid Me Stripe-verified $5.2K per month Underpriced AI story",
+        "site:shippedandpaid.com verified AI built revenue cases resale pricing tool"
       ],
-      "score": 86.0,
-      "found_at": "2026-11-29T08:54:26.603560+00:00"
+      "score": 88.0,
+      "found_at": "2026-12-20T13:28:02.134193+00:00"
     },
     {
       "name": "Creatify (AI video ad generator)",
@@ -268,6 +268,25 @@
       ],
       "score": 85.0,
       "found_at": "2026-12-16T12:36:41.250932+00:00"
+    },
+    {
+      "name": "Peptide Protocol Ledger",
+      "field": "Health tracking and longevity tools",
+      "summary": "A free web or mobile tracker for peptide protocols, dose timing, vial inventory, reconstitution math and reminders, with educational content but no medical claims or prescribing.",
+      "why_now": "Exploding Topics listed Peptide at +500% and GLP-1 Supplement at +1,400% in Dec 2026; PeptIQ reported $19,930 in the last 30 days, $14,832 MRR, about 1.5K active subscriptions, 187K visits and 3.5M Google impressions in the prior 30 days.",
+      "monetization": "Free single-protocol tracker, subscription tiers around $30 per month or $130 per year, protocol exports, family or coach accounts, and non-clinical educational upsells.",
+      "evidence": [
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://shippedandpaid.com/cases/peptiq-peptide-tracker-app-19-9k-month-vibe-coded/",
+        "https://untoldstartups.com/stories/peptiq-kris-chase-peptide-tracking-app-147k-revenue"
+      ],
+      "how_searched": [
+        "Exploding Topics trending topics Dec 2026 peptide GLP-1 supplement growth",
+        "site:shippedandpaid.com verified peptide tracker app $19.9K month",
+        "Untold Startups PeptIQ verified RevenueCat revenue subscription app"
+      ],
+      "score": 85.0,
+      "found_at": "2026-12-20T13:28:02.873202+00:00"
     },
     {
       "name": "Universal Wishlist & Gift Registry (GoWish-style)",
@@ -934,6 +953,25 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-19T08:07:56.554870+00:00"
+    },
+    {
+      "name": "Quiet File Cleaner",
+      "field": "Privacy and file hygiene tools",
+      "summary": "A free drag-and-drop web tool that strips EXIF, IPTC, XMP, document metadata and AI-tagging metadata locally in the browser, with before-and-after previews and batch downloads.",
+      "why_now": "Exploding Topics reported Metadata Remover at 74,000 monthly searches and +376% growth in Dec 2026; KWS Trends showed US average volume of 5,400, a Sep 2026 peak of 8,700, and rising related searches such as ai metadata remover; Jimpl has about 754K visits per month and €1,000 per month in AdSense revenue.",
+      "monetization": "Ad-supported single-file cleaning, pay-per-batch, pro plans for bulk PDFs, images and video, plus team compliance exports.",
+      "evidence": [
+        "https://explodingtopics.com/technology-topics",
+        "https://www.kwstrends.com/keywords/us/metadata-remover",
+        "https://boringcashcow.com/view/passive-income-via-a-simple-tool-website"
+      ],
+      "how_searched": [
+        "Exploding Topics technology topics Metadata Remover 74,000 growth",
+        "KWS Trends metadata remover US search volume CPC related searches",
+        "Boring Cash Cow Jimpl EXIF remover traffic AdSense revenue"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-20T13:28:04.318451+00:00"
     },
     {
       "name": "Post Bridge",
@@ -2049,25 +2087,6 @@
       "found_at": "2026-12-20T01:05:53.122209+00:00"
     },
     {
-      "name": "PlayRoute Guaranteed Plays",
-      "field": "indie browser-game discovery",
-      "summary": "A discovery site that does not host games but routes real clicks to creators' own pages, with free listings and labelled sponsored placements that guarantee a fixed number of plays.",
-      "why_now": "Foundplay reported $755 from 38 sales in three weeks, sponsored spots sold out 15 days ahead and the price rose to $15 for 30 plays; its press page showed 3,888 games, 252,779 plays since October 8 and 517 new games in the prior seven days.",
-      "monetization": "Free creator listings; paid guaranteed-play packages, featured collections and weekly sponsor slots.",
-      "evidence": [
-        "https://1dea.io/traction/monthly/2026-11",
-        "https://smalloffice.space/case-755-in-sales-three-weeks-in",
-        "https://foundplay.io/press"
-      ],
-      "how_searched": [
-        "Reddit revenue aggregation",
-        "small-business operations case brief",
-        "product press and live statistics page"
-      ],
-      "score": 72.0,
-      "found_at": "2026-11-29T08:54:27.614685+00:00"
-    },
-    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -2612,26 +2631,6 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-20T01:05:57.057188+00:00"
-    },
-    {
-      "name": "PID Checkout Guard",
-      "field": "EU customs compliance for e-commerce sellers",
-      "summary": "A free CSV and listing auditor that checks M-PID, NS-PID and S-PID/GTIN fields before carriers reject EU-bound shipments, with exception-code guidance for products without barcodes.",
-      "why_now": "EU product identifiers became mandatory on November 1, 2026; Spain described a transitional 'PID unavailable' allowance only until January 31, 2027, and eBay sellers were still asking how to enter NS-PIDs or custom item specifics in November 2026.",
-      "monetization": "Free single-file checker; €19 batch reports, €49/month seller dashboard and carrier-specific export templates.",
-      "evidence": [
-        "https://taxation-customs.ec.europa.eu/news/product-identifiers-e-commerce-imports-mandatory-1-november-2026-2026-11-03_en",
-        "https://sede.agenciatributaria.gob.es/Sede/en_gb/aduanas/novedades/2026/noviembre/13/enfoque-colaborativo-pragmatico-sobre-obligatoriedad-pid.html",
-        "https://community.ebay.com/forum/announcements-57928/topic/eu-customs-update-new-product-identifier-requirements-483242/",
-        "https://community.ebay.co.uk/forum/member-to-member-support-26/topic/how-do-i-add-eu-pid-ns-pid-codes-to-listings-57818/"
-      ],
-      "how_searched": [
-        "European Commission customs announcement",
-        "national tax authority guidance",
-        "eBay seller announcement and support forum"
-      ],
-      "score": 68.0,
-      "found_at": "2026-11-29T08:54:29.452986+00:00"
     },
     {
       "name": "MailCheap (pay-per-email newsletter)",
@@ -4042,6 +4041,24 @@
       "found_at": "2026-12-06T17:13:16.951285+00:00"
     },
     {
+      "name": "Script Prep Pack",
+      "field": "Screenwriting and film pre-production",
+      "summary": "A free web workspace that formats screenplays and generates cast lists, location lists, scene lists and shot lists from a script, aimed at writers and small production teams.",
+      "why_now": "Laper reached $46,509 MRR, $48,641 in the last 30 days and $180,032 all-time as of Oct 22 2026; Solo100K later reported $42,806 MRR, 1,399 active subscriptions and $260,545 all-time as of Dec 10 2026.",
+      "monetization": "Free formatting preview, monthly writer subscriptions, team or studio seats, cloud projects, PDF exports, and revision-history upgrades.",
+      "evidence": [
+        "https://shippedandpaid.com/cases/laper-ai-screenwriting-software-48k-month-claude-code-codex/",
+        "https://solo100k.com/en/cases/laper/"
+      ],
+      "how_searched": [
+        "Product Hunt Dec 2026 screenwriting AI formatting tool",
+        "site:shippedandpaid.com verified AI screenwriting software $48K month",
+        "Solo100K Laper case study MRR active subscriptions"
+      ],
+      "score": 57.3,
+      "found_at": "2026-12-20T13:28:02.348550+00:00"
+    },
+    {
       "name": "ATS resume tailoring & parse-check tool",
       "field": "Job search tools",
       "summary": "Paste a resume plus a job description, get an ATS-parse check, keyword gap list and tailored rewrite that keeps formatting machine-readable.",
@@ -4300,24 +4317,6 @@
       "found_at": "2026-12-19T14:25:33.648300+00:00"
     },
     {
-      "name": "InboxClean Sender",
-      "field": "newsletter infrastructure and email deliverability",
-      "summary": "A free web tool that preflights lists, DKIM/SPF/DMARC, spam-trap risk and cold-email contamination before send, then offers clean low-cost sending for small newsletters.",
-      "why_now": "MailCheap reached $3,500 MRR in about six weeks while rejecting roughly half of senders to protect deliverability; beehiiv crossed $3M MRR and was adding about $100K every 2.5 weeks, while citing AI eating search traffic and weaker social feeds as reasons creators want owned audiences.",
-      "monetization": "Free list/domain preflight; $19/month clean sending tier, per-email overages and paid deliverability reports.",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/marc-lou-says-his-newsletter-tool-grew-faster-than-his-analytics-tool-s9goWpov6eccRhIql46p",
-        "https://www.indiehackers.com/post/tech/beehiiv-took-nine-months-to-add-its-third-1m-in-mrr-AfyfAW3nLIaUPTpr856T"
-      ],
-      "how_searched": [
-        "Indie Hackers revenue reports",
-        "founder X-thread summaries",
-        "newsletter platform MRR milestone reporting"
-      ],
-      "score": 54.7,
-      "found_at": "2026-11-29T08:54:26.714321+00:00"
-    },
-    {
       "name": "Influencer campaign matchmaker from a product URL",
       "field": "Creator marketing / SMB marketing",
       "summary": "A web app where a brand pastes a product link and gets a shortlist of matching creators, outreach drafts, and campaign tracking. The rebuild should focus on transparent matching and manual-send outreach, not spam automation.",
@@ -4370,6 +4369,24 @@
       ],
       "score": 51.3,
       "found_at": "2026-12-03T13:33:19.151203+00:00"
+    },
+    {
+      "name": "Live Language Service Captions",
+      "field": "Accessibility and live event translation",
+      "summary": "A browser-based live caption and translation widget for churches, lectures, community events and small conferences, showing translated captions on phones without special equipment.",
+      "why_now": "Glossa reached $14,404 MRR, 100 active subscriptions and $196,539 all-time as of Oct 19 2026; its case study reports about $5 per hour, 100+ languages, roughly 1,000 churches and about 50,000 minutes per week.",
+      "monetization": "Pay-per-hour translation credits, monthly church or event plans, premium language packs, transcript exports and archive storage.",
+      "evidence": [
+        "https://shippedandpaid.com/cases/glossa-ai-church-translation-14k-mrr-vibe-coded-claude-code/",
+        "https://trustmrr.com/startup/glossa-live"
+      ],
+      "how_searched": [
+        "site:shippedandpaid.com verified live translation church service app MRR",
+        "TrustMRR Glossa live translation active subscriptions",
+        "Product Hunt live AI translation for churches events"
+      ],
+      "score": 51.3,
+      "found_at": "2026-12-20T13:28:04.547287+00:00"
     },
     {
       "name": "SmartInterview",
@@ -4462,6 +4479,24 @@
       ],
       "score": 50.0,
       "found_at": "2026-12-19T14:25:33.917392+00:00"
+    },
+    {
+      "name": "Cut-File Image Vectorizer",
+      "field": "Maker and CAD tools",
+      "summary": "A free web tool that converts AI-generated or uploaded raster images into clean SVG, DXF, G-code and embroidery-ready files for Cricut, laser cutter and CNC workflows.",
+      "why_now": "VectoSolve reached $2,695 in the last 30 days, $1,676 MRR from 253 subscriptions and $21,051 all-time as of Oct 20 2026; its blog recorded 13,104 conversions from Jun-Aug 2026, with 12.7% named as ChatGPT or Gemini image files.",
+      "monetization": "Free preview, single-file exports, credit packs, monthly subscriptions, annual plans and premium conversion profiles for laser, CNC and embroidery.",
+      "evidence": [
+        "https://vectosolve.com/blog/chatgpt-image-to-svg-dxf",
+        "https://shippedandpaid.com/cases/vectosolve-png-to-svg-converter-2-7k-month-claude-code-manus/"
+      ],
+      "how_searched": [
+        "site:vectosolve.com blog ChatGPT image to SVG DXF conversions",
+        "site:shippedandpaid.com verified PNG to SVG converter MRR subscriptions",
+        "AI generated image to DXF laser cutter demand 2026"
+      ],
+      "score": 50.0,
+      "found_at": "2026-12-20T13:28:04.694601+00:00"
     },
     {
       "name": "Synthetic-persona usability tester",
@@ -4606,6 +4641,24 @@
       "found_at": "2026-12-09T21:03:07.472754+00:00"
     },
     {
+      "name": "Follow-Graph Early Signal Radar",
+      "field": "Startup intelligence and sales research",
+      "summary": "A free dashboard that watches public follow-graph changes across curated startup, investor and accelerator accounts and flags companies likely to raise or launch soon.",
+      "why_now": "Frontrun reached $12,295 MRR, $11,716 in the last 30 days and $48,361 all-time as of Nov 27 2026; revenue rose from $643 in Feb 2026 to $8,056 in Oct and $11,104 in Nov, while Mixergy reported more than $10,000 MRR within about nine months.",
+      "monetization": "Free watchlist, paid Pro and Max subscriptions, CSV exports, alerts, API access and outreach enrichment add-ons.",
+      "evidence": [
+        "https://mixergy.com/interviews/claude-built-him-a-business-grok-bot-runs-it/",
+        "https://shippedandpaid.com/cases/frontrun-startup-discovery-12-3k-mrr-claude-code/"
+      ],
+      "how_searched": [
+        "Mixergy Claude built him a business Grok bot runs it Frontrun",
+        "site:shippedandpaid.com verified Frontrun startup discovery MRR",
+        "public X follow graph early funding signal tool 2026"
+      ],
+      "score": 47.3,
+      "found_at": "2026-12-20T13:28:05.676244+00:00"
+    },
+    {
       "name": "Curated Claude-skill and MCP directory with install pages",
       "field": "AI developer tooling and directories",
       "summary": "Searchable directory that gives every named Claude skill and MCP server its own page covering what it does, requirements, install command, author, license and security scan. SkillGild's analysis of 38,147 US queries found about 650,000 monthly US searches, roughly 183,000 skill-specific and 207,000 MCP-specific, while Mint Security just raised $35M to govern agents, MCP servers and skills.",
@@ -4728,6 +4781,24 @@
       ],
       "score": 45.3,
       "found_at": "2026-12-16T21:54:04.007743+00:00"
+    },
+    {
+      "name": "Viral Pattern Replay for X",
+      "field": "Social growth and content analytics",
+      "summary": "A free web and browser tool that shows which posts in a niche went viral, explains likely pattern factors, and helps draft and schedule original follow-up posts.",
+      "why_now": "SuperX reached $22,281 MRR and 523 active subscriptions; the founder reported about $13K per month four months after a July 2025 launch, Indie Hackers showed $18.5K per month in Nov 2026, and one public launch post produced 32K views and 26 signups.",
+      "monetization": "Free niche trend previews, monthly subscriptions, browser-extension-only plans, team workspaces and scheduled-post exports.",
+      "evidence": [
+        "https://shippedandpaid.com/cases/superx-x-growth-tool-22k-mrr-claude-code/",
+        "https://www.indiehackers.com/product/superx"
+      ],
+      "how_searched": [
+        "site:shippedandpaid.com verified SuperX X growth tool MRR",
+        "Indie Hackers product SuperX revenue monthly subscriptions",
+        "Chrome extension analyze viral X posts and schedule replies 2026"
+      ],
+      "score": 45.3,
+      "found_at": "2026-12-20T13:28:05.899812+00:00"
     },
     {
       "name": "OpenClaw skill and plugin marketplace with trust scanning",
