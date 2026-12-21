@@ -61,7 +61,7 @@ def collect(site, names):
         if raw_number is None:
             continue
         number = str(raw_number).strip()
-        if not re.fullmatch(r"\\d+", number):
+        if not re.fullmatch(r"\d+", number):
             continue
         key = f"pages/{number}"
         title = e.get("title")
