@@ -53,11 +53,22 @@ def collect(site, names):
             if key not in names and needs_rename(r.get("h1", "")):
                 out.append((key, r.get("h1", ""), r["slug"], r.get("description") or r.get("title", "")))
     for e in _load(site / "pages-registry.json", []):
-        key = f"pages/{e.get('number')}"
-        t = (e.get("title") or "").strip()
+        # Older registry snapshots can contain rows without a numeric page id.
+        # Ignore malformed rows instead of crashing the whole scheduled naming job.
+        if not isinstance(e, dict):
+            continue
+        raw_number = e.get("number")
+        if raw_number is None:
+            continue
+        number = str(raw_number).strip()
+        if not re.fullmatch(r"\\d+", number):
+            continue
+        key = f"pages/{number}"
+        title = e.get("title")
+        t = title.strip() if isinstance(title, str) else ""
         cur = t[: -len(SUFFIX)].strip() if t.endswith(SUFFIX) else t
         if key not in names and needs_rename(cur):
-            out.append((key, cur, f"plan-{e['number']}", plan_pitch(site, e["number"]) or cur))
+            out.append((key, cur, f"plan-{number}", plan_pitch(site, number) or cur))
     return out
 
 
