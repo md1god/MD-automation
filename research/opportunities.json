@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "name": "Vibe-Code Exposure Scanner",
+      "field": "AI app security / developer tools",
+      "summary": "Free web scanner for public AI-built apps: fetch the page and its client-side JavaScript, identify the builder and backend (for example Supabase), check public bundles for embedded keys, and verify whether public endpoints expose data without an auth token, all read-only with no login bypass or writes. Return a plain-English risk grade, affected URLs and fix steps, then offer continuous re-scans and alerts.",
+      "why_now": "Vibe-coded apps are shipping with client-visible keys and weak row-level security. A 2026 Lovable/Supabase audit sampled 159,041 projects (34,545 Supabase) and found 24,664 records reachable without login; another scan of 3,014 public AI-built apps surfaced exposed keys and connection strings. Buyers already pay: Vibe App Scanner lists $29/mo and $49/mo plans and TrustMRR records $1,885 in the last 30 days; CheckVibe shows 34 active subscriptions and $773 over 30 days.",
+      "monetization": "Free one-off scan; $19/mo continuous monitoring with email/Slack alerts; $49/mo team plan with GitHub and CI checks, remediation reports and multiple seats. Add affiliate or partner placement for key rotation and security remediation.",
+      "evidence": [
+        "https://vibeappscanner.com/pricing",
+        "https://trustmrr.com/startup/vibe-app-scanner",
+        "https://trustmrr.com/startup/checkvibe",
+        "https://www.cremit.io/blog/ai-builder-secret-exposure",
+        "https://lucagennaro.com/lovable-supabase-crissy-field-study"
+      ],
+      "how_searched": [
+        "AI-builder security research and Hacker News coverage",
+        "TrustMRR revenue pages",
+        "competitor pricing pages",
+        "vibe-coding incident reports"
+      ],
+      "score": 93.0,
+      "found_at": "2026-12-21T02:25:01.482489+00:00"
+    },
+    {
       "name": "Daily rare-answer trivia game (Krillion model)",
       "field": "Consumer games / social web",
       "summary": "A free browser game with a handful of daily prompts where you score points for correct but uncommon answers, then compare results with friends. It turns a 3-minute habit into a shareable social ritual.",
@@ -20,6 +42,50 @@
       ],
       "score": 90.0,
       "found_at": "2026-12-12T11:11:54.125819+00:00"
+    },
+    {
+      "name": "GangSheet Studio",
+      "field": "Print-on-demand / DTF production",
+      "summary": "Original browser-based DTF gang-sheet builder for print shops: upload PNG/TIFF/PDF, auto-remove backgrounds, upscale low-resolution art, warn on low DPI, auto-nest images onto standard sheet sizes, price by square foot and export 300-DPI PNG/PDF/TIFF plus JSON layout data. Offer a free web app and an embeddable Shopify/WooCommerce checkout widget.",
+      "why_now": "Kixxl's case study claims 1,000+ print shops, 10M+ gang sheets and 20+ countries. On Dec 18, 2026 Shoplist found 1,672 Shopify stores running Drip Apps' Build a Gang Sheet (4.5 stars, 55 reviews, +10 reviews in 28 days); competitors charge 3-5% per order or $149-$399/mo, and new entrants are racing on AI upscaling and background removal. Keypoint Intelligence projects global DTF retail value growing from $13.2B in 2024 to $55.2B by 2029.",
+      "monetization": "Free standalone builder with 3 exports/day; $29/mo flat for shops with unlimited exports and branding; 3% per fulfilled embedded order or $0.03/sq ft; $149/mo white-label domain and API.",
+      "evidence": [
+        "https://uforiainfotech.com/case-studies/kixxl/",
+        "https://shoplist.co/shopify-apps/build-a-gang-sheet",
+        "https://printnewsgroup.com/editorial/contributor/who-owns-the-dtf-workflow",
+        "https://graphics-pro.com/article/is-dtf-living-up-to-the-hype/",
+        "https://dtfbuild.com/articles/best-gang-sheet-builder-for-shopify"
+      ],
+      "how_searched": [
+        "Shopify install and review trackers",
+        "DTF trade press and market forecasts",
+        "competitor pricing comparisons",
+        "vendor case studies"
+      ],
+      "score": 90.0,
+      "found_at": "2026-12-21T02:25:03.994164+00:00"
+    },
+    {
+      "name": "FSA Spend-Down & HSA Receipt Planner",
+      "field": "Personal finance / employee benefits",
+      "summary": "Free US web app that turns remaining FSA/HSA balances and plan deadlines into an action plan: eligible-category checklist, product-URL or UPC screening with clear caveats, deadline and grace-period reminders, receipt vault, and a PDF reimbursement packet. No payroll, card or bank login; users enter balances manually.",
+      "why_now": "Deadline-driven demand is large and seasonal. Google Ads-based data shows 301K US searches/month for fsa store and 90.5K for hsa store; FSAFEDS publishes a detailed eligible-expense list that is hard for consumers to navigate. Truemed recorded 1.87M visits in Nov 2026 (+62.69% MoM), while Caeli's free HSA/FSA shopping extension reached 30K Chrome users and added 20K in seven days (Ext Ops).",
+      "monetization": "Free planner and limited receipt storage; $4/mo or $29/yr household plan with multi-card tracking, OCR receipt capture, shared vault and audit export; affiliate/CPC placements from eligible merchants; $199+/mo white-label for benefits brokers.",
+      "evidence": [
+        "https://plotted.app/website-ideas/fsa-leftover-planner",
+        "https://vaneform.com/e/truemed-com",
+        "https://chromewebstore.google.com/detail/caeli-shop-with-hsa-fsa-b/dekfdfadajndgnicbjaeacnahmljpmka",
+        "https://extops.dev/extensions/trending",
+        "https://www.fsafeds.gov/explore/hcfsa/expenses/"
+      ],
+      "how_searched": [
+        "Google Ads and search-demand pages",
+        "extension install and growth trackers",
+        "traffic estimates for HSA/FSA shopping services",
+        "benefits-rule and eligible-expense sources"
+      ],
+      "score": 89.0,
+      "found_at": "2026-12-21T02:25:05.161891+00:00"
     },
     {
       "name": "Grocery Label Additive & Ingredient Scanner",
@@ -123,6 +189,28 @@
       ],
       "score": 88.0,
       "found_at": "2026-12-20T13:28:02.134193+00:00"
+    },
+    {
+      "name": "SkillTrust Agent-Skill Registry",
+      "field": "AI agents / developer infrastructure",
+      "summary": "Original agent-skill directory plus trust layer: auto-ingest public SKILL.md repos, rank by stars velocity, inspect frontmatter and scripts, flag hidden instructions, dynamic shell commands, permission bypasses, prompt injection and risky dependencies, then provide one-click install, version diffs and a private team allowlist registry.",
+      "why_now": "whatstrending.ai measured 44 Claude Code and agent-skill repos gaining 17,999 stars in about a week to Dec 21, 2026, with 16 entering tracking in the prior 30 days; hotskills.dev reports 12K visits/30 days and sells placements from €99/mo. Trust is the missing layer: Snyk's audit of 3,984 skills found prompt injection in 36% and 1,467 malicious payloads, and Datadog showed hidden shell commands executing before the model sees the skill.",
+      "monetization": "Free browse, search, security summary and install; $99+/mo verified author placement; $15/user/mo team plan for private allowlists, policy scanning and CI checks; API and alerting for enterprises.",
+      "evidence": [
+        "https://whatstrending.ai/repos/topics/claude-code-skills",
+        "https://hotskills.dev/advertise/",
+        "https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/",
+        "https://securitylabs.datadoghq.com/articles/malicious-skills-supply-chain-risks-in-coding-agents-with-dynamic-context/",
+        "https://www.hiddenlayer.com/research/whats-the-matter-with-skills"
+      ],
+      "how_searched": [
+        "GitHub star-velocity trackers",
+        "agent-skill directory advertising pages",
+        "security-lab audits of agent skills",
+        "Claude Code skill supply-chain research"
+      ],
+      "score": 88.0,
+      "found_at": "2026-12-21T02:25:06.621615+00:00"
     },
     {
       "name": "GTA VI Gameplay Clip Cutter (Clipjack-style)",
@@ -609,6 +697,27 @@
       "found_at": "2026-12-20T18:34:38.203760+00:00"
     },
     {
+      "name": "QuoteSheet",
+      "field": "B2B e-commerce / embedded commerce tools",
+      "summary": "Embeddable request-a-quote and hidden-price widget for small B2B and wholesale catalogs: buyers request quotes or counter within merchant-set discount caps; staff reply from one inbox, see margin before approval, and convert accepted quotes into PDFs or draft orders. Works on Shopify plus standalone sites through a script embed.",
+      "why_now": "The category has proven paid demand. QS Request a Quote, Hide Price has 721 reviews at 4.8 stars and 907 detected Shopify stores as of Dec 18, 2026, with plans at $16.99 and $36.99/month; MRRLens models a low-confidence $13K-$85K monthly revenue range. RiseFinder also listed QT Request a Quote among December's fastest-growing Shopify apps by review count (+30%).",
+      "monetization": "Free 10 quote requests/month; $19/mo Starter with 50 requests, custom fields and branded PDFs; $39/mo Pro with unlimited quotes, multiple users, CRM webhooks and margin guard; $99/mo white-label for agencies.",
+      "evidence": [
+        "https://shoplist.co/shopify-apps/o-request-a-quote-hide-price",
+        "https://mrrlens.com/product/qs-request-a-quote-hide-price",
+        "https://risefinder.co/shopify-apps/monthly/2026-12",
+        "https://www.appstorepulse.com/apps/request-for-quote-by-omega"
+      ],
+      "how_searched": [
+        "Shopify app install and pricing trackers",
+        "Shopify review-growth leaderboards",
+        "app revenue-estimate pages",
+        "B2B quote-app feature and pricing comparisons"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-21T02:25:08.525228+00:00"
+    },
+    {
       "name": "AI chat export & knowledge portability suite",
       "field": "AI productivity / data portability",
       "summary": "Browser/web tool that turns ChatGPT, Claude, Gemini and other AI chats into clean PDF, Word, Markdown, Notion and Obsidian files, with local-first backup.",
@@ -627,6 +736,27 @@
       ],
       "score": 81.0,
       "found_at": "2026-12-16T01:20:25.321476+00:00"
+    },
+    {
+      "name": "Aarti Path",
+      "field": "Consumer faith / Hindu daily practice",
+      "summary": "Free, mobile-first daily Hindu practice web app and offline PWA: location- and festival-aware aarti/stotra library with Devanagari, transliteration and Hindi/English meaning; original or licensed audio; guided puja steps; panchang reminders; japa counter; family profiles.",
+      "why_now": "Aarti: Daily Puja & Gita launched Nov 23, 2026 and was charting in top-grossing Reference in the US and several other countries within three weeks (Searvia recorded #90 US on Dec 18; Pheme #19 Australia and #44 Canada). Revenue trackers disagree (Searvia $10K-$50K/mo, Pheme $26.3K/mo, Peekly <$5K), so treat monetization as promising but unconfirmed. Demand is large: an India search-data analysis estimates 9.14M monthly searches for Hanuman Chalisa and 165K-368K for several aarti terms.",
+      "monetization": "Free core supported by tasteful ads; $2.99/mo or $19/yr for offline audio, family profiles, festival packs and ad-free practice; affiliate partnerships for puja essentials; temple and festival sponsorships.",
+      "evidence": [
+        "https://searvia.com/apps/6822167659-aarti-daily-puja-gita",
+        "https://theappfuel.com/app/6822167659",
+        "https://peekly.app/apps/7b188d15-d180-4495-849d-e888faee8745",
+        "https://vishnusahasranamam.in/stotra-search-data-india-2026/"
+      ],
+      "how_searched": [
+        "App Store chart and revenue estimators",
+        "India religious-search demand data",
+        "new app launch and ranking trackers",
+        "competitor subscription and feature pages"
+      ],
+      "score": 81.0,
+      "found_at": "2026-12-21T02:25:24.479853+00:00"
     },
     {
       "name": "GitHub Wrapped / developer year-in-review generator",
@@ -1475,6 +1605,28 @@
       ],
       "score": 76.0,
       "found_at": "2026-12-20T01:05:45.840191+00:00"
+    },
+    {
+      "name": "Freebie Radar",
+      "field": "Gaming / deal discovery",
+      "summary": "Free web dashboard and calendar for limited-time free game giveaways across Epic, Steam, GOG, Prime Gaming and IndieGala: expiry countdowns, direct claim links, platform and rating filters, personal library checklist, .ics/email/Discord alerts and an optional open-source helper extension. Never asks for store passwords.",
+      "why_now": "Epic runs daily mystery giveaways during its Dec 10, 2026-Jan 7, 2027 holiday event; Epic Games free games searches jumped +1,000% in Poland and +900% in Türkiye on Dec 10-11. Free Game Claimer has 70K Chrome users and a 5.0 rating from 2.4K reviews, while GamerPower still drew 339K visits in Nov 2026 despite a 25.9% MoM decline.",
+      "monetization": "Free feed and calendar; $2.99/mo for instant Discord/SMS alerts and multi-platform library sync; sponsored placements from key stores; permitted game-key affiliate links; open-source extension as acquisition.",
+      "evidence": [
+        "https://www.actualapp.com/en/games/epic-games-free-games-christmas-2026",
+        "https://en.trendomap.com/trend/epic-games-free-games",
+        "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://www.similarweb.com/website/gamerpower.com/",
+        "https://extensiondownloader.com/extension/mndghaafpgiinfecbbbcppppiblmjepk"
+      ],
+      "how_searched": [
+        "Google Trends breakout pages",
+        "Chrome Web Store and extension-growth trackers",
+        "game-giveaway calendar coverage",
+        "traffic estimates for giveaway aggregators"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-21T02:25:25.984246+00:00"
     },
     {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
@@ -3710,23 +3862,6 @@
       "found_at": "2026-12-06T07:40:41.310713+00:00"
     },
     {
-      "name": "Form backend for static sites (Web3Forms-style)",
-      "field": "Developer tools / web forms",
-      "summary": "A hosted form-to-email/API backend that lets static and no-code sites collect submissions with no server code, freemium with paid upgrades.",
-      "why_now": "Verified $44,757/mo from 3,249 paying subscriptions and 412,000+ people; 13.2M emails delivered, showing sustained demand for frictionless static-site forms.",
-      "monetization": "Free plan with 250 submissions/month; paid plans add higher limits, file uploads, autoresponders, webhooks and team features. $44,757 MRR, 3,249 subs.",
-      "evidence": [
-        "https://whyitearns.com/answers/ai-developer-tools-revenue",
-        "https://web3forms.com"
-      ],
-      "how_searched": [
-        "TrustMRR indie revenue tracker",
-        "product website"
-      ],
-      "score": 60.0,
-      "found_at": "2026-11-30T00:34:46.491443+00:00"
-    },
-    {
       "name": "Open-source social media scheduler for small teams",
       "field": "Social media marketing / SaaS",
       "summary": "A web scheduler that lets users plan and publish posts across social platforms from one calendar, with lightweight AI caption/help features and clear analytics. Build as an original, simpler UX for small businesses.",
@@ -3880,23 +4015,6 @@
       "found_at": "2026-12-18T00:48:22.359864+00:00"
     },
     {
-      "name": "Revenue-first web analytics (DataFast-style)",
-      "field": "Analytics / marketing attribution",
-      "summary": "Web analytics that attributes revenue to traffic sources and shows which channels bring paying customers, not just visitors.",
-      "why_now": "Verified $26,556/mo from 1,234 subscriptions; product site cites 28,711 users and testimonials about doubling conversion rates.",
-      "monetization": "Traffic-based SaaS plans starting around $9-$19/mo plus higher tiers; $26,556 MRR, 1,234 subs.",
-      "evidence": [
-        "https://whyitearns.com/answers/ai-developer-tools-revenue",
-        "https://datafa.st"
-      ],
-      "how_searched": [
-        "TrustMRR indie revenue tracker",
-        "product website"
-      ],
-      "score": 58.7,
-      "found_at": "2026-11-30T00:34:47.461333+00:00"
-    },
-    {
       "name": "Patient bill-rights appeal workspace",
       "field": "Consumer health finance",
       "summary": "Free upload of itemized bills, EOBs and denial letters; cross-checks CPT codes, dates and plan rules, then drafts charity-care applications and appeal packets with cited evidence. Targets the 100M US adults with medical debt and the under-1% of denied ACA claims that get appealed.",
@@ -4011,23 +4129,6 @@
       "found_at": "2026-12-20T18:34:48.727325+00:00"
     },
     {
-      "name": "eBay sold-listings price research API (SoldComps-style)",
-      "field": "E-commerce data / reseller tools",
-      "summary": "An API that returns real completed eBay sales for a keyword, giving resellers and analysts sold prices, conditions and dates.",
-      "why_now": "Verified $28,541 MRR from 581 active subscriptions; solves eBay's restricted sold-listing access for resellers and researchers.",
-      "monetization": "Free tier plus Starter $9/mo, Growth $29/mo, Scale $79/mo and high-volume plans. $28,541 MRR, 581 subs.",
-      "evidence": [
-        "https://whyitearns.com/answers/ai-developer-tools-revenue",
-        "https://www.trustmrr.com/startup/soldcomps"
-      ],
-      "how_searched": [
-        "TrustMRR indie revenue tracker",
-        "TrustMRR startup page"
-      ],
-      "score": 57.3,
-      "found_at": "2026-11-30T00:34:48.340496+00:00"
-    },
-    {
       "name": "Freelance job lead radar for Upwork-style marketplaces",
       "field": "Freelancing / sales automation",
       "summary": "A web tool that monitors public freelance job feeds, filters opportunities by skill/budget/fit, and drafts proposal outlines for the user to review before sending.",
@@ -4119,23 +4220,6 @@
       ],
       "score": 57.0,
       "found_at": "2026-12-18T22:57:10.113148+00:00"
-    },
-    {
-      "name": "AI answer / citation visibility auditor (AEO Engine-style)",
-      "field": "SEO / AI search optimization",
-      "summary": "A web tool that audits how often ChatGPT, Perplexity, Gemini and Google AI Overviews name or cite a brand, plus gaps versus competitors.",
-      "why_now": "Verified $192,516 MRR from 62 subscriptions; leaderboard and case studies show 9x AI-traffic lifts and 472 AI citations for clients.",
-      "monetization": "Managed service plans from $1,597 to $10,000+/mo; $192,516 MRR, 62 subs.",
-      "evidence": [
-        "https://theaireceipts.com/leaderboard/",
-        "https://aeoengine.ai"
-      ],
-      "how_searched": [
-        "AI revenue leaderboard",
-        "product website"
-      ],
-      "score": 56.0,
-      "found_at": "2026-11-30T00:34:48.555335+00:00"
     },
     {
       "name": "Universal wishlist and social gifting hub",
@@ -4243,23 +4327,6 @@
       ],
       "score": 56.0,
       "found_at": "2026-12-19T02:29:02.356743+00:00"
-    },
-    {
-      "name": "AI resume builder and ATS optimizer (Rezi-style)",
-      "field": "Career tools / job search",
-      "summary": "A web app that builds ATS-friendly resumes, scores them, targets job-description keywords and generates cover letters.",
-      "why_now": "Verified $229,000 MRR from about 9,500 subscribers; product cites 4.8M users and a 62% interview rate.",
-      "monetization": "Free tier, $29/mo Pro, $149 lifetime; $229,000 MRR, 9,500 subs.",
-      "evidence": [
-        "https://theaireceipts.com/leaderboard/",
-        "https://rezi.ai"
-      ],
-      "how_searched": [
-        "AI revenue leaderboard",
-        "product website"
-      ],
-      "score": 55.3,
-      "found_at": "2026-11-30T00:34:48.672305+00:00"
     },
     {
       "name": "Sleep-stack & supplement dose/interaction checker",
