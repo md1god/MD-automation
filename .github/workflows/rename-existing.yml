@@ -1,6 +1,12 @@
 name: Rename pages with brand names
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "md1_global_agent/rename_existing.py"
+      - "tests/test_rename_existing.py"
+      - ".github/workflows/rename-existing.yml"
   schedule:
     - cron: "30 */6 * * *"
   workflow_dispatch:
@@ -30,6 +36,9 @@ jobs:
           cache-dependency-path: md1_global_agent/requirements.txt
 
       - run: pip install -r md1_global_agent/requirements.txt
+
+      - name: Test existing page-name collection
+        run: python -m unittest discover -s tests -p 'test_rename_existing.py' -v
 
       - name: Checkout the site
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
