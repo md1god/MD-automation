@@ -4165,6 +4165,24 @@
       "found_at": "2026-12-20T13:28:02.348550+00:00"
     },
     {
+      "name": "AI viral-video cloner for short-form ads (Hypit-style)",
+      "field": "AI video marketing / creator tools",
+      "summary": "A web tool where you paste a reference short video or link and an AI agent rebuilds its structure (shots, captions, pacing, B-roll/effects) into new variants for your product, with batch generation.",
+      "why_now": "TrustMRR's verified startup listing (scraped Dec 21, 2026) shows Hypit-AI at $39k revenue (30d), $10k MRR, $138k total, indicating real paying demand; the product is actively positioning around 'clone any viral video with AI agents' and 1-command batch variants.",
+      "monetization": "Usage-based/credit SaaS (Hypit markets API access/BYOK + generation credits; TrustMRR shows $10k MRR / $39k last-30d revenue).",
+      "evidence": [
+        "https://hypit.ai",
+        "https://trustmrr.com/tech/html5"
+      ],
+      "how_searched": [
+        "TrustMRR tech/HTML5 verified-revenue listings",
+        "Opened product site pricing/positioning page",
+        "Cross-checked against current AI video tool demand"
+      ],
+      "score": 57.3,
+      "found_at": "2026-12-21T08:59:16.624349+00:00"
+    },
+    {
       "name": "ATS resume tailoring & parse-check tool",
       "field": "Job search tools",
       "summary": "Paste a resume plus a job description, get an ATS-parse check, keyword gap list and tailored rewrite that keeps formatting machine-readable.",
@@ -4425,6 +4443,24 @@
       "found_at": "2026-12-03T13:33:17.643617+00:00"
     },
     {
+      "name": "HSA/FSA benefit-eligibility shopping assistant (browser + web)",
+      "field": "Consumer fintech / health benefits",
+      "summary": "A web tool/browser companion that detects HSA/FSA-eligible products while people shop online, explains eligibility, and helps generate/save documentation for benefit spending.",
+      "why_now": "Chrome-Stats 'Trending this week' (data as of Dec 20, 2026) shows Caeli: Shop with HSA, FSA & Benefits at +200% (+20K users) among fast-growing extensions; Caeli's live site shows active product coverage ('works on 100K+ sites'), LMN flow, and a Chrome Web Store 5.0 badge claim.",
+      "monetization": "Likely affiliate/merchant referral on eligible purchases + telehealth/LMN service fees (pricing not publicly disclosed on opened pages; revenue number null).",
+      "evidence": [
+        "https://getcaeli.com",
+        "https://chrome-stats.com/chrome"
+      ],
+      "how_searched": [
+        "Chrome Web Store trend trackers (7-day growth lists)",
+        "Opened trending extension's product site",
+        "Filtered for rebuildable consumer web-tool idea"
+      ],
+      "score": 52.7,
+      "found_at": "2026-12-21T08:59:17.238571+00:00"
+    },
+    {
       "name": "Pet vet-or-wait triage",
       "field": "Pet health",
       "summary": "Free symptom checker that tells owners whether to wait, book a vet or go to emergency care, with photo/video intake and a shareable summary for the clinic. Monetizes when it hands off to a paid vet.",
@@ -4607,6 +4643,24 @@
       "found_at": "2026-12-06T17:13:17.506867+00:00"
     },
     {
+      "name": "Free PC game giveaway tracker (Epic/Steam/GOG/Prime)",
+      "field": "Gaming deals / consumer utilities",
+      "summary": "A free web app that aggregates currently-free and limited-time game giveaways across stores (Epic, Steam, GOG, Prime) with alerts and a clean claim list.",
+      "why_now": "ExtensionDownloader trending (comparison Dec 13–20, 2026) shows 'Free Game Claimer: Epic, Steam, GOG, Prime' at 60,000 users, +50,000 in 7 days (+500%), +55,000 in 30 days (+1,100%), 2,215 ratings (4.95); Chrome-Stats also lists it #1 trending this week (+500%, +50K users).",
+      "monetization": "Affiliate links, ads, or optional premium alerts/newsletter (current example extension revenue unknown; revenue number null).",
+      "evidence": [
+        "https://extensiondownloader.com/trending",
+        "https://chrome-stats.com/chrome"
+      ],
+      "how_searched": [
+        "Chrome extension trending/growth dashboards",
+        "Cross-checked same extension on two independent trackers",
+        "Assessed rebuildability as an original web tracker"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-21T08:59:17.996681+00:00"
+    },
+    {
       "name": "AI film and digicam photo editor",
       "field": "Consumer photo editing",
       "summary": "Browser-first or lightweight app that turns selfies and camera-roll photos into retro digicam, flash, glow and film-style images with one-tap presets. Boothie is at $65,927 MRR from 3,025 subscribers with a solo builder in about five months, while AppInsider shows 1,000 plus downloads per day, a number two Photo and Video free rank in Turkey and 50,000 plus lifetime installs.",
@@ -4694,6 +4748,24 @@
       ],
       "score": 48.0,
       "found_at": "2026-12-09T21:03:05.962934+00:00"
+    },
+    {
+      "name": "AI dropshipping product & ad-spy research dashboard",
+      "field": "E-commerce SaaS / dropshipping",
+      "summary": "A web dashboard that surfaces trending/winning products and pairs them with ad/store signals (TikTok/Facebook/shop data), margins, and supplier links so sellers can validate what to sell.",
+      "why_now": "Sell The Trend (live product site) sells this as an AI dropshipping platform with plans priced $49.97/month, $99.97/month, $299.97/month (14-day trial) and claims 40,000+ merchants; ShopDigest's Dec 2026 trending Shopify-apps page shows active demand in the same 'trending products finder/dropshipping' niche (e.g., Sell The Trend AI Dropshipping 4.6★, 61 ratings; multiple competing trending-product apps).",
+      "monetization": "Subscription SaaS tiers ($49.97/$99.97/$299.97 per month per Sell The Trend pricing observed; broader market uses free+paid tiers).",
+      "evidence": [
+        "https://www.sellthetrend.com",
+        "https://www.shopdigest.com/shopify/apps/keywords/trending"
+      ],
+      "how_searched": [
+        "Shopify app trending/market-share analytics",
+        "Opened top competitor product site for pricing/positioning",
+        "Checked adjacent verified SaaS revenue lists for ecom tooling demand"
+      ],
+      "score": 48.0,
+      "found_at": "2026-12-21T08:59:18.570565+00:00"
     },
     {
       "name": "Local-business decision-maker email finder from company websites (ListMiner)",
@@ -4871,6 +4943,24 @@
       ],
       "score": 45.3,
       "found_at": "2026-12-20T13:28:05.899812+00:00"
+    },
+    {
+      "name": "E-commerce sourcing/order assistant for AliExpress-to-store workflows",
+      "field": "E-commerce operations / dropshipping",
+      "summary": "A lightweight web tool that helps sellers evaluate AliExpress products, estimate margins, and prepare/store product/order data for their shop workflow.",
+      "why_now": "ExtensionDownloader trending (Dec 13–20, 2026 window) shows 'AliLinker - E-Commerce Sourcing & Order Assistant' at 10,000 users, +8,000 in 7 days (+400%), +9,974 in 30 days (+38,361.54% from a tiny base), 30 ratings (4.53); ShopDigest Dec 2026 trending apps also shows sustained merchant demand for sourcing/trending-product tools (96 trending apps tracked, category actively used).",
+      "monetization": "Freemium extension/web SaaS or affiliate/referral on sourced orders (revenue number null; competitor pricing in category ranges from free to ~$99+/mo on ShopDigest).",
+      "evidence": [
+        "https://extensiondownloader.com/trending",
+        "https://www.shopdigest.com/shopify/apps/keywords/trending"
+      ],
+      "how_searched": [
+        "Chrome extension 7-day/30-day growth leaderboard",
+        "Cross-checked demand against Shopify trending-app market data",
+        "Selected rebuildable web workflow angle (sourcing + margin check)"
+      ],
+      "score": 45.3,
+      "found_at": "2026-12-21T08:59:18.906257+00:00"
     },
     {
       "name": "OpenClaw skill and plugin marketplace with trust scanning",
