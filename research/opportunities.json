@@ -277,6 +277,25 @@
       "found_at": "2026-12-12T11:11:56.166688+00:00"
     },
     {
+      "name": "Simple cross-posting social scheduler (Post Bridge model)",
+      "field": "Social media marketing / creator tools",
+      "summary": "A web dashboard where a solo marketer uploads once and schedules/cross-posts to X, Instagram, LinkedIn, TikTok, YouTube, Bluesky, Threads, Pinterest, Facebook, and Google Business, with a simple calendar and per-platform tweaks.",
+      "why_now": "Creator-led 'build in public' distribution is pushing solo-founder marketing tools; Post Bridge reports 4,093,631 posts published by 1,405 customers and recent growth ('made more money in february 2026 than... all the other februarys... combined'). Product Hunt/marketplace attention remains strong for lightweight social posting tools in Dec 2026 launch feeds.",
+      "monetization": "Subscription SaaS. Public/third-party evidence: ~$44,136 USD MRR with 1,670 active subscriptions (TrustMRR snapshot cited by VibeCoderHQ, as of 2026-07-03) and $50k CAD (~$35k USD) MRR reported by founder (Indie Hackers, cited by VibeCoderHQ); IndieMakerList lists $69K+ MRR self-reported (Nov 2026). Post Bridge pricing shown as $39/mo (15 accounts) and $99/mo (99 accounts).",
+      "evidence": [
+        "https://www.post-bridge.com/",
+        "https://vibecoderhq.com/success-stories/jack-friks",
+        "https://indiemakerlist.com/leaderboard/"
+      ],
+      "how_searched": [
+        "Product Hunt monthly/weekly leaderboards (Dec 2026) via web search",
+        "Indie revenue/MRR verification sites (WebHunter, IndieMakerList, VibeCoderHQ) via web search",
+        "Opened product site, founder/revenue pages directly"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-22T01:31:40.718264+00:00"
+    },
+    {
       "name": "Tattoo stencil generator (Stencil AI model)",
       "field": "Tattoo / creative tooling",
       "summary": "Web tool that turns a client photo or sketch into a print-ready tattoo stencil (outline, shading, hatching) in under a minute, then lets artists retouch, warp to body curves and print true-to-size.",
@@ -1087,6 +1106,24 @@
       "found_at": "2026-12-20T13:28:04.318451+00:00"
     },
     {
+      "name": "Cookieless web analytics dashboard (Rybbit/GA-alternative model)",
+      "field": "Web analytics / privacy tech / SaaS",
+      "summary": "A lightweight, privacy-friendly website analytics web app (pageviews, sources, funnels, goals, retention, sessions) that works without cookies/consent banners and can be offered as hosted SaaS with a free tier.",
+      "why_now": "Ongoing GA4 frustration and privacy/compliance pressure keeps demand high for simple analytics; Rybbit shows active open-source traction (13.5k GitHub stars, 811 forks) and a live product/docs/pricing stack, indicating current developer adoption.",
+      "monetization": "Hosted SaaS subscription + self-host/open-source funnel. WebHunter (TrustMRR-verified via Stripe) shows $9,791 current MRR and $104,367 revenue over last 12 months (as of Dec 2026). Rybbit pricing page shows $13/mo Standard and $26/mo Pro (annual billing shown).",
+      "evidence": [
+        "https://github.com/rybbit-io/rybbit",
+        "https://www.rybbit.com/pricing",
+        "https://www.rybbit.com/docs"
+      ],
+      "how_searched": [
+        "Indie revenue lists for $10k-$50k/mo and verified MRR sites via web search",
+        "Opened GitHub repo, official pricing/docs, and WebHunter revenue profile"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-22T01:31:56.799622+00:00"
+    },
+    {
       "name": "Product-link to signed influencer-campaign builder",
       "field": "Creator economy / influencer marketing",
       "summary": "Paste a product URL and get a scoped influencer brief, matched creator shortlist and a signable campaign one-pager in minutes instead of agency weeks.",
@@ -1376,6 +1413,24 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-20T18:34:42.713875+00:00"
+    },
+    {
+      "name": "Cron/heartbeat 'dead man's switch' monitor (Healthchecks-style)",
+      "field": "Developer tools / infrastructure monitoring",
+      "summary": "A web service that gives each cron job/backup/worker a unique ping URL and alerts when a check-in is late, with a simple dashboard, logs, and integrations.",
+      "why_now": "Scheduled jobs, backups, and AI/automation workers keep multiplying, but silent failures remain common; Healthchecks.io shows large current usage (830,000 checks, 173,000,000 pings/day, 306,000 notifications/day) and steady paid growth as a solo bootstrapped product.",
+      "monetization": "Freemium SaaS with paid team plans. Healthchecks.io's own about page reports $32,600 USD monthly recurring revenue, 1,607 paying accounts (plus 259,000 free accounts), updated Dec 1, 2026; StartupMeridian also reports $33K MRR bootstrapped.",
+      "evidence": [
+        "https://healthchecks.io/about/",
+        "https://healthchecks.io/",
+        "https://startupmeridian.com/startups/healthchecks-io"
+      ],
+      "how_searched": [
+        "Bootstrapped/solo SaaS revenue case studies via web search",
+        "Opened official Healthchecks about/home pages and StartupMeridian profile"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-22T01:31:58.018206+00:00"
     },
     {
       "name": "Taskforce.sh",
@@ -3605,6 +3660,24 @@
       "found_at": "2026-12-20T18:34:47.684338+00:00"
     },
     {
+      "name": "Product-feed-to-ad-creatives refresher (G-MOS model)",
+      "field": "E-commerce marketing / ad tech",
+      "summary": "A web tool that connects a product catalog/feed and auto-generates refreshed ad creatives/variants for campaigns, so merchants can update promos and visuals without manual design work.",
+      "why_now": "December 2026 Product Hunt data shows fresh demand for this angle: G-MOS ('Create self-updating ad creatives from your product feed') ranked in top monthly launches (#16 monthly on Product Hunt/LaunchPact, 382 upvotes / 110 comments on LaunchPact; 348 upvotes on Hunted Space).",
+      "monetization": "Likely B2B SaaS subscription for merchants/marketers (pricing/revenue not publicly verified in opened sources).",
+      "evidence": [
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://hunted.space/top-products/monthly/2026/December",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12"
+      ],
+      "how_searched": [
+        "Product Hunt monthly leaderboard and Dec 2026 launch aggregators via web search",
+        "Cross-checked same product across Product Hunt, LaunchPact, and Hunted Space"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-22T01:31:58.602659+00:00"
+    },
+    {
       "name": "Free form builder with AI form drafting",
       "field": "No-code / productivity SaaS",
       "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
@@ -3974,6 +4047,24 @@
       ],
       "score": 60.0,
       "found_at": "2026-12-18T00:48:21.008943+00:00"
+    },
+    {
+      "name": "Premium product-mockup visual generator (Ultramock model)",
+      "field": "Design tools / e-commerce creative",
+      "summary": "A browser-based design tool that turns product screenshots/assets into polished marketing mockups and promo visuals using templates and fast export presets.",
+      "why_now": "December 2026 launch data shows active demand: Ultramock ranked as the top Design launch of Dec 2026 on LaunchPact (344 upvotes, 42 comments) and appears in Product Hunt monthly rankings (Hunted Space shows 325 upvotes, 47 comments).",
+      "monetization": "Likely paid SaaS/pro export plan (pricing/revenue not publicly verified in opened sources).",
+      "evidence": [
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://hunted.space/top-products/monthly/2026/December",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12"
+      ],
+      "how_searched": [
+        "Product Hunt monthly/design category rankings for Dec 2026 via web search",
+        "Cross-checked same product across LaunchPact, Hunted Space, and Product Hunt"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-22T01:31:58.823723+00:00"
     },
     {
       "name": "Roof takeoff & quoting tool (RoofReady model)",
