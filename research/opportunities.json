@@ -213,6 +213,26 @@
       "found_at": "2026-12-21T02:25:06.621615+00:00"
     },
     {
+      "name": "CartBoss",
+      "field": "E-commerce / SMS cart recovery",
+      "summary": "Free web abandoned-cart recovery workbench for Shopify/WooCommerce: one-tap cart-restore links, single-use discount codes, multilingual SMS/email templates, and a bring-your-own-SMS-provider dashboard. Rebuild as an original store-facing tool without taking over merchant messaging.",
+      "why_now": "TrustMRR Stripe data synced Dec 22, 2026 shows $65,277 in 30-day revenue and $1,884,517 all-time on pay-as-you-go SMS pricing; Shipped & Paid Dec 14 issue lists CartBoss at $65,800/30d. The WordPress plugin confirms automatic SMS reminders, discounts already applied, 30+ languages, and cart restoration.",
+      "monetization": "Pay-as-you-go SMS cart recovery; $65,277 last 30d / $1,884,517 all-time (TrustMRR, Dec 22), $65,800/30d (Shipped & Paid).",
+      "evidence": [
+        "https://trustmrr.com/startup/cartboss",
+        "https://shippedandpaid.dev/products/cartboss",
+        "https://wordpress.org/plugins/cartboss/",
+        "https://www.cartboss.io/pricing/"
+      ],
+      "how_searched": [
+        "site:shippedandpaid.dev CartBoss $65,800",
+        "site:trustmrr.com/startup/cartboss",
+        "WordPress CartBoss SMS abandoned cart recovery"
+      ],
+      "score": 88.0,
+      "found_at": "2026-12-22T16:56:08.872677+00:00"
+    },
+    {
       "name": "GTA VI Gameplay Clip Cutter (Clipjack-style)",
       "field": "Creator tools / gaming video editing",
       "summary": "Web app that takes a GTA VI stream or VOD and auto-cuts vertical, captioned highlight clips for Shorts, TikTok and Reels. Rebuild as an original free game-specific clipper with new code, design and name.",
@@ -735,6 +755,25 @@
       ],
       "score": 82.0,
       "found_at": "2026-12-21T02:25:08.525228+00:00"
+    },
+    {
+      "name": "Klips",
+      "field": "Gaming / Creator clips",
+      "summary": "Free browser-based highlight finder for streamed games: paste a Riot ID or channel, scan public VODs for kills, deaths, and reactions, and jump straight to shareable moments with no install or local recording.",
+      "why_now": "Founded Nov 2026; Webhunter reported 5,000 users within the first three weeks. TrustMRR Dec 22 shows $2,094 last 30 days, $2,005 MRR, and 222 active subs, up from $1,895 last 30 days, $1,804 MRR, and 209 subs on Dec 16.",
+      "monetization": "Freemium, Plus $12.99/mo; $2,005 MRR / $2,094 last 30d / 222 active subs (TrustMRR, Dec 22), up from $1,804 MRR / 209 subs Dec 16.",
+      "evidence": [
+        "https://trustmrr.com/startup/klips",
+        "https://webhunter.io/en/stories/klips",
+        "https://webhunter.io/en/blog/daily-launches-2026-12-17"
+      ],
+      "how_searched": [
+        "site:webhunter.io/en/blog/daily-launches-2026-12-17 Klips",
+        "site:webhunter.io/en/stories/klips",
+        "site:trustmrr.com/startup/klips"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-22T16:56:12.503140+00:00"
     },
     {
       "name": "AI chat export & knowledge portability suite",
@@ -1290,6 +1329,25 @@
       "found_at": "2026-12-20T01:05:45.351303+00:00"
     },
     {
+      "name": "SiteSeeker",
+      "field": "Local services / Lead generation",
+      "summary": "Free web workspace for freelancers: find local businesses with strong reviews but no website, generate a one-sentence draft site, store leads in a CRM, and publish a client preview. Original angle: public lead discovery plus pitch prep without agency billing lock-in.",
+      "why_now": "Dec 5, 2026 agency workspace launch; Webhunter's Dec 16 story documents $1,504 last 30 days, $1,670 MRR, 52 subs, 12,050 users, and 75.0% margin. TrustMRR Dec 22 shows $1,495 last 30 days, $1,863 MRR, 56 active subs, and $21,029 all-time.",
+      "monetization": "$20/$30/$60 promo ($29/$49/$99 list) monthly, $240/$360/$720 annual, plus 2% + $0.30 on client payments; $1,495 last 30d / $1,863 MRR Dec 22; $1,504 last 30d / 75.0% margin Dec 16.",
+      "evidence": [
+        "https://trustmrr.com/startup/siteseeker",
+        "https://webhunter.io/en/stories/siteseeker",
+        "https://siteseeker.ai/"
+      ],
+      "how_searched": [
+        "site:webhunter.io/en/stories/siteseeker",
+        "site:trustmrr.com/startup/siteseeker",
+        "SiteSeeker agency workspace MCP"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-22T16:56:16.546894+00:00"
+    },
+    {
       "name": "Agent Eval & Replay Workbench",
       "field": "AI developer tools",
       "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
@@ -1431,6 +1489,25 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-22T01:31:58.018206+00:00"
+    },
+    {
+      "name": "Podcasts To Text",
+      "field": "Audio / Transcription",
+      "summary": "Free web podcast-to-transcript tool: paste a Spotify, Apple Podcasts, YouTube, TikTok, or RSS link and get speaker-labeled, timestamped transcripts in TXT, Markdown, SRT, VTT, JSON, DOCX, and PDF. Original angle: multi-platform link ingestion plus clean exports and an optional API/MCP layer.",
+      "why_now": "Webhunter Dec 21 documents 92.0% margin, $1,443 last 30 days, $1,511 MRR across 98 subs, 1,281 visitors, and $1.13 revenue per visitor; monthly revenue compounded from $370 in January to $1,511 MRR by December. TrustMRR Dec 22 shows $1,433 last 30 days, $1,501 MRR, 97 active subs, and ~8,000 users.",
+      "monetization": "Free tier; Creator $14/mo, Pro $39/mo, Studio $79/mo, Podmaxxing $459/mo; $1,433 last 30d / $1,501 MRR Dec 22; $1,443 last 30d / $1,511 MRR / 92.0% margin Dec 21.",
+      "evidence": [
+        "https://trustmrr.com/startup/podcasts-to-text",
+        "https://webhunter.io/en/stories/podcasts-to-text",
+        "https://webhunter.io/en/blog/daily-launches-2026-12-22"
+      ],
+      "how_searched": [
+        "site:webhunter.io/en/stories/podcasts-to-text",
+        "site:trustmrr.com/startup/podcasts-to-text",
+        "site:webhunter.io/en/blog/daily-launches-2026-12-22"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-22T16:56:18.799654+00:00"
     },
     {
       "name": "Taskforce.sh",
@@ -1768,6 +1845,25 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-18T00:48:09.596068+00:00"
+    },
+    {
+      "name": "PennyLoot",
+      "field": "Shopping / Local deals",
+      "summary": "Free ZIP-based clearance radar for US Home Depot, Lowe's, and Costco stores: show $0.01 penny items, near-penny markdowns, hidden online prices, price history, and store-level stock reports. Original angle: one free daily unlock and community still-there/gone confirmations before any signup.",
+      "why_now": "Launched Oct 20, 2026; Webhunter's Dec 6 Whop-verified report shows $79.98 in October, $4,137 in November, $4,569 last 30 days, +655.5% 30-day revenue growth, $3,582 MRR, 172 active subs, 80.0% margin, and 14,100 deal hunters. Whop store showed 7,039 joined when checked Dec 22.",
+      "monetization": "Free ZIP preview + one daily unlock; Whop membership raised $19.99 -> $39.99/mo; $4,569 last 30d / $3,582 MRR / 172 subs / 80.0% margin (Whop-verified Dec 6); 7,039 joined on Whop Dec 22.",
+      "evidence": [
+        "https://webhunter.io/en/stories/pennyloot",
+        "https://pennyloot.com/",
+        "https://whop.com/pennyloot"
+      ],
+      "how_searched": [
+        "site:webhunter.io/en/stories/pennyloot",
+        "pennyloot.com ZIP clearance",
+        "site:whop.com/pennyloot"
+      ],
+      "score": 75.0,
+      "found_at": "2026-12-22T16:56:20.913374+00:00"
     },
     {
       "name": "Privacy-first PDF table / bank-statement to Excel converter",
@@ -2803,6 +2899,26 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-20T01:05:57.057188+00:00"
+    },
+    {
+      "name": "Free Game Claimer",
+      "field": "Gaming / Freebies",
+      "summary": "Free open-source browser tool that checks Epic Games Store, Steam, GOG, IndieGala, and Prime Gaming for limited-time free games, claims them automatically or shows an unredeemed-code list. Original angle: list-only mode plus scheduled checks on browser start, 1/6/12 hours, and daily.",
+      "why_now": "As of Dec 21, 2026, ChromeExtensions.org lists it first in Tools 'Rising' with 70K users, 5.0 stars, 2,428 ratings, and +2,362 ratings in 30 days; its Dec 2026 review surge was 915 reviews vs usual 0. GitHub API shows 2,342 stars, 120 forks, 61 open issues, created 2025-06-28, and pushed Dec 22, 2026.",
+      "monetization": "Free GPL-3.0 browser extension; revenue not disclosed.",
+      "evidence": [
+        "https://www.chromeextensions.org/category/tools/",
+        "https://www.chromeextensions.org/changes/",
+        "https://api.github.com/repos/spin311/epic-free-games-claim",
+        "https://github.com/spin311/epic-free-games-claim"
+      ],
+      "how_searched": [
+        "site:chromeextensions.org/trending Free Game Claimer",
+        "site:chromeextensions.org/category/tools Free Game Claimer",
+        "site:github.com/spin311/epic-free-games-claim"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-22T16:56:21.983218+00:00"
     },
     {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
@@ -4274,6 +4390,23 @@
       "found_at": "2026-12-21T08:59:16.624349+00:00"
     },
     {
+      "name": "Laper",
+      "field": "AI / Screenwriting",
+      "summary": "Free browser screenwriting studio: format screenplays, map story structure visually, track characters and scenes, and export production-ready documents. Original angle: clean script formatting and structure tools without generic AI prose.",
+      "why_now": "TrustMRR Stripe data synced Dec 22, 2026 shows $39,373 MRR, $42,386 last 30 days, $277,049 all-time, and 1,325 active subscriptions. Webhunter earlier reported $240K in about a year and $48K MRR, with SEO/content/blog/newsletter/X/Google Ads/cold-email/partnership channels listed.",
+      "monetization": "Subscription screenwriting SaaS; $39,373 MRR / $42,386 last 30d / $277,049 all-time, 1,325 active subs (TrustMRR, Dec 22); Webhunter cited $48K MRR.",
+      "evidence": [
+        "https://trustmrr.com/startup/laper",
+        "https://webhunter.io/en/stories/laper-ai"
+      ],
+      "how_searched": [
+        "site:webhunter.io/en/stories/laper-ai",
+        "site:trustmrr.com/startup/laper"
+      ],
+      "score": 57.3,
+      "found_at": "2026-12-22T16:56:10.076034+00:00"
+    },
+    {
       "name": "ATS resume tailoring & parse-check tool",
       "field": "Job search tools",
       "summary": "Paste a resume plus a job description, get an ATS-parse check, keyword gap list and tailored rewrite that keeps formatting machine-readable.",
@@ -4659,25 +4792,6 @@
       ],
       "score": 50.0,
       "found_at": "2026-12-02T11:02:55.363081+00:00"
-    },
-    {
-      "name": "Free Game Claimer",
-      "field": "Gaming / consumer utility",
-      "summary": "Browser extension that aggregates and claims free game giveaways from Epic, Steam, GOG and Prime Gaming in one place.",
-      "why_now": "Added about 51K users in 7 days (+567%) and about 55K in 30 days, reaching 60K users with 1,997 ratings at 4.98 and +1,819 ratings in a single week—one of the strongest Chrome Web Store spikes of December 2026.",
-      "monetization": "Free extension; monetization is not disclosed in the sources opened, so revenue is unknown. Likely affiliate or referral upside.",
-      "evidence": [
-        "https://www.chromeextensions.org/trending/",
-        "https://chrome-stats.com/chrome",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "Chrome Web Store analytics",
-        "extension trend tracker",
-        "ratings-growth tracker"
-      ],
-      "score": 50.0,
-      "found_at": "2026-12-19T14:25:33.917392+00:00"
     },
     {
       "name": "Cut-File Image Vectorizer",
@@ -5237,6 +5351,23 @@
       "how_searched": "Found while scanning TrustMRR rankings for vertical consumer AI apps, then pulled MakerGain's daily revenue history and App Store/pricing notes.",
       "score": 42.0,
       "found_at": "2026-12-19T18:43:44.835807+00:00"
+    },
+    {
+      "name": "LinkPost",
+      "field": "Creators / LinkedIn post scoring",
+      "summary": "Free web LinkedIn post pre-flight checker: paste a draft and get a virality score, hook clarity feedback, and concrete rewrite suggestions before publishing. Original angle: a lightweight single-post audit instead of full scheduling or outreach automation.",
+      "why_now": "Webhunter reports $184K lifetime revenue and a $79K portfolio listing; TrustMRR Stripe data synced Dec 22, 2026 shows $3,052 last 30 days, $4,197 MRR, 86 active subs, and $185,393 all-time at $79/mo or $490/yr.",
+      "monetization": "$79/mo or $490/yr (EUR/USD); $3,052 last 30d / $4,197 MRR / 86 active subs / $185,393 all-time (TrustMRR, Dec 22); LinkEmpire portfolio offered at $79K.",
+      "evidence": [
+        "https://trustmrr.com/startup/linkpost",
+        "https://webhunter.io/en/stories/linkpost"
+      ],
+      "how_searched": [
+        "site:webhunter.io/en/stories/linkpost",
+        "site:trustmrr.com/startup/linkpost"
+      ],
+      "score": 42.0,
+      "found_at": "2026-12-22T16:56:23.557416+00:00"
     },
     {
       "name": "Investor pre-round deal-flow radar",
