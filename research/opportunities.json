@@ -1063,6 +1063,28 @@
       "found_at": "2026-12-20T18:34:41.673725+00:00"
     },
     {
+      "name": "Murder-mystery logic puzzle web game (Murdoku/Clues-style)",
+      "field": "Games / daily puzzles",
+      "summary": "Free browser daily deduction puzzles where players place suspects on a grid using logic clues to find the killer — original cases, streaks, hints, shareable results.",
+      "why_now": "Category is exploding right now: Murdoku hit 4M+ app downloads and 600K+ books sold in Spain in a year, sits on Amazon's all-books chart, and saturates TikTok; Clues by Sam passed 50,000 daily active players and sells puzzle packs; new 'solve with me' content keeps driving installs.",
+      "monetization": "Paid puzzle packs / supporter tiers (Clues by Sam: packs replaced ads and fund full-time development); ads + optional premium cases; merch. Amazon peers price books ~$15 and list at $9.99.",
+      "evidence": [
+        "https://kinokuniya.com.my/blogs/new-featured/its-called-murdoku",
+        "https://elpais.com/cultura/2026-10-12/millones-de-detectives-aficionados-se-enganchan-a-resolver-casos-en-libros-y-juegos.html",
+        "https://www.howtogeek.com/bring-sudoku-style-murder-mysteries-to-your-phone-or-desktop-with-murdoku/",
+        "https://www.linkedin.com/posts/johannes-ahvenniemi-0b71ab19_i-recently-hit-a-significant-milestone-i-activity-7424151445387509760-QsaA",
+        "https://www.amazon.com/gp/new-releases/books"
+      ],
+      "how_searched": [
+        "Amazon best-seller/new-release lists",
+        "news and culture press (EL País, Kinokuniya, How-To Geek)",
+        "creator LinkedIn milestone posts",
+        "Product Hunt / HN-adjacent puzzle launches"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-22T22:05:55.250918+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1761,6 +1783,26 @@
       "found_at": "2026-12-21T02:25:25.984246+00:00"
     },
     {
+      "name": "Messy-notes → plan-tree visual planner (LayerPx model)",
+      "field": "Productivity / AI planning",
+      "summary": "Paste notes, a ChatGPT answer or voice input and get a hierarchical plan tree you can view as tree/list/board, share by link, and refine with AI.",
+      "why_now": "LayerPx took Product Hunt #1 on Dec 17 with 666 votes and sits #2 for all of December 2026 (703-vote month leader Buffy is free-ad AI; LayerPx is the top paid-planner signal); free tier + $29/mo flat team plan; multiple clones (TaskTree, free plan-tree tools) chasing the same wave.",
+      "monetization": "Freemium SaaS: free solo plan, $29/mo flat team plan (LayerPx Office); competitors use lifetime deals and credits.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://nowfound.app/launch/layerpx",
+        "https://producthub.today/en/items/cmxra4hjo1hb01oorzxhpdgo"
+      ],
+      "how_searched": [
+        "Product Hunt monthly/weekly leaderboards",
+        "launch trackers (LaunchPact, NowFound, Product Hub)",
+        "free AI plan-tree tool pages"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-22T22:05:56.523893+00:00"
+    },
+    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -1864,6 +1906,27 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-22T16:56:20.913374+00:00"
+    },
+    {
+      "name": "PDF / bank-statement → clean Excel single-task converter",
+      "field": "Utilities / data entry",
+      "summary": "Browser tool that turns PDF tables and bank statements into accurate XLSX/CSV with balance checks, batch mode and local delete-after-process privacy.",
+      "why_now": "Fiverr shows PDF-to-Excel demand +153% and Excel data cleaning +210% in the latest Business Trends Index; ~48K exact monthly searches for bank-statement conversion alone; proven micro-SaaS cases claim $12.5K–$40K/mo; generic PDF suite incumbents still scramble multi-column tables.",
+      "monetization": "Free small-file tier → $0.15/page or $29–$99/mo pro for batch/OCR/API; accountants and bookkeepers are the paying segment.",
+      "evidence": [
+        "https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026",
+        "https://aidearadar.com/ideas/bank-statement-pdf-to-csv-excel-converter",
+        "https://www.kwstrends.com/zh/keywords/us/pdf-to-excel",
+        "https://www.acquiradar.com/opportunities/ff57a953-1485-4ed8-812d-51d0c58c5a00"
+      ],
+      "how_searched": [
+        "Fiverr marketplace demand report",
+        "keyword volume tools (KWS Trends)",
+        "micro-SaaS opportunity databases",
+        "Indie Hackers build threads"
+      ],
+      "score": 75.0,
+      "found_at": "2026-12-22T22:05:58.778915+00:00"
     },
     {
       "name": "Privacy-first PDF table / bank-statement to Excel converter",
@@ -2336,6 +2399,26 @@
       "found_at": "2026-12-20T18:34:44.333936+00:00"
     },
     {
+      "name": "Faceless YouTube documentary & shorts factory",
+      "field": "Creator tools / AI video",
+      "summary": "Topic or script in → narrated, illustrated, captioned long-form documentary or Shorts series out, with auto-posting schedules for niche faceless channels.",
+      "why_now": "Fiverr: YouTube automation/faceless +239%; payment-verified category of 10 faceless-video tools collected ~$398K in Nov 2026, with AutoReels alone climbing from $1.8K (May) to $19.7K (Nov); multi-model studios (Kolbo, Promptwise at $112K) took 57% of 2026's 3.6× category growth.",
+      "monetization": "Subscriptions $20–$120/mo (verified tools median ~$40/sub); credits for generation; done-for-you tiers at ~$120/sub.",
+      "evidence": [
+        "https://www.fiverr.com/news/business-trends-index-ai-2026",
+        "https://theaireceipts.com/blog/faceless-youtube-ai-businesses/",
+        "https://oddig.com/signals/ai-video-faceless-shorts",
+        "https://provenstartups.com/blog/app-idea-check/ai-video-and-clipping-tool-revenue"
+      ],
+      "how_searched": [
+        "Fiverr Business Trends Index",
+        "payment-verified revenue trackers (TrustMRR via TheAIReceipts, ODDIG)",
+        "indie revenue indexes"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-22T22:06:00.335432+00:00"
+    },
+    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -2622,6 +2705,27 @@
       "found_at": "2026-12-20T18:34:44.988130+00:00"
     },
     {
+      "name": "AI YouTube thumbnail generator with A/B variants",
+      "field": "Creator tools / image AI",
+      "summary": "Paste a title, video URL or frame → several on-niche thumbnail variants (gaming, finance, vlog), editable, exportable, with face-consistency and CTR grading.",
+      "why_now": "ThumbnailCreator is Stripe-verified at ~$47.3K MRR / 1,273 subs; category top earner 1of10 at ~$1.4M/yr across 14 paying tools; Fiverr thumbnail demand +52%; founders publicly report 246% MoM growth after shipping URL-to-thumbnail.",
+      "monetization": "Subscriptions $12–$99/mo or credits (GPU billed per run); commercial API for agencies.",
+      "evidence": [
+        "https://ponicorn.com/startups/thumbnailcreator-com",
+        "https://trends.vc/opportunities/ai-thumbnail-generators",
+        "https://printcashwithai.com/stacks/ai-youtube-thumbnail-generator-saas/",
+        "https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026"
+      ],
+      "how_searched": [
+        "payment-verified MRR databases",
+        "market-map sites (Trends.vc)",
+        "freelance demand reports",
+        "Indie Hackers creator-tool posts"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-22T22:06:01.417219+00:00"
+    },
+    {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
       "field": "Consumer content / social sharing",
       "summary": "Free web tool that turns public data (GitHub, music, travel photos, reading, gaming) into a shareable wrapped story and card set. Rebuild as an original free multi-source year-in-review generator.",
@@ -2805,6 +2909,28 @@
       "found_at": "2026-12-19T02:28:57.563641+00:00"
     },
     {
+      "name": "Product-feed → self-updating catalog ad creatives",
+      "field": "E-commerce marketing",
+      "summary": "Connect Shopify/XML/CSV feed; template with dynamic price, discount, badges renders every SKU; rules show/hide promo layers; publish enriched image feeds to Meta/TikTok/Google/Pinterest.",
+      "why_now": "G-MOS took Product Hunt #1 (Dec 16–17, ~383–438 votes) with case studies of +214% Meta revenue (Calzedonia) and doubled ad revenue (Goodwine); est. ~$51.9K/mo; Shopify graphics/design freelance demand +348% and page development +330% on Fiverr; multiple $49–$249/mo Shopify apps crowding in.",
+      "monetization": "SaaS $49–$249/mo by catalog size (AdFeedStudio, G-MOS from $69–$99/mo); render-based overages; enterprise demos.",
+      "evidence": [
+        "https://www.producthunt.com/products/g-mos",
+        "https://successcopycat.com/apps/g-mos/",
+        "https://adfeedstudio.com/apps/adfeed-studio",
+        "https://g-mos.com/",
+        "https://www.fiverr.com/resources/guides/reports/business-trends-index-june-2026"
+      ],
+      "how_searched": [
+        "Product Hunt daily leaderboards",
+        "Shopify app store rankings and pricing pages",
+        "agency case-study pages",
+        "Fiverr demand report"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-22T22:06:04.188457+00:00"
+    },
+    {
       "name": "HabitKit",
       "field": "Consumer habit tracking",
       "summary": "A visual GitHub-style habit tracker with 500,000+ users, 4.8 App Store and 4.6 Google Play ratings, and a freemium model. The founder reported $602,000 revenue in 2025, and November 2026 revenue was up 39% year over year.",
@@ -2919,6 +3045,26 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-22T16:56:21.983218+00:00"
+    },
+    {
+      "name": "Shareable document link with page-by-page analytics (light DocSend)",
+      "field": "Sales / fundraising tools",
+      "summary": "Upload deck or contract → branded link with view tracking, time-per-page, NDA/password gates and simple data rooms; open-core or free tier for individuals.",
+      "why_now": "Papermark (open-source DocSend alternative) went $3M ARR (Aug) → $4M ARR (Oct 2026), 1,737 paying customers, 9.5K GitHub stars, two founders — each million arriving faster; data-room trial-to-paid conversion reported 37.4%.",
+      "monetization": "Free docs → €24–59/mo Pro/Business → €99–999/mo data-room tiers; self-host free, paid cloud.",
+      "evidence": [
+        "https://indiefounder.me/stories/iuliia-shnai-papermark/",
+        "https://clownfish101.com/en/chart/articles/papermark-tweet-first-open-source",
+        "https://siliconbyway.com/papermark-bootstrapped-4m-arr-case-study-en/",
+        "https://github.com/papermark/papermark"
+      ],
+      "how_searched": [
+        "open-startup / ARR milestone coverage",
+        "case-study newsletters",
+        "GitHub repo stats"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-22T22:06:06.571681+00:00"
     },
     {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
@@ -3395,6 +3541,27 @@
       "found_at": "2026-12-20T01:05:59.937897+00:00"
     },
     {
+      "name": "No-app group dinner & party coordination link",
+      "field": "Social / events",
+      "summary": "One link in the group chat: date poll, RSVP, dietary notes, potluck/course claims, address and calendar sync — guests never install anything.",
+      "why_now": "Reddit demand threads for dinner/birthday coordination repeat daily (ProductList logged the same ask Dec 19–22); wave of new apps (Campfire, Parchai, Clannerly, Cheers, Mingle, Soiree, Kangaplan) all launched/beta within months — supply racing proven demand.",
+      "monetization": "Host-side freemium subscriptions ($5–$15/mo), credits (Parchai $1.6/plan), premium series/waitlist features; guests free.",
+      "evidence": [
+        "https://productlist.info/requests",
+        "https://www.mysoiree.app/",
+        "https://www.campfire.rsvp/",
+        "https://parchai.ai/",
+        "https://clannerly.com/"
+      ],
+      "how_searched": [
+        "Reddit demand aggregator (ProductList)",
+        "new product landing pages / waitlists",
+        "app-store style launch pages"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-22T22:06:08.065130+00:00"
+    },
+    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -3552,6 +3719,25 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-20T18:34:47.037673+00:00"
+    },
+    {
+      "name": "New Year vision-board & goal-mapping web studio",
+      "field": "Seasonal consumer / planning",
+      "summary": "Browser canvas to build a visual 2027 vision board and linked goal trees — drag images/text, export, share, daily glance widget — shipped before the Jan 1 spike.",
+      "why_now": "US 'vision board app' searches sit at index ~7 today vs 88–91 peaks in the New Year week for four straight seasons (~23 days out); 'planner app' peaks NY week five winters running and is only at ~37% of last peak; habit-tracker curve peaks Dec 28–Jan 4 at 100.",
+      "monetization": "Free board + export watermarks; $4–$9/mo premium themes, sync and AI goal breakdowns; gift/seasonal upsells.",
+      "evidence": [
+        "https://www.sharevia.co/blog/market-vision-board-app-new-year",
+        "https://www.sharevia.co/blog/market-planner-app-new-year",
+        "https://asoworld.com/blog/new-year-2027-keywords-for-ai-apps-how-resolution-season-changes-what-people-search/"
+      ],
+      "how_searched": [
+        "Google Trends seasonal analyses (5-year weekly curves)",
+        "ASO keyword seasonality reports",
+        "app marketing guides"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-22T22:06:09.105672+00:00"
     },
     {
       "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
@@ -3894,6 +4080,25 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-19T14:25:31.043841+00:00"
+    },
+    {
+      "name": "Honest social-review overlay while shopping (Shop Honestly model)",
+      "field": "E-commerce / browser extension",
+      "summary": "Chrome extension that pulls Reddit/TikTok/YouTube/Instagram opinions onto any product page, labels paid/gifted/affiliate posts, and answers questions with quoted evidence.",
+      "why_now": "Shop Honestly was Product Hunt Launch of the Day on Dec 22, 2026 (200+ upvotes, 4.9★ store rating) — same day AI-slop and fake star ratings are peaking as a consumer complaint; Judge.me alone shows 51K+ reviews proving the trust market.",
+      "monetization": "Free extension now (survey opt-in planned); natural paid paths: brand monitoring dashboards, pro shopper tier, API; avoid affiliate conflicts.",
+      "evidence": [
+        "https://www.producthunt.com/products/honestly",
+        "https://shop.usehonestly.com/",
+        "https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl"
+      ],
+      "how_searched": [
+        "Product Hunt daily leaderboard (launch day)",
+        "Chrome Web Store listing stats",
+        "Shopify app review rankings as market proxy"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-22T22:06:09.920955+00:00"
     },
     {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
