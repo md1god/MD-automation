@@ -65,7 +65,7 @@ jobs:
         uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1 # 0.35.0
         continue-on-error: true
         with:
-          version: v0.69.3
+          version: v0.77.0
           scan-type: fs
           scan-ref: .
           scanners: vuln,misconfig,secret
@@ -88,6 +88,11 @@ jobs:
             found=1
             cargo fmt --all --check
             cargo test --locked
+          fi
+
+          if [[ -f my-imagination/Cargo.toml ]]; then
+            found=1
+            (cd my-imagination && cargo fmt --all --check && cargo test --locked)
           fi
 
           if [[ -f package.json && -f package-lock.json ]]; then
