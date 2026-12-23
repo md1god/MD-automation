@@ -12,7 +12,7 @@ on:
       base-branch: { type: string, default: 'main' }
 jobs:
   fix:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-24.04
     permissions: { contents: write, pull-requests: write, issues: write }
     steps:
       # No credentials left on disk while `npm install` runs third-party install scripts.
