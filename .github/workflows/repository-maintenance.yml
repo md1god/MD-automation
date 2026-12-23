@@ -108,11 +108,12 @@ jobs:
             npm ci
             npm run lint --if-present
             npm test --if-present
+            npm run build --if-present
           fi
 
           if [[ -f atlas/package.json && -f atlas/package-lock.json ]]; then
             found=1
-            (cd atlas && npm ci && npm run lint --if-present && npm test --if-present)
+            (cd atlas && npm ci && npm run lint --if-present && npm test --if-present && npm run build --if-present)
           fi
 
           if [[ -f pyproject.toml || -f requirements.txt || -d tests ]]; then
