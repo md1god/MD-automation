@@ -1085,6 +1085,27 @@
       "found_at": "2026-12-22T22:05:55.250918+00:00"
     },
     {
+      "name": "Photo coin identifier & value checker (free web)",
+      "field": "collectibles / computer vision tools",
+      "summary": "Snap or upload both sides of a coin, get country/year/mint/grade estimate plus reference market value, and track a collection — all in the browser with no subscription trial wall.",
+      "why_now": "Coin-ID app niche research (Sep 2026) scores demand 100/100 with a $1.1M+/month revenue floor across 69 apps and two leaders each above $250k/month; CoinScope added ~450K downloads in 30 days to reach #1 in US Tools, and the single most common 1-star complaint across the top 12 apps is the free-trial paywall — a free web build attacks the exact gap.",
+      "monetization": "Ads plus optional premium valuation reports/exports; incumbents charge $3.99–$39.99 plans (niche floor >$1.1M/mo, Appaloma). Own revenue: null.",
+      "evidence": [
+        "https://www.appaloma.com/research/coin-identification",
+        "https://www.appbrain.com/app/coinscope-ai-identifier/com.identify.track.coinscope",
+        "https://www.appbrain.com/app/coinsnap-coin-identifier/com.coinidentifyer.ai",
+        "https://blasting-reviews.com/coin-scanner-apps-2026-global-players-cross-checked",
+        "https://coinlensapp.com/basics/coin-identifier-app-android/"
+      ],
+      "how_searched": [
+        "app-store chart/telemetry trackers",
+        "niche revenue research pages",
+        "independent comparison sites"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-23T17:37:22.773554+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1368,6 +1389,28 @@
       ],
       "score": 78.0,
       "found_at": "2026-12-22T16:56:16.546894+00:00"
+    },
+    {
+      "name": "Trump Account growth calculator & family gifting page",
+      "field": "personal finance / new government savings program",
+      "summary": "Free eligibility checker, compounding projection ($1,000 Treasury seed + up to $5,000/yr contributions to age 18) and a shareable family-contribution landing page for the new US children's tax-advantaged accounts; informational only, no custody.",
+      "why_now": "Treasury announced Dec 22 that 10M+ accounts have been claimed with $13B contributed (1M claimed in one day after SpaceX share deposits) on top of 70M auto-enrolled children since Oct 1; the official app is #2–4 free app in the US with 1M+ installs and 19.6K reviews, and AP/Chase/H&R Block explainers are all running this week.",
+      "monetization": "Affiliate/ads around brokerage and education-savings alternatives, premium family gifting dashboards; the program itself moved $13B — own revenue: null.",
+      "evidence": [
+        "https://trumpaccounts.gov/",
+        "https://content.govdelivery.com/accounts/USTREAS/bulletins/4376590",
+        "https://apnews.com/article/what-to-know-about-trump-accounts-and-how-to-claim-them-000001a29e4bdc49afb2be7bc6a70000",
+        "https://rankrapp.com/charts/us/google-play-top-free/",
+        "https://www.irs.gov/trumpaccounts"
+      ],
+      "how_searched": [
+        "government press releases & news",
+        "app-store chart trackers",
+        "search-trend dashboards",
+        "financial publisher explainers"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-23T17:37:23.731021+00:00"
     },
     {
       "name": "Agent Eval & Replay Workbench",
@@ -1950,6 +1993,28 @@
       "found_at": "2026-12-22T22:05:58.778915+00:00"
     },
     {
+      "name": "Cancel-anything directory with direct links & refund-dispute scripts",
+      "field": "consumer finance utilities",
+      "summary": "Search any subscription and get the exact cancellation route (web, app-store, phone, mail), a survival guide for retention dark-pattern screens, plus copy-paste chargeback/dispute and regulator-complaint templates.",
+      "why_now": "FTC now logs 90+ negative-option complaints a day (vs 33/day in 2020) per its March 2026 rulemaking; NYC logged 391 cancellation complaints in the first month after its Oct 1 click-to-cancel rule — about 4x all of 2025; a Show HN list of 51 direct cancellation links scored 155 points on Dec 20.",
+      "monetization": "Ads and affiliate to cheaper alternatives, paid 'we cancel it for you' concierge upsell (Chegg paid $7.5M in an FTC settlement over cancel friction; cancellation-concierge businesses already operate). Own revenue: null.",
+      "evidence": [
+        "https://www.federalregister.gov/documents/2026/03/13/2026-04952/rule-concerning-the-use-of-prenotification-negative-option-plans",
+        "https://interfacewire.com/articles/391-complaints-in-one-month-new-york-names-its-click-to-cancel-offenders",
+        "https://bestofshowhn.com/2026/12",
+        "https://www.goodwinlaw.com/en/insights/publications/2026/02/alerts-practices-ba-ftcs-click-to-cancel-rule-gets-new-life",
+        "https://cancelcompass.com/guides/how-to-cancel-any-subscription"
+      ],
+      "how_searched": [
+        "federal register & regulator records",
+        "launch sites (Show HN)",
+        "consumer guide sites",
+        "legal-industry alerts"
+      ],
+      "score": 75.0,
+      "found_at": "2026-12-23T17:37:25.245818+00:00"
+    },
+    {
       "name": "Privacy-first PDF table / bank-statement to Excel converter",
       "field": "Document conversion / bookkeeping tools",
       "summary": "Upload a PDF (invoices, bank statements, reports), extract tables to XLSX/CSV with layout preserved, processed locally or deleted after conversion, with per-bank/per-format parsers.",
@@ -2479,6 +2544,29 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-23T02:35:05.646599+00:00"
+    },
+    {
+      "name": "Free-to-keep game claim tracker with expiry alerts",
+      "field": "gaming deals / alert tools",
+      "summary": "One page listing every claimable free-to-keep game across Epic, Steam, GOG, Prime with exact UTC deadlines, claim counts and email/browser alerts before each window closes.",
+      "why_now": "Epic is dropping daily mystery games through the holidays (36 games / ~$140 given away in December so far, 19 free-to-keep); the Free Game Claimer extension gained +60K users and +2,560 new ratings in 7 days — #1 on the Chrome store's new-ratings chart — and got an XDA feature on Dec 23; live trackers show 107 open offers worth $252.74.",
+      "monetization": "Display ads plus deal/affiliate revenue on daily-frequency traffic, optional premium alerts. Own revenue: null.",
+      "evidence": [
+        "https://www.chromeextensions.org/trending/",
+        "https://extensiondownloader.com/trending",
+        "https://www.xda-developers.com/free-open-source-tool-quietly-grabs-me-free-pc-games-almost-every-day-i-wish-id-found-it-sooner/",
+        "https://steamletter.com/free-games/december-2026",
+        "https://freetokeep.gg/free-games/december-2026",
+        "https://www.gamebrief.net/giveaways"
+      ],
+      "how_searched": [
+        "Chrome Web Store growth trackers",
+        "tech news (XDA)",
+        "giveaway tracker sites",
+        "store deal pages"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-23T17:37:26.550465+00:00"
     },
     {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
@@ -3011,6 +3099,29 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-23T02:35:07.523415+00:00"
+    },
+    {
+      "name": "Vertical short-drama script & storyboard studio (free tier)",
+      "field": "AI content production",
+      "summary": "Browser workspace that turns a premise into a story bible, episode outlines ending on cliffhangers, and 6–15 second shot lists formatted for 1–3 minute vertical episodes — the writing/storyboard half of the microdrama pipeline.",
+      "why_now": "Microdrama revenue hit $20B in 2026 (+24% YoY) with 850M downloads and ~$750M IAP in Q1 alone; titles outside China jumped from ~100K to 440K in a year and 94% of new Chinese microdramas are AI-generated; at least 11 script-to-episode tools were compared in Dec 2026, Gengis AI opened a writer's-room beta Dec 1, and Shortime Studio launched Nov 26.",
+      "monetization": "Freemium credits/subscription like Scriptopia ($19–$149/mo) or Dawnwood credit packs ($10+); free tier with ads or bring-your-own API key.",
+      "evidence": [
+        "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
+        "https://sensortower.com/blog/state-of-short-drama-apps-2026-report",
+        "https://dawnwood.ai/compare/best-ai-short-drama-generators/",
+        "https://www.marketing-interactive.com/gengis-ai-brings-ai-into-the-microdrama-writer-s-room",
+        "https://scriptopia.ai/",
+        "https://codecrayon.me/en/newsroom/2026-012"
+      ],
+      "how_searched": [
+        "industry trade press",
+        "app-intelligence reports",
+        "tool comparison roundups",
+        "launch announcements"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-23T17:37:31.463229+00:00"
     },
     {
       "name": "HabitKit",
@@ -3684,6 +3795,29 @@
       "found_at": "2026-12-23T02:35:09.863183+00:00"
     },
     {
+      "name": "Browser-local multi-platform Wrapped recap generator",
+      "field": "year-end social content tools",
+      "summary": "Drop a ChatGPT/WhatsApp/TikTok/YouTube export (parsed locally) or type a few numbers to get a 6-slide 9:16 story deck or 20-second vertical recap video; raw data never leaves the device.",
+      "why_now": "Spotify's 2026 Wrapped arrived Dec 2 and recaps dominate feeds; a wave of free makers shipped in the first three weeks of December (HeyWrapped, Renderly, OnVid, ByteKit, imageat); the agent-wrapped skill added +10K installs in 7 days and HyperFrames — which ships a Wrapped film skill — hit #1 on GitHub Trending at 103K stars on Dec 14.",
+      "monetization": "Free with small watermark → paid HD/branded export, premium themes, ads; existing tools gate downloads behind free accounts or credits. Own revenue: null.",
+      "evidence": [
+        "https://heywrapped.com/",
+        "https://renderly.video/blog/make-your-own-wrapped-recap-video",
+        "https://skill-sets.md/skills/topic/video-generation/",
+        "https://thereelstack.com/lab/hyperframes-tops-github-trending-103k-stars-community-skills-agent-wrapped-0-10-44",
+        "https://onvid.ai/tools/wrapped-video-maker",
+        "https://bytekit.tools/tools/image/wrapped-generator"
+      ],
+      "how_searched": [
+        "tool launch pages",
+        "agent-skill directories",
+        "GitHub-trending coverage",
+        "creator-tool roundups"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-23T17:37:33.548599+00:00"
+    },
+    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -4006,6 +4140,28 @@
       "found_at": "2026-12-18T18:59:03.180232+00:00"
     },
     {
+      "name": "AI-training work readiness kit (pay estimator + screen simulator + platform match)",
+      "field": "future-of-work tools",
+      "summary": "Free toolkit for people chasing paid AI-evaluation gigs: live pay benchmarks by field and platform, a readiness/screening simulator, and a shortlist of platforms actually hiring right now.",
+      "why_now": "12,409 paid AI-training projects are open across 138 platforms (median $50/hr) as of Dec 23 with 10,000+ apply-clicks in a month; another tracker lists 5,626 roles with 281 posted in the last 7 days; a solo-built site in this exact space earned about $39K in its first year with 3,800 candidates in 129 countries.",
+      "monetization": "Paid certification, talent-pool recruiting fees (the $39K site says recruiting is its main earner), platform affiliates, ads. Own revenue: null.",
+      "evidence": [
+        "https://humanswanted.io/ai-work-index",
+        "https://www.aitrainingpay.com/",
+        "https://aitraining.jobs/pay",
+        "https://dev.to/uproot/39k-in-the-first-year-of-a-site-i-didnt-code-myself-4agc",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026"
+      ],
+      "how_searched": [
+        "job-board aggregators",
+        "independent revenue write-ups",
+        "freelance-market research",
+        "pay databases"
+      ],
+      "score": 64.0,
+      "found_at": "2026-12-23T17:37:34.868627+00:00"
+    },
+    {
       "name": "SaaS Competitor Change Monitor (Spyfolio-style)",
       "field": "B2B SaaS / competitive intelligence",
       "summary": "Free web tool that discovers a SaaS company's competitors and emails a 48-hour digest of pricing, plan-limit, feature and hiring changes, with public-source citations. Rebuild as an original free competitor monitor.",
@@ -4266,6 +4422,26 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-22T22:06:09.920955+00:00"
+    },
+    {
+      "name": "Burn-after-read encrypted secret link (free web)",
+      "field": "privacy utilities",
+      "summary": "Paste a password, API key or file and get a browser-encrypted one-time link that self-destructs after a single view or a timer — no account, server never sees plaintext.",
+      "why_now": "Password Pusher alone claims 100M+ secrets shared over 15 years with paid Pro tiers, while zero-knowledge newcomer 1time.io reported ~3,500 daily users and an active December monetization thread; seven competing services are being actively compared and privacy-rated, showing the category is both proven and still moving.",
+      "monetization": "Freemium: free anonymous links → team plans, custom domains, audit logs, larger files (Password Pusher Pro model). Own revenue: null.",
+      "evidence": [
+        "https://us.pwpush.com/features",
+        "https://1dea.io/traction/monthly/2026-12",
+        "https://privacyratings.com/secret-sharing/",
+        "https://github.com/pglombardo/PasswordPusher"
+      ],
+      "how_searched": [
+        "open-source project pages",
+        "community traction/revenue boards",
+        "privacy comparison sites"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-23T17:37:36.488520+00:00"
     },
     {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
@@ -4613,6 +4789,27 @@
       "found_at": "2026-12-18T00:48:22.359864+00:00"
     },
     {
+      "name": "Savings-runway survival map (interactive)",
+      "field": "personal finance calculators",
+      "summary": "Enter savings and spending and see an interactive map of every historical start year showing when the money runs out, with withdrawal-rate guardrails and scenario saving.",
+      "why_now": "A Show HN 'map of where your savings would last a lifetime' drew 133 points on Dec 7; a December analysis of 9,300 'I wish there was an app' posts put finance tools at the top of actual willingness-to-pay; fresh FIRE-calculator comparison roundups ran in Oct–Dec 2026.",
+      "monetization": "Ads, brokerage/robo-advisor affiliate, premium saved scenarios. Own revenue: null.",
+      "evidence": [
+        "https://bestofshowhn.com/2026/12",
+        "https://productlist.info/daily/2026-12-01",
+        "https://firenum.com/blog/fire-calculator-comparison",
+        "https://snowballr.io/best-fire-calculators",
+        "https://centurytested.com/tools/how-long-will-retirement-savings-last/"
+      ],
+      "how_searched": [
+        "launch sites (Show HN)",
+        "reddit demand analyses",
+        "tool comparison roundups"
+      ],
+      "score": 59.0,
+      "found_at": "2026-12-23T17:37:38.483712+00:00"
+    },
+    {
       "name": "Patient bill-rights appeal workspace",
       "field": "Consumer health finance",
       "summary": "Free upload of itemized bills, EOBs and denial letters; cross-checks CPT codes, dates and plan rules, then drafts charity-care applications and appeal packets with cited evidence. Targets the 100M US adults with medical debt and the under-1% of denied ACA claims that get appealed.",
@@ -4876,24 +5073,6 @@
       "found_at": "2026-12-18T22:57:10.113148+00:00"
     },
     {
-      "name": "Universal wishlist and social gifting hub",
-      "field": "Consumer social commerce and gifting",
-      "summary": "Free cross-retailer wishlist where people save products from any store, share lists with family and friends, and coordinate group gifts or price-drop alerts. GoWish proves the ceiling with 18M registered users, more than 9M in the US, a valuation above $200M, about 65,000 affiliate partners and 194M wishes recorded in 2024. Build an original, fast web-first list with universal product saving, group pools and wishlist links.",
-      "why_now": "Holiday gifting is peaking and GoWish's August 2026 raise plus US expansion validate demand, while leading wishlist apps remain mobile-first and cluttered, leaving room for a clean free web tool.",
-      "monetization": "Affiliate commissions on outbound product links, optional Pro for unlimited lists and price-drop alerts, group-gift fees, and retailer or brand placements.",
-      "evidence": [
-        "https://thenextweb.com/news/gowish-200m-valuation-funding-round",
-        "https://hintdrop.app/secret-santa"
-      ],
-      "how_searched": [
-        "searched startup and funding news for consumer wishlist apps",
-        "reviewed live Secret Santa and wishlist product pages",
-        "checked App Store top charts for shopping and social commerce"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-02T11:02:54.341219+00:00"
-    },
-    {
       "name": "Pickle-style everyday task agent",
       "field": "Consumer AI agents",
       "summary": "Mobile-first agent that executes everyday tasks across apps and the web with minimal prompting, including bookings, forms and local actions. A free web/mobile wrapper can start with a narrow task set and expand.",
@@ -4981,6 +5160,25 @@
       ],
       "score": 56.0,
       "found_at": "2026-12-19T02:29:02.356743+00:00"
+    },
+    {
+      "name": "Free EU/UK market-data dashboard (MiFID II prints)",
+      "field": "fintech data tools",
+      "summary": "Free dashboard and screener over the prices and transactions EU/UK venues must now publish under MiFID II, with alerts — a retail alternative to paid terminals.",
+      "why_now": "Two Show HN launches in two days rode the same wave: a free EU stock prices API (330 points, Dec 21) and Sparcero collecting venue-published prices/transactions (94 points, Dec 22), both citing the EU transparency rule as the data source.",
+      "monetization": "Freemium pro screener/API tier, affiliate broker signups, ads. Own revenue: null.",
+      "evidence": [
+        "https://bestofshowhn.com/2026/12",
+        "https://dailylaunch.org/source/show-hn",
+        "https://dailylaunch.org/month/2026-12"
+      ],
+      "how_searched": [
+        "launch sites (Show HN)",
+        "launch aggregators",
+        "regulatory-data news"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-23T17:37:39.304792+00:00"
     },
     {
       "name": "Sleep-stack & supplement dose/interaction checker",
@@ -5152,24 +5350,6 @@
       "found_at": "2026-12-06T07:40:45.775173+00:00"
     },
     {
-      "name": "Secret Santa and White Elephant group organizer",
-      "field": "Seasonal group coordination and gifting",
-      "summary": "Free web tool that draws names, enforces exclusions such as couples or housemates, emails private matches, and attaches wishlists for offices, families and schools. HintDrop reports more than 4,500 draws this season, while Drawnames shows 521.2K to 2.1M App Store downloads in the Nov 2 to Dec 2 2026 window with 237,272 ratings at 4.9 stars.",
-      "why_now": "December 2026 is peak season and Drawnames' download range confirms active demand right now, yet both leaders are app-first and leave room for a faster no-signup web experience with stronger wishlist and exclusion features.",
-      "monetization": "Free core draw, paid larger-group and custom-branding plans, affiliate wishlist links, and office or school subscriptions.",
-      "evidence": [
-        "https://hintdrop.app/secret-santa",
-        "https://appgazers.com/reports/apps/ios-932002377"
-      ],
-      "how_searched": [
-        "searched for live Secret Santa generators with demand numbers",
-        "checked App Store download and rating estimates",
-        "reviewed seasonal gifting product pages"
-      ],
-      "score": 50.7,
-      "found_at": "2026-12-02T11:02:55.011209+00:00"
-    },
-    {
       "name": "Agent-ready web page reader with Markdown, JSON and MCP",
       "field": "Developer tools / AI data infrastructure",
       "summary": "Build a hosted URL-to-clean-Markdown/JSON API with search, map, crawl, batch, schema extraction, JavaScript rendering and an MCP connector for Claude, ChatGPT, Cursor and VS Code.",
@@ -5186,24 +5366,6 @@
       ],
       "score": 50.7,
       "found_at": "2026-12-18T14:00:59.562641+00:00"
-    },
-    {
-      "name": "Consumer restock and price-drop watch",
-      "field": "Consumer shopping utilities",
-      "summary": "Consumer-facing watchlist where shoppers paste product URLs or search a catalog and get email or push alerts for restocks, price drops and coupon stacking, explicitly not a Shopify merchant panel. Store Stock Checker shows willingness to pay with $29,335 MRR, 3,806 active subscriptions, $37,782 all-time revenue, roughly 17,000 users and $5 to $20 monthly tiers after launching in October 2026; TrustMRR last updated the data on Nov 27 2026.",
-      "why_now": "Verified revenue from a product less than three months old combines with holiday restock and price anxiety, while existing trackers are fragmented by retailer and rarely cover both restock and price in one free tool.",
-      "monetization": "Freemium alert limits, paid unlimited watches, affiliate and coupon revenue, and retailer-sponsored alert slots.",
-      "evidence": [
-        "https://trustmrr.com/startup/store-stock-checker",
-        "https://whyitearns.com/answers/new-ai-apps-making-money"
-      ],
-      "how_searched": [
-        "reviewed verified micro-SaaS revenue databases",
-        "searched new AI app revenue writeups",
-        "checked consumer shopping utility demand"
-      ],
-      "score": 50.0,
-      "found_at": "2026-12-02T11:02:55.363081+00:00"
     },
     {
       "name": "Cut-File Image Vectorizer",
@@ -5276,24 +5438,6 @@
       ],
       "score": 49.3,
       "found_at": "2026-12-21T08:59:17.996681+00:00"
-    },
-    {
-      "name": "AI film and digicam photo editor",
-      "field": "Consumer photo editing",
-      "summary": "Browser-first or lightweight app that turns selfies and camera-roll photos into retro digicam, flash, glow and film-style images with one-tap presets. Boothie is at $65,927 MRR from 3,025 subscribers with a solo builder in about five months, while AppInsider shows 1,000 plus downloads per day, a number two Photo and Video free rank in Turkey and 50,000 plus lifetime installs.",
-      "why_now": "Retro and digicam aesthetics are driving top-10 photo charts in December 2026, and Boothie's rapid revenue with a tiny team shows a focused preset app can win without building a full editor.",
-      "monetization": "Weekly and monthly subscriptions from $6.99 to $19.99, credit packs, and watermark-free exports.",
-      "evidence": [
-        "https://whyitearns.com/p/boothie",
-        "https://appinsider.io/apps/boothie-ai-photo-editor-6775603987"
-      ],
-      "how_searched": [
-        "searched creator and app revenue case studies",
-        "checked App Store and Google Play chart and download estimates",
-        "reviewed photo app subscription pricing"
-      ],
-      "score": 48.7,
-      "found_at": "2026-12-02T11:02:55.484455+00:00"
     },
     {
       "name": "App rebuild-feasibility database",
@@ -5420,24 +5564,6 @@
       "found_at": "2026-12-20T13:28:05.676244+00:00"
     },
     {
-      "name": "Curated Claude-skill and MCP directory with install pages",
-      "field": "AI developer tooling and directories",
-      "summary": "Searchable directory that gives every named Claude skill and MCP server its own page covering what it does, requirements, install command, author, license and security scan. SkillGild's analysis of 38,147 US queries found about 650,000 monthly US searches, roughly 183,000 skill-specific and 207,000 MCP-specific, while Mint Security just raised $35M to govern agents, MCP servers and skills.",
-      "why_now": "Search demand is large and mostly unmet, with about 80 percent of MCP searches branded and directories capturing 14 percent of traffic versus official docs; new agent-security funding signals buyer urgency around verified, scanned listings.",
-      "monetization": "Free listings, sponsored or featured placement, Pro team workspaces, and rev-share on hosted or paid skills.",
-      "evidence": [
-        "https://skillgild.dev/learn/state-of-claude-skills",
-        "https://www.mint.security/blog/introducing-mint-security"
-      ],
-      "how_searched": [
-        "searched search-volume studies for Claude skills and MCP",
-        "reviewed AI agent security funding news",
-        "checked existing skill directory and marketplace layouts"
-      ],
-      "score": 46.7,
-      "found_at": "2026-12-02T11:02:55.827231+00:00"
-    },
-    {
       "name": "Reaction-clip library + AI composite for app-founder TikToks",
       "field": "UGC content supply",
       "summary": "Membership library (or AI generator) of 'person reacting to a phone screen' clips that founders drop behind their app demo to fake organic UGC — solving the $900/mo-per-creator cost.",
@@ -5468,24 +5594,6 @@
       "how_searched": "Scanned The AI Receipts case-study and leaderboard pages for rising AI SaaS, then verified current MRR, subscriptions and pricing on TrustMRR.",
       "score": 46.0,
       "found_at": "2026-12-19T18:43:43.914233+00:00"
-    },
-    {
-      "name": "AI social-deduction party game",
-      "field": "Casual social games",
-      "summary": "Free web and mobile party game where players pass a phone, see prompts, bluff and vote, with a paid tier for AI-generated categories, party mode and online rooms. Imposter AI is at $20,765 MRR, 5,701 active subscriptions and $266,776 all-time revenue, founded December 2025 and bootstrapped, with 4.6 stars from about 2,040 App Store ratings and growth driven by TikTok, Instagram and ASO.",
-      "why_now": "A tiny team proved a repeatable group game can monetize through short-video loops, and a browser version avoids app-store fees while fitting group chats and holiday gatherings.",
-      "monetization": "Free core game, $4.99 per month premium categories and party mode, one-off theme packs, and optional ads.",
-      "evidence": [
-        "https://trustmrr.com/startup/imposter-ai",
-        "https://theaireceipts.com/case-studies/imposter-ai/"
-      ],
-      "how_searched": [
-        "reviewed verified game app revenue databases",
-        "searched AI party game revenue case studies",
-        "checked social game acquisition channels"
-      ],
-      "score": 45.3,
-      "found_at": "2026-12-02T11:02:56.196957+00:00"
     },
     {
       "name": "Privacy-first link shortener with safety checks",
@@ -5580,24 +5688,6 @@
       "found_at": "2026-12-21T08:59:18.906257+00:00"
     },
     {
-      "name": "OpenClaw skill and plugin marketplace with trust scanning",
-      "field": "AI agent ecosystem and marketplaces",
-      "summary": "Curated OpenClaw marketplace listing skills and plugins with verified manifests, install commands, version history and security scan status. ClawHub already hosts 30 skills and 12 plugins, while TrustMRR's OpenClaw category shows 185 startups and $608,358 revenue over 30 days, including Clawdi at $439,000 and CreativeClaw at $100,000 over the same window.",
-      "why_now": "The OpenClaw ecosystem is monetizing quickly and ClawHub is open-publish, so a security-reviewed, better-organized marketplace can differentiate as agent supply-chain attacks rise.",
-      "monetization": "Free browsing, paid verified publisher badges and featured listings, team registries, and security-audit add-ons.",
-      "evidence": [
-        "https://trustmrr.com/special-category/openclaw",
-        "https://hub.openclaw.ai/"
-      ],
-      "how_searched": [
-        "reviewed OpenClaw ecosystem revenue data",
-        "checked the live ClawHub marketplace",
-        "read OpenClaw registry and security documentation"
-      ],
-      "score": 44.7,
-      "found_at": "2026-12-02T11:02:57.072271+00:00"
-    },
-    {
       "name": "Seasonal AI personalized Santa video generator (Nordpolgruß-style)",
       "field": "AI video gifts / seasonal consumer web apps",
       "summary": "A one-off purchase web app where parents enter a child’s details and receive an AI-generated personalized Santa video by email within minutes, with optional add-ons (song, photo-in-book).",
@@ -5649,24 +5739,6 @@
       "found_at": "2026-12-20T01:06:01.533970+00:00"
     },
     {
-      "name": "Hands-on Excel and spreadsheet skills trainer",
-      "field": "Edtech and professional skills",
-      "summary": "Browser-based Excel practice that simulates a real spreadsheet, scores formula answers and teaches shortcuts through repetition. Excel Exercises does $30,000 to $35,000 per month with about 50,000 monthly visitors, roughly 2,500 active paying subscribers, 250,000 plus registered users and more than 50 corporate or university partners.",
-      "why_now": "The model is simple, durable and SEO-driven, and AI can now generate unlimited practice sets and instant feedback, enabling a free modern alternative with better personalization than static lessons.",
-      "monetization": "Freemium lessons, $10 to $20 per month Pro, team and university licenses, and certification or assessment fees.",
-      "evidence": [
-        "https://www.starterstory.com/stories/i-make-30k-month-from-the-most-boring-website-on-the-internet",
-        "https://excelexercises.com/"
-      ],
-      "how_searched": [
-        "searched Starter Story revenue case studies",
-        "reviewed the live Excel Exercises product and pricing",
-        "checked edtech subscription benchmarks"
-      ],
-      "score": 43.3,
-      "found_at": "2026-12-02T11:02:57.539330+00:00"
-    },
-    {
       "name": "TrackAI",
       "field": "AI calorie tracking",
       "summary": "An AI photo calorie counter that estimates calories and macros from meal photos. TrustMRR shows $19,437 MRR, 5,160 active subscriptions, $286,028 all-time revenue, and 510,000+ downloads.",
@@ -5697,24 +5769,6 @@
       "how_searched": "Found via The AI Receipts AI SaaS comparisons and MRRwithAI's Dec 13 case, then cross-checked revenue, pricing and the free-tool funnel on both pages.",
       "score": 43.3,
       "found_at": "2026-12-19T18:43:44.185926+00:00"
-    },
-    {
-      "name": "Text and image to 3D asset generator",
-      "field": "AI 3D content creation",
-      "summary": "Web tool that turns text, images or sketches into game-ready 3D models with export to Unity, Unreal and Blender. Tripo AI shows the demand with 6.5M plus creators, 90,000 plus developers, nearly 100M 3D assets generated, more than $1M monthly revenue and a $50M round backed by Alibaba and Baidu Ventures, with about 90 percent of users outside China.",
-      "why_now": "3D asset demand is exploding across games, 3D printing and XR, and newer models generate production-ready meshes in seconds, making a focused free-tier web wrapper with simple exports viable.",
-      "monetization": "Freemium generations, subscription tiers, credit packs, usage-based API access, and a marketplace for presets and models.",
-      "evidence": [
-        "https://www.prnewswire.com/news-releases/tripo-ai-announces-50-million-in-funding-and-new-models-for-production-ready-3d-generation-302724894.html",
-        "https://www.cnbc.com/2026/03/04/cnbc-china-connection-newsletter-ai-startups-global-expansion-nvidia-warning-tripo-isales.html"
-      ],
-      "how_searched": [
-        "searched AI 3D generator funding and adoption news",
-        "reviewed company funding announcements",
-        "checked 3D asset creation demand across games and manufacturing"
-      ],
-      "score": 42.0,
-      "found_at": "2026-12-02T11:02:58.380944+00:00"
     },
     {
       "name": "Notion Second-Brain Template Builder & Gallery",
@@ -5780,24 +5834,6 @@
       ],
       "score": 42.0,
       "found_at": "2026-12-22T16:56:23.557416+00:00"
-    },
-    {
-      "name": "Investor pre-round deal-flow radar",
-      "field": "B2B venture tooling",
-      "summary": "Dashboard that surfaces young startups before announced rounds using public signals such as launch posts, hiring and investor attention, then enriches founder and company data with outreach drafts. Frontrun is at $12,545 MRR, 114 subscriptions and $50,086 all-time revenue, founded February 2026, with $99 and $199 monthly plans and a published claim of 10,000 plus tracked accounts.",
-      "why_now": "Venture investors pay for earlier signal and Frontrun's verified revenue and early-call examples show willingness to pay, while most competitors sell retrospective Crunchbase and PitchBook data.",
-      "monetization": "Free weekly report, $99 per month Pro with real-time feed and API or MCP access, and $199 per month Max with higher usage and stealth or accelerator lanes.",
-      "evidence": [
-        "https://trustmrr.com/startup/frontrun",
-        "https://www.frontrun.vc/"
-      ],
-      "how_searched": [
-        "reviewed verified B2B startup revenue data",
-        "checked the live Frontrun product and pricing",
-        "searched early-stage deal-flow tooling"
-      ],
-      "score": 41.3,
-      "found_at": "2026-12-02T11:02:59.010398+00:00"
     },
     {
       "name": "Savings-longevity / 'where would your money last' map calculator",
