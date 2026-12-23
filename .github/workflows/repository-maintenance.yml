@@ -50,6 +50,14 @@ jobs:
             The repository maintenance workflow will re-run security and quality checks against this branch.
             No application logic, secrets, production data, or deployment settings are changed by this automated patch.
 
+      - name: Validate workflow YAML, expressions, and action inputs
+        id: actionlint
+        continue-on-error: true
+        shell: bash
+        run: |
+          go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
+          "$(go env GOPATH)/bin/actionlint" -color
+
       - name: Audit GitHub Actions security
         id: zizmor
         uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
@@ -125,6 +133,7 @@ jobs:
         if: always()
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         env:
+          ACTIONLINT_OUTCOME: ${{ steps.actionlint.outcome }}
           ZIZMOR_OUTCOME: ${{ steps.zizmor.outcome }}
           TRIVY_OUTCOME: ${{ steps.trivy.outcome }}
           TEST_OUTCOME: ${{ steps.project-tests.outcome }}
@@ -160,6 +169,7 @@ jobs:
             }
 
             const statuses = [
+              ['GitHub Actions syntax and expressions (actionlint)', process.env.ACTIONLINT_OUTCOME],
               ['GitHub Actions security audit (zizmor)', process.env.ZIZMOR_OUTCOME],
               ['Trivy dependency/secret/config scan', process.env.TRIVY_OUTCOME],
               ['Detected project tests and quality checks', process.env.TEST_OUTCOME],
