@@ -19,7 +19,7 @@ on:
         type: choice
         options: [random, baseline, candidate]
       run_agents:
-        description: "Run the next batch of independent LLM workers (up to 20 of the 99-agent queue)"
+        description: "Run a small bounded batch of independent LLM workers (up to 5 of the 99-agent queue)"
         required: false
         default: true
         type: boolean
@@ -479,7 +479,7 @@ jobs:
           echo "AGENT_BATCH_START=$(date +%s)" >> "$GITHUB_ENV"
           cd md1_imagination_state
           batch_status=0
-          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" agents run 20 "Independently analyze the active scientific research goal; return a claim, the evidence needed, risks, and a next action. Do not claim evidence without exact sources." || batch_status=$?
+          timeout 12m "$GITHUB_WORKSPACE/my-imagination/target/release/genesis_seed" agents run 5 "Independently analyze the active scientific research goal; return a claim, the evidence needed, risks, and a next action. Do not claim evidence without exact sources." || batch_status=$?
           if [[ "$batch_status" -ne 0 ]]; then
             echo "::warning::Agent batch exited with status $batch_status; successful workers remain checkpointed and failed workers will be retried in a later daily batch."
           fi
@@ -519,18 +519,40 @@ jobs:
                           raise SystemExit(f"agent batch contains duplicate agent_id={agent_id}")
                       seen_ids.add(agent_id)
                       if record.get("status") == "ok":
+                          invalid_reason = None
                           if not record.get("model") or not record.get("provider"):
-                              raise SystemExit(f"successful agent {agent_id} has no model/provider identity")
-                          try:
-                              output = json.loads(record.get("output", ""))
-                          except Exception as exc:
-                              raise SystemExit(f"successful agent {agent_id} output is invalid JSON: {exc}")
-                          if not isinstance(output, dict) or not isinstance(output.get("claim"), str) or not output["claim"].strip():
-                              raise SystemExit(f"successful agent {agent_id} output has no non-empty claim")
-                          if not isinstance(output.get("evidence_needed"), list) or not all(isinstance(item, str) and item.strip() for item in output["evidence_needed"]):
-                              raise SystemExit(f"successful agent {agent_id} output has invalid evidence_needed")
-                          if not isinstance(output.get("risk"), str) or not output["risk"].strip() or not isinstance(output.get("next_action"), str) or not output["next_action"].strip():
-                              raise SystemExit(f"successful agent {agent_id} output has invalid risk/next_action")
+                              invalid_reason = "missing model/provider identity"
+                          else:
+                              try:
+                                  output = json.loads(record.get("output", ""))
+                              except Exception as exc:
+                                  output = None
+                                  invalid_reason = "invalid JSON output: " + str(exc)
+                              if invalid_reason is None and (
+                                  not isinstance(output, dict)
+                                  or not isinstance(output.get("claim"), str)
+                                  or not output["claim"].strip()
+                              ):
+                                  invalid_reason = "missing non-empty claim"
+                              if invalid_reason is None and (
+                                  not isinstance(output.get("evidence_needed"), list)
+                                  or not all(isinstance(item, str) and item.strip() for item in output["evidence_needed"])
+                              ):
+                                  invalid_reason = "invalid evidence_needed"
+                              if invalid_reason is None and (
+                                  not isinstance(output.get("risk"), str)
+                                  or not output["risk"].strip()
+                                  or not isinstance(output.get("next_action"), str)
+                                  or not output["next_action"].strip()
+                              ):
+                                  invalid_reason = "invalid risk/next_action"
+                          if invalid_reason:
+                              # A truncated or malformed model response is not a success.
+                              # Downgrade the ledger entry instead of failing the whole
+                              # batch or persisting an unverified success claim.
+                              record["status"] = "error"
+                              record["error"] = "invalid_success_record: " + invalid_reason
+                              print(f"::warning::Agent {agent_id} was marked error: {invalid_reason}")
                       records.append(record)
           if len(records) > 20:
               raise SystemExit("agent batch exceeded the 20-worker daily cap")
