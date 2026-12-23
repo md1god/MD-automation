@@ -920,6 +920,10 @@
     {
       "total": 403,
       "advice": "Focus next search on 'trending_products'."
+    },
+    {
+      "total": 404,
+      "advice": "Focus next search on 'trending_products'."
     }
   ]
 }
