@@ -20,7 +20,12 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - id: pick
         run: |
-          file=$(ls "$QUEUE_DIR"/*.txt 2>/dev/null | sort | head -n 1 || true)
+          file=""
+          while IFS= read -r -d '' candidate; do
+            if [ -z "$file" ] || [[ "$candidate" < "$file" ]]; then
+              file="$candidate"
+            fi
+          done < <(find "$QUEUE_DIR" -maxdepth 1 -type f -name '*.txt' -print0)
           if [ -z "$file" ]; then echo "found=false" >> "$GITHUB_OUTPUT"
           else echo "found=true" >> "$GITHUB_OUTPUT"; echo "file=$file" >> "$GITHUB_OUTPUT"; fi
 
