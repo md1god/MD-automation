@@ -1,0 +1,189 @@
+name: Shared repository maintenance audit
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+jobs:
+  audit:
+    name: Security and quality audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: read
+    steps:
+      - name: Checkout the triggering repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Audit GitHub Actions security
+        id: zizmor
+        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        continue-on-error: true
+        with:
+          version: v1.7.0
+          advanced-security: false
+          annotations: true
+          min-severity: medium
+
+      - name: Scan dependencies, secrets, and configuration
+        id: trivy
+        uses: aquasecurity/trivy-action@57a97c7e7821a5776cebc9bb87c984fa69cba8f1 # 0.35.0
+        continue-on-error: true
+        with:
+          version: v0.69.3
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln,misconfig,secret
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          format: json
+          output: trivy-results.json
+          exit-code: "0"
+          timeout: 15m
+
+      - name: Run detected project quality checks
+        id: project-tests
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -uo pipefail
+          found=0
+
+          if [[ -f Cargo.toml ]]; then
+            found=1
+            cargo fmt --all --check
+            cargo test --locked
+          fi
+
+          if [[ -f package-lock.json ]]; then
+            found=1
+            npm ci
+            npm run lint --if-present
+            npm test --if-present
+          fi
+
+          if [[ -f atlas/package-lock.json ]]; then
+            found=1
+            (cd atlas && npm ci && npm run lint --if-present && npm test --if-present)
+          fi
+
+          if [[ -f pyproject.toml || -f requirements.txt || -d tests ]]; then
+            found=1
+            python -m compileall -q .
+            if python -c "import pytest" >/dev/null 2>&1; then
+              python -m pytest -q
+            elif [[ -d tests ]]; then
+              echo "::notice::pytest is not installed; Python syntax compilation ran, but pytest was not run."
+            fi
+          fi
+
+          if [[ "$found" -eq 0 ]]; then
+            echo "::notice::No supported root-level Node, Rust, or Python test manifest was detected."
+          fi
+
+      - name: Publish audit summary and maintain one tracking issue
+        if: always()
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          ZIZMOR_OUTCOME: ${{ steps.zizmor.outcome }}
+          TRIVY_OUTCOME: ${{ steps.trivy.outcome }}
+          TEST_OUTCOME: ${{ steps.project-tests.outcome }}
+        with:
+          script: |
+            const fs = require('fs');
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const sha = context.sha;
+            const runUrl = `https://github.com/${owner}/${repo}/actions/runs/${context.runId}`;
+            let findings = [];
+            let trivyError = null;
+
+            if (fs.existsSync('trivy-results.json')) {
+              try {
+                const report = JSON.parse(fs.readFileSync('trivy-results.json', 'utf8'));
+                for (const result of (report.Results || [])) {
+                  for (const item of (result.Vulnerabilities || [])) {
+                    findings.push(`- ${item.Severity || 'UNKNOWN'} vulnerability: ${item.PkgName || 'package'} ${item.InstalledVersion || ''} — ${item.VulnerabilityID || ''}`);
+                  }
+                  for (const item of (result.Misconfigurations || [])) {
+                    findings.push(`- ${item.Severity || 'UNKNOWN'} misconfiguration: ${item.Title || item.ID || 'configuration issue'}`);
+                  }
+                  for (const item of (result.Secrets || [])) {
+                    findings.push(`- ${item.Severity || 'UNKNOWN'} possible secret: ${item.Title || item.RuleID || 'secret finding'}`);
+                  }
+                }
+              } catch (error) {
+                trivyError = `Could not parse Trivy JSON: ${error.message}`;
+              }
+            } else if (process.env.TRIVY_OUTCOME !== 'success') {
+              trivyError = 'Trivy did not produce a report; inspect the linked run for scanner or service errors.';
+            }
+
+            const statuses = [
+              ['GitHub Actions security audit (zizmor)', process.env.ZIZMOR_OUTCOME],
+              ['Trivy dependency/secret/config scan', process.env.TRIVY_OUTCOME],
+              ['Detected project tests and quality checks', process.env.TEST_OUTCOME],
+            ];
+            const problems = statuses.filter(([, value]) => value !== 'success');
+            const title = '[Automated maintenance] Security and quality findings';
+            const body = [
+              '## Automated repository maintenance report',
+              '',
+              `- Commit: \`${sha}\``,
+              `- Run: ${runUrl}`,
+              `- Branch: ${context.ref}`,
+              '',
+              '## Scanner and test status',
+              ...statuses.map(([name, value]) => `- ${name}: **${value || 'unknown'}**`),
+              '',
+              '## Trivy findings (HIGH/CRITICAL)',
+              ...(findings.length ? findings.slice(0, 100) : ['- No HIGH/CRITICAL findings were returned.']),
+              ...(findings.length > 100 ? [`- ${findings.length - 100} additional findings omitted from this issue body.`] : []),
+              ...(trivyError ? ['', `Scanner note: ${trivyError}`] : []),
+              '',
+              '## Repair policy',
+              'Dependency update PRs are handled by Dependabot where configured. This workflow does not rewrite application logic, secrets, production settings, or permissions automatically. A failed test or scanner infrastructure error is reported with its run link instead of being blindly retried.',
+              '',
+              'Zizmor findings are also emitted as workflow annotations. Review the run annotations and logs for exact locations.',
+            ].join('\n');
+
+            const { data: openIssues } = await github.rest.issues.listForRepo({
+              owner, repo, state: 'open', per_page: 100,
+            });
+            const existing = openIssues.find(issue => !issue.pull_request && issue.title === title);
+
+            if (problems.length || findings.length || trivyError) {
+              if (existing) {
+                await github.rest.issues.update({ owner, repo, issue_number: existing.number, body });
+                core.notice(`Updated existing maintenance issue #${existing.number}.`);
+              } else {
+                const created = await github.rest.issues.create({ owner, repo, title, body });
+                core.notice(`Created maintenance issue #${created.data.number}.`);
+              }
+            } else if (existing) {
+              await github.rest.issues.update({
+                owner, repo, issue_number: existing.number,
+                state: 'closed',
+                state_reason: 'completed',
+                body: body + '\n\nAll configured checks are clean in this run; closing this tracking issue.',
+              });
+              core.notice(`Closed resolved maintenance issue #${existing.number}.`);
+            }
+
+            await core.summary
+              .addHeading('Repository maintenance')
+              .addTable([
+                [{data:'Check',header:true},{data:'Result',header:true}],
+                ...statuses.map(([name,value]) => [name, value || 'unknown']),
+                ['Trivy HIGH/CRITICAL findings', String(findings.length)],
+              ])
+              .addLink('Open workflow run', runUrl)
+              .write();
