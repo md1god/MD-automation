@@ -5,7 +5,7 @@ on:
       site-dir: { type: string, default: '.' }
 jobs:
   deploy:
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-24.04
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
