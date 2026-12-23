@@ -13,76 +13,78 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Classify failure and prevent blind retry loops
+      - name: Classify failures and prevent blind retry loops
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        continue-on-error: true
         with:
           script: |
-            const run = context.payload.workflow_run;
-            if (!run || run.conclusion !== 'failure') {
-              core.notice('No failed workflow run was supplied; nothing to recover.');
-              return;
-            }
-
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            const runId = run.id;
-            const { data } = await github.rest.actions.listJobsForWorkflowRun({
-              owner, repo, run_id: runId, per_page: 100,
-            });
-            const failed = (data.jobs || []).filter(job =>
-              job.conclusion === 'failure' ||
-              job.conclusion === 'timed_out' ||
-              job.conclusion === 'startup_failure'
-            );
-            const summary = failed.map(job => {
-              const steps = (job.steps || [])
-                .filter(step => step.conclusion === 'failure')
-                .map(step => step.name);
-              return `- **${job.name}** (${job.conclusion || 'unknown'})${steps.length ? ': ' + steps.join(', ') : ''}`;
-            }).join('\n') || '- GitHub reported failure but returned no failed job details.';
-
-            // Retry only explicit runner timeouts/startup failures, and only once.
-            // Configuration, test, code, permission, and provider-quota failures
-            // must not be blindly rerun because doing so creates more failure mail.
-            const infraOnly = failed.length > 0 && failed.every(job =>
-              job.conclusion === 'timed_out' || job.conclusion === 'startup_failure'
-            );
-            if (infraOnly && Number(run.run_attempt || 1) < 2) {
-              try {
-                await github.rest.actions.reRunFailedJobs({ owner, repo, run_id: runId });
-                core.notice('Explicit runner infrastructure failure: requested one bounded retry.');
+            try {
+              const run = context.payload.workflow_run;
+              const recoverable = ['failure', 'timed_out', 'startup_failure'];
+              if (!run || !recoverable.includes(run.conclusion)) {
+                core.notice('No failed workflow run was supplied; nothing to recover.');
                 return;
-              } catch (error) {
-                core.warning(`Bounded retry could not be requested: ${error.message}`);
               }
-            }
 
-            const title = `[CI failure] ${run.name || 'Workflow'} — run ${runId}`;
-            const { data: existing } = await github.rest.issues.listForRepo({
-              owner, repo, state: 'open', per_page: 100,
-            });
-            if (existing.some(issue => !issue.pull_request && issue.title === title)) {
-              core.notice('A tracking issue already exists for this failed run.');
-              return;
-            }
+              const owner = context.repo.owner;
+              const repo = context.repo.repo;
+              const runId = run.id;
+              const { data } = await github.rest.actions.listJobsForWorkflowRun({
+                owner, repo, run_id: runId, per_page: 100,
+              });
+              const failed = (data.jobs || []).filter(job =>
+                ['failure', 'timed_out', 'startup_failure'].includes(job.conclusion)
+              );
+              const summary = failed.map(job => {
+                const steps = (job.steps || [])
+                  .filter(step => step.conclusion === 'failure')
+                  .map(step => step.name);
+                return `- **${job.name}** (${job.conclusion || 'unknown'})${steps.length ? ': ' + steps.join(', ') : ''}`;
+              }).join('\n') || '- GitHub reported failure but returned no failed job details.';
 
-            const body = [
-              '## Automated workflow diagnosis',
-              '',
-              `- Workflow: **${run.name || 'unknown'}**`,
-              `- Event: ${run.event || 'unknown'}`,
-              `- Branch: ${run.head_branch || 'unknown'}`,
-              `- Commit: \`${run.head_sha || 'unknown'}\``,
-              `- Attempt: ${run.run_attempt || 1}`,
-              `- Run: ${run.html_url}`,
-              '',
-              '## Failed jobs and steps',
-              summary,
-              '',
-              '## Recovery policy',
-              'Only explicit runner timeouts/startup failures are retried, at most once. Code/test failures, invalid action references, missing secrets, disabled deployment targets, API quotas, and malformed project data are not rewritten automatically. They require a targeted patch or a settings/provider change.',
-              '',
-              'This issue is deduplicated per failed run. Review the linked run logs, apply a narrow fix, and verify a fresh run before closing it.',
-            ].join('\n');
-            await github.rest.issues.create({ owner, repo, title, body });
-            core.notice('Created one deduplicated issue with the failed jobs and recovery guidance.');
+              // Only retry a run when every failed job is clearly runner infrastructure.
+              const infraOnly = failed.length > 0 && failed.every(job =>
+                job.conclusion === 'timed_out' || job.conclusion === 'startup_failure'
+              );
+              if (infraOnly && Number(run.run_attempt || 1) < 2) {
+                try {
+                  await github.rest.actions.reRunFailedJobs({ owner, repo, run_id: runId });
+                  core.notice('Explicit runner infrastructure failure: requested one bounded retry.');
+                  return;
+                } catch (error) {
+                  core.warning(`Bounded retry could not be requested: ${error.message}`);
+                }
+              }
+
+              const title = `[CI failure] ${run.name || 'Workflow'} — run ${runId}`;
+              const { data: existing } = await github.rest.issues.listForRepo({
+                owner, repo, state: 'open', per_page: 100,
+              });
+              if (existing.some(issue => !issue.pull_request && issue.title === title)) {
+                core.notice('A tracking issue already exists for this failed run.');
+                return;
+              }
+
+              const body = [
+                '## Automated workflow diagnosis',
+                '',
+                `- Workflow: **${run.name || 'unknown'}**`,
+                `- Event: ${run.event || 'unknown'}`,
+                `- Branch: ${run.head_branch || 'unknown'}`,
+                `- Commit: \`${run.head_sha || 'unknown'}\``,
+                `- Attempt: ${run.run_attempt || 1}`,
+                `- Run: ${run.html_url}`,
+                '',
+                '## Failed jobs and steps',
+                summary,
+                '',
+                '## Recovery policy',
+                'Only explicit runner timeouts/startup failures are retried, at most once. Code/test failures, invalid action references, missing secrets, disabled deployment targets, API quotas, and malformed project data are not blindly retried or rewritten. Those require a targeted repair or a provider/repository setting change.',
+                '',
+                'This issue is deduplicated per failed run. Review the linked run logs and verify a fresh run after repair.',
+              ].join('\n');
+              await github.rest.issues.create({ owner, repo, title, body });
+              core.notice('Created one deduplicated issue with failed jobs and recovery guidance.');
+            } catch (error) {
+              core.warning(`Failure diagnosis could not finish; suppressed to avoid a second failed workflow: ${error.message}`);
+            }
