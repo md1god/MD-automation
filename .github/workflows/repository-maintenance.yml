@@ -55,7 +55,7 @@ jobs:
         uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
         continue-on-error: true
         with:
-          version: v1.33.1
+          version: latest
           advanced-security: false
           annotations: true
           min-severity: medium
@@ -181,6 +181,11 @@ jobs:
               '',
               'Zizmor findings are also emitted as workflow annotations. Review the run annotations and logs for exact locations.',
             ].join('\n');
+
+            if (context.eventName === 'pull_request') {
+              core.notice('PR scan completed; findings remain attached to this PR run and do not create a repository-wide issue.');
+              return;
+            }
 
             const { data: openIssues } = await github.rest.issues.listForRepo({
               owner, repo, state: 'open', per_page: 100,
