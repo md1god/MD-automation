@@ -90,14 +90,14 @@ jobs:
             cargo test --locked
           fi
 
-          if [[ -f package-lock.json ]]; then
+          if [[ -f package.json && -f package-lock.json ]]; then
             found=1
             npm ci
             npm run lint --if-present
             npm test --if-present
           fi
 
-          if [[ -f atlas/package-lock.json ]]; then
+          if [[ -f atlas/package.json && -f atlas/package-lock.json ]]; then
             found=1
             (cd atlas && npm ci && npm run lint --if-present && npm test --if-present)
           fi
