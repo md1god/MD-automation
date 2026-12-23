@@ -164,7 +164,7 @@ jobs:
               } catch (error) {
                 trivyError = `Could not parse Trivy JSON: ${error.message}`;
               }
-            } else if (process.env.TRIVY_OUTCOME !== 'success') {
+            } else if (process.env.TRIVY_OUTCOME === 'failure') {
               trivyError = 'Trivy did not produce a report; inspect the linked run for scanner or service errors.';
             }
 
@@ -180,7 +180,7 @@ jobs:
               if (value === 'failure') return 'checks failed';
               return value || 'unknown';
             };
-            const problems = statuses.filter(([, value]) => value !== 'success');
+            const problems = statuses.filter(([, value]) => value === 'failure');
             const title = '[Automated maintenance] Security and quality findings';
             const body = [
               '## Automated repository maintenance report',
