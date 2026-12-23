@@ -94,7 +94,7 @@ jobs:
           git add -A md1_global_agent/memory
           if git diff --cached --quiet; then echo "ledger unchanged"; exit 0; fi
           git commit -m "scout: update ledger [skip ci]"
-          for attempt in 1 2 3; do
+          for _ in 1 2 3; do
             if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
             # Two runs saved at once: keep every ledger entry from both sides, then try again.
             git rebase --abort 2>/dev/null || true
