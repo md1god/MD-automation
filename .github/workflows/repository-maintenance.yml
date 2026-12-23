@@ -52,6 +52,7 @@ jobs:
 
       - name: Audit GitHub Actions security
         id: zizmor
+        continue-on-error: true
         uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
         continue-on-error: true
         with:
@@ -164,6 +165,12 @@ jobs:
               ['Trivy dependency/secret/config scan', process.env.TRIVY_OUTCOME],
               ['Detected project tests and quality checks', process.env.TEST_OUTCOME],
             ];
+            const displayStatus = (name, value) => {
+              if (value === 'success') return 'passed';
+              if (value === 'failure' && name.includes('zizmor')) return 'findings or audit error';
+              if (value === 'failure') return 'checks failed';
+              return value || 'unknown';
+            };
             const problems = statuses.filter(([, value]) => value !== 'success');
             const title = '[Automated maintenance] Security and quality findings';
             const body = [
@@ -174,7 +181,7 @@ jobs:
               `- Branch: ${context.ref}`,
               '',
               '## Scanner and test status',
-              ...statuses.map(([name, value]) => `- ${name}: **${value || 'unknown'}**`),
+              ...statuses.map(([name, value]) => `- ${name}: **${displayStatus(name, value)}**`),
               '',
               '## Trivy findings (HIGH/CRITICAL)',
               ...(findings.length ? findings.slice(0, 100) : ['- No HIGH/CRITICAL findings were returned.']),
@@ -219,7 +226,7 @@ jobs:
               .addHeading('Repository maintenance')
               .addTable([
                 [{data:'Check',header:true},{data:'Result',header:true}],
-                ...statuses.map(([name,value]) => [name, value || 'unknown']),
+                ...statuses.map(([name,value]) => [name, displayStatus(name, value)]),
                 ['Trivy HIGH/CRITICAL findings', String(findings.length)],
               ])
               .addLink('Open workflow run', runUrl)
