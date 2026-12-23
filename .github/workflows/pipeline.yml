@@ -7,7 +7,6 @@ on:
 # المستودعات عامة؛ لا نستخدم SITES_PAT منتهي الصلاحية للفحص.
 permissions:
   contents: read
-  actions: write
 
 jobs:
   validate:
@@ -39,6 +38,9 @@ jobs:
 
   publish:
     needs: validate
+    permissions:
+      actions: write
+      contents: read
     runs-on: ubuntu-26.04
     steps:
       - name: Trigger Telegram publish after both site checks
