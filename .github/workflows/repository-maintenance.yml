@@ -4,9 +4,9 @@ on:
   workflow_call:
 
 permissions:
-  contents: read
+  contents: write
   issues: write
-  pull-requests: read
+  pull-requests: write
 
 jobs:
   audit:
@@ -14,21 +14,48 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
-      contents: read
+      contents: write
       issues: write
-      pull-requests: read
+      pull-requests: write
     steps:
       - name: Checkout the triggering repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
+      - name: Apply safe GitHub Actions security fixes
+        id: safe-fixes
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        shell: bash
+        run: |
+          python -m pip install --disable-pip-version-check --no-input zizmor==1.33.1
+          zizmor --offline --fix=safe --no-exit-codes --collect=workflows .github
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open a pull request for safe security fixes
+        if: steps.safe-fixes.outputs.changed == 'true' && github.event_name != 'pull_request'
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7
+        with:
+          branch: automation/zizmor-safe-fixes
+          delete-branch: true
+          title: "chore(security): apply safe GitHub Actions fixes"
+          commit-message: "chore(security): apply safe GitHub Actions fixes"
+          body: |
+            This pull request contains only safe, tool-generated GitHub Actions security fixes from zizmor.
+            The repository maintenance workflow will re-run security and quality checks against this branch.
+            No application logic, secrets, production data, or deployment settings are changed by this automated patch.
+
       - name: Audit GitHub Actions security
         id: zizmor
         uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
         continue-on-error: true
         with:
-          version: v1.7.0
+          version: v1.33.1
           advanced-security: false
           annotations: true
           min-severity: medium
