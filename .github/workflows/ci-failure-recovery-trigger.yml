@@ -2,6 +2,36 @@ name: CI failure recovery
 
 on:
   workflow_run:
+    workflows:
+      - "Security-Audit.yml"
+      - "agent-tests.yml"
+      - "auto-fix.yml"
+      - "auto-merge.yml"
+      - "auto-promote.yml"
+      - "build.yml"
+      - "generate-pages.yml"
+      - "idea-preview.yml"
+      - "md1-global-scout.yml"
+      - "mdm1-watch.yml"
+      - "my-imagination-cycle.yml"
+      - "office-ai-task-worker-tests.yml"
+      - "office-ai-task-worker.yml"
+      - "pipeline.yml"
+      - "publish-post.yml"
+      - "publish.yml"
+      - "rea-scout.yml"
+      - "rename-existing.yml"
+      - "repository-maintenance-trigger.yml"
+      - "repository-maintenance.yml"
+      - "research.yml"
+      - "reusable-autofix.yml"
+      - "reusable-build.yml"
+      - "reusable-content-check.yml"
+      - "reusable-deploy-static.yml"
+      - "reusable-deploy.yml"
+      - "reusable-publish.yml"
+      - "reusable-watchdog.yml"
+      - "telegram-publish.yml"
     types: [completed]
 
 permissions:
