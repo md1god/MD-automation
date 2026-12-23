@@ -1803,6 +1803,27 @@
       "found_at": "2026-12-22T22:05:56.523893+00:00"
     },
     {
+      "name": "GatherPlanner (social-plan coordinator: date polls, RSVP, shared logistics for dinners & birthdays)",
+      "field": "consumer social / event coordination",
+      "summary": "A free web app that gives casual gatherings one place for time polls, place, attendance and shared tasks instead of a chat thread — the recurring 'I wish there was an app for this' ask for dinners and birthday parties.",
+      "why_now": "Partiful (the category leader) is scaling hard: estimated $542K/mo revenue (+79% vs prior period) and 600K downloads/mo as of Oct 2026, launched in-platform ticketing in June 2026, and its search growth is 99x+ on Exploding Topics; the same coordination request appears on ProductList's Reddit demand digest every day Dec 20-23.",
+      "monetization": "Category proof: Partiful takes ~14% ticket fees (e.g. $7 on a $50 ticket), sells Partiful Plus at $4.99/mo plus $1.99-$9.90 add-ons (est. $542K/mo). A rebuild can freemium charge hosts for paid-event tooling and take a small ticket cut; standalone SaaS revenue null.",
+      "evidence": [
+        "https://productlist.info/requests",
+        "https://www.airbridge.io/en/app-revenue/partiful",
+        "https://www.wired.com/story/partiful-is-putting-ticket-payments-on-its-platform/",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "forum demand digest (ProductList/Reddit 'wish there was an app')",
+        "app-store revenue estimator (Airbridge)",
+        "news (Wired)",
+        "search-trend tool (Exploding Topics)"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-23T02:35:01.981999+00:00"
+    },
+    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -2113,6 +2134,26 @@
       "found_at": "2026-12-20T18:34:43.280812+00:00"
     },
     {
+      "name": "ListingLens (AI product-photo studio for Amazon/Etsy/Shopify sellers)",
+      "field": "e-commerce SaaS / generative imagery",
+      "summary": "Upload one phone photo of a product and get batch catalog shots, background swaps, ghost-mannequin and on-model images sized for marketplace listings.",
+      "why_now": "Multiple payment-verified solo rivals are live and earning: an unnamed fashion/jewelry photo studio at $11,867 MRR (439 subs, Polar-verified Dec 22) and Rewarx at $3,592 MRR (84 subs); Mockey reports ~$12K/mo; Ultramock (product-visual design) was the #1 Design launch on Product Hunt in December (344 upvotes).",
+      "monetization": "Subscriptions/credits: verified peer $19-$369/mo plans (~$11.9K MRR, 75% margin claimed); Rewarx $9.90-$249.90/mo tiers ($3.6K MRR); Mockey reported ~$12K/mo incl. ~$700 ads. Free rebuild can ad-freemium with paid credits.",
+      "evidence": [
+        "https://trustmrr.com/startup/ai-product-photo-studio",
+        "https://trustmrr.com/startup/rewarx-ai-product-photography-generator",
+        "https://www.sofarbot.com/stories/mockey-pranay-agarwal-12000-monthly",
+        "https://www.launchpact.io/product-hunt-launches/december-2026"
+      ],
+      "how_searched": [
+        "payment-verified revenue pages (TrustMRR)",
+        "founder-story/revenue database (sofarbot, sofarbot)",
+        "launch-site monthly leaderboard (Product Hunt via LaunchPact)"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-23T02:35:03.729394+00:00"
+    },
+    {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
       "field": "SMB productivity / accounts receivable",
       "summary": "Web tool that watches a small business inbox for unpaid invoices and unanswered follow-ups, drafts polite chasers, and sends only after one-click approval. Rebuild as a narrow original free invoice-chasing tool.",
@@ -2417,6 +2458,27 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-22T22:06:00.335432+00:00"
+    },
+    {
+      "name": "InterviewDojo (free AI mock-interview practice with scoring)",
+      "field": "edtech / job-search tools",
+      "summary": "Free web app that runs realistic mock interviews by role, scores answers against rubrics and shows a weak-answer report — practice only, no live-interview cheating.",
+      "why_now": "Final Round AI proved the wallet: $10M+ ARR, 10M+ users, 816K+ live sessions at $90-148/mo, and 100K+ completed AI mock interviews in 2026; this week ParakeetAI's interview skit did 23.9M views on TikTok (HookTrack), showing interview-prep content is peaking.",
+      "monetization": "Paid tiers: Final Round $90/mo monthly, $60/mo quarterly, $25/mo annual ($300/yr), 10% discounts; free mock tier is its own funnel. A free rebuild can charge for unlimited mocks/rubric packs or ads; own revenue null.",
+      "evidence": [
+        "https://www.finalroundai.com/blog/is-final-round-ai-worth-it",
+        "https://elsewhere.news/en/linearcapital/arr-linear-voice",
+        "https://www.tavus.io/customers/final-round-ai-spotlight",
+        "https://hooktrack.app/library/trends"
+      ],
+      "how_searched": [
+        "vendor pricing/proof pages",
+        "funding & ARR press coverage",
+        "customer case study",
+        "video/social viral tracker (HookTrack TikTok/Reels views)"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-23T02:35:05.646599+00:00"
     },
     {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
@@ -2931,6 +2993,26 @@
       "found_at": "2026-12-22T22:06:04.188457+00:00"
     },
     {
+      "name": "GlowScore (AI face-rating & glow-up routine tracker, web)",
+      "field": "beauty-tech / consumer AI",
+      "summary": "Browser-based face scan that scores jawline/symmetry/skin, tracks progress over time and delivers a daily personalized glow-up routine with an AI coach.",
+      "why_now": "Dailyglowup (the iOS reference) holds $15,819 MRR from 1,736 verified subscriptions, $146K all-time, 4.8 stars/2,319 ratings, is listed for sale at $450K, and beauty search demand is surging (PDRN +1,100% to 550K searches, PDRN Toner +5,600%, Mandelic Acid Face Wash +5,500%).",
+      "monetization": "Reference app: RevenueCat-verified $15.8K MRR, ~$9.28 ARPU, IAP $6.99-$79.99, ads at 2-3x ROAS. Free rebuild can ad-freemium + premium routines; own revenue null.",
+      "evidence": [
+        "https://trustmrr.com/startup/dailyglowup",
+        "https://oddig.com/reports/dailyglowup-revenue-teardown",
+        "https://saasdistribution.io/startups/dailyglowup-maximize-looks",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "payment-verified revenue pages (TrustMRR)",
+        "acquisition teardown (ODDIG, SaaS Distribution)",
+        "search-trend tool (Exploding Topics)"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-23T02:35:07.523415+00:00"
+    },
+    {
       "name": "HabitKit",
       "field": "Consumer habit tracking",
       "summary": "A visual GitHub-style habit tracker with 500,000+ users, 4.8 App Store and 4.6 Google Play ratings, and a freemium model. The founder reported $602,000 revenue in 2025, and November 2026 revenue was up 39% year over year.",
@@ -3065,6 +3147,25 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-22T22:06:06.571681+00:00"
+    },
+    {
+      "name": "DocTutor (AI writing coach that lives inside the document)",
+      "field": "edtech / writing tools",
+      "summary": "Works in the Google Doc/Word page the student already writes in: inline comments, rubric scoring, source-linked suggestions and a 'ready to submit?' verdict instead of a separate chat tab.",
+      "why_now": "fastwrite.io (Word add-in model) is Stripe-verified at $10,035 MRR / 492 subs / $227K all-time as of Dec 22, and OPC's Dec 14 report showed it at $13,484 MRR with ~65% gross margin and 30K registered students — in-document tutoring is paying while generic chatbots don't.",
+      "monetization": "Peer pricing: fastwrite €22/mo (50 messages) and €35/mo (250), realized ~$21.80/customer/mo; Write It $10-15/mo; Thoughtline Pro $10/mo. Free rebuild with limited free feedback + paid quota; own revenue null.",
+      "evidence": [
+        "https://trustmrr.com/startup/fastwrite-io",
+        "https://1m.chat/cases/fastwrite-io/",
+        "https://opcreport.cn/opc-report-2026-12-14-1601/"
+      ],
+      "how_searched": [
+        "payment-verified revenue pages (TrustMRR)",
+        "case-study aggregator (1m.chat)",
+        "revenue teardown report (OPC Report)"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-23T02:35:08.894438+00:00"
     },
     {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
@@ -3562,6 +3663,27 @@
       "found_at": "2026-12-22T22:06:08.065130+00:00"
     },
     {
+      "name": "TrendJump Studio (drop your photo into this week's viral video trend)",
+      "field": "consumer AI video",
+      "summary": "Pick a trending template (or paste a trend link), add 1-2 photos, and render yourself into the viral dance/prank/glow-up clip with the trend's sound, ready to post.",
+      "why_now": "A whole paid category formed in weeks: eroq, Remake the Trend, Viggle, PutMeIn, Swapin, Higgsfield all published per-video pricing by Dec 18, 2026; December trend templates are pulling 3.4M-37.5M views each (Smew), and AI video generator search is +6,400% with the AI Video app at 16.2M+ downloads.",
+      "monetization": "Peers charge $2.10-$10 per video or $7.99-$19.99/mo credit packs (eroq, Remake, Viggle, PutMeIn). Free rebuild: daily free credits + ad or credit packs; own revenue null.",
+      "evidence": [
+        "https://eroq.ai/blog/best-ai-trend-video-apps",
+        "https://smew.ai/blog/ai-video-trends-december-2026",
+        "https://appdashboard.app/app/ai.video.generator",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "competitor pricing survey (eroq roundup)",
+        "viral-trend content report (Smew)",
+        "app-store download tracker (AppDashboard)",
+        "search-trend tool (Exploding Topics)"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-23T02:35:09.863183+00:00"
+    },
+    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -3738,6 +3860,28 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-22T22:06:09.105672+00:00"
+    },
+    {
+      "name": "ScrubLocal (browser-local metadata & AI-tag scrubber for files you're about to send)",
+      "field": "privacy utilities",
+      "summary": "Zero-upload web tool that strips EXIF/GPS/XMP/IPTC/C2PA and AI prompt tags from photos plus Author/Company/comment metadata from PDF and Office files, then re-scans to prove it's clean.",
+      "why_now": "'Metadata remover' sits at ~74K monthly searches with +376% growth on Exploding Topics; 'ai metadata remover' is running 5.5x its usual Similarweb volume (16.9K/28d); resume-privacy and AI-watermark removal content is being published weekly (Dec 6 buyers' guide), and independent tests show 6 of 7 free tools fail — a real quality gap.",
+      "monetization": "Category monetizes via ads and freemium batch/Pro (existing tools are free with paid tiers); CPC on 'remove metadata from photo' ~$15.71. Own revenue null.",
+      "evidence": [
+        "https://explodingtopics.com/topic",
+        "https://www.kwstrends.com/keywords/us/metadata-remover",
+        "https://liuluck.com/en/keywords",
+        "https://lyonite.com/tested/pdf-metadata-removers",
+        "https://metadatacleaner.org/blog/best-metadata-removers-2026"
+      ],
+      "how_searched": [
+        "search-trend tool (Exploding Topics, kwstrends)",
+        "keyword-demand snapshot (LiuLuck/Similarweb+Semrush)",
+        "independent tool test (Lyonite)",
+        "buyers' guide news (MetadataCleaner)"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-23T02:35:12.570260+00:00"
     },
     {
       "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
@@ -3978,6 +4122,29 @@
       ],
       "score": 63.0,
       "found_at": "2026-12-22T01:31:58.602659+00:00"
+    },
+    {
+      "name": "CitedYet? (free one-shot AI-answer visibility audit for small brands)",
+      "field": "marketing / AEO",
+      "summary": "Paste a domain and a few buying prompts; get one report showing which ChatGPT/Gemini/Perplexity/AI-Overviews answers mention you, which competitors get cited, and which sources the engines trust.",
+      "why_now": "AEO search growth is +5,400% (Exploding Topics); the GEO services market is $1.46B in 2026 growing 21.5%/yr; Frontshelf hit '$100K ARR in 1 week' selling done-for-you AEO at $2,000/mo (9 clients in 2 weeks), and Wellows 2.0 was a top-3 Product Hunt marketing launch (366 upvotes) on Dec 2.",
+      "monetization": "Paid monitors charge $17-$500/mo (Rankscale, Otterly, Peec, Scrunch) and agencies $8K-$20K+/mo retainers; a free one-shot audit funnels into credits or a cheap monitor. Frontshelf's service: $1,000 audit + $2,000-$2,500/mo retainers (approx. $8.5K/mo run rate). Own revenue null.",
+      "evidence": [
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://www.futuremarketinsights.com/reports/generative-engine-optimization-geo-services-market",
+        "https://www.indiehackers.com/post/numbers/rob-hallams-new-ai-search-service-hits-a-100k-run-rate-yPrkYkatNQRsEyKc8cb2",
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://www.viralspikeusa.com/best-ai-visibility-geo-agencies-and-tools-2026/"
+      ],
+      "how_searched": [
+        "search-trend tool (Exploding Topics)",
+        "market-research report (Future Market Insights)",
+        "open-startup/revenue post (Indie Hackers)",
+        "launch-site leaderboard (Product Hunt via LaunchPact)",
+        "vendor price audit (Viralspike)"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-23T02:35:13.355514+00:00"
     },
     {
       "name": "Free form builder with AI form drafting",
@@ -4388,6 +4555,25 @@
       "found_at": "2026-12-22T01:31:58.823723+00:00"
     },
     {
+      "name": "IngredientCheck (skincare label & active analyzer)",
+      "field": "beauty / consumer health web tool",
+      "summary": "Scan or paste a skincare ingredient list to flag irritants, comedogenic and hormone-alternative actives, check it against your skin concerns, and compare trending actives (PDRN, mandelic, kojic).",
+      "why_now": "Beauty is the #1 rising Amazon category for Dec 2026 (214 products +20% YoY searches); medicube's PDRN products alone moved 786K and 546K units in 30 days and 5 of the overall top-10 bestsellers are skincare; PDRN searches hit 550K (+1,100%) with PDRN Toner +5,600%, Mandelic Acid Face Wash +5,500%, Kojic Acid Body Wash +2,667%.",
+      "monetization": "Content/affiliate and freemium analysis (peers in adjacent scanner niches monetize via ads + premium); direct tool revenue in this niche null.",
+      "evidence": [
+        "https://www.risingtrends.co/blog/trending-amazon-products",
+        "https://ecommercedataapi.com/en/rankings/best-sellers",
+        "https://explodingtopics.com/blog/trending-topics"
+      ],
+      "how_searched": [
+        "marketplace best-seller tracker (RisingTrends)",
+        "Amazon sales-rank dataset (ecommercedataapi)",
+        "search-trend tool (Exploding Topics)"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-23T02:35:14.134670+00:00"
+    },
+    {
       "name": "Roof takeoff & quoting tool (RoofReady model)",
       "field": "Construction / trades SaaS",
       "summary": "Web app where a roofer uploads a plan PDF or picks an address, gets AI-measured roof area, ridge/hip/valley/barge lengths and a sheet cut list, then sends a branded quote and invoice.",
@@ -4539,6 +4725,27 @@
       ],
       "score": 58.0,
       "found_at": "2026-12-20T18:34:48.727325+00:00"
+    },
+    {
+      "name": "KeyMemo (bring-your-own-API voice memo to searchable notes)",
+      "field": "productivity / voice AI",
+      "summary": "Record voice memos or a lecture in the browser, transcribe with the user's own AI API key, and keep a searchable local archive — model cost stays with the user, storage is optional-paid.",
+      "why_now": "Reddit users name a BYO-API-key voice-to-text memo/meeting tool as the app they wish existed on three straight days (Dec 21-23) on ProductList; Upwork's Nov 2026 data has 'Voice Recording' as the #1 skill growing both MoM and YoY with 'AI-Generated Transcription' on a 4-month streak; Otter passed $100M ARR with 40M+ users, proving the workflow pays at scale.",
+      "monetization": "Otter: $100M+ ARR, Pro $16.99/mo, app est. ~$191K/mo (Peekly). BYOK rebuild can charge for sync/hosting/one-time unlock while transcription stays user-funded; own revenue null.",
+      "evidence": [
+        "https://productlist.info/requests",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
+        "https://www.arr.club/signal/otter-ai-passed-100m-arr-raised-320m-financing",
+        "https://programmable.marketing/growth-plan/otter.ai"
+      ],
+      "how_searched": [
+        "forum demand digest (ProductList/Reddit)",
+        "freelance-board hiring report (Upwork)",
+        "open-startup/ARR tracker (ARR Club)",
+        "growth teardown (Programmable Marketing)"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-23T02:35:15.311458+00:00"
     },
     {
       "name": "Freelance job lead radar for Upwork-style marketplaces",
@@ -5729,143 +5936,6 @@
       ],
       "score": 38.7,
       "found_at": "2026-12-19T14:25:31.777532+00:00"
-    },
-    {
-      "name": "SyncSignature",
-      "field": "Email signature / team branding SaaS",
-      "summary": "Free email-signature generator (100+ templates) with paid team deployment and management for Gmail, Outlook and Apple Mail, priced per seat with Google Workspace/Microsoft 365 sync. Rebuild as a free no-signup signature generator that ranks for high-intent queries and upsells team-wide deployment, consistency and campaign banners.",
-      "why_now": "The SEO moat and user base are real: ODDIG (Dec 2026) shows SyncSignature ranks #1 for 'best email signature generator', #2 for 'free email signature maker' and across 3,008 ranked keywords, while TrustMRR lists ~40,000 users and 136 paying subscriptions. But cash is volatile: ODDIG's Dec 4 report showed $4,840/30d and $4,678 for November after $5,997 in June, $2,173 in October and $474 in February, and its live Dec 19 banner puts 30-day revenue at $1,332, down 72.5% since Dec 4. Demand is durable; revenue is not yet stable.",
-      "monetization": "Proven: free generator as the SEO entry point; Solo $6/month; Teams $15/month for up to 5 users, then about $2/user/month; custom agency pricing. Rebuild plan: free single-signature builder for SEO; paid team admin (central template deployment via Google Workspace/Microsoft 365, auto-update on join/leave, rotating banners, click tracking) at $2-3/seat/month with a 5-seat minimum; add an agency/reseller plan and comparison pages for 'best email signature generator' style intent.",
-      "evidence": [
-        "https://trustmrr.com/startup/syncsignature",
-        "https://oddig.com/reports/syncsignature-revenue-teardown"
-      ],
-      "how_searched": "Pulled from TrustMRR while scanning verified micro-SaaS with SEO/team-pricing models, then checked ODDIG's SyncSignature revenue teardown for keyword ranks, monthly volatility and its live alert.",
-      "score": 38.0,
-      "found_at": "2026-12-19T18:43:46.819932+00:00"
-    },
-    {
-      "name": "CutUGC",
-      "field": "Creator tools / mobile video editing",
-      "summary": "Mobile AI editor for talking-head UGC videos: film with retakes and it keeps the best take of each line, removes dead air, adds captions, and offers scripts, a teleprompter, delivery rating and hook variations. Rebuild as a free browser teleprompter plus retake-based auto-editor with captions and hook variants, sold via credits.",
-      "why_now": "Launched Sep 16, 2026 and reached 330 subscriptions and ~$8k MRR in about three months, with 4.8/5 from 103 US App Store ratings and ~8,000 users (founder-entered, with 'top of page SEO on Google and App Store' as the stated discovery channel). But November revenue fell 50.9% from October ($8,193 vs $16,675), and the seller listed it on TrustMRR on Dec 14 at $370,000, says the hard part is the editing engine, and claims competitors do '600k/m'. Strong demand signal, unstable trajectory.",
-      "monetization": "Proven: credit subscriptions from $17.99/month (Starter 100 credits, Creator 300, Studio unlimited), weekly/monthly/yearly, with a 3-day free trial; about $24 revenue per subscription. Rebuild plan: free web teleprompter plus one free watermarked edit, then $12-20/month credit packs for retake selection, caption styles and hook A/B variants; skip a full editing engine at launch by using browser MediaRecorder, speech-to-text and deterministic silence removal; land clients through SEO pages for 'teleprompter app' and 'remove bad takes'.",
-      "evidence": [
-        "https://trustmrr.com/startup/cutugc",
-        "https://theaireceipts.com/case-studies/cutugc/"
-      ],
-      "how_searched": "Found via The AI Receipts AI mobile app case lists and TrustMRR rankings, then verified monetization and trajectory on both pages.",
-      "score": 37.3,
-      "found_at": "2026-12-19T18:43:47.401595+00:00"
-    },
-    {
-      "name": "New Year savings-challenge printable kit",
-      "field": "Personal finance printables",
-      "summary": "Web generator for 2027 money-reset printables — 1p/52-week savings challenge grids, debt-payoff and no-spend trackers — customizable and exportable as PDF.",
-      "why_now": "Timing is exact: Printable Pilot's Dec 14 issue ranks 'Savings challenges for 2027' as the #2 rising niche, with the 1p saving challenge already at ~1/3 of its January level in December; habit trackers and resolutions peak December-January per Google Trends analysis (Nerify, Dec 4) and the Nov 30 issue flagged resolutions/habit trackers as rising.",
-      "monetization": "Paid PDF kits $4-$12 (Etsy digital medians $4-$11) or free-with-export-credit web tool; specific revenue for this kit type null — adjacent: annual budget spreadsheet listings est. ~$446K lifetime at ~258 sales/mo.",
-      "evidence": [
-        "https://printablepilot.com/trends/",
-        "https://nerify.app/blog/new-year-printables-list-now"
-      ],
-      "how_searched": [
-        "printable niche trend newsletters (Printable Pilot)",
-        "New Year search-timing analyses (Nerify)",
-        "Etsy digital-product bestseller lists"
-      ],
-      "score": 37.3,
-      "found_at": "2026-12-20T18:34:49.067029+00:00"
-    },
-    {
-      "name": "My Game Closet",
-      "field": "Browser multiplayer casual games",
-      "summary": "Free browser collection of 228 card, board, word, party and solo games: play solo, against bots, or open one room link and play with friends on their own phones; no ads, no signup, offline-capable and now an iOS app. Rebuild as an original multi-game room platform (public-domain card/board games, bots, one shared room link, offline play) monetized without ads.",
-      "why_now": "Launched December 2026 and already at 228 games (76 card, 75 board/dice, 18 party, 59 solo), 161 games with online rooms, five languages and an iOS app per its December 2026 press page; StillUp.to's tracker shows a Reddit-sourced launch on Dec 7 and live snapshots through Dec 18. The founder's Dec 16 r/buildinpublic post (content visible only in search indexing of the rssamp mirror; direct fetch returned HTTP 402, so treat as founder-reported) claims ~115k games played in week one, ~7,000 players/day and 1,200+ pieces of feedback averaging 4.7/5. Demand and virality are strong; monetization is almost nonexistent today.",
-      "monetization": "Current: only a 'buy Jordan a coffee' tip jar — no ads, no purchases, no accounts. Rebuild plan: keep games and rooms free; monetize optional cosmetics (card decks, board themes, avatars), private/streamer rooms with larger group limits, cloud saves and a family/community subscription ($3-5/month); add a tip jar and localized editions. Ads would break the explicit no-ads promise, so avoid them and test tips plus cosmetics first.",
-      "evidence": [
-        "https://mygamecloset.com/press",
-        "https://stillup.to/project/8438"
-      ],
-      "how_searched": "Spotted in a Dec 2026 r/buildinpublic launch-post round-up via RSSAmp search indexing, then checked the official press page and StillUp.to's independent launch/snapshot tracker.",
-      "score": 36.7,
-      "found_at": "2026-12-19T18:43:47.907225+00:00"
-    },
-    {
-      "name": "AI-free web directory and de-AI browser filter",
-      "field": "Privacy / anti-AI consumer tools",
-      "summary": "A directory of non-AI alternatives plus a light browser layer that hides AI sidebars, removes AI inserts and helps users rebuild a tool stack without generative AI.",
-      "why_now": "Anti-AI threads are clustering in December 2026 (r/antiai complaints about forced AI in Pinterest, Gmail, Docs, search and Canva), while the 'Sans AI' extension grew from 1K to 5K users (+400%) in a week and 'Remove Google Sidebar - Hide AI Mode Sidebar' added about 1,781 users (+813% week / +1,700% rating count). Reddit's age-verification push is also driving users to rebuild their stacks.",
-      "monetization": "Affiliate links to alternative tools, directory sponsorships and optional paid API/keyword alerts; no verified revenue yet (null).",
-      "evidence": [
-        "https://engaggit.com/blog/app-ideas-2026-12-11",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "Reddit demand monitoring",
-        "Chrome extension growth tracker",
-        "extension rating-growth tracker"
-      ],
-      "score": 36.0,
-      "found_at": "2026-12-12T11:13:02.271443+00:00"
-    },
-    {
-      "name": "Audn.AI",
-      "field": "AI security / agent red-teaming",
-      "summary": "Autonomous black-box pentesting and red-teaming for AI agents, voice bots and public endpoints: an attacker agent probes with prompt injection, data exfiltration and social engineering, a defender-side agent scores and patches, and the loop retests. Rebuild as a free developer-facing 'agent red-team self-test' that runs adversarial scenarios against an agent endpoint and returns a reproducible risk report; sell continuous monitoring and custom attack packs. Distinct from the known Agent Eval & Replay Workbench: this is offense/attack automation and continuous adversarial re-testing, not eval tracing/replay.",
-      "why_now": "Verified revenue jumped from under $1.4k/month until July 2026 to $14.8k in August, $20.2k in September and $53.4k in October, holding at $53.9k in November; MRR rose from $27.3k on Nov 3 to $45.2k on Dec 3. As of Dec 19, TrustMRR shows $42,145 MRR from 100 subscriptions, $207,215 all-time, $999/month unlimited pricing and, per The AI Receipts citing TrustMRR, 12,300 Google Search impressions and 890 visitors in 30 days. Caveats: revenue is lumpy ($77k last 30 days includes large one-offs), November was flat, the company is VC-backed, and its promotion of an 'unrestricted' model release is a reputational risk.",
-      "monetization": "Proven: B2B subscription at $999/month unlimited (average realized ~$410/subscription), sold on security trust and continuous testing. Rebuild plan: free self-serve scan (bring your own agent endpoint/API key, a focused adversarial scenario set, downloadable report) as top of funnel; paid $99-499/month for scheduled red-team runs, prompt-injection and data-exfiltration suites, CI/CD webhook, regression tracking and a 'tested' badge; add vertical packs (voice agents, support bots, RAG apps). Must verify endpoint ownership and require explicit authorization to avoid abuse.",
-      "evidence": [
-        "https://trustmrr.com/startup/audn-ai",
-        "https://theaireceipts.com/case-studies/audn-ai/"
-      ],
-      "how_searched": "Found Audn in The AI Receipts AI SaaS comparison tables, then opened its full case study and TrustMRR listing to check revenue quality, pricing and traffic.",
-      "score": 36.0,
-      "found_at": "2026-12-19T18:43:48.414504+00:00"
-    },
-    {
-      "name": "Verified AI-free software directory",
-      "field": "Software directory and consumer tools",
-      "summary": "A curated directory of software that is verifiably AI-free, with migration guides for people leaving AI-heavy tools.",
-      "why_now": "Anti-AI sentiment is producing recurring Reddit demand, including an AI-free stack directory idea in December 2026, and Chrome extensions that hide AI sidebars are rising (Remove Google Sidebar +5K users).",
-      "monetization": "Unclear; likely affiliate links, featured listings or a paid verification badge.",
-      "evidence": [
-        "https://engaggit.com/blog/app-ideas-2026-12-11",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "Reddit idea scanners",
-        "Chrome extension trends"
-      ],
-      "score": 34.7,
-      "found_at": "2026-12-19T02:29:04.086526+00:00"
-    },
-    {
-      "name": "7Running",
-      "field": "AI fitness / running training plans",
-      "summary": "AI running coach that generates a race-specific training plan and recalibrates it weekly around the runner's actual progress and schedule. Rebuild as a free one-race plan generator in the browser (goal race, date, current fitness/history, weekly availability) outputting a week-by-week plan, with paid ongoing weekly recalibration and unlimited races.",
-      "why_now": "Verified but tiny revenue: TrustMRR (synced Dec 19, 2026) shows $567 MRR from 56 active subscriptions, $7,396 all-time and $907 collected in the last 30 days; AI Biz Post's Dec 19 snapshot repeats the same figure and rates source credibility 3/5. Pricing is simple: €49 one-time for one race, €107/year unlimited, with ~500 users. Calendar timing is favorable for a New Year resolution and spring-race surge (my inference, not sourced data), and the product is cheap to build, but $567 MRR gives no proof of retention or scalable acquisition.",
-      "monetization": "Proven: €49 one-time per race plan, €107/year unlimited plans. Rebuild plan: free single-race plan (PDF/calendar export) to capture search traffic; paid €39-49 for adaptive weekly recalibration and race-day pacing; €99/year unlimited races plus a coach dashboard for running clubs; upsell strength/mobility plans or race-specific blocks. Integrate with Strava/Garmin later for automatic plan adjustments.",
-      "evidence": [
-        "https://trustmrr.com/startup/7running",
-        "https://aibizpost.com/en/news/625"
-      ],
-      "how_searched": "Scanned AI Biz Post's Dec 19, 2026 revenue dispatches for small bootstrapped AI apps, then verified the numbers and pricing on TrustMRR.",
-      "score": 33.3,
-      "found_at": "2026-12-19T18:43:49.760765+00:00"
-    },
-    {
-      "name": "GoMotion AI",
-      "field": "AI video generation / YouTube automation",
-      "summary": "Turns a script or prompt into a finished long-form faceless YouTube documentary: AI voiceover in 14 languages, real footage matched sentence by sentence, captions, motion graphics and music; credit plans priced per finished 15-minute video. Rebuild as a free browser long-form script-to-storyboard and voiceover/caption tool using licensed or user-supplied footage, selling render credits.",
-      "why_now": "Explosive early growth then a pullback: verified revenue went from $18.4k in August 2026 to $47.7k in September and $87.6k in October, but November was flat at $86.7k (-0.8%) and MRR fell from a $75.9k peak on Nov 14 to $56.8k on Dec 17 and $55.8k-$56.8k on Dec 19. TrustMRR shows 1,263-1,300 subscriptions, $278k-$283.9k all-time and $72.8k-$75.5k collected in the last 30 days; pricing is $27/$59/$107 per month for about 12/30/60 videos. Big caveat: its terms say footage is pulled from public web sources without clearing rights, and YouTube's 'inauthentic content' rule threatens customer monetization, a legal/platform risk that undermines durability.",
-      "monetization": "Proven: subscription credit plans sized by finished 15-minute videos (Creator $27/month ~12 videos, Studio $59 ~30, Agency $107 ~60; about $45 revenue per subscription). Rebuild plan: free browser script beat-sheet/storyboard plus limited voiceover preview; sell credits for full voiceover, auto-matched licensed stock/public-domain footage, captions and 1080p renders. Source footage only from licensed stock APIs, public-domain/CC archives or user uploads, and add a YouTube monetization-safety checklist to avoid the platform-policy risk.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/gomotion-ai/",
-        "https://trustmrr.com/startup/iker"
-      ],
-      "how_searched": "Found on The AI Receipts fastest-growing and case-study pages, then verified current MRR, subscriptions, pricing and the recent decline on TrustMRR.",
-      "score": 32.0,
-      "found_at": "2026-12-19T18:43:50.314917+00:00"
     }
   ]
 }
