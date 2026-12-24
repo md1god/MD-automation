@@ -1481,6 +1481,27 @@
       "found_at": "2026-12-23T17:37:23.731021+00:00"
     },
     {
+      "name": "Photo-to-narrated family-film gift studio",
+      "field": "Personalized video gifts",
+      "summary": "Upload family photos and short answers; the tool writes a script, animates photos, adds narration/music and delivers a private film link as a gift.",
+      "why_now": "Christmas gift season is peaking: a solo Swedish product (Memory Film, founded Nov 21 2026) hit $4,902 Stripe-verified revenue in 30 days with a $1,159 day on Dec 22; many paid rivals (Motioner, LoveFrame, PicStory, MomCried, Vibe My Legacy) are racing order-by deadlines.",
+      "monetization": "One-time film packages: Memory Film $49.90–$69.90/film (~$4.9K/30d verified); Motioner $39.90–$59.90; PicStory $29.99–$159.99; MomCried from $49. Revenue null for our rebuild.",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2026-12-24",
+        "https://webhunter.io/en/launches",
+        "https://motioner.art/xmas",
+        "https://loveframe.studio/christmas-gift",
+        "https://mommychristmas.com/how-to-turn-old-photos-into-video-with-momcried/"
+      ],
+      "how_searched": [
+        "indie launch boards with verified Stripe revenue",
+        "holiday gift product pages with published prices",
+        "seasonal order-deadline landing pages"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-24T23:02:25.810092+00:00"
+    },
+    {
       "name": "Agent Eval & Replay Workbench",
       "field": "AI developer tools",
       "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
@@ -1935,6 +1956,26 @@
       "found_at": "2026-12-23T02:35:01.981999+00:00"
     },
     {
+      "name": "AI UGC product-ad studio (link/photo → ad variants)",
+      "field": "AI video advertising",
+      "summary": "Paste a product URL or photo; generate hook scripts, talking-head UGC-style ad concepts, captions and shot lists for TikTok/Meta without hiring creators.",
+      "why_now": "Fiverr AI UGC ad demand +265% in Q2 2026 (order volume), AI videography +614% YoY completed projects, AI video ads UGC-style searches +265%; dropshippers are the main buyers.",
+      "monetization": "Fiverr median AI video project $50 (range $20–$120); human UGC creators $150–$500/video; self-serve AI UGC tools $100–$500/mo. Free web tier + paid renders.",
+      "evidence": [
+        "https://ecommerce-times.com/ai-ugc-ad-demand-up-265-dropshippers-are-replacing-real-creators/",
+        "https://www.fiverr.com/resources/guides/business/ai-skills-in-demand",
+        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026",
+        "https://www.prlog.org/13157306-ugcfy-ai-turns-any-product-link-into-tiktok-and-meta-ugc-ads.pdf"
+      ],
+      "how_searched": [
+        "freelance marketplace growth reports",
+        "e-commerce ad trade press",
+        "AI UGC product launch PR"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-24T23:02:27.732533+00:00"
+    },
+    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -2329,6 +2370,28 @@
       "found_at": "2026-12-24T03:27:56.365040+00:00"
     },
     {
+      "name": "Bank-CSV year-in-spending Wrapped (free web)",
+      "field": "Personal finance recap",
+      "summary": "Drop a bank CSV/statement; get a shareable Spotify-Wrapped-style spending recap (persona, worst month, forgotten subscriptions, rank vs others) with hide-amount controls.",
+      "why_now": "Wrapped mania is at annual peak: Spotify 300M+ engaged / 630M+ shares (2025); banks and fintechs shipping recaps (Revolut, Rocket Money, Monzo); free web tools (caatsup, Stoa, Spendry) prove demand outside bank apps.",
+      "monetization": "Free recap + premium: caatsup €3.99/mo or €29.99/yr (cancellation letters, alerts); Spendry Recap behind Premium; freemium subscription tracking.",
+      "evidence": [
+        "https://caatsup.com/",
+        "https://www.stoa.money/2026-money-wrapped",
+        "https://spendryapp.com/spendry-recap/",
+        "https://www.businessinsider.com/spotify-wrapped-copycat-brands-year-end-recaps-2026-12",
+        "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "https://fortune.com/2026/12/02/spotify-wrapped-became-a-marketing-phenomenon-every-company-wanted-to-copy-now-it-must-get-the-ai-balance-right/"
+      ],
+      "how_searched": [
+        "fintech year-in-review product pages",
+        "business/tech press on Wrapped copycats",
+        "open data-recap tools with published pricing"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-24T23:02:29.895752+00:00"
+    },
+    {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
       "field": "SMB productivity / accounts receivable",
       "summary": "Web tool that watches a small business inbox for unpaid invoices and unanswered follow-ups, drafts polite chasers, and sends only after one-click approval. Rebuild as a narrow original free invoice-chasing tool.",
@@ -2679,6 +2742,27 @@
       "found_at": "2026-12-23T17:37:26.550465+00:00"
     },
     {
+      "name": "Subscription cancel & refund demand-letter generator",
+      "field": "Consumer money recovery",
+      "summary": "Paste a charge/receipt; find the company's real billing contact, draft cancellation and refund emails (and phone scripts) citing FTC Click-to-Cancel / FCBA, with follow-up and dispute pack.",
+      "why_now": "Show HN '51 direct cancellation links' hit 155 points (Dec 20 2026); multiple paid products launched (DemandRefund, Sula, Undo, MoneyPilot); FTC Click-to-Cancel rule keeps demand high.",
+      "monetization": "DemandRefund free 3 cases/day, Pro $5/mo or $89 lifetime; Sula Pro $6/mo or $80 once; Undo success-fee model (e.g. 25% of refund); Harper $5/letter. Free web tier + paid automation.",
+      "evidence": [
+        "https://bestofshowhn.com/2026/12",
+        "https://demandrefund.com/",
+        "https://trysula.com/",
+        "https://undomoney.com/",
+        "https://harperadvocates.com/cancel-subscription/"
+      ],
+      "how_searched": [
+        "Hacker News Show HN monthly rankings",
+        "consumer refund SaaS landing pages with public pricing",
+        "regulatory/press coverage of cancel rules"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-24T23:02:31.509443+00:00"
+    },
+    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -3027,6 +3111,28 @@
       "found_at": "2026-12-24T03:28:03.397631+00:00"
     },
     {
+      "name": "AI Overview / AI search-summary blocker (free web + extension)",
+      "field": "Search UX / privacy utility",
+      "summary": "One-click way to strip AI Overviews from Google/Bing results (URL rewrites or extension), restoring classic link lists with a toggle.",
+      "why_now": "EFF launched Just the Links Dec 14–18 2026; Chrome listing +900% users in 7 days; TechCrunch, Tom's Hardware, The Register covered the FTC/school opt-out fight; schools seeking workarounds.",
+      "monetization": "Free open tool (EFF model); optional Pro for managed/library policies, custom engines, or ad/donation funding. Direct revenue null.",
+      "evidence": [
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "https://www.eff.org/pages/just-links",
+        "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+        "https://chromewebstore.google.com/detail/just-the-links-%E2%80%94-effs-ai/hmhijdhfihchhhkcpgafonggdpmijmfj",
+        "https://chrome-stats.com/chrome",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results"
+      ],
+      "how_searched": [
+        "tech news on AI-overview backlash",
+        "Chrome Web Store trending user-gain lists",
+        "digital-rights product launches"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-24T23:02:31.990463+00:00"
+    },
+    {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
       "field": "Consumer content / social sharing",
       "summary": "Free web tool that turns public data (GitHub, music, travel photos, reading, gaming) into a shareable wrapped story and card set. Rebuild as an original free multi-source year-in-review generator.",
@@ -3273,6 +3379,27 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-23T17:37:31.463229+00:00"
+    },
+    {
+      "name": "Free visual AI-workflow / agent builder for SMBs",
+      "field": "Automation no-code",
+      "summary": "Browser canvas to wire triggers → AI steps → app actions (email, sheets, Slack) with templates, free tier replacing pricey per-task Zapier bills.",
+      "why_now": "n8n holds 46.4% of workflow-tool brand searches (~1.3M/mo, Nov 2026) and is now named more often than Zapier in market demand; 82% of n8n demand is <50-employee firms; Fiverr n8n listings 36K+; automation is 5.4% of freelance jobs.",
+      "monetization": "Freemium executions/mo; Fiverr n8n gigs median start ~$80; Upwork automation median budget $150; market $34B (2026). Free builder + paid runs/connectors.",
+      "evidence": [
+        "https://gobrandwave.com/demand/global-en/categories/workflow-automation-tools",
+        "https://growhold.com/insights/the-market-now-names-n8n-more-often-than-zapier",
+        "https://pushbuild.com/research/freelance-demand/",
+        "https://www.fiverr.com/resources/guides/business/ai-skills-in-demand",
+        "https://www.cledara.com/blog/zapier-vs-make-vs-n8n-automation-platform-wars"
+      ],
+      "how_searched": [
+        "brand search-share indexes",
+        "freelance job-category counts",
+        "automation platform spend analyses"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-24T23:02:34.711785+00:00"
     },
     {
       "name": "HabitKit",
@@ -3598,6 +3725,26 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-20T01:05:58.917764+00:00"
+    },
+    {
+      "name": "Yoga/Pilates booking page with smart waitlist",
+      "field": "Vertical studio SaaS",
+      "summary": "Lightweight public booking page for boutique classes: capacity, auto waitlist promotion with cutoff, SMS/email spot offers, packages and late-cancel rules.",
+      "why_now": "Indie SaaS reported $6.2K MRR from ~85 paying studios (r/SaaS Dec 2, credible); OfferingTree logged 29,259 waitlist signups at 379 studios in 2026—12.5% of Pilates classes had waiters; studio software market ~$3.4B 2026.",
+      "monetization": "Monthly subscription: indie $6.2K MRR; commercial plans $29–$349+/mo (Vagaro, Arketa, WellnessLiving, Walla). Free plan for solo instructors → paid studios.",
+      "evidence": [
+        "https://1dea.io/traction/monthly/2026-12",
+        "https://www.offeringtree.com/blog/best-class-waitlist-software-for-studios",
+        "https://studiostackguide.com/class-booking-software-for-studios/",
+        "https://pmarketresearch.com/worldwide-fitness-center-studio-software-market-research/"
+      ],
+      "how_searched": [
+        "credible Reddit MRR threads",
+        "studio-software waitlist benchmark data",
+        "published vendor pricing pages"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-24T23:02:35.617756+00:00"
     },
     {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
@@ -3987,6 +4134,26 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-23T17:37:33.548599+00:00"
+    },
+    {
+      "name": "Streaming-history Wrapped (Netflix/Prime/TikTok data → recap)",
+      "field": "Media recap tools",
+      "summary": "Upload Netflix/Prime/TikTok export files; produce a shareable year-in-watching recap (titles, binge days, minutes, persona) when the platform ships no official Wrapped.",
+      "why_now": "TechCrunch Dec 12 2026 highlights third-party Netflix and TikTok Wraps because platforms omit them; brand recaps ubiquitous; Spotify Wrapped engagement 300M+ creates copycat expectations year-round.",
+      "monetization": "Free basic cards + paid HD video/export pack ($5–$15 per recap typical for third-party wrap tools; our pricing null). Ads or one-time unlock.",
+      "evidence": [
+        "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+        "https://youappi.com/blog/year-end-recaps-wrapped-season",
+        "https://fortune.com/2026/12/02/spotify-wrapped-became-a-marketing-phenomenon-every-company-wanted-to-copy-now-it-must-get-the-ai-balance-right/"
+      ],
+      "how_searched": [
+        "press on Wrapped copycats and third-party tools",
+        "platform year-in-review announcements",
+        "recap SaaS seasonal landings"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-24T23:02:36.148390+00:00"
     },
     {
       "name": "Ticket resale sell-or-hold price tracker",
@@ -4492,6 +4659,27 @@
       "found_at": "2026-12-23T02:35:13.355514+00:00"
     },
     {
+      "name": "Free one-shot AI-search visibility grader for small sites",
+      "field": "AEO/GEO analytics",
+      "summary": "Paste a domain and buyer questions; one report showing whether ChatGPT/Perplexity/AI Overviews cite you, plus top fix checklist—free alternative to $79–$399/mo monitors.",
+      "why_now": "'Answer Engine Optimization' search growth +5,400% (Exploding Topics Dec 2026); Wellows 'get cited in ChatGPT' got 364 PH upvotes; category has 167–316 tools and $640M+ funding, ~$370M 2026 market—entry pricing still $20–$100.",
+      "monetization": "Free report → subscription for tracking ($19–$49/mo undercutting $337 industry average) or agency white-label. Direct competitor revenue figures mostly undisclosed.",
+      "evidence": [
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://zio-ai.com/blog/ai-visibility-tools-list",
+        "https://graphite.io/research/aeo-tools",
+        "https://www.newsprint.com/research/ai-visibility/"
+      ],
+      "how_searched": [
+        "search-growth topic trackers",
+        "Product Hunt marketing leaderboard",
+        "AI-visibility tool directory market counts"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-24T23:02:37.422717+00:00"
+    },
+    {
       "name": "Free form builder with AI form drafting",
       "field": "No-code / productivity SaaS",
       "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
@@ -4631,6 +4819,26 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-23T17:37:36.488520+00:00"
+    },
+    {
+      "name": "Browser voice recorder + speaker-labeled AI transcript",
+      "field": "Audio productivity",
+      "summary": "Record or upload any audio in the browser; get timestamped, speaker-labeled transcripts, search and export—positioned for interviews, lectures and standups, not podcasts only.",
+      "why_now": "'Voice Recording' was the #1 Upwork skill growing both MoM and YoY (Nov 2026); AI-Generated Transcription grew 4 straight months; Fiverr transcription/AI content editing still climbing.",
+      "monetization": "Free minutes/mo then credits ($10–$20/mo typical); Upwork voice/transcription contracts median budgets $80–$150. Free tool → paid export/API.",
+      "evidence": [
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
+        "https://pushbuild.com/research/freelance-demand/",
+        "https://www.fiverr.com/resources/guides/business/ai-skills-in-demand",
+        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026"
+      ],
+      "how_searched": [
+        "Upwork monthly hiring insights",
+        "freelance job-post category shares",
+        "Fiverr AI skills growth guide"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-24T23:02:38.442933+00:00"
     },
     {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
@@ -4999,24 +5207,6 @@
       "found_at": "2026-12-23T17:37:38.483712+00:00"
     },
     {
-      "name": "Patient bill-rights appeal workspace",
-      "field": "Consumer health finance",
-      "summary": "Free upload of itemized bills, EOBs and denial letters; cross-checks CPT codes, dates and plan rules, then drafts charity-care applications and appeal packets with cited evidence. Targets the 100M US adults with medical debt and the under-1% of denied ACA claims that get appealed.",
-      "why_now": "Unbill launched a free charity-care screener and $15/$30 membership; Yourside opened a 200-person waitlist with a 20% success fee and $0 upfront. About 44% of appealed denials are reversed, so the gap is packaging and follow-through, not legal theory.",
-      "monetization": "Flat $15-30/month household subscription, 20% success fee, or employer/benefits distribution; free charity-care screening as acquisition.",
-      "evidence": [
-        "https://unbill.ai/",
-        "https://getyourside.com/"
-      ],
-      "how_searched": [
-        "web search for new AI health-finance tools",
-        "opened company pricing and waitlist pages",
-        "cross-checked consumer medical-debt statistics cited on product sites"
-      ],
-      "score": 58.7,
-      "found_at": "2026-12-03T13:33:13.907706+00:00"
-    },
-    {
       "name": "B2B ad attribution and revenue dashboard for small SaaS",
       "field": "Marketing analytics / B2B SaaS",
       "summary": "A web dashboard that connects ad platforms and payment/CRM data to show which campaigns create paying customers, using UTMs and simple revenue attribution reports.",
@@ -5132,6 +5322,26 @@
       ],
       "score": 58.0,
       "found_at": "2026-12-23T02:35:15.311458+00:00"
+    },
+    {
+      "name": "Couple's chat-export story Wrapped (gift)",
+      "field": "Personalized digital gifts",
+      "summary": "Import a WhatsApp/iMessage export plus a few prompts; generate a shareable relationship 'year/wrapped' story or short gift video for a partner.",
+      "why_now": "Your Love Wrapped posted first credible sale Dec 4 2026 (r/buildinpublic); couple videos are the biggest TikTok format (1.2B views); year-end wrapped formats still surging (Travel Wrapped +317% posts w/w).",
+      "monetization": "One-time purchases (Your Love Wrapped used Dodo Payments, first sale $3.02; pricing null at scale). Typical wrap-gift range $5–$20 one-time.",
+      "evidence": [
+        "https://1dea.io/traction/monthly/2026-12",
+        "https://1dea.io/traction/510",
+        "https://trendrole.com/tiktok-trends",
+        "https://virlo.ai/trending-on-tiktok-this-week"
+      ],
+      "how_searched": [
+        "Reddit build-in-public revenue sweeps",
+        "TikTok format view trackers",
+        "year-end recap trend press"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-24T23:02:39.531913+00:00"
     },
     {
       "name": "Freelance job lead radar for Upwork-style marketplaces",
@@ -5260,24 +5470,6 @@
       ],
       "score": 57.0,
       "found_at": "2026-12-18T22:57:10.113148+00:00"
-    },
-    {
-      "name": "Pickle-style everyday task agent",
-      "field": "Consumer AI agents",
-      "summary": "Mobile-first agent that executes everyday tasks across apps and the web with minimal prompting, including bookings, forms and local actions. A free web/mobile wrapper can start with a narrow task set and expand.",
-      "why_now": "Pickle added 548,327 Korean installs in Nov 2026, 19x month over month, and grew MAU from 34K to 577K. It ranked third behind ChatGPT (758,565) and Claude (556,811) and ahead of Gemini (141,082) in Korea.",
-      "monetization": "Freemium with usage caps; subscription for parallel tasks; affiliate or lead fees on bookings and purchases.",
-      "evidence": [
-        "https://www.koreaherald.com/article/10958329",
-        "https://www.chosun.com/english/industry-en/2026/12/03/X52NIEVXBJCFHDSDGEGABAJMBE/"
-      ],
-      "how_searched": [
-        "web search for fastest-growing AI apps in November 2026",
-        "opened Korean tech-press coverage",
-        "checked monthly active-user and install figures"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-03T13:33:16.392530+00:00"
     },
     {
       "name": "One-time secret and encrypted file sharing link",
@@ -5448,24 +5640,6 @@
       "found_at": "2026-12-06T17:13:17.273092+00:00"
     },
     {
-      "name": "Perimenopause symptom and care navigator",
-      "field": "Women's health",
-      "summary": "Free hormone-symptom tracker that turns logged symptoms into patterns, doctor-visit prep and treatment questions. A lightweight web version can start with tracking plus a clinician-ready summary.",
-      "why_now": "Balance reports 500K+ women across 239 countries and 135M symptom logs. AppGazers estimates $6.7K-$17.1K/month Google Play revenue, 4.1K-12.4K downloads in the latest 30 days and 100K+ lifetime installs, with IAP priced from $5.19 to $117.16.",
-      "monetization": "Premium subscription, clinic/employer partnerships, anonymized research panels; affiliate for telehealth and supplements.",
-      "evidence": [
-        "https://techround.co.uk/techround-100/92-balance-app/",
-        "https://appgazers.com/reports/apps/android-com.balance_app.app"
-      ],
-      "how_searched": [
-        "web search for fast-growing women's health apps",
-        "read TechRound 100 profile",
-        "pulled Google Play revenue and download estimates"
-      ],
-      "score": 53.3,
-      "found_at": "2026-12-03T13:33:17.643617+00:00"
-    },
-    {
       "name": "HSA/FSA benefit-eligibility shopping assistant (browser + web)",
       "field": "Consumer fintech / health benefits",
       "summary": "A web tool/browser companion that detects HSA/FSA-eligible products while people shop online, explains eligibility, and helps generate/save documentation for benefit spending.",
@@ -5482,24 +5656,6 @@
       ],
       "score": 52.7,
       "found_at": "2026-12-21T08:59:17.238571+00:00"
-    },
-    {
-      "name": "Pet vet-or-wait triage",
-      "field": "Pet health",
-      "summary": "Free symptom checker that tells owners whether to wait, book a vet or go to emergency care, with photo/video intake and a shareable summary for the clinic. Monetizes when it hands off to a paid vet.",
-      "why_now": "The pet teletriage market is $1.56B in 2025 and forecast to $3.54B by 2030 at 17.8% CAGR; 2026 alone is estimated at $1.84B. Vetster charges from $102 per appointment, reports a 97% resolution rate and 4.9/4.8 ratings, while reviewers describe three-week waits for local vets.",
-      "monetization": "Per-consult fee, marketplace lead fee to vets, subscription for unlimited triage, pet-insurer partnerships.",
-      "evidence": [
-        "https://www.thebusinessresearchcompany.com/report/pet-teletriage-services-market-report",
-        "https://www.vetster.com/"
-      ],
-      "how_searched": [
-        "web search for pet telehealth market growth",
-        "opened market report and pricing page",
-        "checked customer reviews for wait-time pain"
-      ],
-      "score": 51.3,
-      "found_at": "2026-12-03T13:33:19.151203+00:00"
     },
     {
       "name": "Live Language Service Captions",
@@ -5575,24 +5731,6 @@
       "found_at": "2026-12-20T13:28:04.694601+00:00"
     },
     {
-      "name": "Synthetic-persona usability tester",
-      "field": "UX research / developer tools",
-      "summary": "Free URL-based usability test where AI personas use the live site in real browsers, record screenshots and reasoning, then produce prioritized findings with suggested fixes. Open-source MIT code allows a self-hosted free clone.",
-      "why_now": "Phanera ships a live free tier of five tests with up to three personas and a £25/month Startup plan, and the full MIT code is on GitHub. Browser agents are now reliable enough to click, scroll and judge real pages, collapsing a weeks-long research cycle into minutes.",
-      "monetization": "Free five-test tier; £25/month subscription; enterprise/self-host support; agency white-label reports.",
-      "evidence": [
-        "https://www.phanera.com/",
-        "https://github.com/charmxyz/phanera-ux"
-      ],
-      "how_searched": [
-        "web search for new AI usability-testing tools",
-        "opened live product and pricing",
-        "opened GitHub repo and license"
-      ],
-      "score": 49.3,
-      "found_at": "2026-12-03T13:33:19.706457+00:00"
-    },
-    {
       "name": "Browser teleprompter for webcam recordings",
       "field": "Creator tools / video productivity",
       "summary": "A free web teleprompter that scrolls scripts near the webcam, supports speed/font controls, and works in-browser for demos, webinars, and short videos without installing a Mac app.",
@@ -5629,24 +5767,6 @@
       "found_at": "2026-12-21T08:59:17.996681+00:00"
     },
     {
-      "name": "App rebuild-feasibility database",
-      "field": "Market intelligence / indie SaaS",
-      "summary": "Searchable database that rates popular apps on whether AI can rebuild them, with effort, stack and monetization notes. Free public index plus paid reports and sponsorship.",
-      "why_now": "The founder reports $41,794.82 in November revenue, a 95% margin on the free site versus 35% on SuperX, 1,093 apps rated, 1,084,038 visits since July 29, 97,247 page views in 30 days and $1,000/month sponsor slots.",
-      "monetization": "Sponsorships, affiliate links to builders and tools, paid deep-dive reports, API access.",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/a-founder-says-his-free-site-netted-him-over-twice-what-his-saas-did-h7URZ0SJ2aIh2UZ5AZ47",
-        "https://canivibecodeit.com/"
-      ],
-      "how_searched": [
-        "web search for indie-hacker revenue reports",
-        "opened Indie Hackers numbers post",
-        "opened live site for traffic and sponsor data"
-      ],
-      "score": 48.7,
-      "found_at": "2026-12-03T13:33:20.249664+00:00"
-    },
-    {
       "name": "Bazzly",
       "field": "Reddit marketing SaaS",
       "summary": "A SaaS for finding customers from Reddit, priced at $199/month. TrustMRR shows $38,294 MRR, 193 active subscriptions, $53,832 collected in the last 30 days, and $147,952 all-time revenue.",
@@ -5663,24 +5783,6 @@
       ],
       "score": 48.7,
       "found_at": "2026-12-06T07:40:42.016510+00:00"
-    },
-    {
-      "name": "Family caregiver coordination hub",
-      "field": "Eldercare",
-      "summary": "Free shared workspace for siblings and caregivers: one calendar, task list, medication log, document vault and care-team handoff. Starts consumer-free and sells to employers and health plans.",
-      "why_now": "The digital caregiver platform market is $547.5M in 2025, $640M in 2026 and $3.05B by 2036 at 16.9% CAGR; older adults/dementia is 37.4% of demand and employers 45% of end users. In a 272-caregiver survey, 59% tried or use AI and 95% want a dedicated trusted online space.",
-      "monetization": "Employer/health-plan contracts, premium family plan, service-directory referral fees, respite-care lead generation.",
-      "evidence": [
-        "https://www.factmr.com/report/digital-caregiver-platforms-market",
-        "https://www.caregiveraction.org/wp-content/uploads/2026/05/CIC-Survey-2026.pdf"
-      ],
-      "how_searched": [
-        "web search for caregiver-platform market data",
-        "opened market forecast",
-        "read caregiver survey PDF"
-      ],
-      "score": 48.0,
-      "found_at": "2026-12-03T13:33:20.504416+00:00"
     },
     {
       "name": "Chat-agent-native image/design generator plugin (CreativeClaw-style)",
@@ -5944,72 +6046,6 @@
       ],
       "score": 44.0,
       "found_at": "2026-12-24T03:28:07.589596+00:00"
-    },
-    {
-      "name": "TrackAI",
-      "field": "AI calorie tracking",
-      "summary": "An AI photo calorie counter that estimates calories and macros from meal photos. TrustMRR shows $19,437 MRR, 5,160 active subscriptions, $286,028 all-time revenue, and 510,000+ downloads.",
-      "why_now": "It reportedly reached $244k ARR and 327k+ installs within 12 months and has been profitable since month two. The latest TrustMRR snapshot is dated October 27, 2026 because the RevenueCat key expired, so the revenue is recent but not live.",
-      "monetization": "Three-day free trial, then $5.99/week, $9.99/month, or $42.99/year; a free web scan tier could feed paid subscriptions.",
-      "evidence": [
-        "https://trustmrr.com/startup/trackai",
-        "https://trackai.app"
-      ],
-      "how_searched": [
-        "TrustMRR verified revenue database",
-        "TrackAI product site and download claims",
-        "TrustMRR high-growth mobile apps"
-      ],
-      "score": 43.3,
-      "found_at": "2026-12-06T07:40:43.615670+00:00"
-    },
-    {
-      "name": "SoundBoost.ai",
-      "field": "AI audio / music production",
-      "summary": "Browser and mobile AI music mastering steered with plain-language prompts or a Spotify reference, plus stem splitting, vocal removal and an AI music-video generator; free tools (LUFS meter, vocal remover, free mastering preview/stem splitter) feed paid subscriptions. Rebuild as a free browser mastering-preview and stem-splitter web tool with paid unlimited mastering credits.",
-      "why_now": "Revenue is payment-verified: $40.6k MRR from 3,200 subscriptions and $467k all-time on Dec 17, 2026, with a record $60.5k month in November (+21.1% vs October) and $76k collected in the last 30 days; MRR rose from $35.0k on Nov 22 to $40.6k on Dec 17. It has real scale (729,706+ masterings, ~250k-300k users, web + iOS + Android) and a stated word-of-mouth plus free-SEO-tools acquisition loop, though growth took roughly three years.",
-      "monetization": "Proven: cheap unlimited subscriptions (Unlimited $16/month or $48/year; Unlimited Plus $24/month or $72/year; Pro $4.99/month) plus cross-sold music-video credits. Rebuild plan: make the LUFS meter, vocal remover, stem splitter and a watermarked or length-limited mastering preview free and indexable ('free vocal remover', 'LUFS meter'); charge $9-19/month or credit packs for full-length WAV masters, unlimited renders and stem exports; add lyric/music-video generation as an upsell once audio conversion works.",
-      "evidence": [
-        "https://theaireceipts.com/case-studies/soundboost/",
-        "https://mrrwithai.com/cases/soundboost/"
-      ],
-      "how_searched": "Found via The AI Receipts AI SaaS comparisons and MRRwithAI's Dec 13 case, then cross-checked revenue, pricing and the free-tool funnel on both pages.",
-      "score": 43.3,
-      "found_at": "2026-12-19T18:43:44.185926+00:00"
-    },
-    {
-      "name": "Notion Second-Brain Template Builder & Gallery",
-      "field": "productivity templates",
-      "summary": "Web app that scaffolds a 16+ section second-brain dashboard from a short interview, exports to Notion, and sells/gives away remixable template packs.",
-      "why_now": "Focusity's 16-section Notion Second Brain took $9,970 in 30 days with 500+ reviews (verified Dec 10); Whop's digital-templates-and-planners category grew +138.6% to $1.8M in 30 days across 649 sellers and 35,411 customers — template demand is spiking, not fading.",
-      "monetization": "Template marketplace take-rate, $9–29 template packs, $19/mo pro generator (verified analogue $10K/30d).",
-      "evidence": [
-        "https://webhunter.io/en/launches",
-        "https://digitalsellerguide.com/whop-industry-data/"
-      ],
-      "how_searched": [
-        "verified-revenue launch boards",
-        "Whop Trends industry dashboard"
-      ],
-      "score": 42.0,
-      "found_at": "2026-12-11T21:04:30.462925+00:00"
-    },
-    {
-      "name": "Bring-your-own-key multi-model AI chat (TypingMind model)",
-      "field": "AI productivity",
-      "summary": "A free web chat frontend where users plug in their own OpenAI, Anthropic or Google keys, chat with multiple models and keep data local.",
-      "why_now": "TypingMind grew about 100.8% month over month to about 516.7K visits in December 2026 and reports 20,641+ paying customers on a one-time lifetime license.",
-      "monetization": "TypingMind sells a one-time lifetime license (50% off today) instead of a subscription; a free rebuild can monetize with an optional hosted or team tier.",
-      "evidence": [
-        "https://www.typingmind.com",
-        "https://startupsintel.com/traffic-rankings/2026/12/trending"
-      ],
-      "how_searched": [
-        "traffic-growth rankings",
-        "product site"
-      ],
-      "score": 42.0,
-      "found_at": "2026-12-19T02:28:59.689913+00:00"
     }
   ]
 }
