@@ -6,3 +6,4 @@
 {"cycle":17,"predicted":0.5,"outcome":true,"history_len":6}
 {"cycle":18,"predicted":0.5555555555555556,"outcome":true,"history_len":7}
 {"cycle":19,"predicted":0.6,"outcome":false,"history_len":8}
+{"cycle":20,"predicted":0.5454545454545454,"outcome":true,"history_len":9}
