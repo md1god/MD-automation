@@ -19,7 +19,7 @@ from builder.planner import LLM_DOWN, LLMUnavailable, make_plan
 from memory.ledger import Ledger, key_for, public_id
 from notify import indexnow, social, stats, telegram
 from privacy import identity_terms
-from publish import app_page, mdm1_page, naming, tool_page
+from publish import app_page, mdm1_page, naming, site_record, tool_page
 from publish.translate import translate_all
 
 LEGACY_PLANNED = Path("memory/planned.json")
@@ -49,7 +49,8 @@ def retry_pending(ledger: Ledger, config: dict) -> list:
     results = []
     # Each stale page waits ~5 minutes for a live URL that never comes; 15 of them used 75 of the 170 job minutes
     # and the run was cancelled before it built a single app. Only a few per run.
-    for payload in mdm1_page.load_pending()[: int(config.get("pending_per_run", 2))]:
+    ready = [p for p in mdm1_page.load_pending() if site_record.product_exists(p["title"])]
+    for payload in ready[: int(config.get("pending_per_run", 2))]:
         outcome = mdm1_page.publish(payload, mdm1_page.env_token())
         print(f"Pending {payload['id']}: {outcome['state']} {outcome['reason']}")
         if outcome["state"] == "published":

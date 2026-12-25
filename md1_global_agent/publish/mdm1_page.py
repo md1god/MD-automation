@@ -17,7 +17,7 @@ from pathlib import Path
 import requests
 
 import privacy
-from publish import brand, naming
+from publish import brand, naming, site_record
 
 SITE_REPO = "md1god/mdm1.org"
 WORKFLOW = "generate-pages.yml"
@@ -264,6 +264,10 @@ def publish(payload: dict, token: str, run_timeout: int = 600, live_timeout: int
     slug = registry_slug(token, payload["id"])    # an earlier attempt may already have produced the page
     if slug:
         return _verify_live(slug, payload, live_timeout, poll)
+
+    if not site_record.product_exists(payload["title"]):
+        # The site's workflow would end green without creating a page: do not waste a run on it.
+        return _fail("الخطة محجوزة: الموقع لا ينشر خطة قبل نشر تطبيق أو أداة بنفس الاسم")
 
     run, state = None, "not_started"
     for attempt in (1, 2):

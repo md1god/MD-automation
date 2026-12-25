@@ -15,7 +15,7 @@ import requests
 import privacy
 from discovery import study as study_mod
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
-from publish import brand, site_gates, js_repair, naming
+from publish import brand, site_gates, site_record, js_repair, naming
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
 APP_WORKFLOW = "add-app.yml"
@@ -213,7 +213,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 4, deadline: float = 
     feedback, provider, last_ok = "", None, None
     answered = False
     for n in range(attempts):
-        prompt = PROMPT.format(idea=idea, slug=slug) + (f"\nYour previous version was rejected. Fix ALL of these problems and return the complete result again in the same format:\n{feedback}" if feedback else "")
+        prompt = PROMPT.format(idea=idea, slug=slug) + site_record.PROMPT_RULES + (f"\nYour previous version was rejected. Fix ALL of these problems and return the complete result again in the same format:\n{feedback}" if feedback else "")
         try:
             spec = _extract(complete(prompt, llm, deadline), slug)
             provider = complete.used
@@ -231,7 +231,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 4, deadline: float = 
         spec["h1"] = brand.chosen(spec["slug"], spec.get("description") or idea, complete, llm, deadline)     # short expressive English name, reviewed + unique
         repair_faq(spec, llm, deadline)
         strip_lang_label(spec)
-        feedback = check(spec)
+        feedback = check(spec) or site_record.verdict("app", spec)
         if feedback:
             continue
         if not reviewer:
@@ -260,7 +260,9 @@ def publish(spec: dict, token: str, run_timeout: int = 900, live_timeout: int = 
     if not ok:
         return {"state": "failed", "url": "", "reason": reason}
     started = datetime.now(timezone.utc) - timedelta(seconds=10)
-    payload = {k: spec.get(k) for k in ("slug", "title", "h1", "description", "body_html", "css", "script_js", "faq")}
+    site_record.with_record(spec)
+    payload = {k: spec.get(k) for k in ("slug", "title", "h1", "description", "body_html", "css", "script_js", "faq",
+                                        *site_record.RECORD)}
     r = requests.post(f"{API}/repos/{SITE_REPO}/actions/workflows/{APP_WORKFLOW}/dispatches", headers=_headers(token),
                       json={"ref": "main", "inputs": {"app_json": json.dumps(payload, ensure_ascii=False)}}, timeout=30)
     if r.status_code != 204:
