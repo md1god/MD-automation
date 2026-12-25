@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 from builder.planner import LLM_DOWN, LLMUnavailable, complete
-from publish import brand, js_repair, naming
+from publish import brand, js_repair, naming, site_record
 from publish.app_page import strip_lang_label
 from publish.mdm1_page import API, SITE_URL, SITE_REPO, _headers, preflight
 
@@ -137,7 +137,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 3, deadline: float = 
     feedback, provider = "", None
     answered = False
     for _ in range(attempts):
-        prompt = PROMPT.format(idea=idea, slug=slug) + (f"\nYour previous answer was rejected: {feedback}. Fix exactly that and return the full JSON again." if feedback else "")
+        prompt = PROMPT.format(idea=idea, slug=slug) + site_record.PROMPT_RULES + (f"\nYour previous answer was rejected: {feedback}. Fix exactly that and return the full JSON again." if feedback else "")
         try:
             raw = complete(prompt, llm, deadline)
             answered = True
@@ -155,7 +155,7 @@ def build(llm: dict, slug: str, idea: str, attempts: int = 3, deadline: float = 
         spec["h1"] = brand.chosen(slug, spec.get("description") or idea, complete, llm, deadline)     # short expressive English name, reviewed + unique
         if "arabic" not in slug:
             strip_lang_label(spec)      # drop the filler "in Arabic" instead of losing the whole tool
-        feedback = check(spec)
+        feedback = check(spec) or site_record.verdict("tool", spec)
         if not feedback:
             return spec, provider, ""
     return None, provider, feedback
@@ -167,7 +167,7 @@ def publish(spec: dict, token: str, run_timeout: int = 900, live_timeout: int = 
         return {"state": "failed", "url": "", "reason": reason}
     started = datetime.now(timezone.utc) - timedelta(seconds=10)
     r = requests.post(f"{API}/repos/{SITE_REPO}/actions/workflows/{TOOL_WORKFLOW}/dispatches", headers=_headers(token),
-                      json={"ref": "main", "inputs": {"tool_json": json.dumps(spec, ensure_ascii=False)}}, timeout=30)
+                      json={"ref": "main", "inputs": {"tool_json": json.dumps(site_record.with_record(spec), ensure_ascii=False)}}, timeout=30)
     if r.status_code != 204:
         return {"state": "failed", "url": "", "reason": f"إرسال workflow الأدوات فشل ({r.status_code})"}
     deadline = time.time() + run_timeout
