@@ -568,6 +568,27 @@
       "found_at": "2026-12-19T08:07:53.966277+00:00"
     },
     {
+      "name": "Brand AI-Visibility & Citation-Gap Audit (GEO)",
+      "field": "AI search marketing / SEO",
+      "summary": "Free brand audit: enter a URL and buyer questions, sample answers across ChatGPT, Gemini, Google AI Overviews and AI Mode, show which domains get cited versus competitors, and export a prioritized citation-gap and outreach checklist.",
+      "why_now": "Wellows 2.0 (verified 3 Dec 2026: 89 facts, 19 product features, 14 free tools, 4 answer engines) is selling entity/AI-visibility tracking; its agency benchmark shows demo revenue of $15,000 in the last 30 days, 12 new clients, 961 citations and $149K estimated next 12 months. Shoplist tracked ChatGPT driving +5,407 net Shopify stores in 28 days to 23 Dec; Upwork reported 'AI SEO' contract growth for a second straight month in Oct.",
+      "monetization": "Wellows SaaS $29-$497/mo; agency GEO retainers $1,000-$8,000/mo and one-time audits $500-$5,000; LinkedIn company profile estimates $3,845,000 annual revenue; free audit converts into paid monitoring.",
+      "evidence": [
+        "https://wellows.com/entity-map/",
+        "https://wellows.com/solutions/agencies/",
+        "https://shoplist.co/reports/state-of-shopify-apps",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-october-2026"
+      ],
+      "how_searched": [
+        "Product Hunt leaderboard",
+        "vendor entity-map & agency benchmark",
+        "Shopify App Store store-count tracker",
+        "freelance hiring report"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-25T17:55:30.971781+00:00"
+    },
+    {
       "name": "Free browser habit tracker (New Year reset)",
       "field": "Consumer productivity / habits",
       "summary": "A minimalist daily habit tracker with streaks, a 30-day grid, and gentle restarts, built as a free web app.",
@@ -1174,6 +1195,28 @@
       "found_at": "2026-12-24T03:27:51.761882+00:00"
     },
     {
+      "name": "Design-Taste Memory Layer for Coding Agents",
+      "field": "AI coding / design tooling",
+      "summary": "Browser workspace to save UI references with written reasons, compile them into a project 'Taste' file that Claude Code, Codex or Cursor reads before designing, and review side-by-side directions with pinned comments.",
+      "why_now": "21st relaunched on 23 Dec 2026 as a design-taste layer; it took #1 Product of the Day on 24 Dec with 261 points and 37 comments (hunted.space: 260 upvotes/37 comments; HuntMonitor: 218 points/27 comments midday). Startup1000/Dealroom on 25 Dec reports a YC repost and 'more than one million developers'.",
+      "monetization": "Starter free; Professional $10/editor/mo billed yearly or $15/editor/mo quarterly/monthly; 300 AI credits/mo, extra 100 for $5; PH self-reported 1.3M+ signups and 250K+ monthly users.",
+      "evidence": [
+        "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/24",
+        "https://21st.dev/pricing",
+        "https://www.startup1000.com/news/yc-backed-21st-dev-relaunches-as-a-design-taste-layer-for-ai-coding-agents",
+        "https://hunted.space/product-hunt-launch-history/2026/December"
+      ],
+      "how_searched": [
+        "Product Hunt product & daily leaderboard",
+        "vendor pricing",
+        "startup news",
+        "launch calendar"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-25T17:55:32.142772+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1272,6 +1315,25 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-22T01:31:56.799622+00:00"
+    },
+    {
+      "name": "Custom 2027 Digital Planner & Printable Journal Builder",
+      "field": "Etsy digital products / printables",
+      "summary": "Free configurator generating a hyperlinked 2027 PDF/GoodNotes planner or printable A4/A5 journal with chosen covers, tabs, start day, layouts and sticker sheets.",
+      "why_now": "Peak Nov-Jan buying season; EtsyHunt (updated 1 Dec 2026) lists '2027 BIG Journal Bundle*NEW* - PRINTABLE Journal Pages - Digital Planner - A5 & A4 Size - 2027 Journal - Digital Download - 250+ Pages' as top product (161 weekly sales, 3,804 total sales, $83,498 lifetime in earlier check). Listimize (11 Dec) shows Planner Templates at 85 new reviews/7d with a $9 median price; Optimsy reports 'digital download' at 11,059,011 listings with a $4 median.",
+      "monetization": "Etsy planners $0.69-$31.43; planner templates $9 median; top 2027 bundles $83,498-$180,092 lifetime; free builder monetized via premium templates or an Etsy shop.",
+      "evidence": [
+        "https://ehunt.ai/etsy-competitor-research/best-etsy-digital-planner",
+        "https://listimize.io/en/best-selling-digital-products-on-etsy",
+        "https://www.optimsy.com/en/blog/digital-products-to-sell"
+      ],
+      "how_searched": [
+        "Etsy competitor tracker",
+        "Etsy digital-product tracker",
+        "Etsy live-search benchmark"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-25T17:55:35.173094+00:00"
     },
     {
       "name": "Product-link to signed influencer-campaign builder",
@@ -1683,6 +1745,28 @@
       "found_at": "2026-12-22T16:56:18.799654+00:00"
     },
     {
+      "name": "Feed-Driven Dynamic Ad Creative Studio",
+      "field": "Ecommerce advertising",
+      "summary": "Upload a product CSV/XML feed, design one branded template with dynamic price, discount and conditional sale badges, and export enriched image feeds for Meta, TikTok, Pinterest, Snapchat, Reddit and email.",
+      "why_now": "G-MOS took #1 Product of the Day on 16 Dec 2026 (PH awards: 388 points; launch thread: 383 points, 632 followers, 14 days free); its vendor case study claims Calzedonia +214% revenue, +196% conversions and 206% ROAS, while independent reviews (toolstory 20 Dec, flownib 19 Nov) flag the lift as vendor-reported. Upwork's Nov report showed 'UGC' and 'AI Image Editing' growing MoM and YoY.",
+      "monetization": "14-day free access; G-MOS Creatives $169/mo for up to 10,000 SKUs with a 3-month minimum (earlier pricing check); paid tiers for multi-catalog exports.",
+      "evidence": [
+        "https://www.producthunt.com/products/g-mos?embed=true",
+        "https://g-mos.com/product-feed-image-editor",
+        "https://www.producthunt.com/products/g-mos/awards",
+        "https://toolstory.ai/tools/162741/g-mos/",
+        "https://flownib.com/trends/g-mos"
+      ],
+      "how_searched": [
+        "Product Hunt product & awards",
+        "vendor case study",
+        "independent review & tool directory",
+        "freelance hiring report"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-25T17:55:36.757121+00:00"
+    },
+    {
       "name": "Taskforce.sh",
       "field": "Developer tools / queue monitoring",
       "summary": "A professional dashboard for Bull and BullMQ job queues with monitoring, alerts, retries, metrics, and AI-agent access. It reports $64.4k/month verified revenue and $65.8k collected in November 2026.",
@@ -1993,6 +2077,30 @@
       ],
       "score": 76.0,
       "found_at": "2026-12-24T23:02:27.732533+00:00"
+    },
+    {
+      "name": "Product-Link Honest Social-Review Digest",
+      "field": "Consumer shopping / trust",
+      "summary": "Paste a product name or URL and get verbatim Reddit/TikTok/YouTube/Instagram opinions sorted by topic, with ads, sponsored, affiliate and likely-AI posts labeled and links to original posts.",
+      "why_now": "Shop Honestly won #1 Product of the Day on 22 Dec 2026 with 347 points and 102 comments (nowfound: 347 votes, top 1% of 38,382 monthly launches; hunted.space: 322 upvotes/100 comments). The maker cites 42% of shoppers worrying that reviews are fake or AI-generated; earlier Honestly launches won Product of the Day on 18 Jun and 23 Mar 2026.",
+      "monetization": "Free consumer Chrome extension; B2B product-analytics platform is the paid layer; consumer revenue null (~118 Chrome Web Store active users in earlier check).",
+      "evidence": [
+        "https://www.producthunt.com/products/honestly",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/22",
+        "https://chatgate.ai/post/shop-honestly",
+        "https://nowfound.app/launch/shop-honestly",
+        "https://www.producthunt.com/products/honestly/awards",
+        "https://hunted.space/product-hunt-launch-history/2026/December",
+        "https://aitoolly.com/producthunt-daily/2026-12-22"
+      ],
+      "how_searched": [
+        "Product Hunt product, daily board & awards",
+        "launch tracker",
+        "extension review",
+        "marketplace profile"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-25T17:55:38.928131+00:00"
     },
     {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
@@ -2409,6 +2517,25 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-24T23:02:29.895752+00:00"
+    },
+    {
+      "name": "Seamless Pattern & Themed Coloring-Page Bundle Studio",
+      "field": "Etsy digital art / printables",
+      "summary": "Turn a theme and palette into coordinated seamless repeat tiles and line-art coloring pages with print-ready sizing, mockups and bundle ZIP export.",
+      "why_now": "Optimsy's 25 Dec 2026 momentum radar (Dec 19-25 vs Nov 21-27): 'mushroom seamless pattern' +83% / 5,239 listings / 26% new in top 100, 'mindfulness coloring book' +77% / 30,595 / 47%, 'dragon coloring pages' +29% / 8,324 / 57%. Listimize (11 Dec) ranks Patterns & Blueprints #1 with 600 new reviews/7d, 92 per 100 listings and a $6 median price.",
+      "monetization": "Median $4.50 for seamless patterns and $2.99 for coloring pages; Etsy bundles $3-$12 per pack; 'digital download' has 11,059,011 listings at a $4 median.",
+      "evidence": [
+        "https://www.optimsy.com/en/etsy-trends",
+        "https://listimize.io/en/best-selling-digital-products-on-etsy",
+        "https://www.optimsy.com/en/blog/digital-products-to-sell"
+      ],
+      "how_searched": [
+        "Etsy momentum radar",
+        "Etsy digital-product tracker",
+        "Etsy live-search benchmark"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-25T17:55:40.369343+00:00"
     },
     {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
@@ -4794,6 +4921,26 @@
       "found_at": "2026-12-25T10:52:08.298242+00:00"
     },
     {
+      "name": "Private Friends-Only Photo Scrapbook (Web)",
+      "field": "Social / private photo sharing",
+      "summary": "Invite-gated web scrapbook for a small friend group to share private photos, build shared albums and care for a virtual pet together, with no public feed.",
+      "why_now": "AppInsider shows frenzy ranked #2 in US All Apps Free on 25 Dec 2026, 4.8 stars (35k ratings), released 12 Dec 2025, first seen 27 Sep 2026, passed 100k downloads/day and hit #1 on 8 Dec, with downloads up 2.6x on 6 Dec and ratings pace +108% on 11 Dec; ASO World estimated ~1.07M US iPhone downloads in the first half of Dec.",
+      "monetization": "Direct revenue null, no IAP/subscriptions recorded (MWM); StoreRanks estimates ~640K downloads/mo; virality-first acquisition.",
+      "evidence": [
+        "https://appinsider.io/app/frenzy-friends-only-6753807741",
+        "https://asoworld.com/en/blog/frenzy-friends-only-app-store-growth-aso-case-study/",
+        "https://rankrapp.com/charts/us/iphone-top-free/"
+      ],
+      "how_searched": [
+        "App Store charts",
+        "app intelligence",
+        "ASO case study",
+        "app-trends analysis"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-25T17:55:44.897996+00:00"
+    },
+    {
       "name": "Free form builder with AI form drafting",
       "field": "No-code / productivity SaaS",
       "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
@@ -5830,6 +5977,25 @@
       "found_at": "2026-12-06T17:13:17.273092+00:00"
     },
     {
+      "name": "Messy-Notes to Visual Plan Tree",
+      "field": "Planning / productivity",
+      "summary": "Paste scattered notes, a voice transcript or an AI chat answer and get an editable goal-to-branch-to-next-step tree with tree/list/board views and a shareable link.",
+      "why_now": "LayerPx is badge-verified as #1 Product of the Day 2026 (and Layer was #1 in 2024) with 'Paste the mess. Get a plan.'; AI Best Search, last updated 23 Dec 2026, lists tree/list/board views, ChatGPT integration and a flat team plan. Its Dec 17 PH launch drew roughly 701 upvotes and 259 comments (#2 for the month).",
+      "monetization": "Individual plans free; Office team flat $29/mo; SuccessCopycat estimates $24,500/mo and 1,240 customers.",
+      "evidence": [
+        "https://layerpx.com/",
+        "https://ai-best-search.com/en/products/layerpx"
+      ],
+      "how_searched": [
+        "Product Hunt launch aggregator",
+        "AI tool directory",
+        "vendor homepage",
+        "revenue estimator"
+      ],
+      "score": 54.7,
+      "found_at": "2026-12-25T17:55:31.243744+00:00"
+    },
+    {
       "name": "HSA/FSA benefit-eligibility shopping assistant (browser + web)",
       "field": "Consumer fintech / health benefits",
       "summary": "A web tool/browser companion that detects HSA/FSA-eligible products while people shop online, explains eligibility, and helps generate/save documentation for benefit spending.",
@@ -5919,148 +6085,6 @@
       ],
       "score": 50.0,
       "found_at": "2026-12-20T13:28:04.694601+00:00"
-    },
-    {
-      "name": "Browser teleprompter for webcam recordings",
-      "field": "Creator tools / video productivity",
-      "summary": "A free web teleprompter that scrolls scripts near the webcam, supports speed/font controls, and works in-browser for demos, webinars, and short videos without installing a Mac app.",
-      "why_now": "Upgaze was highlighted as Product Hunt #1 on 2026-12-02 by AI Founder Radar, showing fresh interest in teleprompters that improve eye contact for recordings. A web version lowers install friction and works across OSes.",
-      "monetization": "Freemium (script length, branding, mirror mode, remote control, team scripts) or $5-$15/mo pro plan. Public revenue: null.",
-      "evidence": [
-        "https://radar.aibuildon.com/en/daily/2026-12-02",
-        "https://hunted.space/top-products/latest"
-      ],
-      "how_searched": [
-        "Product Hunt daily/top signal roundups",
-        "product category browsing (Productivity/Creator tools)",
-        "web-rebuild feasibility check"
-      ],
-      "score": 49.3,
-      "found_at": "2026-12-06T17:13:17.506867+00:00"
-    },
-    {
-      "name": "Free PC game giveaway tracker (Epic/Steam/GOG/Prime)",
-      "field": "Gaming deals / consumer utilities",
-      "summary": "A free web app that aggregates currently-free and limited-time game giveaways across stores (Epic, Steam, GOG, Prime) with alerts and a clean claim list.",
-      "why_now": "ExtensionDownloader trending (comparison Dec 13–20, 2026) shows 'Free Game Claimer: Epic, Steam, GOG, Prime' at 60,000 users, +50,000 in 7 days (+500%), +55,000 in 30 days (+1,100%), 2,215 ratings (4.95); Chrome-Stats also lists it #1 trending this week (+500%, +50K users).",
-      "monetization": "Affiliate links, ads, or optional premium alerts/newsletter (current example extension revenue unknown; revenue number null).",
-      "evidence": [
-        "https://extensiondownloader.com/trending",
-        "https://chrome-stats.com/chrome"
-      ],
-      "how_searched": [
-        "Chrome extension trending/growth dashboards",
-        "Cross-checked same extension on two independent trackers",
-        "Assessed rebuildability as an original web tracker"
-      ],
-      "score": 49.3,
-      "found_at": "2026-12-21T08:59:17.996681+00:00"
-    },
-    {
-      "name": "Bazzly",
-      "field": "Reddit marketing SaaS",
-      "summary": "A SaaS for finding customers from Reddit, priced at $199/month. TrustMRR shows $38,294 MRR, 193 active subscriptions, $53,832 collected in the last 30 days, and $147,952 all-time revenue.",
-      "why_now": "Indie Hackers reports November revenue of about $56k versus $29k in October. Reddit remains a cheap acquisition channel, and Bazzly has grown quickly since launching in June 2025.",
-      "monetization": "Free Reddit thread and lead search, then paid monitoring, alerts, team seats, and agency plans.",
-      "evidence": [
-        "https://trustmrr.com/startup/bazzly",
-        "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK"
-      ],
-      "how_searched": [
-        "TrustMRR verified revenue database",
-        "Indie Hackers Money Sheet",
-        "TrustMRR recently added and high-growth startups"
-      ],
-      "score": 48.7,
-      "found_at": "2026-12-06T07:40:42.016510+00:00"
-    },
-    {
-      "name": "Chat-agent-native image/design generator plugin (CreativeClaw-style)",
-      "field": "AI design tools / agent plugins",
-      "summary": "A lightweight AI image/design generation product that lives inside chat/agent environments (ChatGPT, Claude, Codex, Grok) so users can generate assets without leaving their workflow.",
-      "why_now": "Agent-native distribution is monetizing now. WhyItEarns (2026-12-09, TrustMRR-sourced verified revenue) lists CreativeClaw at $13,540/mo with 244 paying subs and ~3-week rebuild estimate. Realo Radar (2026-12-09) lists CreativeClaw at $13.6k/mo (solo founder), showing meaningful paid demand despite -6% recent growth.",
-      "monetization": "Subscription/paid usage. Revenue evidence: $13,540/mo, 244 paying subs (WhyItEarns/TrustMRR snapshot 2026-12-09); $13.6k/mo on Realo Radar (2026-12-09).",
-      "evidence": [
-        "https://whyitearns.com/answers/ai-developer-tools-revenue",
-        "https://tryrealo.com/indie-hacker-mrr-list"
-      ],
-      "how_searched": [
-        "verified-revenue AI developer tools list",
-        "solo-founder MRR leaderboard cross-check"
-      ],
-      "score": 48.0,
-      "found_at": "2026-12-09T21:03:05.962934+00:00"
-    },
-    {
-      "name": "AI dropshipping product & ad-spy research dashboard",
-      "field": "E-commerce SaaS / dropshipping",
-      "summary": "A web dashboard that surfaces trending/winning products and pairs them with ad/store signals (TikTok/Facebook/shop data), margins, and supplier links so sellers can validate what to sell.",
-      "why_now": "Sell The Trend (live product site) sells this as an AI dropshipping platform with plans priced $49.97/month, $99.97/month, $299.97/month (14-day trial) and claims 40,000+ merchants; ShopDigest's Dec 2026 trending Shopify-apps page shows active demand in the same 'trending products finder/dropshipping' niche (e.g., Sell The Trend AI Dropshipping 4.6★, 61 ratings; multiple competing trending-product apps).",
-      "monetization": "Subscription SaaS tiers ($49.97/$99.97/$299.97 per month per Sell The Trend pricing observed; broader market uses free+paid tiers).",
-      "evidence": [
-        "https://www.sellthetrend.com",
-        "https://www.shopdigest.com/shopify/apps/keywords/trending"
-      ],
-      "how_searched": [
-        "Shopify app trending/market-share analytics",
-        "Opened top competitor product site for pricing/positioning",
-        "Checked adjacent verified SaaS revenue lists for ecom tooling demand"
-      ],
-      "score": 48.0,
-      "found_at": "2026-12-21T08:59:18.570565+00:00"
-    },
-    {
-      "name": "Local-business decision-maker email finder from company websites (ListMiner)",
-      "field": "B2B lead generation / sales prospecting SaaS",
-      "summary": "A web tool that turns a company website into verified decision-maker contacts (names, roles, work emails, LinkedIn) and also sells prebuilt US industry contact lists for outbound campaigns.",
-      "why_now": "Fast recent revenue ramp in a boring but paid SMB outbound niche. Webhunter’s case study (as of Dec 2026, citing TrustMRR Stripe-verified sync 2026-12-08) reports $13,291 last 30 days, $4,491 last 7 days, $1,000 MRR, founded 2026-11-01. The same-day Webhunter launches roundup independently lists ListMiner at $13,291 last 30 days (synced 2026-12-07/08).",
-      "monetization": "Pay-per-verified-result ($0.01 generic inbox / $0.02 named decision-maker, per site) plus one-time industry lists ($999 each); TrustMRR also shows $1,000 MRR. Verified revenue: $13,291 last 30 days (Webhunter/TrustMRR).",
-      "evidence": [
-        "https://webhunter.io/en/stories/listminer",
-        "https://webhunter.io/en/blog/daily-launches-2026-12-08"
-      ],
-      "how_searched": [
-        "daily verified-revenue launches feed (Webhunter)",
-        "deep-dive founder/revenue case study on same product"
-      ],
-      "score": 47.3,
-      "found_at": "2026-12-09T21:03:07.472754+00:00"
-    },
-    {
-      "name": "Follow-Graph Early Signal Radar",
-      "field": "Startup intelligence and sales research",
-      "summary": "A free dashboard that watches public follow-graph changes across curated startup, investor and accelerator accounts and flags companies likely to raise or launch soon.",
-      "why_now": "Frontrun reached $12,295 MRR, $11,716 in the last 30 days and $48,361 all-time as of Nov 27 2026; revenue rose from $643 in Feb 2026 to $8,056 in Oct and $11,104 in Nov, while Mixergy reported more than $10,000 MRR within about nine months.",
-      "monetization": "Free watchlist, paid Pro and Max subscriptions, CSV exports, alerts, API access and outreach enrichment add-ons.",
-      "evidence": [
-        "https://mixergy.com/interviews/claude-built-him-a-business-grok-bot-runs-it/",
-        "https://shippedandpaid.com/cases/frontrun-startup-discovery-12-3k-mrr-claude-code/"
-      ],
-      "how_searched": [
-        "Mixergy Claude built him a business Grok bot runs it Frontrun",
-        "site:shippedandpaid.com verified Frontrun startup discovery MRR",
-        "public X follow graph early funding signal tool 2026"
-      ],
-      "score": 47.3,
-      "found_at": "2026-12-20T13:28:05.676244+00:00"
-    },
-    {
-      "name": "Reaction-clip library + AI composite for app-founder TikToks",
-      "field": "UGC content supply",
-      "summary": "Membership library (or AI generator) of 'person reacting to a phone screen' clips that founders drop behind their app demo to fake organic UGC — solving the $900/mo-per-creator cost.",
-      "why_now": "VolumeReel sold $46,364 in 14 days (402 buyers, $49 rising lifetime deal, one X post) after launch Dec 1 2026; a separate reaction-clip site hit ~$10.4K in 7 hours on Marc Lou's hackathon board — two independent products showing the same spike in Dec 2026.",
-      "monetization": "Lifetime deals $29–49 with rising price (VolumeReel $46,364 by Dec 15, 100% profit claimed) or subscription clip packs. Null for longer-run revenue.",
-      "evidence": [
-        "https://100first.cc/reads/volumereel",
-        "https://radar.aibuildon.com/en/signal/ernesto-lopez-s-ai-reaction-clips-site-hit-10-sig-6331854d9d51"
-      ],
-      "how_searched": [
-        "X launch-post revenue writeups",
-        "hackathon verified-revenue boards",
-        "indie revenue briefings"
-      ],
-      "score": 46.7,
-      "found_at": "2026-12-16T12:36:54.878942+00:00"
     }
   ]
 }
