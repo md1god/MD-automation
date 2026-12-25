@@ -1502,6 +1502,25 @@
       "found_at": "2026-12-24T23:02:25.810092+00:00"
     },
     {
+      "name": "Long-video → vertical shorts auto-clipper studio (AutoClip model)",
+      "field": "AI video / creator tools",
+      "summary": "Paste a YouTube/Twitch link or upload long video; AI finds moments, reframes to 9:16, captions, and schedules posts to TikTok/Reels/Shorts. Free tier then $19.99–$79.99/mo credits plans.",
+      "why_now": "Verified MRR roughly tripled in a month: $11.3K (Nov 13) → $31.3K (Dec 16-17), +118% in 30 days, subscriptions 360→890, 30-day visitors 14K→109K after a late-November spike; clipper/'get paid per clip' economy is expanding.",
+      "monetization": "Subscription + credits: $19.99/$39.99/$79.99 per month; TrustMRR-verified $31.3K MRR, 890 subs, $16.3K cash last 30 days, $74K all-time (Dec 2026).",
+      "evidence": [
+        "https://trustmrr.com/startup/autoclip",
+        "https://theaireceipts.com/case-studies/autoclip/",
+        "https://shippedandpaid.dev/products/autoclip"
+      ],
+      "how_searched": [
+        "open-startup/revenue aggregator (TrustMRR reads)",
+        "verified-revenue newsletters (The AI Receipts, Shipped&Paid)",
+        "search engine for MRR teardowns"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-25T10:51:47.462895+00:00"
+    },
+    {
       "name": "Agent Eval & Replay Workbench",
       "field": "AI developer tools",
       "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
@@ -3133,6 +3152,25 @@
       "found_at": "2026-12-24T23:02:31.990463+00:00"
     },
     {
+      "name": "2027 printable planner & journal PDF builder (free web)",
+      "field": "Digital products / New-Year planning",
+      "summary": "Browser tool where users build a dated 2027 planner/journal (daily/weekly/monthly, hyperlinked pages, trackers) and export printable A4/A5/Letter PDFs — the digital-download format Etsy shoppers buy now.",
+      "why_now": "Peak season: dated planners sell mostly Nov–Jan; the #1 Etsy digital listing right now is a 2027 journal bundle (161 sales/week, $83.5K listed revenue), and Whop's 'digital templates and planners' category grew +138.6% to $1.8M in 30 days to Dec 1.",
+      "monetization": "Free builder with paid pro exports/theme packs; category benchmarks: Etsy top 2027 bundle $83,498 listed revenue, Whop templates/planners $1.8M/30d across 649 businesses (median $39.8).",
+      "evidence": [
+        "https://ehunt.ai/etsy-competitor-research/best-etsy-digital-planner",
+        "https://app.podkon.com/bestsellers/planner_templates",
+        "https://digitalsellerguide.com/whop-industry-data/"
+      ],
+      "how_searched": [
+        "marketplace best-seller trackers (EtsyHunt, Podkon)",
+        "Whop public revenue dashboard analysis",
+        "search engine for seasonal digital-product guides"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-25T10:51:48.742716+00:00"
+    },
+    {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
       "field": "Consumer content / social sharing",
       "summary": "Free web tool that turns public data (GitHub, music, travel photos, reading, gaming) into a shareable wrapped story and card set. Rebuild as an original free multi-source year-in-review generator.",
@@ -3400,6 +3438,25 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-24T23:02:34.711785+00:00"
+    },
+    {
+      "name": "Emoji-only random stranger chat with share cards",
+      "field": "Social / viral web games",
+      "summary": "No-text 1-on-1 random chat web app: only emoji can be sent (letters/numbers banned), no signup/logs, conversations export as 9:16 share cards for social media.",
+      "why_now": "emoji2emoji launched Dec 10, 2026 and hit ~1.77M users, 11.26M matched chats, 5.19M PV in 3 days, 60.9% traffic from 202 countries, with copycat services already appearing within days.",
+      "monetization": "Original is free/ad-free (revenue null; founder solicits server-cost support). Pattern monetizes via sponsor slots, share-card watermark/upsell, or ads at scale — null for now.",
+      "evidence": [
+        "https://caen.co.jp/en/news/emoji2emoji-release",
+        "https://www.startup1000.com/news/emoji-only-chat-app-emoji2emoji-draws-1-77m-users-in-its-first-three-days",
+        "https://kai-you.net/article/97425"
+      ],
+      "how_searched": [
+        "company press release with usage stats",
+        "news aggregation of viral launches",
+        "Japanese tech press coverage"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-25T10:51:50.143292+00:00"
     },
     {
       "name": "HabitKit",
@@ -4374,6 +4431,25 @@
       "found_at": "2026-12-24T03:28:07.764287+00:00"
     },
     {
+      "name": "AI-agent sandbox & permission policy editor",
+      "field": "Developer tools / AI agents",
+      "summary": "Visual editor for file/command allowlists and stop-and-approve steps that wrap Claude Code, Codex and open agents: pick what agents may read, modify and run, with an approval queue.",
+      "why_now": "Top unmet need in a 4,400-post HN scan (Aug–Nov 2026): 11 distinct people asked for agent sandboxing/permission controls — the #1 ranked need; Rook (agent assurance testing) then took #2 on Product Hunt Dec 3 with 431 upvotes.",
+      "monetization": "Open-source core + hosted policy dashboard/team plans (null — no public revenue for this exact category yet; adjacent agent-testing tools are raising PH votes fast).",
+      "evidence": [
+        "https://hn-idea-radar.pages.dev/",
+        "https://dev.to/hnidearadar/i-had-ai-read-4400-hacker-news-posts-these-are-the-10-tools-people-most-want-built-15h4",
+        "https://www.producthunt.com/leaderboard/daily/2026/12/3"
+      ],
+      "how_searched": [
+        "HN 'I'd pay for / someone should build' crawler",
+        "Product Hunt daily leaderboards",
+        "Indie Hackers / DEV reposts of HN demand study"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-25T10:52:05.700701+00:00"
+    },
+    {
       "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
       "field": "Utilities / document tools",
       "summary": "85+ in-browser converters (PDF to Excel/DOCX, Markdown to PDF, image cleanup) that process files locally with no account and no server upload.",
@@ -4680,6 +4756,44 @@
       "found_at": "2026-12-24T23:02:37.422717+00:00"
     },
     {
+      "name": "Friends-only mini-game hangout web app (Frenzy model)",
+      "field": "Social apps / party games",
+      "summary": "Invite-only space for close friends — shared photo scrapbooks, quizzes, hangman and solo/multiplayer 'packs', no followers, no algorithm, no strangers; rebuilt as a free web hangout with shareable game nights.",
+      "why_now": "Frenzy hit #1 US App Store free chart Dec 8, 2026 (from outside top-25 a week earlier): ~1.2M downloads, DAU 20K→300K in weeks, +12% day-over-day, ~1.07M US downloads in first half of December, $0 marketing via forced invite chains.",
+      "monetization": "Original: no ads, revenue null. Web rebuild could freemium cosmetics/extra packs; comparable AI party game Imposter AI proves $20.6K MRR in the same social-games niche.",
+      "evidence": [
+        "https://www.businessinsider.com/meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends-2026-12",
+        "https://forbesmiddleeast.com/innovation/technology/social-media-platform-frenzy-which-promises-no-ads-or-algorithm-tops-app-store",
+        "https://asoworld.com/en/blog/frenzy-friends-only-app-store-growth-aso-case-study/"
+      ],
+      "how_searched": [
+        "app-store chart news coverage",
+        "Sensor Tower-derived ASO case study",
+        "business press on viral apps"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-25T10:52:06.593523+00:00"
+    },
+    {
+      "name": "Personal food-recall & contamination alert watcher",
+      "field": "Consumer safety / alerts",
+      "summary": "Watchlist-based recall notifier: follow brands/pantry items, get alerted when FDA/USDA issue recalls (allergen, metal, lead), with UPC/lot matching and plain-language 'throw it out' guidance.",
+      "why_now": "'walmart food product recalls' rose +1,300% WoW (week of Dec 19) and 'bread recall aluminum contamination' hit 200K+ searches as Flowers Foods recalled 36 products (Dave's Killer Bread, Nature's Own, Great Value) in 12 states; 13 new recall notices in the last 7 days alone.",
+      "monetization": "Free core + premium watchlists/push alerts or brand-side monitoring; category proof: B2B FDA-alert service Heedful tracks 766 actions/180 days, multiple active consumer trackers — direct consumer monetization mostly null so far.",
+      "evidence": [
+        "https://newsinshop.com/tools/trends/",
+        "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333",
+        "https://food-recall.ai/"
+      ],
+      "how_searched": [
+        "Google Trends weekly rising-search tables",
+        "news coverage of live recalls",
+        "existing recall-feed product sites"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-25T10:52:08.298242+00:00"
+    },
+    {
       "name": "Free form builder with AI form drafting",
       "field": "No-code / productivity SaaS",
       "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
@@ -4839,6 +4953,44 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-24T23:02:38.442933+00:00"
+    },
+    {
+      "name": "2027 tax-deadline & standard-deduction planner (US)",
+      "field": "Personal finance / seasonal utility",
+      "summary": "Year-end tax utility: plain-language explainer of 2027 standard-deduction changes, Dec-31 move checklist (contributions, bunching, withholding), document gather-list and refund estimator — free until you 'finalize'.",
+      "why_now": "'standard deduction changes 2027' is actively trending at 50K+ searches on Dec 25, 2026; deadline-concentrated tax tools are the fastest money this week — TAXX added +$47,889 in 30-day revenue in one week to $316,010 ahead of its Dec 31 filing deadline (and $620,710 last December).",
+      "monetization": "Free-until-finalize conversion like TAXX (fill everything, pay to lock/export); TAXX category proof: $316K/30d peak month, Jan falls to $22.6K — seasonal but large. Exact US-tool revenue null.",
+      "evidence": [
+        "https://trends.google.com/trending",
+        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "https://opcreport.cn/opc-report-2026-12-19-1205/"
+      ],
+      "how_searched": [
+        "Google Trends live trending board",
+        "Indie Hackers weekly Stripe-revenue reports",
+        "verified-revenue weekly OPC report"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-25T10:52:09.818993+00:00"
+    },
+    {
+      "name": "15-day breathwork & anxiety-retrain web program",
+      "field": "Health & wellness / digital therapeutics-lite",
+      "summary": "Free web program of daily short lessons + guided breath/somatic/NSDR audio practices (15-day challenge) that retrain nervous-system patterns behind anxiety, with sleep soundscapes.",
+      "why_now": "Stateshift's RevenueCat-verified revenue stepped up from ~$1K/mo (Feb–Jul 2026) to $14–16K/30d after its rebuild, growth driven by TikTok creator partnerships around anxiety symptoms — the root-cause anxiety niche is converting right now.",
+      "monetization": "Freemium subscription (quarterly $24.99–34.99, yearly $49.99–69.99): $14,726 last 30 days, 1,118 subs, $129,683 all-time (TrustMRR/RevenueCat, Dec 7); later reads $16–18K/30d.",
+      "evidence": [
+        "https://trustmrr.com/startup/stateshift-mobile",
+        "https://shippedandpaid.com/cases/stateshift-anxiety-app-14-7k-month-claude-code-codex/",
+        "https://oddig.com/reports/stateshift-revenue-teardown"
+      ],
+      "how_searched": [
+        "payment-verified revenue pages (TrustMRR)",
+        "case-study databases (Shipped & Paid, ODDIG)",
+        "search for AI-built health app teardowns"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-25T10:52:10.989884+00:00"
     },
     {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
@@ -5205,6 +5357,25 @@
       ],
       "score": 59.0,
       "found_at": "2026-12-23T17:37:38.483712+00:00"
+    },
+    {
+      "name": "Bring-your-own-model code review workbench",
+      "field": "Developer tools",
+      "summary": "Paste a PR diff or repo link and get AI review using the user's own Claude/Codex/subscription keys (no per-seat AI markup): intent-grouped diffs, plain-language explanations, untested-behavior flags.",
+      "why_now": "OpenQodex ('open source AI code review with your own AI subscription') took a top-5 Product Hunt spot Dec 18 with 288 upvotes/102 comments, while an HN request on Dec 22 explicitly asked for 'a code review tool compatible with Claude or Codex APIs' — plus HN's standing '#8 need' is reviewing AI-generated code (8 askers).",
+      "monetization": "Self-hosted free + hosted plans/team features (null — no public revenue yet; adjacent vibe-code tools and PH launches show willingness to pay).",
+      "evidence": [
+        "https://hunted.space/product-hunt-launch-history/2026/December",
+        "https://hn-idea-radar.pages.dev/",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12"
+      ],
+      "how_searched": [
+        "Product Hunt daily launch history",
+        "HN idea radar 'is there a tool that' feed",
+        "HN demand-study rankings"
+      ],
+      "score": 59.0,
+      "found_at": "2026-12-25T10:52:11.390409+00:00"
     },
     {
       "name": "B2B ad attribution and revenue dashboard for small SaaS",
@@ -5622,6 +5793,25 @@
       "found_at": "2026-12-19T14:25:33.648300+00:00"
     },
     {
+      "name": "Messy-notes → plan-tree visual workbench (LayerPx model)",
+      "field": "Productivity / planning",
+      "summary": "Paste a brain-dump, voice note or long ChatGPT answer and get an editable tree of goals/branches/tasks — switchable tree/list/board views, focus-one-branch mode, shareable link with live cursors.",
+      "why_now": "LayerPx was #2 of all December 2026 Product Hunt launches (686 upvotes, #1 Product of the Day Dec 17 with 535 points) — plan-from-ChatGPT-answer is the month's biggest non-agent productivity theme; free-forever tier already live.",
+      "monetization": "Free forever plan + paid team/MCP features (revenue null — no public MRR yet; PH points and comments indicate strong top-of-funnel).",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://layerpx.com/",
+        "https://www.launchpact.io/product-hunt-launches/december-2026"
+      ],
+      "how_searched": [
+        "Product Hunt monthly leaderboard",
+        "launch tracker aggregators (LaunchPact, HuntMonitor)",
+        "product site review roundups"
+      ],
+      "score": 55.0,
+      "found_at": "2026-12-25T10:52:12.732527+00:00"
+    },
+    {
       "name": "Influencer campaign matchmaker from a product URL",
       "field": "Creator marketing / SMB marketing",
       "summary": "A web app where a brand pastes a product link and gets a shortlist of matching creators, outreach drafts, and campaign tracking. The rebuild should focus on transparent matching and manual-send outreach, not spam automation.",
@@ -5871,181 +6061,6 @@
       ],
       "score": 46.7,
       "found_at": "2026-12-16T12:36:54.878942+00:00"
-    },
-    {
-      "name": "NotFair",
-      "field": "Ad-tech / B2B marketing automation",
-      "summary": "AI agent that connects to a business's Google Ads account, finds wasted spend, recommends bid/keyword changes and executes them only after approval; it now also claims Meta, X, LinkedIn, Reddit and TikTok ad management. Rebuild as a free web 'wasted ad spend audit' that accepts a Google Ads CSV and outputs an action plan, with a paid monitoring/apply tier for agencies and SMBs.",
-      "why_now": "TrustMRR (synced Dec 19, 2026) shows $14,593 MRR from 122 active subscriptions, $89,717 all-time and $13,969 collected in the last 30 days; The AI Receipts labelled it Rising (+42.2% calendar-month totals) on Dec 17. Growth was fast after an April 2026 founding (May 2026 $5,300 in its first full month, August $15,100 best month). Caveats: the founder listed it for sale on Oct 20, 2026 with a $1.5M asking price, and the 2,700+ connected ad accounts, $500M connected budget and ~95% margin are seller claims, not verified.",
-      "monetization": "Proven: free plan as lead magnet, Growth plan ~$79/month billed annually (TrustMRR). Rebuild plan: free no-login audit from a CSV upload (or read-only OAuth) that quantifies wasted spend and produces negative-keyword/bid changes; paid $49-99/month for scheduled re-audits, one-click approval/execution, agency multi-account dashboard and PDF client reports. Start with CSV import to avoid Google API review friction; add OAuth later.",
-      "evidence": [
-        "https://trustmrr.com/startup/notfair",
-        "https://theaireceipts.com/case-studies/notfair/"
-      ],
-      "how_searched": "Scanned The AI Receipts case-study and leaderboard pages for rising AI SaaS, then verified current MRR, subscriptions and pricing on TrustMRR.",
-      "score": 46.0,
-      "found_at": "2026-12-19T18:43:43.914233+00:00"
-    },
-    {
-      "name": "Privacy-first link shortener with safety checks",
-      "field": "Marketing utilities / web tools",
-      "summary": "A link shortener that adds destination safety checks, private click stats, QR codes, and link expiry/backups. The free web version can target creators and small businesses needing trustworthy short links.",
-      "why_now": "slsh.it appeared as Product Hunt Top #4 on 2026-12-02 in AI Founder Radar's launch scan, suggesting current interest in a safer/privacy-focused alternative in a crowded but still-used category.",
-      "monetization": "Freemium SaaS (custom domains, branded links, analytics, team workspaces, API). Public revenue: null.",
-      "evidence": [
-        "https://radar.aibuildon.com/en/daily/2026-12-02",
-        "https://www.producthunt.com/leaderboard/monthly/2026/12"
-      ],
-      "how_searched": [
-        "Product Hunt launch signals",
-        "daily indie launch radar",
-        "comparison against existing utility categories"
-      ],
-      "score": 45.3,
-      "found_at": "2026-12-06T17:13:17.619076+00:00"
-    },
-    {
-      "name": "Hyperlocal clearance & penny-deal finder (PennyLoot model)",
-      "field": "Retail deals / shopping utility",
-      "summary": "ZIP-based tool that scans nearby big-box stores for penny items, hidden prices and clearance markdowns, showing store-level price history, 'still there/gone' signals and drop alerts.",
-      "why_now": "Founded October 2026 and already ~$4.9K payment-verified MRR (Whop), with ~352% MRR growth in 30 days, ~14K deal hunters and an 80% margin at $39.99/mo. Holiday deal-hunting is peak season, and the core workflow is exactly the kind of simple browser tool that can be rebuilt cheaply.",
-      "monetization": "Free preview/account; $39.99/mo membership for full deal access, price history and alerts; ~$4.9K MRR and 244 active subscriptions.",
-      "evidence": [
-        "https://trustmrr.com/startup/pennyloot",
-        "https://webhunter.io/en/stories/pennyloot"
-      ],
-      "how_searched": [
-        "Payment-verified revenue trackers",
-        "Founder-story/revenue teardown site",
-        "Growth chart tracker",
-        "Independent-tool/ToS review in coverage"
-      ],
-      "score": 45.3,
-      "found_at": "2026-12-13T03:00:04.236124+00:00"
-    },
-    {
-      "name": "AI gift finder by recipient + budget (free web)",
-      "field": "E-commerce / shopping",
-      "summary": "Answer a few prompts about the recipient (age, interests, budget) and get a ranked, shoppable gift shortlist with affiliate links — not a wishlist registry.",
-      "why_now": "AI is now the front door for holiday gifts: Salesforce projects $75.8B in AI-driven Cyber Week spend and ~20% start shopping with AI, Perfect Corp finds ~70% expect to start gift discovery with AI, and Joybuy logged 1.3M AI shopping queries with volumes nearly doubling month over month.",
-      "monetization": "Affiliate revenue (Amazon/Etsy) plus ads; comparables Giftster estimated $80k–$200k MRR and Elfster $60k–$180k MRR (seasonal, affiliate-led).",
-      "evidence": [
-        "https://www.salesforce.com/news/stories/ai-first-holiday/",
-        "https://about.joybuy.com/the-rise-of-the-ai-personal-shopper-what-1-3-million-queries-reveal-about-how-consumers-shop-ahead-of-christmas/"
-      ],
-      "how_searched": [
-        "vendor consumer surveys (Salesforce, Perfect Corp, Qlik)",
-        "retailer query data (Joybuy)",
-        "marketplace/gift-app estimates",
-        "news (CNBC, eMarketer)"
-      ],
-      "score": 45.3,
-      "found_at": "2026-12-16T21:54:04.007743+00:00"
-    },
-    {
-      "name": "Viral Pattern Replay for X",
-      "field": "Social growth and content analytics",
-      "summary": "A free web and browser tool that shows which posts in a niche went viral, explains likely pattern factors, and helps draft and schedule original follow-up posts.",
-      "why_now": "SuperX reached $22,281 MRR and 523 active subscriptions; the founder reported about $13K per month four months after a July 2025 launch, Indie Hackers showed $18.5K per month in Nov 2026, and one public launch post produced 32K views and 26 signups.",
-      "monetization": "Free niche trend previews, monthly subscriptions, browser-extension-only plans, team workspaces and scheduled-post exports.",
-      "evidence": [
-        "https://shippedandpaid.com/cases/superx-x-growth-tool-22k-mrr-claude-code/",
-        "https://www.indiehackers.com/product/superx"
-      ],
-      "how_searched": [
-        "site:shippedandpaid.com verified SuperX X growth tool MRR",
-        "Indie Hackers product SuperX revenue monthly subscriptions",
-        "Chrome extension analyze viral X posts and schedule replies 2026"
-      ],
-      "score": 45.3,
-      "found_at": "2026-12-20T13:28:05.899812+00:00"
-    },
-    {
-      "name": "E-commerce sourcing/order assistant for AliExpress-to-store workflows",
-      "field": "E-commerce operations / dropshipping",
-      "summary": "A lightweight web tool that helps sellers evaluate AliExpress products, estimate margins, and prepare/store product/order data for their shop workflow.",
-      "why_now": "ExtensionDownloader trending (Dec 13–20, 2026 window) shows 'AliLinker - E-Commerce Sourcing & Order Assistant' at 10,000 users, +8,000 in 7 days (+400%), +9,974 in 30 days (+38,361.54% from a tiny base), 30 ratings (4.53); ShopDigest Dec 2026 trending apps also shows sustained merchant demand for sourcing/trending-product tools (96 trending apps tracked, category actively used).",
-      "monetization": "Freemium extension/web SaaS or affiliate/referral on sourced orders (revenue number null; competitor pricing in category ranges from free to ~$99+/mo on ShopDigest).",
-      "evidence": [
-        "https://extensiondownloader.com/trending",
-        "https://www.shopdigest.com/shopify/apps/keywords/trending"
-      ],
-      "how_searched": [
-        "Chrome extension 7-day/30-day growth leaderboard",
-        "Cross-checked demand against Shopify trending-app market data",
-        "Selected rebuildable web workflow angle (sourcing + margin check)"
-      ],
-      "score": 45.3,
-      "found_at": "2026-12-21T08:59:18.906257+00:00"
-    },
-    {
-      "name": "Seasonal AI personalized Santa video generator (Nordpolgruß-style)",
-      "field": "AI video gifts / seasonal consumer web apps",
-      "summary": "A one-off purchase web app where parents enter a child’s details and receive an AI-generated personalized Santa video by email within minutes, with optional add-ons (song, photo-in-book).",
-      "why_now": "Immediate seasonal demand spike (early Dec 2026). Webhunter case study (TrustMRR Stripe-verified, synced 2026-12-08) shows $8,131 last 30 days, $6,224 last 7 days, $12,493 all-time, founded 2026-11-17, 1-person team. Webhunter’s 2026-12-08 daily launches page also highlights it as the fastest-moving seasonal product ($6,224 last 7 days).",
-      "monetization": "One-time purchases: €19.90 base video plus add-ons (e.g., €19.90 song, €4.90 photo in book, €6.99 sibling add-on per terms cited by Webhunter). No subscription MRR (0).",
-      "evidence": [
-        "https://webhunter.io/en/stories/nordpolgruss",
-        "https://webhunter.io/en/blog/daily-launches-2026-12-08"
-      ],
-      "how_searched": [
-        "daily verified-revenue launches feed (Webhunter)",
-        "founder/revenue case study review for pricing and build stack"
-      ],
-      "score": 44.0,
-      "found_at": "2026-12-09T21:03:08.984290+00:00"
-    },
-    {
-      "name": "Personalized Holiday Greeting Video Generator",
-      "field": "seasonal consumer AI video",
-      "summary": "Free-to-try web tool that turns a child's name, photo and a wish list into a personalized Santa/reindeer video message, sold per-clip in the Christmas window.",
-      "why_now": "Nordpolgruß launched Nov 17 and banked €8,131 in 30 days — €6,224 of it in the last 7 days alone (Dec 8 report), i.e. revenue accelerating into the final pre-Christmas week; personalized Santa videos are the fastest-moving verified new product of the month on the daily launch boards.",
-      "monetization": "One-time per-video fees (verified: €19.90/video, $6,224 in 7 days); gift upsells and bulk family packs.",
-      "evidence": [
-        "https://webhunter.io/en/blog/daily-launches-2026-12-08",
-        "https://webhunter.io/en/launches"
-      ],
-      "how_searched": [
-        "payment-verified daily launch boards",
-        "new-product revenue digests"
-      ],
-      "score": 44.0,
-      "found_at": "2026-12-11T21:04:23.945937+00:00"
-    },
-    {
-      "name": "Disposable link sandbox for suspicious URLs",
-      "field": "Security / consumer privacy",
-      "summary": "One-click web sandbox that opens any sketchy link in an isolated remote browser so malware can't touch your machine, with a plain-language verdict and no local residue.",
-      "why_now": "r/cybersecurity thread 'How to safely open any link?' (33 upvotes, 50 comments) mapped five pro tools no consumer UI stitches together; Engaggit's Dec 16 2026 Reddit digest ranked it a top buildable gap; remote-browser-isolation remains enterprise-priced.",
-      "monetization": "Freemium daily free scans → Pro for unlimited sandboxes, file detonation and team share links; security utilities convert on fear moments (phishing spikes during holidays).",
-      "evidence": [
-        "https://engaggit.com/blog/app-ideas-2026-12-16",
-        "https://productlist.info/requests"
-      ],
-      "how_searched": [
-        "Reddit demand digest (two windows)",
-        "product-request aggregator"
-      ],
-      "score": 44.0,
-      "found_at": "2026-12-20T01:06:01.533970+00:00"
-    },
-    {
-      "name": "Escalation Wake-Up System (ADHD-proof morning reset)",
-      "field": "Health & habit utilities",
-      "summary": "Free web tool with layered wake protocols: escalating multi-stage alarms, 'prove you're awake' micro-tasks that get harder to dismiss, body-double countdowns, and a morning landing page that queues the day's first three actions.",
-      "why_now": "r/adhdwomen thread 'How to get out of bed in the morning? Hardest part of my day' drew 121 upvotes and 78 comments (surfaced Dec 9), mirrored on r/Advice (35 upvotes/62 comments); separately, Reddit demand feeds show users offering real money to replace an abandoned habit tracker (Metriport) — morning/self-measurement tools have live willingness-to-pay this month.",
-      "monetization": "Free core alarm pages; paid premium protocols and multi-device sync (comparable paid alarm apps exist in app-store top-paid charts); null verified revenue.",
-      "evidence": [
-        "https://engaggit.com/blog/app-ideas-2026-12-09",
-        "https://productlist.info/requests"
-      ],
-      "how_searched": [
-        "Reddit pain-point scanners (high-upvote threads)",
-        "Reddit demand dailies",
-        "r/SomebodyMakeThis 30-day topic counts"
-      ],
-      "score": 44.0,
-      "found_at": "2026-12-24T03:28:07.589596+00:00"
     }
   ]
 }
