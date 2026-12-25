@@ -8798,5 +8798,13 @@
     "audio": "theme-horus.mp3",
     "date": "2026-12-25T19:35:14.206Z",
     "file": "pages/page-1100.html"
+  },
+  {
+    "id": "page-1101",
+    "title": "عين حورس",
+    "image": "horus-eye.jpg",
+    "audio": "theme-horus.mp3",
+    "date": "2026-12-25T23:43:16.297Z",
+    "file": "pages/page-1101.html"
   }
 ]
