@@ -10,6 +10,7 @@ permissions:
 
 jobs:
   audit:
+    if: github.event_name != 'pull_request'
     name: Security and quality audit
     runs-on: ubuntu-latest
     timeout-minutes: 35
@@ -241,3 +242,68 @@ jobs:
               ])
               .addLink('Open workflow run', runUrl)
               .write();
+
+  # Pull requests receive the same scanners with a read-only token.
+  # Findings remain report-only, matching the existing maintenance policy.
+  pull-request-audit:
+    if: github.event_name == 'pull_request'
+    name: Read-only pull request security audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      checks: read
+    steps:
+      - name: Checkout the triggering repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Validate workflow YAML, expressions, and action inputs
+        id: actionlint
+        continue-on-error: true
+        shell: bash
+        run: |
+          go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
+          "$(go env GOPATH)/bin/actionlint" -color
+
+      - name: Audit GitHub Actions security
+        id: zizmor
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
+        continue-on-error: true
+        with:
+          version: latest
+          advanced-security: false
+          annotations: true
+          min-severity: medium
+
+      - name: Scan dependencies, secrets, and configuration
+        id: trivy
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # 0.36.0
+        continue-on-error: true
+        with:
+          version: v0.77.0
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln,misconfig,secret
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          format: table
+          exit-code: "0"
+          timeout: 15m
+
+      - name: Summarize read-only scan outcomes
+        if: always()
+        env:
+          ACTIONLINT_OUTCOME: ${{ steps.actionlint.outcome }}
+          ZIZMOR_OUTCOME: ${{ steps.zizmor.outcome }}
+          TRIVY_OUTCOME: ${{ steps.trivy.outcome }}
+        run: |
+          echo "## Read-only security audit" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Check | Outcome |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          echo "| actionlint | $ACTIONLINT_OUTCOME |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| zizmor | $ZIZMOR_OUTCOME |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Trivy (HIGH/CRITICAL) | $TRIVY_OUTCOME |" >> "$GITHUB_STEP_SUMMARY"
+          echo
+          echo "This job does not write repository contents, issues, or pull requests."
