@@ -256,6 +256,23 @@
       "found_at": "2026-12-24T03:27:46.244337+00:00"
     },
     {
+      "name": "TrialLantern",
+      "field": "Consumer subscriptions / personal finance",
+      "summary": "A no-bank-link subscription and free-trial auditor: users forward receipts or upload a CSV statement, and the tool finds recurring charges and trial deadlines, estimates annual leakage, and generates cancellation links, reminder dates, and ready-to-send cancellation emails. Modeled on PennyGuard-style subscription guards, it avoids account aggregation and open-banking scope while targeting the same New Year savings behavior.",
+      "why_now": "New Year budgeting season is peak subscription-audit demand. PennyGuard is only about 57 days old but is already at 100+ downloads/day, 3.9x weekly growth, #102 top free Finance on the App Store, and #20 US top grossing on AppFuel at roughly $3.6K/day.",
+      "monetization": "Free audit; $3.99/mo or $24.99/yr for unlimited statements, reminders, cancellation templates, and an annual savings report; affiliate or lead fees from cancellation and bill-negotiation partners; no bank linking.",
+      "evidence": [
+        "https://searvia.com/apps/6818531544-pennyguard",
+        "https://appinsider.io/apps/pennyguard-6818531544",
+        "https://apps.apple.com/us/app/pennyguard-subscriptions/id6818531544",
+        "https://appmarketspy.com/top/grossing/finance",
+        "https://theappfuel.com/breakout-apps"
+      ],
+      "how_searched": "Web search plus app-store analytics and AppFuel breakout scans; compared Searvia, AppInsider, App Store, AppMarketSpy, and AppFuel charts; cross-checked growth, ratings, ranking, and competitor monetization; chose a no-account-access design to avoid regulatory scope.",
+      "score": 88.0,
+      "found_at": "2026-12-26T03:20:20.741274+00:00"
+    },
+    {
       "name": "GTA VI Gameplay Clip Cutter (Clipjack-style)",
       "field": "Creator tools / gaming video editing",
       "summary": "Web app that takes a GTA VI stream or VOD and auto-cuts vertical, captioned highlight clips for Shorts, TikTok and Reels. Rebuild as an original free game-specific clipper with new code, design and name.",
@@ -397,6 +414,24 @@
       ],
       "score": 85.0,
       "found_at": "2026-12-20T13:28:02.873202+00:00"
+    },
+    {
+      "name": "PisteLedger",
+      "field": "Outdoor recreation / ski trip planning",
+      "summary": "A browser-first ski-day planner and pass-ROI tracker: users enter pass price, planned days, and trip costs; the tool calculates cost per ski day, compares multi-resort passes, logs snow days, and builds shared packing and conditions checklists. Slopes has reached $1M ARR and grossed $3.6M in 2025, while SnowPal's revenue rose 29x in AppFuel's current breakout list; the gap is a planning-first tool that does not require installing a tracking app.",
+      "why_now": "Northern Hemisphere ski season is opening. Slopes is expanding from tracking into planning and navigation, and SnowPal has 6.6M organic views plus 29x revenue growth, with 4.4 stars and a #72 top free Sports App Store rank.",
+      "monetization": "Free planner; $29/yr Pro for multi-trip planning, pass ROI, group collaboration, and export; affiliate commissions on lift tickets, lodging, gear rental, and travel insurance; sponsored resort and gear placements.",
+      "evidence": [
+        "https://www.revenuecat.com/blog/growth/slopes-from-indie-side-hustle-to-1m-in-arr-and-an-apple-design-award",
+        "https://blog.curtisherbert.com/slopes-diaries-46-an-intentional-dozen/",
+        "https://news.getslopes.com/slopes-goes-beyond-ski-tracking-with-new-ways-to-plan-navigate-and-explore-the-mountain-2/",
+        "https://searvia.com/apps/6821205678-snowpal-ski-and-snowboard",
+        "https://apps.apple.com/us/app/snowpal-ski-and-snowboard/id6821205678",
+        "https://theappfuel.com/breakout-apps"
+      ],
+      "how_searched": "Web search; read RevenueCat's founder case study, Slopes' own revenue blog, official product news, App Store listing, Searvia analytics, and AppFuel's breakout chart; checked seasonality and two independent incumbents before scoring.",
+      "score": 85.0,
+      "found_at": "2026-12-26T03:20:22.619817+00:00"
     },
     {
       "name": "Universal Wishlist & Gift Registry (GoWish-style)",
@@ -587,6 +622,39 @@
       ],
       "score": 84.0,
       "found_at": "2026-12-25T17:55:30.971781+00:00"
+    },
+    {
+      "name": "ScoopStack",
+      "field": "Food and beverage / creator commerce",
+      "summary": "A loaded-tea recipe calculator and packet finder: users choose a tea packet, scoop size, and add-ins to get caffeine, sugar, cost per serving, and a repeatable recipe card; a shop tab links to packets and compares price per serving. The calculator sits in front of a high-margin, repeat-purchase trend and can include clear caffeine and sugar warnings without making health claims.",
+      "why_now": "NextBig rates loaded tea as Exploding, up 1,129% year over year and 93% over three months. Deviantly tracks roughly 140.5K single-packet units per 30 days at $7.26, about $1.02M, while Ecominsights models The Loaded Tea Shop at about $2.7M/mo across 86K units, up 36% in two months; the scopes differ, but both show seven-figure monthly sales.",
+      "monetization": "Affiliate commerce on packets, shakers, and flavorings; sponsored brand placements; $4.99/mo Pro for recipe scaling, caffeine-cap tracking, shopping lists, and creator recipe pages; display ads once traffic is meaningful.",
+      "evidence": [
+        "https://nextbig.io/trend/loaded-tea",
+        "https://deviantly.ai/trending/products/1729679758111249333-loaded-tea-single-packet",
+        "https://www.ecominsights.org/brands/the-loaded-tea-shop/"
+      ],
+      "how_searched": "Web search and trend discovery; opened NextBig's trend page, Deviantly's TikTok Shop product page, and Ecominsights' brand page; reconciled different unit and revenue scopes and relied on the stronger sales and growth signals.",
+      "score": 84.0,
+      "found_at": "2026-12-26T03:20:23.538070+00:00"
+    },
+    {
+      "name": "GateRefund",
+      "field": "Travel rights / self-help legal tech",
+      "summary": "A free EU261 and UK261 eligibility checker plus self-claim pack: the user enters flight, route, delay or cancellation, notice, and reason; the tool estimates the likely award, explains extraordinary-circumstance exceptions, generates an airline claim letter and evidence checklist, and optionally hands off to a licensed claims firm. It does not handle claims or provide legal representation; AirHelp and ClaimCompass consolidation shows how large the paid-claims market has become.",
+      "why_now": "KLM is canceling part of its intercontinental December schedule because of extra 777 and 787 maintenance groundings, and a US Christmas storm caused 7,400+ delays and 749 cancellations on Dec 24. AirHelp reports 4M passengers paid, 27M claims checked, 99.7% success, and 12K flights checked per day; GetLatka estimates $150M annual revenue, and its typical fee is 35% of an award, rising to 50% in court.",
+      "monetization": "Free eligibility check; $9 one-time self-claim pack with letter, checklist, and deadline calendar; lead or referral fee only when a user chooses a licensed claims partner; premium family dashboard for multiple flights; no success fee and no claims handling.",
+      "evidence": [
+        "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+        "https://aviationweek.com/air-transport/airlines-lessors/klm-trims-december-schedule-777-787-maintenance-issues-mount",
+        "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/cancellations/?hl=en-GB",
+        "https://www.airhelp.com/en/about-us/",
+        "https://getlatka.com/companies/airhelp.com",
+        "https://uncompromised.travel/travel-intelligence/claimcompass-review-2026"
+      ],
+      "how_searched": "Web search plus news and regulatory sources; opened the Euronews storm report, Aviation Week KLM report, official CAA page, AirHelp company page, GetLatka revenue estimate, and Uncompromised fee and ownership comparison; kept the product self-help-only because claims handling is licensed.",
+      "score": 84.0,
+      "found_at": "2026-12-26T03:20:24.537597+00:00"
     },
     {
       "name": "Free browser habit tracker (New Year reset)",
@@ -1217,6 +1285,23 @@
       "found_at": "2026-12-25T17:55:32.142772+00:00"
     },
     {
+      "name": "GigOfferLens",
+      "field": "Gig economy / earnings and tax",
+      "summary": "A privacy-first gig-offer net-pay calculator and mileage log: the driver enters offer pay, pickup and drop-off distance, and return miles, and the tool subtracts fuel, maintenance, and estimated taxes to show true hourly and per-mile pay against a target. Giga Driver's screen-reading assistant claims 100K+ users, 4.5 stars and 91 App Store ratings, and AppFuel flags 8x revenue growth; a manual-entry web tool avoids continuous screen sharing and platform-integration risk.",
+      "why_now": "Holiday delivery and ride demand plus New Year tax preparation make mileage tracking timely. Giga Driver is already #153 Business top free, and MileIQ is #1 top grossing Finance with a $1M to $10M revenue band on AppMarketSpy, proving willingness to pay for driver earnings and mileage tools.",
+      "monetization": "Free calculator and mileage log; $6.99/mo or $49/yr Pro for tax-ready CSV and PDF exports, receipt capture, multi-shift summaries, and quarterly tax estimates; affiliate referrals to tax software, insurance, and maintenance; no screen reading or account access.",
+      "evidence": [
+        "https://searvia.com/apps/6817078095-giga-driver-drive-deliver",
+        "https://gigadriver.app/",
+        "https://apps.apple.com/us/app/giga-driver-drive-deliver/id6817078095",
+        "https://appmarketspy.com/top/grossing/finance",
+        "https://theappfuel.com/breakout-apps"
+      ],
+      "how_searched": "Web search and app-store analytics; opened Giga's official site, App Store listing, Searvia page, AppFuel breakout, and AppMarketSpy top-grossing Finance list; cross-checked the wide revenue-estimate spread and the screen-sharing complaint in reviews; chose a manual-entry, privacy-first alternative.",
+      "score": 80.0,
+      "found_at": "2026-12-26T03:20:25.360030+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1334,6 +1419,22 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-25T17:55:35.173094+00:00"
+    },
+    {
+      "name": "BiteSteps",
+      "field": "Parenting / baby nutrition",
+      "summary": "A baby-led-weaning meal planner and allergen log: parents enter the baby's age and foods already tried; the tool builds an age-appropriate weekly menu, tracks iron, vitamin D, iodine, and allergen exposure, and prints a grocery list. Modeled on happyhug, which claims 22,500+ parents, 55 App Store ratings at 5.0, and a 14-day trial at 8.99 EUR/mo or 49.99 EUR/yr; the free web version is a no-install planner with clear not-medical-advice boundaries.",
+      "why_now": "happyhug launched in March 2026 and has reached #29 top grossing Health and Fitness in Germany, with Searvia estimating $10K to $50K/mo and AppInsider recording 5K+ Android installs and 54 ratings at 5.0. Parents start solids around six months, making the tool relevant year-round.",
+      "monetization": "Free starter plan; $6.99/mo or $39/yr for weekly meal plans, allergen tracking, nutrient reports, multiple caregivers, and grocery lists; affiliate commissions on baby-feeding products; sponsored pediatrician-reviewed content; ads limited to non-medical products.",
+      "evidence": [
+        "https://happyhug.de/pages/app",
+        "https://searvia.com/apps/6759199356-happyhug-beikost-rezepte",
+        "https://apps.apple.com/de/app/happyhug-beikost-rezepte/id6759199356",
+        "https://appinsider.io/apps/happyhug-beikost-rezepte-6759199356"
+      ],
+      "how_searched": "Web search and app-store analytics; opened the official site, App Store listing, Searvia revenue and rank page, and AppInsider timeline; reconciled the 22,500-parent claim with 54 to 55 ratings and 5K+ Android installs; treated nutrient and allergen guidance as safety-critical.",
+      "score": 79.0,
+      "found_at": "2026-12-26T03:20:26.383962+00:00"
     },
     {
       "name": "Product-link to signed influencer-campaign builder",
@@ -5975,116 +6076,6 @@
       ],
       "score": 54.7,
       "found_at": "2026-12-06T17:13:17.273092+00:00"
-    },
-    {
-      "name": "Messy-Notes to Visual Plan Tree",
-      "field": "Planning / productivity",
-      "summary": "Paste scattered notes, a voice transcript or an AI chat answer and get an editable goal-to-branch-to-next-step tree with tree/list/board views and a shareable link.",
-      "why_now": "LayerPx is badge-verified as #1 Product of the Day 2026 (and Layer was #1 in 2024) with 'Paste the mess. Get a plan.'; AI Best Search, last updated 23 Dec 2026, lists tree/list/board views, ChatGPT integration and a flat team plan. Its Dec 17 PH launch drew roughly 701 upvotes and 259 comments (#2 for the month).",
-      "monetization": "Individual plans free; Office team flat $29/mo; SuccessCopycat estimates $24,500/mo and 1,240 customers.",
-      "evidence": [
-        "https://layerpx.com/",
-        "https://ai-best-search.com/en/products/layerpx"
-      ],
-      "how_searched": [
-        "Product Hunt launch aggregator",
-        "AI tool directory",
-        "vendor homepage",
-        "revenue estimator"
-      ],
-      "score": 54.7,
-      "found_at": "2026-12-25T17:55:31.243744+00:00"
-    },
-    {
-      "name": "HSA/FSA benefit-eligibility shopping assistant (browser + web)",
-      "field": "Consumer fintech / health benefits",
-      "summary": "A web tool/browser companion that detects HSA/FSA-eligible products while people shop online, explains eligibility, and helps generate/save documentation for benefit spending.",
-      "why_now": "Chrome-Stats 'Trending this week' (data as of Dec 20, 2026) shows Caeli: Shop with HSA, FSA & Benefits at +200% (+20K users) among fast-growing extensions; Caeli's live site shows active product coverage ('works on 100K+ sites'), LMN flow, and a Chrome Web Store 5.0 badge claim.",
-      "monetization": "Likely affiliate/merchant referral on eligible purchases + telehealth/LMN service fees (pricing not publicly disclosed on opened pages; revenue number null).",
-      "evidence": [
-        "https://getcaeli.com",
-        "https://chrome-stats.com/chrome"
-      ],
-      "how_searched": [
-        "Chrome Web Store trend trackers (7-day growth lists)",
-        "Opened trending extension's product site",
-        "Filtered for rebuildable consumer web-tool idea"
-      ],
-      "score": 52.7,
-      "found_at": "2026-12-21T08:59:17.238571+00:00"
-    },
-    {
-      "name": "Live Language Service Captions",
-      "field": "Accessibility and live event translation",
-      "summary": "A browser-based live caption and translation widget for churches, lectures, community events and small conferences, showing translated captions on phones without special equipment.",
-      "why_now": "Glossa reached $14,404 MRR, 100 active subscriptions and $196,539 all-time as of Oct 19 2026; its case study reports about $5 per hour, 100+ languages, roughly 1,000 churches and about 50,000 minutes per week.",
-      "monetization": "Pay-per-hour translation credits, monthly church or event plans, premium language packs, transcript exports and archive storage.",
-      "evidence": [
-        "https://shippedandpaid.com/cases/glossa-ai-church-translation-14k-mrr-vibe-coded-claude-code/",
-        "https://trustmrr.com/startup/glossa-live"
-      ],
-      "how_searched": [
-        "site:shippedandpaid.com verified live translation church service app MRR",
-        "TrustMRR Glossa live translation active subscriptions",
-        "Product Hunt live AI translation for churches events"
-      ],
-      "score": 51.3,
-      "found_at": "2026-12-20T13:28:04.547287+00:00"
-    },
-    {
-      "name": "SmartInterview",
-      "field": "AI customer research",
-      "summary": "An AI tool that designs customer interviews and surveys, recruits respondents, and produces automated reports. TrustMRR shows $305 MRR, two active subscriptions, $3,970 collected in the last 30 days, and $6,603 all-time revenue.",
-      "why_now": "The 30-day revenue growth rate is 2,856%, and the site was updated December 5 with a free 50-respondent plan. The absolute base is still tiny, so this is an early demand signal rather than proven durable revenue.",
-      "monetization": "Free 50 respondents, then paid research studies, team seats, and B2B plans.",
-      "evidence": [
-        "https://trustmrr.com/startup/smartinterview-ai",
-        "https://smartinterview.ai",
-        "https://mrrwars.com/startup/smartinterview-ai"
-      ],
-      "how_searched": [
-        "TrustMRR verified revenue database",
-        "MRR Wars startup stats",
-        "SmartInterview product and pricing page"
-      ],
-      "score": 51.0,
-      "found_at": "2026-12-06T07:40:45.775173+00:00"
-    },
-    {
-      "name": "Agent-ready web page reader with Markdown, JSON and MCP",
-      "field": "Developer tools / AI data infrastructure",
-      "summary": "Build a hosted URL-to-clean-Markdown/JSON API with search, map, crawl, batch, schema extraction, JavaScript rendering and an MCP connector for Claude, ChatGPT, Cursor and VS Code.",
-      "why_now": "AppSumo's current Webclaw listing showed 1,147 bought, 34 reviews and $59 lifetime access. Buyer reviews include 15 side-by-side Firecrawl tests and call it a default scraper, while also reporting bot-challenge and YouTube failures; the gap is predictable pricing and compatibility, not zero competition.",
-      "monetization": "Credit-based API plans, lifetime deals, local/self-hosted open core with paid cloud rendering, team seats and higher-concurrency tiers.",
-      "evidence": [
-        "https://appsumo.com/products/webclaw/ — 1,147 bought, 34 reviews, $59 once, up to 125,000 monthly credits, six output formats, one credit per page including JS rendering and AI extraction, Firecrawl /v2 compatibility.",
-        "https://appsumo.com/products/webclaw/reviews/ — Dec 17 buyer review ran 15 side-by-side Firecrawl tests; static pages, JS pages, retail listings and Reddit worked, while G2 and YouTube cases failed."
-      ],
-      "how_searched": [
-        "AppSumo product and reviews",
-        "vendor comparison documentation",
-        "MCP integration scan"
-      ],
-      "score": 50.7,
-      "found_at": "2026-12-18T14:00:59.562641+00:00"
-    },
-    {
-      "name": "Cut-File Image Vectorizer",
-      "field": "Maker and CAD tools",
-      "summary": "A free web tool that converts AI-generated or uploaded raster images into clean SVG, DXF, G-code and embroidery-ready files for Cricut, laser cutter and CNC workflows.",
-      "why_now": "VectoSolve reached $2,695 in the last 30 days, $1,676 MRR from 253 subscriptions and $21,051 all-time as of Oct 20 2026; its blog recorded 13,104 conversions from Jun-Aug 2026, with 12.7% named as ChatGPT or Gemini image files.",
-      "monetization": "Free preview, single-file exports, credit packs, monthly subscriptions, annual plans and premium conversion profiles for laser, CNC and embroidery.",
-      "evidence": [
-        "https://vectosolve.com/blog/chatgpt-image-to-svg-dxf",
-        "https://shippedandpaid.com/cases/vectosolve-png-to-svg-converter-2-7k-month-claude-code-manus/"
-      ],
-      "how_searched": [
-        "site:vectosolve.com blog ChatGPT image to SVG DXF conversions",
-        "site:shippedandpaid.com verified PNG to SVG converter MRR subscriptions",
-        "AI generated image to DXF laser cutter demand 2026"
-      ],
-      "score": 50.0,
-      "found_at": "2026-12-20T13:28:04.694601+00:00"
     }
   ]
 }
