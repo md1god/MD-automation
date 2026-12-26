@@ -5241,6 +5241,25 @@
       "found_at": "2026-12-25T10:52:10.989884+00:00"
     },
     {
+      "name": "Free Flight-Turbulence & Fear-of-Flying Web Tool",
+      "field": "Travel / aviation weather",
+      "summary": "Browser tool: enter flight number or route and date, get a minute-by-minute EDR turbulence timeline from public NOAA GFS and Aviation Weather Center pilot reports/SIGMETs, plus plain-language explanations, an offline calm checklist and a shareable smoothness score; no account or GPS required.",
+      "why_now": "A brand-new Dec 15 release hit the US App Store Travel Top Grossing chart within 11 days (#52, 8 countries), while other turbulence apps and rank trackers climb in parallel; established rivals prove sticky trip-day willingness to pay (Steady ~$3,447 MRR from 227 subs; Flying Calmly 4.8 from 835 ratings).",
+      "monetization": "Freemium forecast; observed Pro pricing $5.99/week to $39.99/year or $49.99 lifetime, plus single-flight passes; optional ads/affiliate.",
+      "evidence": [
+        "https://www.wlad.me/blog/companies/steady-fear-of-flying — RevenueCat-verified Steady — Fear of Flying: ~$3,447 MRR, 227 active subscriptions, ~$4,919 last 30 days; Pro $5.99/week, $39.99/year, $49.99 lifetime.",
+        "https://turbulence-forecast.com/turbulence-app/ — Flying Calmly 4.8 from 835 ratings, Plus $6.99/month; Turbli says over 200,000 users a month."
+      ],
+      "how_searched": [
+        "App Store new-release grossing charts",
+        "App Store listing/pricing inspection",
+        "App Store rank trackers",
+        "Indie revenue teardowns and turbulence-app comparison guides"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-26T16:32:25.613784+00:00"
+    },
+    {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
       "field": "E-commerce / B2B wholesale",
       "summary": "Web tool that adds a request-a-quote button and hides prices/add-to-cart for B2B or wholesale catalogs, then converts accepted quotes into orders. Rebuild as an original free quote-request page builder.",
@@ -6058,24 +6077,6 @@
       ],
       "score": 55.0,
       "found_at": "2026-12-25T10:52:12.732527+00:00"
-    },
-    {
-      "name": "Influencer campaign matchmaker from a product URL",
-      "field": "Creator marketing / SMB marketing",
-      "summary": "A web app where a brand pastes a product link and gets a shortlist of matching creators, outreach drafts, and campaign tracking. The rebuild should focus on transparent matching and manual-send outreach, not spam automation.",
-      "why_now": "hiCreator ranked #1 on Product Hunt's Dec 2026 monthly leaderboard (score 520, 378 comments) and was also #1 on hunted.space and Nodus monthly snapshot (490 votes shown there), indicating fresh launch demand for creator-campaign tooling.",
-      "monetization": "SaaS subscription + agency/team plans; possible per-campaign fee. Public revenue: null.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/monthly/2026/12",
-        "https://hunted.space/top-products/monthly/2026/December"
-      ],
-      "how_searched": [
-        "Product Hunt monthly leaderboards",
-        "third-party PH ranking trackers",
-        "launch trend comparison across sources"
-      ],
-      "score": 54.7,
-      "found_at": "2026-12-06T17:13:17.273092+00:00"
     }
   ]
 }
