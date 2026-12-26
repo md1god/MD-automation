@@ -8806,5 +8806,13 @@
     "audio": "theme-horus.mp3",
     "date": "2026-12-25T23:43:16.297Z",
     "file": "pages/page-1101.html"
+  },
+  {
+    "id": "page-1102",
+    "title": "جسر السلاسل",
+    "image": "chains-bridge.jpg",
+    "audio": "theme-tech.mp3",
+    "date": "2026-12-26T04:51:02.428Z",
+    "file": "pages/page-1102.html"
   }
 ]
