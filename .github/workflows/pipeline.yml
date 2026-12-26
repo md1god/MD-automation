@@ -27,6 +27,7 @@ jobs:
         run: |
           set -e
           if [ -f package.json ]; then
+            npm install --package-lock-only --ignore-scripts
             npm ci
             npm run build
           else
