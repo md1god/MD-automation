@@ -2204,6 +2204,28 @@
       "found_at": "2026-12-25T17:55:38.928131+00:00"
     },
     {
+      "name": "Free game giveaway tracker & auto-claim notifier (web)",
+      "field": "gaming / freebies",
+      "summary": "A free web dashboard and browser tool that watches Epic, Steam, GOG, IndieGala and Prime Gaming for 100%-off giveaways and alerts (or auto-claims) so users never miss a free game.",
+      "why_now": "Free Game Claimer went from ~6K to 100K Chrome users in 30 days (extops.dev readings), took +2,504 new ratings in 7 days as the #1 trending Chrome extension, and got feature write-ups from Windows Central (Dec 22) and XDA (Dec 23); its GitHub repo has 2,439 stars.",
+      "monetization": "Original is free/open-source with no revenue (null). An original rebuild can earn via game-store affiliate links, display ads and optional email/push alert tiers; category proof: 4.7K ratings at 5.0★ show scale.",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://extops.dev/extensions/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://www.windowscentral.com/gaming/pc-gaming/free-game-claimer-extension-pc-gaming",
+        "https://www.xda-developers.com/free-open-source-tool-quietly-grabs-me-free-pc-games-almost-every-day-i-wish-id-found-it-sooner/",
+        "https://www.chromeextensions.org/trending/",
+        "https://github.com/spin311/epic-free-games-claim"
+      ],
+      "how_searched": [
+        "Chrome Web Store trending/new-ratings charts",
+        "press coverage search (Windows Central, XDA)",
+        "GitHub stars"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-26T21:06:46.367970+00:00"
+    },
+    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -3010,6 +3032,26 @@
       "found_at": "2026-12-24T23:02:31.509443+00:00"
     },
     {
+      "name": "Family photo to narrated short-film gift maker",
+      "field": "consumer gifts / AI video",
+      "summary": "Upload family photos, answer tap questions, get a scripted, narrated short film with music and poster; free preview, pay once to keep it — a personalized video gift for birthdays, weddings, memorials, Christmas.",
+      "why_now": "Memory Film hit $6,500 in its first month (+9,885% in 30 days) with daily revenue ramping into Christmas ($1,159 on Dec 22), riding the same photo-gift season where Frameo shared ~90M photos over the holidays and digital-frame gifting surges.",
+      "monetization": "One-time per-film pricing ($49–$70 by length plus $9–$19 add-ons); Memory Film: $4,902 verified last-30-day revenue, no subscriptions, Stripe-verified.",
+      "evidence": [
+        "https://trustmrr.com/startup/memory-film",
+        "https://tryrealo.com/s/memory-film",
+        "https://webhunter.io/en/launches/memory-film",
+        "https://www.memoryfilm.app/"
+      ],
+      "how_searched": [
+        "indie revenue trackers (TrustMRR, Realo Radar, Webhunter)",
+        "open-startup teardowns",
+        "competitor product site"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-26T21:06:48.673752+00:00"
+    },
+    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -3685,6 +3727,28 @@
       ],
       "score": 70.0,
       "found_at": "2026-12-25T10:51:50.143292+00:00"
+    },
+    {
+      "name": "Universal package tracker with plain-English status decoder",
+      "field": "logistics / consumer utility",
+      "summary": "Free web tool where shoppers paste tracking numbers across USPS/UPS/FedEx/DHL/carriers and get one list plus plain-language explanations of statuses ('in transit', 'label created') and likely next steps.",
+      "why_now": "Parcel 'what does X mean' explainers drew 2,001,263 search impressions in 28 days (+30% MoM) with 'in transit' queries +101%; shoppers check each order 3.4× in Nov–Dec vs 2.7× the rest of the year (30K+ Shopify stores), and 72% call real-time tracking 'very/extremely important'.",
+      "monetization": "Free core tracker; premium multi-parcel email/SMS alerts, delivery-insurance and pickup affiliates; category proof: CWILL/17TRACK apps scale to 50K+ stores and 17TRACK gained +545 Shopify stores in 28 days. Our revenue: null.",
+      "evidence": [
+        "https://pango.ai/resources/parcel-anxiety-index-december-2026",
+        "https://www.morningstar.com/news/business-wire/20261215766253/where-is-my-order-season-holiday-shoppers-check-each-order-34-times-cwill-data-shows",
+        "https://www.project44.com/press-releases/project44-survey-54-of-shoppers-would-pay-more-to-guarantee-on-time-holiday-delivery/",
+        "https://shoplist.co/shopify-apps/rankings",
+        "https://cingleapp.com/porch-watch-five-package-tracking-apps-holiday-shipping-2026/"
+      ],
+      "how_searched": [
+        "search-impression index report (Parcel Anxiety Index)",
+        "merchant survey press release",
+        "Shopify app install charts",
+        "app review roundups"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-26T21:06:50.580913+00:00"
     },
     {
       "name": "HabitKit",
@@ -4441,6 +4505,26 @@
       "found_at": "2026-12-24T23:02:36.148390+00:00"
     },
     {
+      "name": "Social-review authenticity overlay for product pages",
+      "field": "e-commerce trust",
+      "summary": "Overlay that shows what real people say about a product on Reddit, TikTok, YouTube and Instagram on the shop page, labeling paid/gifted/affiliate/AI-looking posts so shoppers can judge trustworthiness.",
+      "why_now": "Honestly's Shop Honestly took #1 Product of the Day on Dec 22, 2026 (322 upvotes, beating Claude Opus and GPT launches) across its third escalating PH launch (46 → 145 → 322 votes), with a free Chrome extension now live; demand framed by '42% of shoppers worry reviews are fake or AI-generated'.",
+      "monetization": "Free extension now; stated plan is opt-in paid shopping surveys (no affiliate tampering), with a brand-side demo/sales motion (revenue: null).",
+      "evidence": [
+        "https://www.producthunt.com/products/honestly",
+        "https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl",
+        "https://shop.usehonestly.com/how-it-works",
+        "https://nowfound.app/launch/shop-honestly"
+      ],
+      "how_searched": [
+        "Product Hunt launch leaderboards (weekly/monthly)",
+        "Chrome Web Store listing",
+        "maker interviews/launch pages"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-26T21:06:51.923567+00:00"
+    },
+    {
       "name": "Ticket resale sell-or-hold price tracker",
       "field": "Live events / secondary ticketing",
       "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
@@ -4822,6 +4906,25 @@
       "found_at": "2026-12-23T17:37:34.868627+00:00"
     },
     {
+      "name": "Printable party-game kit generator (print-at-home)",
+      "field": "printables / party games",
+      "summary": "Web generator where a host picks an occasion (Christmas, birthday, office, friendsmas) and gets a ready-to-print pack of trivia, icebreakers and group games as PDFs — free basic packs, paid themed bundles.",
+      "why_now": "Etsy's 'christmas party game' phrase drew 1.2M views and ~73,416 estimated sales in 30 days (+65% WoW), 'song trivia game' +116% and 'friendsmas trivia' +95%; party games have the highest review density of any Etsy digital type (157 new reviews per 100 listings/week).",
+      "monetization": "Free generator with watermark-free sample pages, $2–$5 themed PDF packs and ads; proof a single $1.98 Christmas game listing sold ~1,417 units/14d (~$2,805).",
+      "evidence": [
+        "https://emarketinsight.com/reports/trending-on-etsy",
+        "https://podezzy.com/tools/etsy-best-sellers",
+        "https://listimize.io/en/best-selling-digital-products-on-etsy",
+        "https://www.thehuntingbee.com/en/best-selling/etsy/digital"
+      ],
+      "how_searched": [
+        "Etsy bestseller/trend trackers",
+        "marketplace keyword analytics reports"
+      ],
+      "score": 64.0,
+      "found_at": "2026-12-26T21:06:53.326372+00:00"
+    },
+    {
       "name": "SaaS Competitor Change Monitor (Spyfolio-style)",
       "field": "B2B SaaS / competitive intelligence",
       "summary": "Free web tool that discovers a SaaS company's competitors and emails a 48-hour digest of pricing, plan-limit, feature and hiring changes, with public-source citations. Rebuild as an original free competitor monitor.",
@@ -5042,6 +5145,27 @@
       "found_at": "2026-12-25T17:55:44.897996+00:00"
     },
     {
+      "name": "Pantry-to-recall matcher with live FDA/USDA alerts",
+      "field": "food safety",
+      "summary": "Free web tool where households log pantry items (brand, product, lot/UPC) and get matched alerts when openFDA/USDA recalls hit what they own, with plain guidance on what to do.",
+      "why_now": "'bread recall aluminum contamination' hit 200K+ searches at Google's +1,000% growth ceiling in the week to Dec 20; 494 active recalls are live (FDA 373/USDA 84) while a wave of new tools (Recall Radar, Foods Recall, Tallow, PantryLink) races to own the category — openFDA data is free.",
+      "monetization": "Free alerts; premium SMS/push alerts, multi-household sync and grocery-affiliate links; incumbents are mostly free, so revenue likely from affiliates/SMS tier (null).",
+      "evidence": [
+        "https://www.trendcanopy.com/news/what-america-searched-doomsday-week",
+        "https://recallradar.org/",
+        "https://foodsrecall.com/",
+        "https://pantrylink.app/blog/site-updates/pantrylink-now-monitors-fda-recalls-and-alerts-you-automatically",
+        "https://tallow.app/recalls"
+      ],
+      "how_searched": [
+        "Google Trends weekly roundup analysis",
+        "new free tools shipping in the niche",
+        "official openFDA data feeds"
+      ],
+      "score": 63.0,
+      "found_at": "2026-12-26T21:06:54.440461+00:00"
+    },
+    {
       "name": "Free form builder with AI form drafting",
       "field": "No-code / productivity SaaS",
       "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
@@ -5258,6 +5382,27 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-26T16:32:25.613784+00:00"
+    },
+    {
+      "name": "Anti-AI-content browser filter (strip AI overviews and AI-labeled slop)",
+      "field": "browser extension / anti-AI",
+      "summary": "Original open-source extension that hides Google AI Overviews/AI Mode and filters AI-labeled videos and AI-generated posts out of feeds and search results, with toggle controls.",
+      "why_now": "Hide Google AI Overviews grew 100% in six months to 400K–900K Chrome users while reviewers beg for switches; AI Content Shield grew from an r/youtube thread ('someone needs to make a plugin that hides AI videos') as Google pushes AI Mode to ~1B users; new 'EFF AI Overview blocker' gained +233% users this week.",
+      "monetization": "Free core + Pro tier around $5–6/month (AI Content Shield charges $6/mo or $4.95/mo annual); leader is fully free — our revenue: null.",
+      "evidence": [
+        "https://stringers.io/en/ext/chrome_eoghcliblbhjimkgnfemelcpfdnmiceo.html",
+        "https://tooltivity.com/extensions/hide-google-ai-overviews",
+        "https://www.chromeextensions.org/hide-google-ai-overviews/",
+        "https://www.stackverdict.org/best-ai-tools/ai-chrome-extensions/",
+        "https://felloai.com/best-extensions-to-hide-google-ai-overview-ranked-tested/"
+      ],
+      "how_searched": [
+        "Chrome Web Store stats/review-analysis sites",
+        "Reddit demand threads via teardowns",
+        "extension comparison roundups"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-26T21:06:55.416832+00:00"
     },
     {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
@@ -5782,6 +5927,27 @@
       "found_at": "2026-12-24T23:02:39.531913+00:00"
     },
     {
+      "name": "Friends-only shared scrapbook & daily check-in web app",
+      "field": "social / close-friends",
+      "summary": "Invite-only web space for a small friend group: shared scrapbook pages, photo feed with no algorithm or strangers, daily check-ins (water, steps, fit-check) and little co-op 'packs' games.",
+      "why_now": "frenzy (Lapse team) held #1 free US iPhone app 12 days straight (Dec 9–20) and was #1 again on Dec 26, ~1.2M downloads since Dec 2025 and 150M+ messages/posts per month (company figures), with Business Insider calling it 'buzzy' as it climbs; the anti-algorithm friends-only niche is red-hot.",
+      "monetization": "App is free with no ads (revenue: null); a web rebuild can monetize printable scrapbook/photo-book exports, stickers/frames and premium storage — adjacent proof: photo-gift buyers pay $29–$70 per item.",
+      "evidence": [
+        "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
+        "https://www.businessinsider.com/meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends-2026-12",
+        "https://pblcty.com/frenzy-app-iphone-no-1-us/",
+        "https://starrank.dev/en/ios/us/free",
+        "https://frenzyapp.com/faq"
+      ],
+      "how_searched": [
+        "App Store top-free charts (multiple trackers)",
+        "news coverage of chart-topping app",
+        "app FAQ/product pages"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-26T21:06:57.034234+00:00"
+    },
+    {
       "name": "Freelance job lead radar for Upwork-style marketplaces",
       "field": "Freelancing / sales automation",
       "summary": "A web tool that monitors public freelance job feeds, filters opportunities by skill/budget/fit, and drafts proposal outlines for the user to review before sending.",
@@ -5926,157 +6092,6 @@
       ],
       "score": 56.0,
       "found_at": "2026-12-06T17:13:16.396372+00:00"
-    },
-    {
-      "name": "Apple pickup stock checker & restock alerts (Store Stock Checker)",
-      "field": "Consumer retail-availability tools (Apple product pickup tracking)",
-      "summary": "A web tool that monitors Apple Store pickup inventory for exact device configurations and sends push/email alerts when a chosen model becomes available nearby. The live site tracks iPhone/Mac/HomeView configs across Apple Stores and also publishes restock timing pages.",
-      "why_now": "Scarcity-driven demand around hard-to-get Apple devices is active now: the live site shows 1,926,012 notifications sent since Oct 22, 2026, 471 Apple Stores alerted, ~2s alert timing, and a live 'in stock' snapshot dated 3:59 PM ET on Dec 9, 2026. On Realo Radar’s solo-founder leaderboard (updated 2026-12-09) Store Stock Checker is #5 at $29.3k/mo with +101% growth.",
-      "monetization": "Subscription alerts: $5/mo (10 store alerts), $10/mo (25), $20/mo (50), billed monthly/cancel anytime; stock checking itself is free. Revenue evidence: $29.3k/mo (+101%) on Realo Radar (2026-12-09).",
-      "evidence": [
-        "https://storestockchecker.com",
-        "https://tryrealo.com/indie-hacker-mrr-list"
-      ],
-      "how_searched": [
-        "indie revenue leaderboards (Realo Radar solo-founder MRR list)",
-        "direct product website inspection for live demand/pricing signals"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-09T21:03:03.229182+00:00"
-    },
-    {
-      "name": "Creator newsletter on a flat cheap bill (MailCheap-style)",
-      "field": "Email / creator infrastructure",
-      "summary": "Open-source, self-hostable newsletter platform that charges by emails sent instead of per-subscriber, undercutting beehiiv/Mailchimp for small lists.",
-      "why_now": "Launched Sep 2026 and hit $7,773 revenue in 2 months at ~94% margin; TrustMRR shows $4,693 MRR from 131 subscriptions while still ranking #10 on Product Hunt December 2026 and #10 on the Dec 15 daily board with 136 points.",
-      "monetization": "Usage-based subscriptions: $19/20k emails, $39/75k, up to $799/5M; ~$36 ARPU; claimed 94% margin after Stripe; 1.15M emails delivered since Sep 12.",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/marc-lous-first-unprofitable-product-made-7-773-in-two-months-HAxqjmGNU8pKdvVtq9Pd",
-        "https://www.producthunt.com/leaderboard/daily/2026/12/15"
-      ],
-      "how_searched": [
-        "launch leaderboard (Product Hunt daily/weekly)",
-        "open-startup revenue coverage (Indie Hackers)",
-        "verified-MRR trackers"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-16T01:20:24.758319+00:00"
-    },
-    {
-      "name": "Automatic coupon and promo-code finder (Pricescout model)",
-      "field": "Shopping",
-      "summary": "A free browser tool that automatically finds, ranks and applies the best coupon or promo code at checkout across many stores.",
-      "why_now": "Pricescout is a fast-rising shopping extension in December 2026 with +177 new ratings in 30 days, about a 4.9 rating and support for 100,000+ stores.",
-      "monetization": "Free to users; the standard model is affiliate commissions and retailer partnerships on applied codes.",
-      "evidence": [
-        "https://pricescout.online",
-        "https://www.chromeextensions.org/trending/",
-        "https://extops.dev/extensions/trending"
-      ],
-      "how_searched": [
-        "Chrome Web Store trend trackers",
-        "product site"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-19T02:29:02.356743+00:00"
-    },
-    {
-      "name": "Free EU/UK market-data dashboard (MiFID II prints)",
-      "field": "fintech data tools",
-      "summary": "Free dashboard and screener over the prices and transactions EU/UK venues must now publish under MiFID II, with alerts — a retail alternative to paid terminals.",
-      "why_now": "Two Show HN launches in two days rode the same wave: a free EU stock prices API (330 points, Dec 21) and Sparcero collecting venue-published prices/transactions (94 points, Dec 22), both citing the EU transparency rule as the data source.",
-      "monetization": "Freemium pro screener/API tier, affiliate broker signups, ads. Own revenue: null.",
-      "evidence": [
-        "https://bestofshowhn.com/2026/12",
-        "https://dailylaunch.org/source/show-hn",
-        "https://dailylaunch.org/month/2026-12"
-      ],
-      "how_searched": [
-        "launch sites (Show HN)",
-        "launch aggregators",
-        "regulatory-data news"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-23T17:37:39.304792+00:00"
-    },
-    {
-      "name": "Sleep-stack & supplement dose/interaction checker",
-      "field": "Wellness / supplements",
-      "summary": "Free educational tool that explains evidence-based dose ranges, timing and potential interactions for popular sleep/stress supplements (L-theanine, magnesium, ashwagandha, apigenin) and lets users build and share a stack.",
-      "why_now": "'l-theanine dose for anxiety' interest is up ~4,979% in a year and ~2,731% in three months (~22K US searches/mo, still near its peak), and a Dec 12, 2026 Verywell Health piece documents the 'sleep stack' trend plus people asking about interactions. No dominant trusted dosage/interaction tool exists, and the science reviews give a defensible content base.",
-      "monetization": "Unknown (null); likely affiliate links to supplements, ads, and a paid tier for personalized stack tracking.",
-      "evidence": [
-        "https://nextbig.io/trend/l-theanine-dose-for-anxiety",
-        "https://www.verywellhealth.com/what-is-in-your-patients-sleep-stack-12368045",
-        "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1922819/full"
-      ],
-      "how_searched": [
-        "Search-trend tracker blending Google/Bing",
-        "Consumer-health publication",
-        "Peer-reviewed systematic reviews",
-        "Supplement/drug reference sites"
-      ],
-      "score": 55.0,
-      "found_at": "2026-12-13T03:00:08.556488+00:00"
-    },
-    {
-      "name": "AI-slop & topic feed filter (extension/web)",
-      "field": "Browser utilities / content curation",
-      "summary": "Browser extension that hides AI-written filler, off-topic politics or doom from Hacker News, Reddit and YouTube feeds with a one-line reason on every hidden item, plus show-only learning mode and reader-written filters.",
-      "why_now": "Demand is documented and unpaid-for: a crawl of 39,219 HN posts found 17 distinct users asking for this (3 explicit would-pay, one offering $9/mo) - verified by opening the threads on 11 Sep 2026 and 22 Jun 2026 - and no general product exists yet; keyword blockers can't judge meaning or filler.",
-      "monetization": "No incumbent revenue found (null); planned $4/$8/$14 per month tiers modelled at 82-93% gross margin, break-even at 39-154 paying readers.",
-      "evidence": [
-        "https://ravoid.com/ideas/ai-slop-feed-filter/",
-        "https://news.ycombinator.com/item?id=49655883",
-        "https://news.ycombinator.com/item?id=48628116"
-      ],
-      "how_searched": [
-        "forum demand crawl (HN)",
-        "thread-by-thread verification",
-        "micro-SaaS plan analysis"
-      ],
-      "score": 55.0,
-      "found_at": "2026-12-19T08:08:19.024077+00:00"
-    },
-    {
-      "name": "BookWitch",
-      "field": "Publishing / AI writing",
-      "summary": "AI novel-writing studio with a persistent Story Bible so characters, plot and voice stay consistent across a long manuscript, with diff-style edits and KDP-ready export.",
-      "why_now": "Revenue went from under $362/month through Sep 2026 to $2,804 in Nov and about $3.2K MRR by Dec 18, 2026 (+176% in 30 days), on 109,500 visitors in 30 days. A rare breakout for a two-year-old product.",
-      "monetization": "$19 first month, then $14, then $9/month; $99/year; $9/month chat-only plan; 246 active subscriptions at about $13 average revenue per user.",
-      "evidence": [
-        "https://trustmrr.com/startup/bookwitch",
-        "https://oddig.com/reports/bookwitch-revenue-teardown",
-        "https://tryrealo.com/s/bookwitch",
-        "https://makergain.com/en/cases/bookwitch/"
-      ],
-      "how_searched": [
-        "verified revenue directory",
-        "revenue teardown",
-        "indie revenue tracker",
-        "product dossier"
-      ],
-      "score": 55.0,
-      "found_at": "2026-12-19T14:25:33.648300+00:00"
-    },
-    {
-      "name": "Messy-notes → plan-tree visual workbench (LayerPx model)",
-      "field": "Productivity / planning",
-      "summary": "Paste a brain-dump, voice note or long ChatGPT answer and get an editable tree of goals/branches/tasks — switchable tree/list/board views, focus-one-branch mode, shareable link with live cursors.",
-      "why_now": "LayerPx was #2 of all December 2026 Product Hunt launches (686 upvotes, #1 Product of the Day Dec 17 with 535 points) — plan-from-ChatGPT-answer is the month's biggest non-agent productivity theme; free-forever tier already live.",
-      "monetization": "Free forever plan + paid team/MCP features (revenue null — no public MRR yet; PH points and comments indicate strong top-of-funnel).",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/monthly/2026/12",
-        "https://layerpx.com/",
-        "https://www.launchpact.io/product-hunt-launches/december-2026"
-      ],
-      "how_searched": [
-        "Product Hunt monthly leaderboard",
-        "launch tracker aggregators (LaunchPact, HuntMonitor)",
-        "product site review roundups"
-      ],
-      "score": 55.0,
-      "found_at": "2026-12-25T10:52:12.732527+00:00"
     }
   ]
 }
