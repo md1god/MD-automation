@@ -71,7 +71,7 @@ jobs:
 
       - name: Scan dependencies, secrets, and configuration
         id: trivy
-        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # 0.36.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         continue-on-error: true
         with:
           version: v0.77.0
@@ -279,7 +279,7 @@ jobs:
 
       - name: Scan dependencies, secrets, and configuration
         id: trivy
-        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # 0.36.0
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         continue-on-error: true
         with:
           version: v0.77.0
@@ -299,11 +299,13 @@ jobs:
           ZIZMOR_OUTCOME: ${{ steps.zizmor.outcome }}
           TRIVY_OUTCOME: ${{ steps.trivy.outcome }}
         run: |
-          echo "## Read-only security audit" >> "$GITHUB_STEP_SUMMARY"
-          echo "| Check | Outcome |" >> "$GITHUB_STEP_SUMMARY"
-          echo "|---|---|" >> "$GITHUB_STEP_SUMMARY"
-          echo "| actionlint | $ACTIONLINT_OUTCOME |" >> "$GITHUB_STEP_SUMMARY"
-          echo "| zizmor | $ZIZMOR_OUTCOME |" >> "$GITHUB_STEP_SUMMARY"
-          echo "| Trivy (HIGH/CRITICAL) | $TRIVY_OUTCOME |" >> "$GITHUB_STEP_SUMMARY"
-          echo
-          echo "This job does not write repository contents, issues, or pull requests."
+          {
+            echo "## Read-only security audit"
+            echo "| Check | Outcome |"
+            echo "|---|---|"
+            echo "| actionlint | $ACTIONLINT_OUTCOME |"
+            echo "| zizmor | $ZIZMOR_OUTCOME |"
+            echo "| Trivy (HIGH/CRITICAL) | $TRIVY_OUTCOME |"
+            echo
+            echo "This job does not write repository contents, issues, or pull requests."
+          } >> "$GITHUB_STEP_SUMMARY"
