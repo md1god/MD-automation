@@ -66,6 +66,25 @@
       "found_at": "2026-12-21T02:25:03.994164+00:00"
     },
     {
+      "name": "AI-agent approval inbox",
+      "field": "AI agent infrastructure",
+      "summary": "A human-in-the-loop approval queue for AI agents: agents send risky actions (sends, purchases, deletes, deploys) to a web, Slack or email inbox where a person can approve, edit or reject them, with policies and an audit log. Free for solo users; paid team seats and per-agent usage.",
+      "why_now": "MausBot, a personal AI-agent app, is at about $26.9K verified MRR (+365%) and explicitly asks approval before risky actions; Pushary sells an approval layer to agent builders with partner plans from $99/mo; a Nylas H2 2026 survey of 1,030 professionals found 58.8% require approval for write actions (from prior research).",
+      "monetization": "MausBot: $26.9K MRR, about 125 subscribers, $29/$49/$89 personal plans and Teams from $169/mo. Pushary: partner plans $99/$299/$799/mo, agent plan $9.99/mo, 3-day trial.",
+      "evidence": [
+        "https://pushary.com/partners",
+        "https://agentmoneylist.com/e/mausbot/",
+        "https://whyitearns.com/monthly/2026-12"
+      ],
+      "how_searched": [
+        "verified-revenue leaderboard (TrustMRR aggregators: agentmoneylist, WhyItEarns)",
+        "launch/pricing page (Pushary partner program)",
+        "industry survey (Nylas H2 2026, via search results)"
+      ],
+      "score": 90.0,
+      "found_at": "2026-12-27T07:33:24.848042+00:00"
+    },
+    {
       "name": "FSA Spend-Down & HSA Receipt Planner",
       "field": "Personal finance / employee benefits",
       "summary": "Free US web app that turns remaining FSA/HSA balances and plan deadlines into an action plan: eligible-category checklist, product-URL or UPC screening with clear caveats, deadline and grace-period reminders, receipt vault, and a PDF reimbursement packet. No payroll, card or bank login; users enter balances manually.",
@@ -354,6 +373,25 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-22T01:31:40.718264+00:00"
+    },
+    {
+      "name": "AI prompt-injection and jailbreak guardrail scanner",
+      "field": "AI security",
+      "summary": "A self-serve scanner that tests a prompt, system prompt or agent pipeline for jailbreak and prompt-injection weaknesses, then returns a risk score and hardened prompt fixes. Free basic scan; paid continuous monitoring, team dashboards and CI/API checks.",
+      "why_now": "Exploding Topics' Dec 16, 2026 list shows AI Jailbreak +5,700% and AI Guardrails +2,400% search growth; Alice raised $140M with its AI security business nearing $100M ARR, and Group-IB counted 251 dark-web jailbreak-prompt posts in Q3 2025, nearly matching all of 2024.",
+      "monetization": "No direct public MRR for a lightweight self-serve scanner was found; adjacent spend: Alice's AI security business is nearing $100M ARR (company claim).",
+      "evidence": [
+        "https://explodingtopics.com/blog/trending-topics",
+        "https://siliconangle.com/2026/08/25/alice-raises-140m-as-its-ai-security-business-grows-more-than-500/",
+        "https://www.group-ib.com/resources/knowledge-hub/prompt-injection-vs-jailbreak/"
+      ],
+      "how_searched": [
+        "trend tracker (Exploding Topics)",
+        "funding/news article (SiliconANGLE)",
+        "security vendor research (Group-IB)"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-27T07:33:25.359706+00:00"
     },
     {
       "name": "Tattoo stencil generator (Stencil AI model)",
@@ -991,6 +1029,25 @@
       "found_at": "2026-12-21T02:25:24.479853+00:00"
     },
     {
+      "name": "AI language conversation tutor",
+      "field": "EdTech / language learning",
+      "summary": "A browser-based AI speaking partner with voice conversation, roleplays, debate drills and pronunciation feedback across many languages, with a free daily lesson cap. Subscription unlocks unlimited conversations, exam/scenario packs and progress reports.",
+      "why_now": "Talkpal has 5M+ users and 80+ languages; AlphaMoat estimates 453,435 downloads (+4.9% MoM) and about $297.5K in-app revenue in November 2026, while Airbridge models about $306K/mo revenue and 98 active Meta ads. January resolution demand makes this a seasonal spike.",
+      "monetization": "Talkpal: about $297.5K/mo estimated IAP revenue in Nov 2026 and 453K downloads/mo (AlphaMoat); Airbridge estimates $306K/mo, 102K downloads/mo. Third-party estimates, not reported figures.",
+      "evidence": [
+        "https://inworld.ai/blog/talkpal-ai-scales-to-5-million-language-learners-with-inworld-tts",
+        "https://www.alphamoat.ai/en/app/talkpal-14877355",
+        "https://www.airbridge.io/en/app-revenue/talkpal"
+      ],
+      "how_searched": [
+        "customer case study (Inworld)",
+        "app-store revenue estimator (AlphaMoat)",
+        "app revenue teardown (Airbridge)"
+      ],
+      "score": 81.0,
+      "found_at": "2026-12-27T07:33:25.907095+00:00"
+    },
+    {
       "name": "GitHub Wrapped / developer year-in-review generator",
       "field": "Developer social / seasonal viral web tools",
       "summary": "Turn a GitHub username into a Spotify-Wrapped-style story of commits, streaks, languages and a shareable card; free, no login, built as an original web experience.",
@@ -1359,6 +1416,26 @@
       ],
       "score": 80.0,
       "found_at": "2026-12-27T01:06:35.319773+00:00"
+    },
+    {
+      "name": "Reading wrap-up and 2027 reading challenge",
+      "field": "Consumer reading / social",
+      "summary": "A free reading tracker and shareable annual wrap-up: import reading logs (Goodreads, StoryGraph or CSV), generate a visual year-in-books and run a 2027 reading challenge with public goals. Premium adds custom challenge themes, book-club rooms and printable recap cards.",
+      "why_now": "Goodreads' 2026 challenge drew 10,505,488 participants and 430M books pledged (+34% YoY), and the 2027 challenge opens January 1, 2027; StoryGraph reached 5M signups as an independent, one-woman-built alternative.",
+      "monetization": "StoryGraph: 5M signups, Plus at $49.99/yr and giveaways at $99/$499; estimated at about $6.2M/yr from prior research. Goodreads is free; no public revenue for a standalone wrap-up tool.",
+      "evidence": [
+        "https://www.goodreads.com/blog/show/3211-so-popular-these-were-the-most-read-books-of-the-2026-reading-challenge",
+        "https://thetechdrops.com/answers/goodreads-reading-challenge-2027",
+        "https://buttondown.com/nodunayo/archive/the-one-woman-dev-team-diaries-217/"
+      ],
+      "how_searched": [
+        "platform announcement blog (Goodreads)",
+        "how-to/SEO article (TheTechDrops)",
+        "founder newsletter (StoryGraph)",
+        "traffic/revenue estimate (prior pass)"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-27T07:33:26.707751+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -1927,6 +2004,26 @@
       "found_at": "2026-12-25T17:55:36.757121+00:00"
     },
     {
+      "name": "Maritime voyage planner (NaviBoss model)",
+      "field": "B2B SaaS / maritime",
+      "summary": "A free web voyage planner: enter two ports and get distance, ETA, canal and strait transits, piracy and emission-control zones, plus ECDIS-friendly route export. Charge for multi-route comparison, an offline desktop app, fleet seats and lifetime licenses.",
+      "why_now": "NaviBoss went from $182 in its October 2026 launch month to $10,824 in November after $999 of Meta ads, and was TrustMRR's fastest-growing startup at 1,098% in 30 days; TrustMRR independently showed $134 to $7,607 via Stripe.",
+      "monetization": "$12/mo, $97/yr, $247 lifetime (Dec 15), $249/ship/yr; 192 paying customers, 148 payments, $551 MRR and $10,824 November sales. TrustMRR shows $7,607 for November.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/a-seafarer-says-monthly-sales-of-his-voyage-planner-jumped-from-182-to-10-824-7qBfPSa0qzszQqyMsaEW",
+        "https://trustmrr.com/newsletter/a-voyage-planner-grew-1-098-and-made-11k",
+        "https://marclou.com/tweets/naviboss-is-the-fastest-growing-startup-of-the-week-on-trustmrr"
+      ],
+      "how_searched": [
+        "Indie Hackers revenue post",
+        "TrustMRR newsletter/leaderboard",
+        "founder/aggregator social post",
+        "pricing page (prior pass)"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-27T07:33:27.489150+00:00"
+    },
+    {
       "name": "Taskforce.sh",
       "field": "Developer tools / queue monitoring",
       "summary": "A professional dashboard for Bull and BullMQ job queues with monitoring, alerts, retries, metrics, and AI-agent access. It reports $64.4k/month verified revenue and $65.8k collected in November 2026.",
@@ -2283,6 +2380,25 @@
       ],
       "score": 76.0,
       "found_at": "2026-12-26T21:06:46.367970+00:00"
+    },
+    {
+      "name": "Multi-product data validation and enrichment API",
+      "field": "Developer tools / data API",
+      "summary": "A single-key data validation API for phone, email and IP checks, with an MCP server so AI agents can call it. Free low-volume tier; pay-as-you-go credits, with a narrow vertical or regional wedge to avoid fighting incumbents head-on.",
+      "why_now": "1Lookup is at $247,771 verified MRR, $579K in 30 days, $6.69M all-time and 699 active subscriptions (Stripe-verified via TrustMRR); monthly revenue grew from $267K in January to roughly $487K in November 2026, and it is listed for sale at $10M.",
+      "monetization": "$247.8K MRR; $579K per 30 days; $6.69M all-time; 699 active subscriptions; 5.8K all-time customers; 70% margin; pay-as-you-go credits with a 7-day trial (TrustMRR).",
+      "evidence": [
+        "https://trustmrr.com/startup/1lookup",
+        "https://webhunter.io/en/stories/1lookup",
+        "https://mrrdeals.com/startup/1lookup"
+      ],
+      "how_searched": [
+        "verified-revenue leaderboard (TrustMRR)",
+        "teardown/story site (Webhunter)",
+        "deal listing/tracker (MRRdeals)"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-27T07:33:29.130667+00:00"
     },
     {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
@@ -3111,6 +3227,25 @@
       "found_at": "2026-12-26T21:06:48.673752+00:00"
     },
     {
+      "name": "Nicotine and vaping quit coach",
+      "field": "Health and wellness",
+      "summary": "A free nicotine/vaping quit coach: quit-date countdown, craving and nicotine logs, breathing exercises, a savings calculator and streak sharing. Subscription unlocks coaching programs, community and custom plans; strongest signup season is January.",
+      "why_now": "Quit Vaping (Jonathan Kopp) is estimated at about $19K/mo with 8K downloads/mo and +8.2% revenue and +10.2% downloads; a newer app also named Quit Vaping (released March 2026) is estimated at $61K over the last 30 days (+17%) on AppFuel. The category has 40 apps, three above $20K/mo.",
+      "monetization": "$19K/mo estimate for Quit Vaping (Airbridge); $61K/30 days estimate for the newer app (AppFuel); prices $7.99/$19.99/$64.99 monthly and $99.99/yr; Appaloma bands Quit Vaping at $10-20K/mo.",
+      "evidence": [
+        "https://www.airbridge.io/en/app-revenue/quit-vaping",
+        "https://theappfuel.com/app/6760400463",
+        "https://www.appaloma.com/research/quit-smoking-vaping"
+      ],
+      "how_searched": [
+        "app revenue teardown (Airbridge)",
+        "app intelligence (AppFuel)",
+        "niche research catalog (Appaloma)"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-27T07:33:46.268422+00:00"
+    },
+    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -3517,6 +3652,26 @@
       ],
       "score": 71.0,
       "found_at": "2026-12-27T01:06:36.575518+00:00"
+    },
+    {
+      "name": "Subscription audit and cancellation planner",
+      "field": "Personal finance",
+      "summary": "A subscription audit and cancellation planner: connect email (and optionally bank via Plaid) to find recurring charges and free trials, show a monthly bill calendar and guide or request cancellations. Unlike a simple trial-reminder tool, it also finds ordinary recurring charges and handles cancellations. Free scan; paid subscription for bank sync and cancellation requests.",
+      "why_now": "PennyGuard launched October 29, 2026 and was already a top-21 US Finance grossing app in December (AppFuel #19, Searvia #18, AppInsider #21) in 57 days, with 10k+ installs. Searvia estimates $50K-$100K/mo, though other models disagree.",
+      "monetization": "Wide third-party range: Searvia $50K-$100K/mo; AppGazers/Bloxks models show under $5K/mo, so treat revenue as unverified. Subscription with trial-protection add-on.",
+      "evidence": [
+        "https://searvia.com/apps/6818531544-pennyguard",
+        "https://theappfuel.com/app/6818531544",
+        "https://appinsider.io/apps/pennyguard-6818531544"
+      ],
+      "how_searched": [
+        "app revenue estimator (Searvia)",
+        "app intelligence/ads (AppFuel)",
+        "app-store analytics (AppInsider)",
+        "top-grossing chart (prior pass)"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-27T07:33:47.307550+00:00"
     },
     {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
@@ -4001,6 +4156,25 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-27T01:06:37.047368+00:00"
+    },
+    {
+      "name": "AI UGC product-ad video studio",
+      "field": "Creator tools / performance ads",
+      "summary": "A browser studio that turns a product URL or a few photos into short UGC-style ad videos: script, AI presenter or B-roll, captions and hooks in multiple aspect ratios. Free watermarked videos; paid plans sell credits, licensed actors and voices, and brand kits. A narrower, social-ad-specific take on AI video generation.",
+      "why_now": "Speel reached $60,855 MRR, 961 subscribers and 0 to $1M ARR in three months; Promptwise is at about $65.6K-$68.1K MRR with about 2,018 subscribers and $157K/30 days; Kolbo.AI is about $58.1K MRR. Upwork AI video generation/editing demand is also up 329% (prior research).",
+      "monetization": "Speel: $60.9K MRR, 961 subscribers; Promptwise: about $66K MRR, about 2,018 subscribers, $157K/30 days; Kolbo.AI: about $58.1K MRR (founder-reported or via TrustMRR/case study).",
+      "evidence": [
+        "https://trustmrr.com/startup/speel-co",
+        "https://theaireceipts.com/case-studies/promptwise/",
+        "https://kolbo.ai/"
+      ],
+      "how_searched": [
+        "verified-revenue leaderboard (TrustMRR)",
+        "verified-revenue case study (TheAIReceipts)",
+        "product/pricing site (Kolbo)"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-27T07:33:48.197866+00:00"
     },
     {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
@@ -5923,182 +6097,6 @@
       ],
       "score": 59.0,
       "found_at": "2026-12-25T10:52:11.390409+00:00"
-    },
-    {
-      "name": "B2B ad attribution and revenue dashboard for small SaaS",
-      "field": "Marketing analytics / B2B SaaS",
-      "summary": "A web dashboard that connects ad platforms and payment/CRM data to show which campaigns create paying customers, using UTMs and simple revenue attribution reports.",
-      "why_now": "Cometly shows current paid demand for attribution: TrustMRR-verified figures reported on The AI Receipts list $194,000 MRR, 260 paying subs, ~$750 avg per sub (last verified Dec 6, 2026). The same source shows marketing/sales as the highest-revenue AI SaaS segment in that dataset.",
-      "monetization": "High-ticket monthly SaaS subscription. Evidence: Cometly $194,000 MRR, 260 active subscriptions (verified via TrustMRR, reported Dec 6, 2026).",
-      "evidence": [
-        "https://theaireceipts.com/ai-saas-ideas/",
-        "https://trustmrr.com/startup/postiz"
-      ],
-      "how_searched": [
-        "verified MRR leaderboards",
-        "AI SaaS revenue databases",
-        "cross-checking payment-verified startup profiles"
-      ],
-      "score": 58.7,
-      "found_at": "2026-12-06T17:13:16.673729+00:00"
-    },
-    {
-      "name": "Livity-style wearable recovery dashboard",
-      "field": "Wearable health",
-      "summary": "A privacy-first dashboard that combines Apple Watch, Garmin, and other wearable data into recovery and readiness scores.",
-      "why_now": "Wearable recovery tracking is mainstream; Livity generated $100,439 in 30 days, reached 21,478 subscriptions, and has about 40,000 users.",
-      "monetization": "Free local dashboard; premium trend insights, export tools, and wearable affiliate revenue.",
-      "evidence": [
-        "https://trustmrr.com/startup/stealth-venture-15",
-        "https://starbelo.com/use-case/livity-ai-health-wellness-ios-app/",
-        "https://lastsynced.com/m/mobile-apps/"
-      ],
-      "how_searched": [
-        "TrustMRR mobile-app leaderboards",
-        "App-store and wearable-integration checks",
-        "Reddit wellness and wearable-device threads"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-15T05:25:21.303485+00:00"
-    },
-    {
-      "name": "Self-serve SOC 2 readiness checklist + policy draft generator",
-      "field": "B2B compliance tooling",
-      "summary": "Answer questions about your stack, get a control-by-control SOC 2 gap checklist, drafted policies and an evidence-collection plan you can hand to an auditor — the free self-serve top of funnel that Comp AI turned into a $1M/month business.",
-      "why_now": "Comp AI collected ~$987K–1.1M in 30 days (Stripe-verified, ~$8.1M all-time, $34M Series A Sep 2026, 1,000+ customers) selling 'compliance that helps you close deals'; demand is triggered by enterprise buyers asking for SOC 2 reports, and Vanta/Drata price out small teams.",
-      "monetization": "Quoted SaaS + services (Comp AI has no public price list; most revenue is annual/service billings, MRR only ~$18–24K). A free checklist can upsell templates, monitoring or auditor intros; exact small-team ARPU: null.",
-      "evidence": [
-        "https://sacra.com/c/comp-ai/",
-        "https://oddig.com/reports/comp-ai-revenue-teardown",
-        "https://moneypeel.com/project/comp-ai",
-        "https://untoldstartups.com/stories/comp-ai-lewis-carhart-ai-compliance-6-9m-revenue"
-      ],
-      "how_searched": [
-        "payment-verified revenue teardowns",
-        "funding news (Sacra/TechCrunch coverage)",
-        "open-startup leaderboards"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-16T12:37:15.629693+00:00"
-    },
-    {
-      "name": "Prompt-to-Editable-Slide-Deck Studio",
-      "field": "Presentations / productivity",
-      "summary": "Turn a topic, PDF, URL or video into an editable presentation, exported to Google Slides or PowerPoint, with a free tier and per-task tool pages for 'PDF to PPT' and 'URL to PPT'.",
-      "why_now": "MagicSlides reports ~2.6M users and 10M+ presentations created; its Stripe-verified all-time revenue is $739,505 with $8,916 MRR on Dec 18, 2026. Be harsh on direction: MRR has been falling (~$11K in Sep to ~$8.9K in Dec), and the founder says Google updates cut organic clicks 78% YoY — this is very popular, not currently rising.",
-      "monetization": "$8,916 MRR, 681 active subscriptions, $6,639 collected in the last 30 days; $8/$16/$29 per month (or $80/$149/$279 yearly), $99+ for custom decks; listed for sale at a $700K asking price.",
-      "evidence": [
-        "https://trustmrr.com/startup/magicslides-app",
-        "https://makergain.com/en/cases/magicslides/",
-        "https://theaireceipts.com/case-studies/magicslides/",
-        "https://makergain.com/en/makers/sanskar-tiwari/"
-      ],
-      "how_searched": [
-        "payment-verified revenue dashboard",
-        "revenue-history tracker",
-        "product/marketing retrospective"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-18T18:59:04.538897+00:00"
-    },
-    {
-      "name": "Casual gathering coordinator (dinners, birthdays, sleepovers)",
-      "field": "Social planning",
-      "summary": "Single shareable page to plan a low-ceremony get-together: guest RSVPs, dietary needs, sleeping spots or seating, menu, shopping list, task split and night-of schedule.",
-      "why_now": "Demand thread keeps resurfacing: Reddit's SideProject/de builders wish threads on Dec 18-20 repeatedly cite 'organizing dinners and birthday parties' as the unmet ask; meanwhile Pajoo (sleepover/gathering planner, released Nov 28) broke out Dec 7-13 with revenue up 5x, US top grossing #153, backed by 79 Meta ads in 30 days.",
-      "monetization": "Freemium or one-time party pack; Pajoo comparable: ~$2.6K/mo est. from ~11K downloads/mo (Peekly) with $4.90 IAP — small but real; broader invite/RSVP apps prove willingness to pay.",
-      "evidence": [
-        "https://productlist.info/requests",
-        "https://theappfuel.com/breakout-apps/2026-w50",
-        "https://peekly.app/apps/69ada071-b9d7-4829-a639-fe2faf18f848"
-      ],
-      "how_searched": [
-        "Reddit demand digests (ProductList)",
-        "app breakout trackers (AppFuel)",
-        "app revenue estimators (Peekly)"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-20T18:34:48.727325+00:00"
-    },
-    {
-      "name": "KeyMemo (bring-your-own-API voice memo to searchable notes)",
-      "field": "productivity / voice AI",
-      "summary": "Record voice memos or a lecture in the browser, transcribe with the user's own AI API key, and keep a searchable local archive — model cost stays with the user, storage is optional-paid.",
-      "why_now": "Reddit users name a BYO-API-key voice-to-text memo/meeting tool as the app they wish existed on three straight days (Dec 21-23) on ProductList; Upwork's Nov 2026 data has 'Voice Recording' as the #1 skill growing both MoM and YoY with 'AI-Generated Transcription' on a 4-month streak; Otter passed $100M ARR with 40M+ users, proving the workflow pays at scale.",
-      "monetization": "Otter: $100M+ ARR, Pro $16.99/mo, app est. ~$191K/mo (Peekly). BYOK rebuild can charge for sync/hosting/one-time unlock while transcription stays user-funded; own revenue null.",
-      "evidence": [
-        "https://productlist.info/requests",
-        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
-        "https://www.arr.club/signal/otter-ai-passed-100m-arr-raised-320m-financing",
-        "https://programmable.marketing/growth-plan/otter.ai"
-      ],
-      "how_searched": [
-        "forum demand digest (ProductList/Reddit)",
-        "freelance-board hiring report (Upwork)",
-        "open-startup/ARR tracker (ARR Club)",
-        "growth teardown (Programmable Marketing)"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-23T02:35:15.311458+00:00"
-    },
-    {
-      "name": "Couple's chat-export story Wrapped (gift)",
-      "field": "Personalized digital gifts",
-      "summary": "Import a WhatsApp/iMessage export plus a few prompts; generate a shareable relationship 'year/wrapped' story or short gift video for a partner.",
-      "why_now": "Your Love Wrapped posted first credible sale Dec 4 2026 (r/buildinpublic); couple videos are the biggest TikTok format (1.2B views); year-end wrapped formats still surging (Travel Wrapped +317% posts w/w).",
-      "monetization": "One-time purchases (Your Love Wrapped used Dodo Payments, first sale $3.02; pricing null at scale). Typical wrap-gift range $5–$20 one-time.",
-      "evidence": [
-        "https://1dea.io/traction/monthly/2026-12",
-        "https://1dea.io/traction/510",
-        "https://trendrole.com/tiktok-trends",
-        "https://virlo.ai/trending-on-tiktok-this-week"
-      ],
-      "how_searched": [
-        "Reddit build-in-public revenue sweeps",
-        "TikTok format view trackers",
-        "year-end recap trend press"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-24T23:02:39.531913+00:00"
-    },
-    {
-      "name": "Friends-only shared scrapbook & daily check-in web app",
-      "field": "social / close-friends",
-      "summary": "Invite-only web space for a small friend group: shared scrapbook pages, photo feed with no algorithm or strangers, daily check-ins (water, steps, fit-check) and little co-op 'packs' games.",
-      "why_now": "frenzy (Lapse team) held #1 free US iPhone app 12 days straight (Dec 9–20) and was #1 again on Dec 26, ~1.2M downloads since Dec 2025 and 150M+ messages/posts per month (company figures), with Business Insider calling it 'buzzy' as it climbs; the anti-algorithm friends-only niche is red-hot.",
-      "monetization": "App is free with no ads (revenue: null); a web rebuild can monetize printable scrapbook/photo-book exports, stickers/frames and premium storage — adjacent proof: photo-gift buyers pay $29–$70 per item.",
-      "evidence": [
-        "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
-        "https://www.businessinsider.com/meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends-2026-12",
-        "https://pblcty.com/frenzy-app-iphone-no-1-us/",
-        "https://starrank.dev/en/ios/us/free",
-        "https://frenzyapp.com/faq"
-      ],
-      "how_searched": [
-        "App Store top-free charts (multiple trackers)",
-        "news coverage of chart-topping app",
-        "app FAQ/product pages"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-26T21:06:57.034234+00:00"
-    },
-    {
-      "name": "Freelance job lead radar for Upwork-style marketplaces",
-      "field": "Freelancing / sales automation",
-      "summary": "A web tool that monitors public freelance job feeds, filters opportunities by skill/budget/fit, and drafts proposal outlines for the user to review before sending.",
-      "why_now": "GigRadar proves strong willingness to pay: TrustMRR-verified $75,217 last 30 days, $74,468 MRR, 302 active subscriptions, and $6,041,268 all-time revenue (Dec 6, 2026 snapshot). AI Founder Radar also flagged it as a $75k MRR / $6M+ lifetime signal on Dec 4, 2026.",
-      "monetization": "B2B subscription tiers by seats/alerts/usage. Evidence: $74,468 MRR, 302 active subs, $129-$999/mo pricing, $6,041,268 all-time (TrustMRR).",
-      "evidence": [
-        "https://trustmrr.com/startup/gigradar",
-        "https://radar.aibuildon.com/en/daily/2026-12-04"
-      ],
-      "how_searched": [
-        "TrustMRR verified startup pages",
-        "daily indie revenue signal radar",
-        "marketplace/lead-gen category scan"
-      ],
-      "score": 57.3,
-      "found_at": "2026-12-06T17:13:16.951285+00:00"
     }
   ]
 }
