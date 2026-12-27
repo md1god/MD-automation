@@ -434,6 +434,25 @@
       "found_at": "2026-12-26T03:20:22.619817+00:00"
     },
     {
+      "name": "Photo-to-calorie meal logger (Cal AI model)",
+      "field": "Health & Fitness / AI Nutrition",
+      "summary": "Free web app that turns a meal photo into estimated calories and macros, lets the user correct portions, and logs daily intake. Cal AI reached 15M+ downloads and $30M+ annual revenue before MyFitnessPal acquired it; Appsout estimated about $2.04M per month from iPhone alone in December 2026. This is a plated-meal photo logger, distinct from a packaged-food label scanner or meal planner.",
+      "why_now": "New Year demand is immediate: HFA's December 9, 2026 survey projects 94M Americans setting fitness goals for 2027, with 60% citing health and fitness, 45% nutrition or diet, and $98B in planned fitness spending. A lightweight browser demo can capture resolution traffic now.",
+      "monetization": "Free daily scans; paid unlimited scans, portion correction, weekly trend reports and recipe export; affiliate meal-kit or grocery placement; optional white-label API for fitness coaches. Use general-wellness estimate disclaimers, not medical claims.",
+      "evidence": [
+        "https://techcrunch.com/2026/03/02/myfitnesspal-has-acquired-cal-ai-the-viral-calorie-app-built-by-teens/",
+        "https://www.appsout.app/blog/how-much-does-cal-ai-make",
+        "https://www.healthandfitness.org/health-fitness-association-releases-new-survey-on-americans-fitness-priorities-for-2027/"
+      ],
+      "how_searched": [
+        "TechCrunch acquisition coverage",
+        "App Store revenue estimates",
+        "Health and Fitness Association survey"
+      ],
+      "score": 85.0,
+      "found_at": "2026-12-27T01:06:31.131398+00:00"
+    },
+    {
       "name": "Universal Wishlist & Gift Registry (GoWish-style)",
       "field": "Consumer social shopping / gifting",
       "summary": "Free web app where people save products from any store into shareable wishlists and gift registries, friends reserve items, and the site earns affiliate commissions. Rebuild as an original free web wishlist.",
@@ -698,6 +717,27 @@
       ],
       "score": 83.0,
       "found_at": "2026-12-17T16:55:19.203200+00:00"
+    },
+    {
+      "name": "Dry January and alcohol-reduction reset (Reframe model)",
+      "field": "Health & Wellness / Behavior Change",
+      "summary": "Free browser-based alcohol reduction program: users choose a dry, damp or cut-back goal, log drinks and cravings, get trigger-based coaching, and follow a slip-recovery plan. Distinct from a generic habit tracker because the workflow is alcohol-specific and includes moderation goals, craving and trigger check-ins, and post-slip re-entry.",
+      "why_now": "Alcohol Change UK says 14M+ UK adults plan an alcohol-free January 2027; TalkerResearch finds 64% of drinkers plan a break from alcohol and 88% of Gen Z plan to abstain, cut back or moderate. Reframe has 5M downloads and $10M+ ARR, showing willingness to pay in this exact season.",
+      "monetization": "Free seven-day reset and daily check-ins; subscription for coaching modules, progress analytics and community; employer or health-plan licensing; non-alcoholic drink affiliate. Avoid medical claims and surface emergency or clinical help where appropriate.",
+      "evidence": [
+        "https://talkerresearch.com/americans-reveal-the-bad-habits-theyre-determined-to-break-in-2027/",
+        "https://alcoholchange.org.uk/blog/press-release-over-14-million-uk-adults-set-for-an-alcohol-free-january-in-2027",
+        "https://gtmsauce.com/episodes/2026-10-10-how-reframe-scaled-to-10m-arr",
+        "https://www.hypepotamus.com/atlanta-reframe-app-dry-january-success-data-2026-2/"
+      ],
+      "how_searched": [
+        "Consumer survey report",
+        "UK alcohol charity press release",
+        "Startup press",
+        "Founder interview"
+      ],
+      "score": 83.0,
+      "found_at": "2026-12-27T01:06:32.784060+00:00"
     },
     {
       "name": "AI-Rebuild Verdict Directory (CanIVibecodeIt-style)",
@@ -1300,6 +1340,25 @@
       "how_searched": "Web search and app-store analytics; opened Giga's official site, App Store listing, Searvia page, AppFuel breakout, and AppMarketSpy top-grossing Finance list; cross-checked the wide revenue-estimate spread and the screen-sharing complaint in reviews; chose a manual-entry, privacy-first alternative.",
       "score": 80.0,
       "found_at": "2026-12-26T03:20:25.360030+00:00"
+    },
+    {
+      "name": "Deadline-focused self-file tax return simulator (TAXX model)",
+      "field": "Fintech / Tax Software",
+      "summary": "Country-specific guided return builder where users enter their numbers, see the refund or amount due for free, and pay only to finalize or export a filing-ready return. Indie Hackers reported TAXX's 30-day revenue jumped $47,889 to $316,010 in the December 14 reading, after $620,710 in December 2025; January fell to $22,605, making this a deadline-capture business rather than recurring SaaS.",
+      "why_now": "Luxembourg's 2025 return deadline is December 31, 2026, exactly the spike Indie Hackers documented, while the US and other markets enter their January-to-April filing season. A deadline-matched free calculator can rank for urgent queries now.",
+      "monetization": "Free calculation and preview; one-time or annual fee to finalize, export or add schedules; paid review or help add-ons; local accountant referrals. Start with self-file software in one jurisdiction and avoid regulated paid-preparation or e-filing claims.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "https://www.taxx.lu/en/pricing",
+        "https://trigger.lu/en/taxes-luxembourg/taxx-lu-file-tax-return-online-luxembourg"
+      ],
+      "how_searched": [
+        "Indie Hackers Stripe revenue report",
+        "Vendor pricing page",
+        "Luxembourg tax guide"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-27T01:06:35.319773+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -3441,6 +3500,25 @@
       "found_at": "2026-12-25T10:51:48.742716+00:00"
     },
     {
+      "name": "Text-guided AI music mastering web app (SoundBoost model)",
+      "field": "Creator Tools / AI Audio",
+      "summary": "Browser tool where a musician uploads a track, describes the desired sound in plain language or supplies a reference, and gets a mastered file plus stem and vocal tools. TrustMRR verified SoundBoost at $42,515 MRR, 3,262 subscriptions and $492,470 all-time as of December 26, 2026; The AI Receipts reports $77.7K collected in the last 30 days and growth from $8.3K in December 2025 to $60.5K in November 2026.",
+      "why_now": "Independent musicians and short-form creators need low-cost mastering; SoundBoost's verified year-over-year growth and bundled stem-splitting features show the category is expanding now. A browser product with a free preview can compete on accessibility and annual-plan pricing.",
+      "monetization": "Free short preview or one-track trial; per-track credits or unlimited subscription; stem-splitter export; API or white-label for labels and creator platforms.",
+      "evidence": [
+        "https://trustmrr.com/startup/soundboost-ai-formerly-diktatorial",
+        "https://theaireceipts.com/case-studies/soundboost/",
+        "https://shippedandpaid.dev/products/soundboost"
+      ],
+      "how_searched": [
+        "TrustMRR verified-revenue database",
+        "The AI Receipts teardown",
+        "Shipped and Paid teardown"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-27T01:06:36.575518+00:00"
+    },
+    {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
       "field": "Consumer content / social sharing",
       "summary": "Free web tool that turns public data (GitHub, music, travel photos, reading, gaming) into a shareable wrapped story and card set. Rebuild as an original free multi-source year-in-review generator.",
@@ -3904,6 +3982,25 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-23T02:35:08.894438+00:00"
+    },
+    {
+      "name": "Video AI boxing form coach (Brawler model)",
+      "field": "Health & Fitness / AI Coaching",
+      "summary": "Free webcam or upload tool that reviews shadowboxing, bag work or sparring for guard, stance, footwork and punch mechanics, then assigns drills and tracks progress. Brawler launched in May 2026 and by December 26, 2026 had TrustMRR-verified $34,066 MRR, 6,876 active subscriptions and $280,681 all-time, with $57.4K collected in 30 days and a 4.8/5 rating from roughly 4,500 App Store ratings.",
+      "why_now": "A brand-new app reached roughly $62.5K verified revenue in November 2026 and $34K MRR by late December, while HFA reports 94M Americans planning 2027 fitness goals and strength training as the top goal at 49%. Combat-fitness users can be reached with free browser form checks before a subscription.",
+      "monetization": "Free one analysis per day; subscription for unlimited breakdowns, drill plans and progress history; gym or coach dashboards; equipment affiliate and creator referrals.",
+      "evidence": [
+        "https://trustmrr.com/startup/brawler",
+        "https://theaireceipts.com/case-studies/brawler/",
+        "https://www.healthandfitness.org/health-fitness-association-releases-new-survey-on-americans-fitness-priorities-for-2027/"
+      ],
+      "how_searched": [
+        "TrustMRR verified-revenue database",
+        "The AI Receipts case study",
+        "Fitness industry survey"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-27T01:06:37.047368+00:00"
     },
     {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
@@ -4523,6 +4620,25 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-26T21:06:51.923567+00:00"
+    },
+    {
+      "name": "Voice-based oral exam simulator for pilots (PocketDPE model)",
+      "field": "Education / Certification Prep",
+      "summary": "Browser voice app that asks ACS-style scenario questions aloud, follows up on vague answers and returns a readiness score plus debrief. PocketDPE is a solo bootstrapped iOS app with TrustMRR-verified $8,129 MRR, 338 subscriptions and $37,558 all-time as of December 27, 2026; it charges $39.99 per month or $129.99 per year and reports 4.6 out of 5 from App Store ratings.",
+      "why_now": "The product launched in June 2026 and is still collecting about $12,381 per 30 days at premium pricing, demonstrating willingness to pay in a niche where candidates fear the oral exam. A browser version can serve iPhone, Android and desktop candidates and expand to other oral certifications.",
+      "monetization": "Free sample oral and flashcards; subscription for full voice mock exams, debriefs and progress tracking; one-time certificate-specific packs; flight-school or ground-instructor licensing.",
+      "evidence": [
+        "https://trustmrr.com/startup/pocketdpe",
+        "https://apps.apple.com/us/app/pocketdpe-checkride-oral-prep/id6761171977",
+        "https://www.appbrain.com/appstore/pocketdpe-checkride-oral-prep/ios-6761171977"
+      ],
+      "how_searched": [
+        "TrustMRR verified-revenue database",
+        "Apple App Store listing",
+        "AppBrain app analytics"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-27T01:06:37.822546+00:00"
     },
     {
       "name": "Ticket resale sell-or-hold price tracker",
@@ -5711,6 +5827,25 @@
       "found_at": "2026-12-23T02:35:14.134670+00:00"
     },
     {
+      "name": "Messy notes to visual plan tree (LayerPx model)",
+      "field": "Productivity / AI Planning",
+      "summary": "Paste messy notes, a voice memo or a ChatGPT answer and get a goal tree with branches, next steps, tree/list/board views and share links. LayerPx was number one on Product Hunt on December 17, 2026 with 727 upvotes and 259 comments; it is free for solo use and charges $29 per month flat for teams, but revenue is undisclosed.",
+      "why_now": "The December 17, 2026 launch was the top featured Product Hunt launch of the month by upvotes, validating fresh demand for turning AI and chat output into structured plans just before New Year planning season. Low build complexity makes it a fast free-tool test.",
+      "monetization": "Free solo workspace; flat team plan; paid templates and integrations; usage-based AI credits for heavy transcription and agent runs.",
+      "evidence": [
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://www.trendingaitools.com/ai-tools/layerpx/",
+        "https://layerpx.com/"
+      ],
+      "how_searched": [
+        "Product Hunt launch data",
+        "AI tool directory",
+        "Vendor pricing page"
+      ],
+      "score": 60.0,
+      "found_at": "2026-12-27T01:06:40.131636+00:00"
+    },
+    {
       "name": "Roof takeoff & quoting tool (RoofReady model)",
       "field": "Construction / trades SaaS",
       "summary": "Web app where a roofer uploads a plan PDF or picks an address, gets AI-measured roof area, ridge/hip/valley/barge lengths and a sheet cut list, then sends a branded quote and invoice.",
@@ -5964,134 +6099,6 @@
       ],
       "score": 57.3,
       "found_at": "2026-12-06T17:13:16.951285+00:00"
-    },
-    {
-      "name": "Script Prep Pack",
-      "field": "Screenwriting and film pre-production",
-      "summary": "A free web workspace that formats screenplays and generates cast lists, location lists, scene lists and shot lists from a script, aimed at writers and small production teams.",
-      "why_now": "Laper reached $46,509 MRR, $48,641 in the last 30 days and $180,032 all-time as of Oct 22 2026; Solo100K later reported $42,806 MRR, 1,399 active subscriptions and $260,545 all-time as of Dec 10 2026.",
-      "monetization": "Free formatting preview, monthly writer subscriptions, team or studio seats, cloud projects, PDF exports, and revision-history upgrades.",
-      "evidence": [
-        "https://shippedandpaid.com/cases/laper-ai-screenwriting-software-48k-month-claude-code-codex/",
-        "https://solo100k.com/en/cases/laper/"
-      ],
-      "how_searched": [
-        "Product Hunt Dec 2026 screenwriting AI formatting tool",
-        "site:shippedandpaid.com verified AI screenwriting software $48K month",
-        "Solo100K Laper case study MRR active subscriptions"
-      ],
-      "score": 57.3,
-      "found_at": "2026-12-20T13:28:02.348550+00:00"
-    },
-    {
-      "name": "AI viral-video cloner for short-form ads (Hypit-style)",
-      "field": "AI video marketing / creator tools",
-      "summary": "A web tool where you paste a reference short video or link and an AI agent rebuilds its structure (shots, captions, pacing, B-roll/effects) into new variants for your product, with batch generation.",
-      "why_now": "TrustMRR's verified startup listing (scraped Dec 21, 2026) shows Hypit-AI at $39k revenue (30d), $10k MRR, $138k total, indicating real paying demand; the product is actively positioning around 'clone any viral video with AI agents' and 1-command batch variants.",
-      "monetization": "Usage-based/credit SaaS (Hypit markets API access/BYOK + generation credits; TrustMRR shows $10k MRR / $39k last-30d revenue).",
-      "evidence": [
-        "https://hypit.ai",
-        "https://trustmrr.com/tech/html5"
-      ],
-      "how_searched": [
-        "TrustMRR tech/HTML5 verified-revenue listings",
-        "Opened product site pricing/positioning page",
-        "Cross-checked against current AI video tool demand"
-      ],
-      "score": 57.3,
-      "found_at": "2026-12-21T08:59:16.624349+00:00"
-    },
-    {
-      "name": "Laper",
-      "field": "AI / Screenwriting",
-      "summary": "Free browser screenwriting studio: format screenplays, map story structure visually, track characters and scenes, and export production-ready documents. Original angle: clean script formatting and structure tools without generic AI prose.",
-      "why_now": "TrustMRR Stripe data synced Dec 22, 2026 shows $39,373 MRR, $42,386 last 30 days, $277,049 all-time, and 1,325 active subscriptions. Webhunter earlier reported $240K in about a year and $48K MRR, with SEO/content/blog/newsletter/X/Google Ads/cold-email/partnership channels listed.",
-      "monetization": "Subscription screenwriting SaaS; $39,373 MRR / $42,386 last 30d / $277,049 all-time, 1,325 active subs (TrustMRR, Dec 22); Webhunter cited $48K MRR.",
-      "evidence": [
-        "https://trustmrr.com/startup/laper",
-        "https://webhunter.io/en/stories/laper-ai"
-      ],
-      "how_searched": [
-        "site:webhunter.io/en/stories/laper-ai",
-        "site:trustmrr.com/startup/laper"
-      ],
-      "score": 57.3,
-      "found_at": "2026-12-22T16:56:10.076034+00:00"
-    },
-    {
-      "name": "ATS resume tailoring & parse-check tool",
-      "field": "Job search tools",
-      "summary": "Paste a resume plus a job description, get an ATS-parse check, keyword gap list and tailored rewrite that keeps formatting machine-readable.",
-      "why_now": "Multiple ATS resume products show sharp verified 30-day revenue growth at once on FindProMax (ats resume builder +500%, AyeHigh +620%, ATSPrep +135.8%), and resume/job-tailoring remains a top freelance-adjacent job-search spend as AI applications flood ATS systems.",
-      "monetization": "Low-ticket subscriptions: observed tools range roughly $18-$125 MRR with fast percentage growth; freemium free scan → paid rewrite is the standard ladder (individual product revenue remains small).",
-      "evidence": [
-        "https://findpromax.com/en/rankings/growth",
-        "https://pushbuild.com/research/freelance-demand/",
-        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026"
-      ],
-      "how_searched": [
-        "growth/revenue rankings (FindProMax TrustMRR)",
-        "freelance job-post aggregates (Pushbuild)",
-        "skills-demand writeups (Upwork/Fiverr data)"
-      ],
-      "score": 57.0,
-      "found_at": "2026-12-07T22:07:13.270184+00:00"
-    },
-    {
-      "name": "Real-time tab-audio transcription and live captions (TranscribeAudio model)",
-      "field": "Accessibility / productivity web tool",
-      "summary": "A browser tool that captures any tab's audio and shows live, floating captions/transcripts in 50+ languages with no bot joining the meeting and no file upload.",
-      "why_now": "TranscribeAudio has 2,000+ users and its 30-day revenue grew about 573% to $444, per TrustMRR/FindProMax; it targets meetings, lectures, podcasts, anime and language learning, where native captions are missing or wrong.",
-      "monetization": "Starter $9/month for 2 hours, Pro $19/month for 10 hours (or $152/year), with a one-week free trial. Revenue is small but growing ($444 in 30 days).",
-      "evidence": [
-        "https://www.transcribe-audio.com/",
-        "https://findpromax.com/en/rankings/growth",
-        "https://chromewebstore.google.com/detail/transcribeaudio-tab-audio/iapdhjddhilcdflnlpaklgohgmcaennf"
-      ],
-      "how_searched": [
-        "official product site/pricing",
-        "public revenue growth ranking",
-        "Chrome Web Store listing"
-      ],
-      "score": 57.0,
-      "found_at": "2026-12-12T11:12:59.548329+00:00"
-    },
-    {
-      "name": "Rotating ADHD Accountability Coach",
-      "field": "health & productivity",
-      "summary": "Free web daily coach that hands you a different 'voice'/persona each morning to drag you through executive-dysfunction tasks, using novelty (variable-ratio reinforcement) instead of the fixed reminders people tune out.",
-      "why_now": "The originating r/adhdwomen thread hit 3,225 upvotes and 340 comments in Oct 2026 (highest-scoring demand post in a multi-month scan), and ADHD-routine apps keep topping Reddit wishlists — the mechanism (rotating authority) is the opposite of every ignored static reminder.",
-      "monetization": "Freemium: free daily nudge + streak; pro unlocks custom personas, body-double focus rooms and calendar sync ($5–8/mo); light contextual ads on free tier.",
-      "evidence": [
-        "https://engaggit.com/blog/app-ideas-2026-10-12",
-        "https://reachfront.ai/blog/app-ideas-from-reddit",
-        "https://grumbl.si/app-ideas"
-      ],
-      "how_searched": [
-        "Reddit demand feeds with upvote/comment counts",
-        "app-idea research roundups",
-        "ADHD subreddit pain-pattern analyses"
-      ],
-      "score": 57.0,
-      "found_at": "2026-12-18T22:57:10.113148+00:00"
-    },
-    {
-      "name": "One-time secret and encrypted file sharing link",
-      "field": "Security / developer & IT utilities",
-      "summary": "A browser-based tool that encrypts a password, API key, or file client-side and generates a self-destructing link that expires after a set time or view count.",
-      "why_now": "A Dec 2026 builder signal reported 1time.io ranking #1 on Google for its niche and reaching ~3,500 daily users but with zero monetization, indicating strong pull/search demand and an unmet conversion wedge. The live product confirms end-to-end AES-256-GCM encryption, no signup, and one-time links.",
-      "monetization": "Freemium B2B plans (team audit logs, custom domains, retention controls, API), or ads/light paid tier. Current observed revenue: null (site is free; no verified revenue found).",
-      "evidence": [
-        "https://1time.io/",
-        "https://radar.aibuildon.com/en/daily/2026-12-02"
-      ],
-      "how_searched": [
-        "Reddit pain-point roundup pages",
-        "indie SaaS signal radar",
-        "direct product inspection"
-      ],
-      "score": 56.0,
-      "found_at": "2026-12-06T17:13:16.396372+00:00"
     }
   ]
 }
