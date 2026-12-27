@@ -23,6 +23,24 @@
       "found_at": "2026-12-21T02:25:01.482489+00:00"
     },
     {
+      "name": "Chessigma-style free no-signup Stockfish game review + paid AI coach",
+      "field": "Chess analysis / browser education",
+      "summary": "Original free web rebuild: paste PGN or upload a game for unlimited client-side Stockfish 17.1 move-by-move review with no signup, then offer an optional paid AI coaching layer with change explanations and drills.",
+      "why_now": "TrustMRR shows $34,056 in the last 30 days, $16,412 MRR, 1,304 active subscriptions, $138,900 all-time and a Dec 27 2026 sync; MRR Wars reports +21.39% 30-day growth, +51.82% MRR growth, 1,908,441 website visitors and #2 of 143 Games by MRR; teardown cites 1.40M monthly visits before the paid coach launched in May 2026.",
+      "monetization": "Free unlimited Stockfish reviews drive traffic; paid AI Supercoach at $14/mo, $97/yr and $490 lifetime produced $16,412 MRR from 1,304 active subscriptions.",
+      "evidence": [
+        "https://alphapengwang.com/blog/chessigma-trustmrr",
+        "https://trustmrr.com/startup/chessigma",
+        "https://mrrwars.com/startup/chessigma"
+      ],
+      "how_searched": [
+        "Chessigma revenue TrustMRR December 2026 chess review AI coach",
+        "Chessigma \"$138,900\" OR \"$16,412\" TrustMRR December 2026 chess reviews"
+      ],
+      "score": 91.0,
+      "found_at": "2026-12-27T19:56:44.806504+00:00"
+    },
+    {
       "name": "Daily rare-answer trivia game (Krillion model)",
       "field": "Consumer games / social web",
       "summary": "A free browser game with a handful of daily prompts where you score points for correct but uncommon answers, then compare results with friends. It turns a 3-minute habit into a shareable social ritual.",
@@ -290,6 +308,24 @@
       "how_searched": "Web search plus app-store analytics and AppFuel breakout scans; compared Searvia, AppInsider, App Store, AppMarketSpy, and AppFuel charts; cross-checked growth, ratings, ranking, and competitor monetization; chose a no-account-access design to avoid regulatory scope.",
       "score": 88.0,
       "found_at": "2026-12-26T03:20:20.741274+00:00"
+    },
+    {
+      "name": "PlugKit-style hosted MCP/REST bridge for AI-agent social publishing",
+      "field": "AI-agent social publishing infrastructure",
+      "summary": "Original free web rebuild: an open-source OAuth 2.1 MCP server plus REST API that lets Claude, ChatGPT, Cursor or coding agents publish posts, reply to inboxes, run comment-to-DM flows and read analytics across social platforms with a simple free tier.",
+      "why_now": "Shipped & Paid's Dec 24 teardown verified $24,574 Whop MRR, $21,118 last-30-day revenue, $37,214 all-time, 478 active subscriptions, first sale Sep 7 2026 and monthly revenue steps of $629, $4,883, $14,103 and $17,170; live TrustMRR Dec 27 shows $27,430 MRR, 520 active subscriptions, $40,805 all-time and $22,712 in the last 30 days.",
+      "monetization": "Whop subscription tiers around a hosted MCP/API; verified $27,430 MRR from 520 active subscriptions and $40,805 all-time on TrustMRR.",
+      "evidence": [
+        "https://shippedandpaid.dev/products/plugkit",
+        "https://theaireceipts.com/case-studies/plugkit/",
+        "https://trustmrr.com/startup/plugkit"
+      ],
+      "how_searched": [
+        "PlugKit MRR MCP social media revenue December 2026",
+        "PlugKit \"$24,574\" OR \"$25,000\" MRR Whop December 2026 MCP"
+      ],
+      "score": 87.0,
+      "found_at": "2026-12-27T19:56:45.120337+00:00"
     },
     {
       "name": "GTA VI Gameplay Clip Cutter (Clipjack-style)",
@@ -818,6 +854,24 @@
       "found_at": "2026-12-27T01:06:32.784060+00:00"
     },
     {
+      "name": "hiFlatmate-style city-specific zero-brokerage room and flatmate board",
+      "field": "Local rentals / roommate marketplaces",
+      "summary": "Original free web rebuild: a neighborhood-filtered, broker-free room/flatmate listing board with verified posters, tech-park commute filters and a paid contact-unlock instead of brokerage fees.",
+      "why_now": "Oddig's teardown reports $44,613 verified last-30-day Razorpay revenue as of Dec 20 2026 after only $16 in all November, with $26,001 in the prior 7 days and 318 active listings; Webhunter's Dec 22 launch page and story confirm ₹499 contact unlocks and a sudden Bangalore monetisation pulse that is not yet a proven monthly run rate.",
+      "monetization": "Free listings with ₹499 to unlock poster contact; $44,613 verified 30-day Razorpay revenue and $44,626 all-time as of Dec 20 2026.",
+      "evidence": [
+        "https://oddig.com/reports/hiflatmate-revenue-teardown",
+        "https://webhunter.io/en/stories/hiflatmate",
+        "https://webhunter.io/en/launches/hiflatmate"
+      ],
+      "how_searched": [
+        "hiFlatmate revenue December 2026 TrustMRR Webhunter Bangalore",
+        "hiFlatmate \"$44,613\" OR \"$47K\" Razorpay Bangalore December 2026"
+      ],
+      "score": 83.0,
+      "found_at": "2026-12-27T19:56:49.569782+00:00"
+    },
+    {
       "name": "AI-Rebuild Verdict Directory (CanIVibecodeIt-style)",
       "field": "AI tools / builder content directory",
       "summary": "Free SEO directory that rates whether AI can replace each paid app, with prompts and a death list. Rebuild as an original free directory with new name, design and verdicts, funded by fixed sponsor slots.",
@@ -1086,6 +1140,25 @@
       ],
       "score": 81.0,
       "found_at": "2026-12-27T07:33:25.907095+00:00"
+    },
+    {
+      "name": "Speed-camera and average-speed-zone route checker for web",
+      "field": "Road-trip safety / driver alerts",
+      "summary": "Original free web rebuild: paste a route or pick a corridor to see fixed speed cameras, average-speed zones, recent fine-risk hotspots and toll-camera warnings before driving, without requiring a background-location mobile app.",
+      "why_now": "TollTracker has $36,903 last-30-day revenue, $25,354 MRR, 3,694 active subscriptions and RevenueCat verification on Dec 27 2026; VibeCrowd shows $37,609 last-30-day revenue, $105,783 lifetime and $451,308 annualized; MWM reports LA speed-camera fines starting Dec 26 2026 with CamsAhead jumping 156 chart spots to #6 US Navigation on Dec 21, daily downloads under 200 to nearly 3.6K peak on Dec 18 and 216,186 warnings from 26 cameras in ~20 days.",
+      "monetization": "TollTracker's RevenueCat subscriptions: $25,354 MRR from 3,694 active subscriptions; CamsAhead charges $5.99/mo or $59.99/yr.",
+      "evidence": [
+        "https://trustmrr.com/startup/tolltracker",
+        "https://vibecrowd.ai/projects/tolltracker",
+        "https://mwm.ai/articles/app-trends/camsahead-rises-to-top-navigation-ranks-in-december-2026-as-los-angeles-speed-fines-loom",
+        "https://theappfuel.com/breakout-apps"
+      ],
+      "how_searched": [
+        "CamsAhead speed camera alerts Los Angeles December 2026 revenue downloads",
+        "TollTracker \"$36,903\" OR \"$25,354\" RevenueCat speed camera December 2026"
+      ],
+      "score": 81.0,
+      "found_at": "2026-12-27T19:56:51.527956+00:00"
     },
     {
       "name": "GitHub Wrapped / developer year-in-review generator",
@@ -1929,6 +2002,24 @@
       ],
       "score": 78.0,
       "found_at": "2026-12-27T14:44:13.618483+00:00"
+    },
+    {
+      "name": "BuildWell-style bilingual AI contractor estimate and invoice web app",
+      "field": "Contractor estimating & invoicing",
+      "summary": "Original free web rebuild: describe a job by text, voice or photos and generate an itemized estimate or invoice using editable local material-price tables, labor rates and bilingual ES/EN output, with shareable payment links.",
+      "why_now": "TheAppFuel's Dec 21–27 breakout list shows BuildWell up 21x to #69 US Business grossing with 373.9K organic views in 30 days; the product page confirms local price tables, bilingual ES/EN, voice/text/photos, invoices and payment links; AppInsider recorded 22 Dec 2026 changes, +145% iOS ratings pace, 100+ ratings by Dec 21 and charting in a new country on Dec 20.",
+      "monetization": "$7.99/week or $79.99/year subscription; exact revenue is null.",
+      "evidence": [
+        "https://theappfuel.com/breakout-apps",
+        "https://buildwellapp.com/es/producto/app-de-presupuestos/",
+        "https://appinsider.io/apps/buildwell-estimate-invoice-6816240249"
+      ],
+      "how_searched": [
+        "\"Sticky Jams\" wrestling app revenue OR \"Glive\" rhinestone app revenue OR \"BuildWell\" revenue December 2026",
+        "BuildWell \"Presupuesto de Obra\" revenue OR \"up 21x\" December 2026"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-27T19:56:52.967336+00:00"
     },
     {
       "name": "Agent Eval & Replay Workbench",
@@ -5661,24 +5752,6 @@
       "found_at": "2026-12-26T21:06:54.440461+00:00"
     },
     {
-      "name": "Free form builder with AI form drafting",
-      "field": "No-code / productivity SaaS",
-      "summary": "A web form builder where users create forms by typing or chatting, with shareable links, embeds, and response collection. The idea is to make form creation as simple as writing a doc, with optional AI to generate questions and summaries.",
-      "why_now": "Tally reported crossing $501,000 MRR ($6M+ ARR run-rate) and 2.5M users by Sep 2026 after 6 years bootstrapped; it also notes 30% of new-account forms are now built with its AI and 1M+ AI tool calls/month. This shows sustained demand plus a fresh AI-assisted creation shift.",
-      "monetization": "Freemium subscriptions (Pro/team tiers, custom domains, branding removal, workspace features). Tally evidence: $501,000 MRR / $6M+ ARR; payment-verified tracking also lists $501,000 MRR.",
-      "evidence": [
-        "https://blog.tally.so/6-years-in-6-million-far/",
-        "https://vaqira.com/data.csv"
-      ],
-      "how_searched": [
-        "indie SaaS public revenue pages",
-        "verified revenue CSV/dataset",
-        "founder blog updates"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-06T17:13:16.219640+00:00"
-    },
-    {
       "name": "Product-link → signed influencer campaign runner",
       "field": "Creator marketing / influencer SaaS",
       "summary": "Paste a product URL, AI drafts the brief, discovers matching creators, generates personalized outreach, contracts and payment tracking in one workflow.",
@@ -5900,6 +5973,24 @@
       "found_at": "2026-12-26T21:06:55.416832+00:00"
     },
     {
+      "name": "Local-only browser camera heart-rate and HRV wellness check",
+      "field": "Browser camera wellness / rPPG",
+      "summary": "Original free web rebuild: a 30-second front-camera rPPG pulse and breathing-rate estimate processed locally in the browser with an explicit non-medical disclaimer, weekly trend log and optional export.",
+      "why_now": "TheAppFuel lists VitalScan going from near-zero revenue to $2.9K/day and #158 US Utilities grossing with 160 ads; Stringers shows a 10k+ install, 4.3-star, 10k-download-scale wellness app with a weekly/annual paywall; AirBridge reports Easina at an estimated $315K/mo (+9.3%) and 210K downloads/mo, with +3,124.3% revenue growth over 90 days from $10K on Jul 22 to Oct 18. Harsh score for accuracy/trust risk, ad-platform sensitivity and medical-adjacent claims.",
+      "monetization": "VitalScan charges $9.99/week or $39.99/year; Easina uses $29.99/$39.99/$59.99/$79.99 annual tiers and is estimated at $315K/mo; exact VitalScan revenue is null.",
+      "evidence": [
+        "https://theappfuel.com/breakout-apps",
+        "https://stringers.io/en/apps/ios_6822606758.html",
+        "https://www.airbridge.io/en/app-revenue/easina"
+      ],
+      "how_searched": [
+        "\"VitalScan: Heart Rate Monitor\" revenue OR downloads December 2026",
+        "VitalScan \"Heart Rate Monitor\" \"$2.9K a day\" OR \"Easina\" December 2026"
+      ],
+      "score": 62.0,
+      "found_at": "2026-12-27T19:56:55.567175+00:00"
+    },
+    {
       "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
       "field": "E-commerce / B2B wholesale",
       "summary": "Web tool that adds a request-a-quote button and hides prices/add-to-cart for B2B or wholesale catalogs, then converts accepted quotes into orders. Rebuild as an original free quote-request page builder.",
@@ -6035,102 +6126,6 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-19T08:08:18.752776+00:00"
-    },
-    {
-      "name": "Open-source social media scheduler for small teams",
-      "field": "Social media marketing / SaaS",
-      "summary": "A web scheduler that lets users plan and publish posts across social platforms from one calendar, with lightweight AI caption/help features and clear analytics. Build as an original, simpler UX for small businesses.",
-      "why_now": "Postiz shows large, current paid demand: TrustMRR page shows $572,912 last 30 days, $516,059 MRR, 15,150 active subscriptions, and $2,331,073 all-time revenue (last updated Dec 6, 2026). TheAireceipts also lists it as the top verified AI SaaS at $514,000/mo (Dec 6, 2026).",
-      "monetization": "Monthly subscription tiers by channels/users/posts. Evidence: $516,059 MRR and 15,150 active subscriptions (TrustMRR); $514,000/mo verified listing (TheAireceipts).",
-      "evidence": [
-        "https://trustmrr.com/startup/postiz",
-        "https://theaireceipts.com/ai-saas-ideas/"
-      ],
-      "how_searched": [
-        "TrustMRR verified revenue pages",
-        "AI SaaS revenue databases",
-        "cross-checking same product across two sources"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-06T17:13:17.795389+00:00"
-    },
-    {
-      "name": "Personal CRM Contact Memory (Deeta-style)",
-      "field": "Productivity / relationship management",
-      "summary": "Free web/mobile tool that remembers details about people (kids names, preferences, last conversation) from quick notes and answers plain-English questions, with field-level sharing. Rebuild as an original free personal CRM.",
-      "why_now": "Deeta drew 171 upvotes in its launch week and a Dec 4, 2026 Product Hunt launch badge; its discussion shows strong pull for remembering what you need to know about your contacts. Personal relationship memory is a recurring pain for founders, salespeople and networkers.",
-      "monetization": "Deeta is free to download; a rebuild can monetize via premium sync/sharing or team plans. Revenue not disclosed.",
-      "evidence": [
-        "https://www.producthunt.com/products/deeta",
-        "https://makeaieverywhere.com/leaderboards/ph-week",
-        "https://www.producthunt.com/products/deeta/awards"
-      ],
-      "how_searched": [
-        "Product Hunt product page",
-        "independent AI launch leaderboard",
-        "Product Hunt awards page"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-06T23:34:32.696660+00:00"
-    },
-    {
-      "name": "In-app affiliate/referral program builder",
-      "field": "SaaS growth / affiliate marketing",
-      "summary": "Drop a snippet or widget into your app to sign users up as affiliates, track referrals, attribute revenue and pay out - without building a partner platform.",
-      "why_now": "Refgrow 3.0 ('turn your users into affiliates, inside your app') is climbing Product Hunt Week 50 (Dec 7-13), while Shopify's affiliate category is entrenched and growing: UpPromote runs on 51,458 stores and GOAFFPRO on 40,914, both still adding stores weekly per Shoplist/StoreCensus.",
-      "monetization": "SaaS plans plus take-rate on referred revenue; comparable Shopify apps monetize via monthly subscriptions across tens of thousands of stores (specific Refgrow revenue is null).",
-      "evidence": [
-        "https://www.producthunt.com/feed",
-        "https://shoplist.co/shopify-apps/rankings/top",
-        "https://www.storecensus.com/stats/most-popular-shopify-apps"
-      ],
-      "how_searched": [
-        "launch site (Product Hunt feed)",
-        "app-store install trackers (Shoplist, StoreCensus)"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-07T22:07:09.123558+00:00"
-    },
-    {
-      "name": "Cross-agent shared memory sync (web dashboard + hosted store)",
-      "field": "Developer productivity",
-      "summary": "Hosted, plain-markdown shared memory that Claude Code, Codex, Cursor and other harnesses read/write so one agent's decisions, failed paths and handoffs survive switching tools — with a web UI to browse, edit and audit what the agents remembered.",
-      "why_now": "Fresh r/ClaudeCode pain (Codex re-running paths Claude already ruled out) named the #1 ask in late Oct 2026; 10+ shipping products appeared within weeks (ai-memory 20+ harnesses, Marrow, hippo, Constant, deja-vu 46 agents, DMN, crossmem) — clear supply race but almost all free/OSS.",
-      "monetization": "Hosted team tier / cloud sync subscription (most rivals are $0 local CLIs today, so a paid managed web service is open). Revenue across the category: null.",
-      "evidence": [
-        "https://clauday.com/article/84ae524f-1f0f-44aa-8a82-b3c4f05159cf",
-        "https://github.com/akitaonrails/ai-memory",
-        "https://www.marrow.works/docs/claude-code-codex-shared-memory",
-        "https://hippo-memory.com/shared-memory/"
-      ],
-      "how_searched": [
-        "community idea-radar aggregators",
-        "GitHub product launches",
-        "developer docs/product sites"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-16T12:37:12.556674+00:00"
-    },
-    {
-      "name": "Shopify ecosystem store finder and tech-stack lead database (StoreRadar model)",
-      "field": "E-commerce data / B2B prospecting",
-      "summary": "Searchable database of millions of Shopify stores with public emails, phones, country, theme, installed apps and detected tech stack, sold as a one-time CSV. Free rebuild could be a web store lookup by app, theme or niche with limited results and optional paid exports.",
-      "why_now": "StoreRadar grew from about $56/month in early 2026 to $4,672 in November; TrustMRR shows $6,121 in the last 30 days, $884 MRR and 31 subscriptions, and Webhunter reports +164.9% 30-day revenue growth, 10,660 visitors and an 87% margin. Realo Radar ranks it among fastest-growing with +251% growth. Different niche from the known local-business website prospector: this indexes Shopify apps, themes and tech stack.",
-      "monetization": "One-time $149 CSV or $399/year for fresh exports, 81 data columns, covering 4.03M stores, 2.30M emails and 803k phones at the time checked. TrustMRR: $884 MRR, $6.1k last 30 days, $17.1k all-time; listed for sale at $120k.",
-      "evidence": [
-        "https://trustmrr.com/startup/storeradar",
-        "https://webhunter.io/en/stories/storeradar",
-        "https://www.storeradar.io/",
-        "https://tryrealo.com/fastest-growing-startups"
-      ],
-      "how_searched": [
-        "payment-verified revenue tracker (TrustMRR)",
-        "founder story with traffic and margin (Webhunter)",
-        "vendor site and data methodology page",
-        "growth tracker (Realo Radar)"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-17T16:55:32.136819+00:00"
     }
   ]
 }
