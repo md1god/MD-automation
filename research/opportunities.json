@@ -394,6 +394,25 @@
       "found_at": "2026-12-27T07:33:25.359706+00:00"
     },
     {
+      "name": "Port-to-Port Voyage Cost & Risk Estimator",
+      "field": "Maritime logistics / trip planner",
+      "summary": "Original free web tool where a sailor or small operator enters two ports and gets distance, ETA, likely canal/strait transits, piracy and emission-control zone flags, and a printable plan on real shipping lanes. Position it strictly for planning and estimation, not navigation.",
+      "why_now": "Naviboss grew from $182 to $10,824 monthly sales and had $11,220 in 30-day revenue, +1,098%, with $1,170 MRR and 170 active subscriptions as of Dec 27, 2026; TrustMRR shows $14,279 all-time and DodoPayment-verified data, while an independent Indie Hackers writeup reports the $182 to $10,824 jump and $551 MRR in an earlier dashboard.",
+      "monetization": "Free route estimator; paid tier for batch routes, exports, fleet spaces, and API access. Analog revenue: $11,220 in 30 days, +1,098%, $1,170 MRR, 170 active subscriptions; paid acquisition via Meta Ads plus word of mouth, affiliate, and referral.",
+      "evidence": [
+        "https://trustmrr.com/newsletter/a-voyage-planner-grew-1-098-and-made-11k",
+        "https://trustmrr.com/startup/naviboss",
+        "https://www.indiehackers.com/post/numbers/a-seafarer-says-monthly-sales-of-his-voyage-planner-jumped-from-182-to-10-824-7qBfPSa0qzszQqyMsaEW"
+      ],
+      "how_searched": [
+        "open-startup revenue newsletter",
+        "payment-verified revenue directory",
+        "indie founder revenue article"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-27T14:44:06.917306+00:00"
+    },
+    {
       "name": "Tattoo stencil generator (Stencil AI model)",
       "field": "Tattoo / creative tooling",
       "summary": "Web tool that turns a client photo or sketch into a print-ready tattoo stencil (outline, shading, hatching) in under a minute, then lets artists retouch, warp to body curves and print true-to-size.",
@@ -489,6 +508,27 @@
       ],
       "score": 85.0,
       "found_at": "2026-12-27T01:06:31.131398+00:00"
+    },
+    {
+      "name": "Queue Health & Incident Dashboard for Background Jobs",
+      "field": "Developer tools / operations",
+      "summary": "Original free hosted dashboard for Redis/BullMQ-style queues showing job latency, failed jobs, retries, logs, and incidents, with a paid tier for teams and alert routing. Rebuild around the open-source library ecosystem rather than copying any existing dashboard.",
+      "why_now": "Taskforce.sh collected $65,755 through Stripe in November 2026, up 38% from $47,618 in November 2025, and its Indie Hackers page shows $62.1k/mo verified for the last 30 days plus about $524K collected over the trailing 12 months, up about 45%; BullMQ's site claims 13M+ weekly downloads.",
+      "monetization": "Free single-queue monitor; paid subscriptions and incident/alert add-ons. Analog pricing: $19.95, $49.95, or $99.95/mo, or $195, $495, $995/yr with 2 months free; commercial license plus enterprise calls above 100 employees.",
+      "evidence": [
+        "https://www.indiehackers.com/product/taskforce-sh",
+        "https://www.indiehackers.com/post/numbers/the-paid-side-of-open-source-bullmq-had-a-record-65-755-month-WHgfYB1qewMApTi2eXMs",
+        "https://dijitalmba.com/stories/taskforce-sh-manuel-astudillo-acik-kaynak-bullmq-kasim-rekor-65-bin-dolar",
+        "https://vaqira.com/t/revenue-10k/"
+      ],
+      "how_searched": [
+        "indie product revenue profile",
+        "indie founder revenue analysis",
+        "international startup press",
+        "independent indie revenue leaderboard"
+      ],
+      "score": 85.0,
+      "found_at": "2026-12-27T14:44:08.578659+00:00"
     },
     {
       "name": "Universal Wishlist & Gift Registry (GoWish-style)",
@@ -1438,6 +1478,27 @@
       "found_at": "2026-12-27T07:33:26.707751+00:00"
     },
     {
+      "name": "Agent-Safe SEO Change Approver for CMS Sites",
+      "field": "WordPress / AI agent safety",
+      "summary": "Original free web approval layer that previews AI-proposed SEO edits as before-and-after diffs, enforces a restricted agent role, logs every change, and supports one-click undo. Start with a browser-hosted checker and lightweight connector, not a cloned plugin.",
+      "why_now": "AgentedSEO hit $7,925 in 30 days, +1,076%, in TrustMRR's Dec 21 growth table, and its verified DodoPayments page shows $8,938 all-time with a Dec 27 update; a Dec 16 teardown reports $8,000 in the last 30 days, $1,616 in the last 7 days, 992 visitors, $8.21 revenue per visitor, and 95.0% margin.",
+      "monetization": "Free preview/undo tier; paid site or agency licenses. Analog revenue: $8,142 verified first-month lifetime sales at $49, $129, $199; MRR $0 because sales were lifetime deals, with yearly $49, $99, $149 planned and prices rising to $69, $179, $299 on Jan 1, 2027.",
+      "evidence": [
+        "https://trustmrr.com/newsletter/this-job-board-grew-2-527",
+        "https://trustmrr.com/startup/agentedseo",
+        "https://9to6ai.com/agentedseo-wordpress-plugin/",
+        "https://agentedseo.com/pricing/"
+      ],
+      "how_searched": [
+        "startup revenue newsletter",
+        "payment-verified revenue directory",
+        "independent product teardown",
+        "pricing page"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-27T14:44:09.791711+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1571,6 +1632,31 @@
       "how_searched": "Web search and app-store analytics; opened the official site, App Store listing, Searvia revenue and rank page, and AppInsider timeline; reconciled the 22,500-parent claim with 54 to 55 ratings and 5K+ Android installs; treated nutrient and allergen guidance as safety-critical.",
       "score": 79.0,
       "found_at": "2026-12-26T03:20:26.383962+00:00"
+    },
+    {
+      "name": "Clickable Product Demo Builder From Captured UI Flows",
+      "field": "B2B SaaS marketing / conversion tools",
+      "summary": "Original free web editor that turns a sequence of screenshots or DOM captures into a clickable guided product tour with hotspots, step analytics, and an embeddable link or iframe. Keep the free tier genuinely useful for one demo and sell branding, team libraries, and lead capture.",
+      "why_now": "Mirage appeared in TrustMRR's Dec 21 table at $4,861 in 30 days, +1,576%, while its Dec 27 TrustMRR page shows $5,906 all-time, $209 MRR, 10 active subscriptions, and about 500 users; independent tracking from Dec 10 shows $5,090 in 30 days and $5,090 in the payment-verified snapshot, and its PH launch finished #4 of the day with 221 votes.",
+      "monetization": "Free first demo; Pro and team tiers. Analog pricing: Free $0, Pro $20/mo, Scale $29/mo, with comparison to $500/mo Storylane and enterprise-only Arcade; $158 to $209 MRR shows early revenue is volatile and partly annual/lifetime, so score is discounted.",
+      "evidence": [
+        "https://trustmrr.com/newsletter/this-job-board-grew-2-527",
+        "https://trustmrr.com/startup/mirage",
+        "https://milestonewins.com/launches/mirage/",
+        "https://usemirage.io/",
+        "https://startupsintel.com/ai-startups/mirage",
+        "https://www.producthunt.com/products/mirage-15"
+      ],
+      "how_searched": [
+        "startup revenue newsletter",
+        "payment-verified revenue directory",
+        "independent launch/revenue writeup",
+        "pricing page",
+        "revenue intelligence site",
+        "product launch site"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-27T14:44:12.285463+00:00"
     },
     {
       "name": "Product-link to signed influencer-campaign builder",
@@ -1820,6 +1906,31 @@
       "found_at": "2026-12-25T10:51:47.462895+00:00"
     },
     {
+      "name": "Clinic Cancellation Revenue-Recovery Estimator",
+      "field": "Healthcare operations / scheduling",
+      "summary": "Original free web calculator for clinics to upload or paste de-identified schedule gaps and see estimated recovered revenue from cancellations, no-shows, and overdue patients, with a booking-page checklist rather than PHI handling. Paid tier can add EHR sync only with proper clinic authorization and compliance.",
+      "why_now": "Recupra's site reports 36% of cancelled slots refilled in beta at about $2,700/mo per provider and about 12 minutes average fill time, plus 24% of workable openings filled from waitlist for Case Specific Nutrition May-Sep 2026, 58% of answered reminder calls confirmed, 35% cancelled-slot fill rate, and 11 minutes median cancellation-to-booking; it launched on Product Hunt on Dec 22, 2026 and appears in PH medical and scheduling roundups.",
+      "monetization": "Free recovery estimator; paid outcome-based automation analog: $0 to start, $25 per waitlist slot filled, $25 per no-show recovered, $40 per lapsed patient reactivated, $30 per referral booked, $5 per appointment confirmed; clinic quote cites 100+ appointments filled per month.",
+      "evidence": [
+        "https://recupra.com/",
+        "https://recupra.com/solutions/waitlist-automation",
+        "https://recupra.com/pricing",
+        "https://launchday.news/launches/recupra/",
+        "https://aiproductshunt.com/app/recupra",
+        "https://www.producthunt.com/categories/medical"
+      ],
+      "how_searched": [
+        "product homepage",
+        "solution page",
+        "pricing page",
+        "launch aggregator",
+        "launch review/commentary site",
+        "launch category page"
+      ],
+      "score": 78.0,
+      "found_at": "2026-12-27T14:44:13.618483+00:00"
+    },
+    {
       "name": "Agent Eval & Replay Workbench",
       "field": "AI developer tools",
       "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
@@ -2024,23 +2135,26 @@
       "found_at": "2026-12-27T07:33:27.489150+00:00"
     },
     {
-      "name": "Taskforce.sh",
-      "field": "Developer tools / queue monitoring",
-      "summary": "A professional dashboard for Bull and BullMQ job queues with monitoring, alerts, retries, metrics, and AI-agent access. It reports $64.4k/month verified revenue and $65.8k collected in November 2026.",
-      "why_now": "November revenue jumped from $40.3k in October to $65.8k, and the Money Sheet lists it among products climbing 25% or more month over month. Job queues remain core infrastructure for AI and backend teams.",
-      "monetization": "Free or trial single-connection dashboard, then $19.95 to $99.95/month tiers plus on-premises and enterprise plans.",
+      "name": "Free-Game Giveaway Radar & Claim Checklist",
+      "field": "Consumer gaming / deal alerts",
+      "summary": "Original free web dashboard that aggregates currently free claimable games across Epic, Steam, GOG, IndieGala, and Prime Gaming, with per-store filters, expiry timers, skip rules, and a claim checklist. Avoid automating store logins; make the safe, transparent web layer the product.",
+      "why_now": "Free Game Claimer went from 6K to 100K Chrome Web Store users in 30 days, +94,000, with 5.0 and 4.7K ratings, +40K users and +2,518 new ratings in 7 days on ChromeExtensions.org, and Chrome-Stats shows 100,000 users, 4.98 from 4,515 ratings, +2,518 ratings, and rank #1,100 up 1,301 as of Dec 26, 2026.",
+      "monetization": "Free web radar; optional paid notification/team/watchlist tier. The original extension is free/open source, so direct revenue is null; the verified signal is adoption, not sales.",
       "evidence": [
-        "https://www.indiehackers.com/product/taskforce-sh",
-        "https://taskforce.sh/",
-        "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK"
+        "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://chrome-stats.com/d/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://extops.dev/extensions/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://www.chromeextensions.org/trending/",
+        "https://extensiontracker.com/extension/mndghaafpgiinfecbbbcppppiblmjepk"
       ],
       "how_searched": [
-        "Indie Hackers product database",
-        "Indie Hackers Money Sheet",
-        "Taskforce.sh pricing and feature page"
+        "Chrome Web Store listing",
+        "extension analytics tracker",
+        "extension trend tracker",
+        "extension ranking tracker"
       ],
-      "score": 76.0,
-      "found_at": "2026-12-06T07:40:41.826247+00:00"
+      "score": 77.0,
+      "found_at": "2026-12-27T14:44:14.182180+00:00"
     },
     {
       "name": "Chat-Native Bill Splitter (finerd split-style)",
@@ -2401,6 +2515,29 @@
       "found_at": "2026-12-27T07:33:29.130667+00:00"
     },
     {
+      "name": "AI Quota Burn-Rate & Fallback Planner",
+      "field": "AI productivity / usage metering",
+      "summary": "Original free web or browser dashboard that shows remaining 5-hour and weekly limits across Claude, ChatGPT, Gemini, and Grok using manual exports or user-visible account figures, forecasts when a cap will hit, and suggests which provider has room next. Keep private by design with no credential collection.",
+      "why_now": "UsageMeter lists 5.0/5 from 14 Chrome ratings, 1,000+ Chrome Web Store users, 1,610 daily Firefox users, and a Dec 25 update; Gemini Usage Meter shows 4.7 from 49 ratings and 1K users updated Dec 25; the cluster includes separate tools Usage Meter (120 users), AI Token Tracker (62 users), Leeway (55 users), and AIWise, plus an open-source GitHub implementation.",
+      "monetization": "Free limit dashboard; paid cross-account history, mobile alerts, and team sharing. Analog pricing: UsageMeter Essential free and Pro €3.99/mo or €39.99/yr; exact revenue is null.",
+      "evidence": [
+        "https://usagemeter.app/en",
+        "https://chromewebstore.google.com/detail/gemini-usage-meter/mcdahaljogncagbhalakjnkgldplmoha",
+        "https://chromewebstore.google.com/detail/usage-meter-%E2%80%94-chatgpt-cla/olngpndhdejgojopndglbaoeaahaegdn",
+        "https://chromewebstore.google.com/detail/ai-token-tracker-claude-c/aljojhnahiiilgilinoijdlebiikompm",
+        "https://chromewebstore.google.com/detail/leeway-%E2%80%94-ai-usage-limits/dlifmhanolkjflblnofiifgkffhkpgga",
+        "https://github.com/Kulver-stukas/models-usage-limits"
+      ],
+      "how_searched": [
+        "Chrome Web Store listings",
+        "product pricing page",
+        "open-source repository",
+        "extension cluster comparison"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-27T14:44:15.573972+00:00"
+    },
+    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -2570,6 +2707,27 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-24T03:27:54.398801+00:00"
+    },
+    {
+      "name": "Local-First Unified Day Plan & Notes Workspace",
+      "field": "Personal productivity",
+      "summary": "Original free browser workspace that links calendar events, tasks, reminders, and notes in one local-first page with plain-file export and optional BYOK AI summaries. Make data portability and no-account setup the wedge.",
+      "why_now": "Woday made $53,724 all-time and $44,982 in the last 30 days by Dec 19, 2026, Polar-verified via TrustMRR, with 95% margin, $0 MRR, and more than 2,500 self-reported customers; earlier snapshots show $16,134 in 30 days on Nov 30 and $37,089 in 30 days on Dec 14, while the price rose from $19 to $29 to $39 one-time.",
+      "monetization": "Free core workspace; paid sync, themes, or family/team spaces. Analog revenue: $44,982 in 30 days, $53,724 all-time, 95% margin, $19 then $29 then $39 one-time; caveat that the founder had 27,322 X followers and $15,129 arrived in three December days.",
+      "evidence": [
+        "https://clownfish101.com/en/chart/articles/woday-mac-planner-own-audience-byok",
+        "https://webhunter.io/en/stories/woday",
+        "https://trustmrr.com/founder/soltwagner",
+        "https://vibecrowd.ai/projects/woday"
+      ],
+      "how_searched": [
+        "independent revenue article",
+        "startup profile site",
+        "founder revenue directory",
+        "verified revenue tracker"
+      ],
+      "score": 75.0,
+      "found_at": "2026-12-27T14:44:18.233467+00:00"
     },
     {
       "name": "Privacy-first PDF table / bank-statement to Excel converter",
@@ -2834,6 +2992,30 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-25T17:55:40.369343+00:00"
+    },
+    {
+      "name": "Social-Review Provenance & Promo Labeler",
+      "field": "E-commerce trust / shopping research",
+      "summary": "Original free web tool that takes a product URL and shows linked quotes from public Reddit, TikTok, YouTube, and Instagram posts, sorted by topic and tagged as Paid, Gifted, Affiliate, or Brand where signals exist. Each quote links to its source post; do not claim to detect truth or fake reviews.",
+      "why_now": "Shop Honestly finished #1 on Product Hunt on Dec 22, 2026 with 299 upvotes and 92 comments, 364 points, 5.0 from 2 reviews, and 1.9K followers; its Chrome listing shows 4.9 from 9 ratings and 224 users, and its own how-it-works page says it found 5,121 posts across 36 products in 30 days to Dec 7 and removed 1,999, or 39%, as off-topic or opinion-free.",
+      "monetization": "Free shopper tool; paid brand/merchant analytics or opt-in shopping surveys. The makers explicitly say the Chrome extension stays free and will not use affiliate link revenue; opt-in $25 Target gift card surveys were only an explored idea, so revenue is null.",
+      "evidence": [
+        "https://www.producthunt.com/products/honestly",
+        "https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl",
+        "https://shop.usehonestly.com/how-it-works",
+        "https://chatgate.ai/post/shop-honestly",
+        "https://openaimaster.com/shop-honestly-review-2026/",
+        "https://shop.usehonestly.com/"
+      ],
+      "how_searched": [
+        "product launch page",
+        "Chrome Web Store listing",
+        "product documentation",
+        "independent review",
+        "launch coverage"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-27T14:44:20.065036+00:00"
     },
     {
       "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
@@ -3674,6 +3856,25 @@
       "found_at": "2026-12-27T07:33:47.307550+00:00"
     },
     {
+      "name": "AI-Overview-Free Search & Feed Control Panel",
+      "field": "Browser privacy / search customization",
+      "summary": "Original free web guide and lightweight browser-control panel that lets users choose link-only search, hide AI summaries and sponsored modules, and keep non-AI filters working with no search-history collection. Compete on transparency and granular toggles, not on copying an existing extension.",
+      "why_now": "Just the Links — EFF's AI Overview Blocker reached 10K users, 5.0 from 27 ratings, and a Dec 14, 2026 update; ExtOps shows +6K users from 4K to 10K in 7 days at 5.0, and Chrome-Stats shows 3,000 users as of Dec 19, 5.00 from 12 ratings, rank #15,209 up, and created Dec 14; the Chrome related list shows a cluster of Bye Bye Google AI (4.2), Hide Google AI Overviews (4.1), udm14 (4.5), and DuckDuckGo No-AI Search (4.5).",
+      "monetization": "Free/donation-supported or freemium custom filter rules; exact revenue is null because EFF's tool is nonprofit and free.",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/just-the-links-%E2%80%94-effs-ai/hmhijdhfihchhhkcpgafonggdpmijmfj",
+        "https://extops.dev/extensions/trending",
+        "https://chrome-stats.com/d/hmhijdhfihchhhkcpgafonggdpmijmfj"
+      ],
+      "how_searched": [
+        "Chrome Web Store listing",
+        "extension growth leaderboard",
+        "extension analytics tracker"
+      ],
+      "score": 71.0,
+      "found_at": "2026-12-27T14:44:20.329389+00:00"
+    },
+    {
       "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
       "field": "Consumer content / social sharing",
       "summary": "Free web tool that turns public data (GitHub, music, travel photos, reading, gaming) into a shareable wrapped story and card set. Rebuild as an original free multi-source year-in-review generator.",
@@ -3984,25 +4185,6 @@
       "found_at": "2026-12-26T21:06:50.580913+00:00"
     },
     {
-      "name": "HabitKit",
-      "field": "Consumer habit tracking",
-      "summary": "A visual GitHub-style habit tracker with 500,000+ users, 4.8 App Store and 4.6 Google Play ratings, and a freemium model. The founder reported $602,000 revenue in 2025, and November 2026 revenue was up 39% year over year.",
-      "why_now": "The app recovered from a June slump and had its best non-January month in November. It added 272,000 App Store and 290,000 Google Play downloads in 2025, showing durable consumer demand for simple, private habit tracking.",
-      "monetization": "Free for up to four habits, with optional monthly, yearly, or lifetime Pro upgrades; a web version could use sync and premium themes as paid features.",
-      "evidence": [
-        "https://www.indiehackers.com/product/habitkit",
-        "https://www.habitkit.app/",
-        "https://www.indiehackers.com/post/numbers/a-solo-habit-app-turned-a-slump-into-39-growth-SkdSN0xRRMJmYPQxk2pe"
-      ],
-      "how_searched": [
-        "Indie Hackers product database",
-        "Indie Hackers case-study article",
-        "HabitKit site and app-store ratings"
-      ],
-      "score": 69.0,
-      "found_at": "2026-12-06T07:40:42.916483+00:00"
-    },
-    {
       "name": "Financial runway & quit simulator",
       "field": "Personal finance tools",
       "summary": "Paste savings and essential expenses to get months-of-runway, scenario comparisons (quit now vs later) and a shareable plan.",
@@ -4175,6 +4357,29 @@
       ],
       "score": 69.0,
       "found_at": "2026-12-27T07:33:48.197866+00:00"
+    },
+    {
+      "name": "Browser HAR-to-Typed-API-Client Studio",
+      "field": "Developer tools / API generation",
+      "summary": "Original free web tool that accepts a user-supplied HAR capture or local recording and generates a reviewed, typed API client skeleton in TypeScript, Python, Go, or another language, with a diff and audit view. Avoid automated credential use or scraping bypasses; make user-reviewed capture and output ownership the selling point.",
+      "why_now": "Reverse API Engineer had 13,582 GitHub stars and 1,251 forks, MIT license, and homepage reverseapi.dev; it launched on Product Hunt on Dec 26/27, 2026, with Product Hunt Trending noting v0.19.0 CLI and MCP-server generation, and independent launch trackers echoing the Dec 26/27 PH launch.",
+      "monetization": "Free browser generator; paid team storage, private model runs, and CI export. Revenue is null; the proof is popularity and developer demand rather than sales.",
+      "evidence": [
+        "https://github.com/kalil0321/reverse-api-engineer",
+        "https://reverseapi.dev/",
+        "https://producthunt-trending.js.org/?range=daily",
+        "https://tech.eventmonitor.net/story/reverse-api-engineer-64071f9947",
+        "https://neewp.com/en/launch"
+      ],
+      "how_searched": [
+        "GitHub repository",
+        "project homepage",
+        "Product Hunt trending feed",
+        "launch news aggregator",
+        "multi-source launch calendar"
+      ],
+      "score": 69.0,
+      "found_at": "2026-12-27T14:44:21.697673+00:00"
     },
     {
       "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
@@ -5832,24 +6037,6 @@
       "found_at": "2026-12-19T08:08:18.752776+00:00"
     },
     {
-      "name": "CanIVibecodeIt",
-      "field": "AI app-replacement directory",
-      "summary": "A free directory that rates 1,093 apps on whether AI can rebuild them, monetized with ten $1,000/month sponsor slots. The Indie Hackers Money Sheet reports $15,120 in November sponsor revenue and $41,794.82 total November revenue for founder Rob Hallam.",
-      "why_now": "The site shows 1,088,944 visits since July 29 and sponsor revenue now exceeds the founder's SaaS revenue. The December 4 report makes this one of the clearest current examples of an AI-replacement site turning attention into cash.",
-      "monetization": "Sponsor slots at $1,000/month, affiliate or lead-gen deals for build tools, premium reports, and a paid job board.",
-      "evidence": [
-        "https://canivibecodeit.com/",
-        "https://www.indiehackers.com/post/numbers/the-money-sheet-a-social-media-scheduler-passes-6m-arr-and-more-UemAXa3stY4tPCaSFGsK"
-      ],
-      "how_searched": [
-        "Indie Hackers Money Sheet December 4 2026",
-        "CanIVibecodeIt homepage traffic and sponsor pricing",
-        "Product Hunt and Indie Hackers revenue roundups"
-      ],
-      "score": 60.7,
-      "found_at": "2026-12-06T07:40:41.310713+00:00"
-    },
-    {
       "name": "Open-source social media scheduler for small teams",
       "field": "Social media marketing / SaaS",
       "summary": "A web scheduler that lets users plan and publish posts across social platforms from one calendar, with lightweight AI caption/help features and clear analytics. Build as an original, simpler UX for small businesses.",
@@ -5944,159 +6131,6 @@
       ],
       "score": 60.0,
       "found_at": "2026-12-17T16:55:32.136819+00:00"
-    },
-    {
-      "name": "Home-lab / NAS exposure self-audit wizard",
-      "field": "Cybersecurity (consumer)",
-      "summary": "A guided, browser-based checklist wizard: answer what you run (Synology/QNAP/router/ports/2FA/backups) and get a prioritized exposure verdict with exact fix steps - no scanning, just structured self-audit plus current CVE lookups.",
-      "why_now": "A single r/synology incident post (623 upvotes, 286 comments) became national tech news within a day: CVE-2026-120382 (9.8 severity) was exploited one day after its fix, and the thread shows 286 comments converging on doctrine nobody packages - 'no NAS exposed to the internet', Tailscale/Cloudflare instead of port forwarding, immutable snapshots. Tom's Hardware and multiple outlets covered it the same week, with attackers now moving patch-to-exploit within a day.",
-      "monetization": "Free core audit with paid deeper config review/export - revenue null; category monetization unproven in this run",
-      "evidence": [
-        "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
-        "https://engaggit.com/blog/app-ideas-2026-12-07",
-        "https://enzosoler.com/news/synology-dsm-oauth-flaw-cve-2026-120382-exploited/"
-      ],
-      "how_searched": [
-        "security news coverage",
-        "forum demand aggregator (Reddit thread analysis)"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-18T00:48:21.008943+00:00"
-    },
-    {
-      "name": "Premium product-mockup visual generator (Ultramock model)",
-      "field": "Design tools / e-commerce creative",
-      "summary": "A browser-based design tool that turns product screenshots/assets into polished marketing mockups and promo visuals using templates and fast export presets.",
-      "why_now": "December 2026 launch data shows active demand: Ultramock ranked as the top Design launch of Dec 2026 on LaunchPact (344 upvotes, 42 comments) and appears in Product Hunt monthly rankings (Hunted Space shows 325 upvotes, 47 comments).",
-      "monetization": "Likely paid SaaS/pro export plan (pricing/revenue not publicly verified in opened sources).",
-      "evidence": [
-        "https://www.launchpact.io/product-hunt-launches/december-2026",
-        "https://hunted.space/top-products/monthly/2026/December",
-        "https://www.producthunt.com/leaderboard/monthly/2026/12"
-      ],
-      "how_searched": [
-        "Product Hunt monthly/design category rankings for Dec 2026 via web search",
-        "Cross-checked same product across LaunchPact, Hunted Space, and Product Hunt"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-22T01:31:58.823723+00:00"
-    },
-    {
-      "name": "IngredientCheck (skincare label & active analyzer)",
-      "field": "beauty / consumer health web tool",
-      "summary": "Scan or paste a skincare ingredient list to flag irritants, comedogenic and hormone-alternative actives, check it against your skin concerns, and compare trending actives (PDRN, mandelic, kojic).",
-      "why_now": "Beauty is the #1 rising Amazon category for Dec 2026 (214 products +20% YoY searches); medicube's PDRN products alone moved 786K and 546K units in 30 days and 5 of the overall top-10 bestsellers are skincare; PDRN searches hit 550K (+1,100%) with PDRN Toner +5,600%, Mandelic Acid Face Wash +5,500%, Kojic Acid Body Wash +2,667%.",
-      "monetization": "Content/affiliate and freemium analysis (peers in adjacent scanner niches monetize via ads + premium); direct tool revenue in this niche null.",
-      "evidence": [
-        "https://www.risingtrends.co/blog/trending-amazon-products",
-        "https://ecommercedataapi.com/en/rankings/best-sellers",
-        "https://explodingtopics.com/blog/trending-topics"
-      ],
-      "how_searched": [
-        "marketplace best-seller tracker (RisingTrends)",
-        "Amazon sales-rank dataset (ecommercedataapi)",
-        "search-trend tool (Exploding Topics)"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-23T02:35:14.134670+00:00"
-    },
-    {
-      "name": "Messy notes to visual plan tree (LayerPx model)",
-      "field": "Productivity / AI Planning",
-      "summary": "Paste messy notes, a voice memo or a ChatGPT answer and get a goal tree with branches, next steps, tree/list/board views and share links. LayerPx was number one on Product Hunt on December 17, 2026 with 727 upvotes and 259 comments; it is free for solo use and charges $29 per month flat for teams, but revenue is undisclosed.",
-      "why_now": "The December 17, 2026 launch was the top featured Product Hunt launch of the month by upvotes, validating fresh demand for turning AI and chat output into structured plans just before New Year planning season. Low build complexity makes it a fast free-tool test.",
-      "monetization": "Free solo workspace; flat team plan; paid templates and integrations; usage-based AI credits for heavy transcription and agent runs.",
-      "evidence": [
-        "https://www.launchpact.io/product-hunt-launches/december-2026",
-        "https://www.trendingaitools.com/ai-tools/layerpx/",
-        "https://layerpx.com/"
-      ],
-      "how_searched": [
-        "Product Hunt launch data",
-        "AI tool directory",
-        "Vendor pricing page"
-      ],
-      "score": 60.0,
-      "found_at": "2026-12-27T01:06:40.131636+00:00"
-    },
-    {
-      "name": "Roof takeoff & quoting tool (RoofReady model)",
-      "field": "Construction / trades SaaS",
-      "summary": "Web app where a roofer uploads a plan PDF or picks an address, gets AI-measured roof area, ridge/hip/valley/barge lengths and a sheet cut list, then sends a branded quote and invoice.",
-      "why_now": "Verified $1.9K MRR with +172.7% growth in 30 days and 29 active subscriptions at $99/mo, built by a Queensland roofer with no audience. It proves small trades will pay for one workflow that replaces manual takeoff and quoting — a niche that is still mostly spreadsheets and phone calls.",
-      "monetization": "$99/mo + GST subscription with a 14-day card-gated trial; ~$1.9K MRR and 29 active subscriptions.",
-      "evidence": [
-        "https://webhunter.io/en/stories/roof-ready",
-        "https://tryrealo.com/s/roof-ready",
-        "https://copyinpublic.com/item?id=5282"
-      ],
-      "how_searched": [
-        "Founder-story revenue site",
-        "Indie revenue tracker (Realo Radar)",
-        "Deal/launch listing aggregator",
-        "TrustMRR-sourced verified figures"
-      ],
-      "score": 59.0,
-      "found_at": "2026-12-13T03:00:07.182681+00:00"
-    },
-    {
-      "name": "Supplement stack & dose calculator (web)",
-      "field": "Wellness",
-      "summary": "Pick goals and supplements; get evidence-graded dose ranges, timing, stacking conflicts and a printable daily schedule - a free reference for the supplement stacks people are actively googling right now.",
-      "why_now": "'l-theanine dose for anxiety' exploded +2,731% in 3 months on Next Big's Dec 7 list with no single cause - it's spread across many related searches - while Rising Trends counts 185 supplement product types with US searches up 20%+ YoY (magnesium bisglycinate alone at 165,000 monthly searches) and Trendmule shows creatine gummies +58% YoY.",
-      "monetization": "Free with affiliate links/pro printables - revenue null; category willingness to pay shown by supplement listings: top Amazon listings do $198K-$232K/month at $25-$41 price points",
-      "evidence": [
-        "https://nextbig.io/weekly/2026-12-07",
-        "https://www.risingtrends.co/blog/trending-amazon-products",
-        "https://trendmule.com/blog/trending-products-us-december-2026"
-      ],
-      "how_searched": [
-        "weekly rising-search list",
-        "Amazon search + sales trend tracker",
-        "year-on-year search-growth analysis"
-      ],
-      "score": 59.0,
-      "found_at": "2026-12-18T00:48:22.359864+00:00"
-    },
-    {
-      "name": "Savings-runway survival map (interactive)",
-      "field": "personal finance calculators",
-      "summary": "Enter savings and spending and see an interactive map of every historical start year showing when the money runs out, with withdrawal-rate guardrails and scenario saving.",
-      "why_now": "A Show HN 'map of where your savings would last a lifetime' drew 133 points on Dec 7; a December analysis of 9,300 'I wish there was an app' posts put finance tools at the top of actual willingness-to-pay; fresh FIRE-calculator comparison roundups ran in Oct–Dec 2026.",
-      "monetization": "Ads, brokerage/robo-advisor affiliate, premium saved scenarios. Own revenue: null.",
-      "evidence": [
-        "https://bestofshowhn.com/2026/12",
-        "https://productlist.info/daily/2026-12-01",
-        "https://firenum.com/blog/fire-calculator-comparison",
-        "https://snowballr.io/best-fire-calculators",
-        "https://centurytested.com/tools/how-long-will-retirement-savings-last/"
-      ],
-      "how_searched": [
-        "launch sites (Show HN)",
-        "reddit demand analyses",
-        "tool comparison roundups"
-      ],
-      "score": 59.0,
-      "found_at": "2026-12-23T17:37:38.483712+00:00"
-    },
-    {
-      "name": "Bring-your-own-model code review workbench",
-      "field": "Developer tools",
-      "summary": "Paste a PR diff or repo link and get AI review using the user's own Claude/Codex/subscription keys (no per-seat AI markup): intent-grouped diffs, plain-language explanations, untested-behavior flags.",
-      "why_now": "OpenQodex ('open source AI code review with your own AI subscription') took a top-5 Product Hunt spot Dec 18 with 288 upvotes/102 comments, while an HN request on Dec 22 explicitly asked for 'a code review tool compatible with Claude or Codex APIs' — plus HN's standing '#8 need' is reviewing AI-generated code (8 askers).",
-      "monetization": "Self-hosted free + hosted plans/team features (null — no public revenue yet; adjacent vibe-code tools and PH launches show willingness to pay).",
-      "evidence": [
-        "https://hunted.space/product-hunt-launch-history/2026/December",
-        "https://hn-idea-radar.pages.dev/",
-        "https://www.producthunt.com/leaderboard/monthly/2026/12"
-      ],
-      "how_searched": [
-        "Product Hunt daily launch history",
-        "HN idea radar 'is there a tool that' feed",
-        "HN demand-study rankings"
-      ],
-      "score": 59.0,
-      "found_at": "2026-12-25T10:52:11.390409+00:00"
     }
   ]
 }
