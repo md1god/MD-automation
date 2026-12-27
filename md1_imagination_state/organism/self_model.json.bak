@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
   "created_at_unix": 1796702580,
-  "updated_at_unix": 1798195697,
+  "updated_at_unix": 1798280161,
   "summary": {
-    "cycles": 18,
-    "cloud_cycles": 10,
-    "search_attempts": 27,
-    "completed_search_calls": 27,
+    "cycles": 19,
+    "cloud_cycles": 11,
+    "search_attempts": 29,
+    "completed_search_calls": 29,
     "search_success_rate": 1.0,
-    "fetch_attempts": 37,
-    "completed_fetch_calls": 20,
-    "fetch_success_rate": 0.5405405405405406,
-    "search_results": 221,
-    "fetched_pages": 20,
+    "fetch_attempts": 42,
+    "completed_fetch_calls": 23,
+    "fetch_success_rate": 0.5476190476190477,
+    "search_results": 240,
+    "fetched_pages": 23,
     "accepted_quotes": 13,
-    "unverified_cycles": 12,
-    "unverified_rate": 0.6666666666666666,
-    "input_tokens": 800560,
-    "output_tokens": 18328,
+    "unverified_cycles": 13,
+    "unverified_rate": 0.6842105263157895,
+    "input_tokens": 895134,
+    "output_tokens": 19793,
     "classified_tool_errors": {
       "webfetch:error:forbidden": 5,
-      "webfetch:error:unclassified": 5
+      "webfetch:error:unclassified": 6
     }
   },
   "recent": [
@@ -390,6 +390,27 @@
       "output_tokens": 2294,
       "outcome": "inconclusive",
       "confidence": 0.3,
+      "experiment_id": "",
+      "experiment_group": "",
+      "model_id": ""
+    },
+    {
+      "cycle": 21,
+      "used_cloud": true,
+      "search_attempts": 2,
+      "completed_search_calls": 2,
+      "search_results": 19,
+      "fetch_attempts": 5,
+      "completed_fetch_calls": 3,
+      "fetched_pages": 3,
+      "accepted_quotes": 0,
+      "tool_errors": [
+        "webfetch:error:unclassified"
+      ],
+      "input_tokens": 94574,
+      "output_tokens": 1465,
+      "outcome": "unverified",
+      "confidence": 0.1,
       "experiment_id": "",
       "experiment_group": "",
       "model_id": ""
