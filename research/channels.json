@@ -455,6 +455,24 @@
       "found_at": "2026-10-09T06:45:10.332556+00:00"
     },
     {
+      "name": "Naver Search Advisor",
+      "url": "https://searchadvisor.naver.com/",
+      "kind": "Search engine webmaster tool",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a Naver account manually, add your site, verify ownership with a meta tag or HTML file, then submit a sitemap and, if useful, an RSS feed from Search Advisor. Naver crawls sites automatically; the tool provides collection and indexing reports.",
+      "rules_and_risks": "No indexing guarantee. Sitemap and RSS URLs must use the same domain as the verified site; each file must stay under 10 MB; a sitemap can contain at most 50,000 URLs; an RSS feed needs at least one item with the full article body. Slow feeds can be rejected. Mainly useful for the Korean-language market. Account creation must be manual.",
+      "why_it_works": "Naver is a major Korean search engine, and Search Advisor gives direct sitemap and RSS submission plus diagnostic reports for Korean search visibility.",
+      "evidence": [
+        "https://searchadvisor.naver.com/guide/faq-start-register",
+        "https://searchadvisor.naver.com/guide/request-feed",
+        "https://help.naver.com/service/30010/contents/17584?lang=ko&osType=PC"
+      ],
+      "how_searched": "websearch: Naver Search Advisor registration, ownership verification, sitemap and RSS rules; opened official guides",
+      "score": 82.0,
+      "found_at": "2026-12-28T00:17:25.601945+00:00"
+    },
+    {
       "name": "HARO (Help a Reporter Out) — free journalist query email digests",
       "url": "https://www.helpareporter.com/",
       "kind": "community",
@@ -1023,6 +1041,24 @@
       ],
       "score": 74.0,
       "found_at": "2026-11-29T18:18:01.640863+00:00"
+    },
+    {
+      "name": "Instructables",
+      "url": "https://www.instructables.com/create/",
+      "kind": "DIY project community",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Join the community manually, document a real project with original text, photos, video and downloadable files, choose the best category and channel, add searchable keywords, and publish it as a step-by-step Instructable.",
+      "rules_and_risks": "This works for actual project documentation, not plain website links. Media and files should be original content, and publishing requires a complete, followable process. A free account is required, and new projects can take time to index. No public write API was found. Account creation must be manual.",
+      "why_it_works": "Instructables is a large how-to community where detailed projects can earn search and community traffic, and contests add an extra visibility path.",
+      "evidence": [
+        "https://www.instructables.com/create/",
+        "https://www.instructables.com/docs/publishing-an-instructable",
+        "https://www.instructables.com/How-to-Use-the-Instructables-Editor/"
+      ],
+      "how_searched": "websearch: Instructables publishing process and account requirements; opened official create and publishing guides",
+      "score": 74.0,
+      "found_at": "2026-12-28T00:17:28.565145+00:00"
     },
     {
       "name": "Reddit: niche subreddits where your users already gather",
@@ -2184,6 +2220,23 @@
       "found_at": "2026-10-25T06:13:58.020765+00:00"
     },
     {
+      "name": "Quora",
+      "url": "https://www.quora.com/",
+      "kind": "Q&A community",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a manual account, build a credible profile, find questions your site genuinely answers, and write complete answers. Add your link only when it adds depth, and disclose your affiliation in the answer or credential. No practical official write API was found.",
+      "rules_and_risks": "Affiliate links are not allowed. Self-promotional links are only allowed as part of a direct, helpful answer, and the gist must be understandable without leaving Quora. Relevant affiliations must be disclosed. Irrelevant answers, promotional questions, link-stuffed edits and excessive promotion of one product are treated as spam. Account creation must be manual.",
+      "why_it_works": "Quora answers can attract both in-platform readers and search traffic, and a useful answer keeps working long after publication.",
+      "evidence": [
+        "https://help.quora.com/hc/en-us/articles/9456583756180-Question-and-Answer-Policies",
+        "https://help.quora.com/hc/en-us/articles/360055133711-What-is-Quora-s-policy-on-disclosing-affiliations-in-answers"
+      ],
+      "how_searched": "websearch: Quora self-promotion, affiliate-link and affiliation policies; opened official Help Center content",
+      "score": 58.7,
+      "found_at": "2026-12-28T00:17:22.283190+00:00"
+    },
+    {
       "name": "Threads API — official free cross-posting to Threads",
       "url": "https://developers.facebook.com/docs/threads/overview/",
       "kind": "platform",
@@ -2798,6 +2851,23 @@
       "found_at": "2026-12-18T01:07:15.502128+00:00"
     },
     {
+      "name": "Luma Discover",
+      "url": "https://luma.com/discover",
+      "kind": "Event discovery platform",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create a Luma account, publish a free public in-person event with a specific recognized venue, clear description, host profiles, 1:1 cover image and registration kept fully on Luma. Public events become eligible for city, category, search and suggested feeds without manual submission.",
+      "rules_and_risks": "City-page featuring is selected by curation and is not guaranteed; online events and events without a specific venue are not eligible. Curators generally want at least about five registered guests already, and leaving Luma for registration or hiding the venue behind an external group disqualifies events. The free plan includes a 5% platform fee on paid events and 500 sends per week. Account creation must be manual.",
+      "why_it_works": "Luma has explore pages in over 50 cities and says featured hosts have seen registrations and ticket sales increase over 5x; public event pages are also indexed by Google and other search engines.",
+      "evidence": [
+        "https://help.luma.com/p/featuring-your-event-on-luma",
+        "https://luma.com/pricing"
+      ],
+      "how_searched": "websearch: Luma Discover featuring rules and pricing; webfetch official help and pricing pages",
+      "score": 52.0,
+      "found_at": "2026-12-28T00:17:26.173254+00:00"
+    },
+    {
       "name": "Microsoft Edge Add-ons extension publishing",
       "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
       "kind": "platform",
@@ -2837,6 +2907,23 @@
       ],
       "score": 51.3,
       "found_at": "2026-12-18T01:07:20.683432+00:00"
+    },
+    {
+      "name": "Qiita API v2",
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "Japanese developer community API",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Qiita account manually, generate an access token with write_qiita, and publish using POST /api/v2/items with a title, Markdown body and tags. The token can also manage updates and comments through the API.",
+      "rules_and_risks": "Authenticated requests are limited to 1,000 per hour, and unauthenticated requests to 60 per hour per IP. Protect write tokens because they post as your account. Community rules reject contribution farming and low-value posts; publish genuinely reusable engineering content and avoid automated cross-posting or spam. Account creation must be manual.",
+      "why_it_works": "Qiita is a focused Japanese engineering community with strong technical search visibility, and its official write API makes consistent publishing practical.",
+      "evidence": [
+        "https://qiita.com/api/v2/docs",
+        "https://help.qiita.com/ja/articles/qiita-community-guideline"
+      ],
+      "how_searched": "websearch: Qiita API v2 write endpoint, rate limits and community guidelines; webfetch official API docs",
+      "score": 51.3,
+      "found_at": "2026-12-28T00:17:27.498973+00:00"
     },
     {
       "name": "Apple Business (formerly Business Connect)",
@@ -3151,6 +3238,23 @@
       "found_at": "2026-12-19T18:52:00.537565+00:00"
     },
     {
+      "name": "Amazon Music for Podcasters",
+      "url": "https://podcasters.amazon.com/submit-rss",
+      "kind": "Podcast directory",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Submit one podcast RSS feed URL through the opt-in form, include a valid email in the feed, confirm ownership, accept the content license agreement and monitor the listing through an Amazon account. Account creation and ownership confirmation must be manual.",
+      "rules_and_risks": "A podcast and a valid RSS feed with an email tag are required. Submit only one feed per series; allow up to one week for listing. Amazon streams from your hosting provider and does not re-host audio. RSS submission, not a write API. No fake ownership claims.",
+      "why_it_works": "It adds Amazon Music and Audible distribution while keeping hosting and download metrics under your control.",
+      "evidence": [
+        "https://podcasters.amazon.com/submit-rss",
+        "https://podcasters.amazon.com/frequently-asked-questions"
+      ],
+      "how_searched": "websearch: Amazon Music for Podcasters RSS submission, one-feed rule and listing time; opened official submit and FAQ content",
+      "score": 48.0,
+      "found_at": "2026-12-28T00:17:29.065489+00:00"
+    },
+    {
       "name": "LaunchFree.io",
       "url": "https://launchfree.io/",
       "kind": "directory",
@@ -3235,6 +3339,23 @@
       ],
       "score": 46.7,
       "found_at": "2026-12-18T06:48:49.102065+00:00"
+    },
+    {
+      "name": "JetBrains Marketplace",
+      "url": "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html",
+      "kind": "Plugin marketplace",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Build a genuine plugin for a JetBrains IDE, log in manually, accept the Developer Agreement, create a Vendor profile, then upload the plugin with its own EULA, open-source source link if applicable, and correct search tags.",
+      "rules_and_risks": "Plugins are capped at 400 MB and must supply a EULA; open-source listings require a source-code link. Tags affect search discoverability. Listings go through approval and automated compatibility checks, and irrelevant or misleading plugins can be rejected. Account creation must be manual.",
+      "why_it_works": "JetBrains Marketplace documentation says plugins reach more than 10 million users of JetBrains products, with installation available directly inside IDEs.",
+      "evidence": [
+        "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html",
+        "https://plugins.jetbrains.com/docs/marketplace/benefits-of-jetbrains-marketplace.html"
+      ],
+      "how_searched": "websearch: JetBrains Marketplace upload rules and audience size; webfetch official upload docs",
+      "score": 46.7,
+      "found_at": "2026-12-28T00:17:29.707190+00:00"
     },
     {
       "name": "Connectively (HARO's successor — new facts on the free plan)",
@@ -4214,6 +4335,38 @@
       "found_at": "2026-10-24T18:20:11.566773+00:00"
     },
     {
+      "name": "TikTok Content Posting API",
+      "url": "https://developers.tiktok.com/doc/content-posting-api-get-started/",
+      "kind": "Official social publishing API",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a TikTok developer app manually, add the Content Posting API with Direct Post, request the video.publish scope, connect the creator's TikTok account, call Query Creator Info, then initialize and upload videos or photos. Account and app creation cannot be automated.",
+      "rules_and_risks": "Until the app passes TikTok's Content Posting API audit, every direct post is restricted to private viewing. The creator must choose caption, privacy and interaction settings and explicitly consent. Photos use PULL_FROM_URL on a verified domain. No spam, fake accounts or third-party automation; audits and content rules apply.",
+      "why_it_works": "TikTok is a large discovery platform, and the official API enables recurring automated publishing without opening the app each time.",
+      "evidence": [
+        "https://developers.tiktok.com/doc/content-posting-api-get-started/"
+      ],
+      "how_searched": "websearch: TikTok Content Posting API official docs; webfetch official getting-started guide",
+      "score": 31.7,
+      "found_at": "2026-12-28T00:17:21.750434+00:00"
+    },
+    {
+      "name": "Instagram Content Publishing API",
+      "url": "https://developers.facebook.com/documentation/instagram-platform/content-publishing",
+      "kind": "Official social publishing API",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Set up a Meta app and an Instagram professional account manually, obtain the required publishing permission and access token, host media at a public URL, create media containers with POST /media, then publish with POST /media_publish. Account and app setup cannot be automated.",
+      "rules_and_risks": "Media must be publicly accessible when publishing; JPEG is the only supported image format. Accounts are limited to 100 API-published posts per 24-hour moving period, with carousels counting as one. Connected Pages may require Page Publishing Authorization, and advanced access can require Meta review. No fake accounts or engagement automation.",
+      "why_it_works": "Instagram offers large visual discovery across images, videos, Reels and carousels, while the API supports repeatable automated publishing.",
+      "evidence": [
+        "https://developers.facebook.com/documentation/instagram-platform/content-publishing"
+      ],
+      "how_searched": "websearch: Instagram Content Publishing API official docs; webfetch official content-publishing guide",
+      "score": 31.0,
+      "found_at": "2026-12-28T00:17:21.926348+00:00"
+    },
+    {
       "name": "Fazier",
       "url": "https://fazier.com/submit",
       "kind": "directory",
@@ -4596,6 +4749,22 @@
       "found_at": "2026-11-29T18:17:55.874015+00:00"
     },
     {
+      "name": "Nextdoor Business Page",
+      "url": "https://business.nextdoor.com/en-us/getting-started/business-page",
+      "kind": "Local business network",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Create or claim a free Business Page manually, verify that you are an owner, employee or authorized representative, then post updates and local deals from the Content tab to a chosen neighborhood radius.",
+      "rules_and_risks": "Reach is local, and some casual service providers must supply official business documents to post in the neighborhood feed. Posts are shown according to the selected audience radius. Do not share a connected personal-business login with employees. No public free write API was found. Account creation must be manual.",
+      "why_it_works": "Nextdoor's free Business Page advertises unlimited free posts to nearby neighborhoods, plus recommendations and local customer contact.",
+      "evidence": [
+        "https://business.nextdoor.com/en-us/getting-started/business-page"
+      ],
+      "how_searched": "websearch: Nextdoor free Business Page posting rules; webfetch official business-page page",
+      "score": 26.7,
+      "found_at": "2026-12-28T00:17:25.740073+00:00"
+    },
+    {
       "name": "Firefox Add-ons (AMO)",
       "url": "https://extensionworkshop.com/documentation/publish/submitting-an-add-on/",
       "kind": "platform",
@@ -4764,6 +4933,22 @@
       ],
       "score": 25.3,
       "found_at": "2026-12-19T18:51:58.878233+00:00"
+    },
+    {
+      "name": "SmartNews for Publishers",
+      "url": "https://about.smartnews.com/en/press/publishers.html",
+      "kind": "News discovery and publisher distribution",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Apply manually as a publisher, submit an RSS feed built in SmartFormat, validate it with the official SmartNews feed validator, and wait for the curation team to review the application.",
+      "rules_and_risks": "Acceptance is selective and based on current content needs; SmartNews says it cannot respond personally to every application and there is no guarantee of inclusion. Feeds must pass SmartFormat validation. No public submission API; distribution is RSS-based. Account creation must be manual.",
+      "why_it_works": "SmartNews says it partners with more than 300 media companies and over 3,000 unique brands, providing a curated news-app distribution channel for suitable publishers.",
+      "evidence": [
+        "https://about.smartnews.com/en/press/publishers.html"
+      ],
+      "how_searched": "websearch: SmartNews publisher application and SmartFormat RSS requirements; webfetch official publisher page",
+      "score": 25.3,
+      "found_at": "2026-12-28T00:17:27.594649+00:00"
     },
     {
       "name": "Fanvaiy",
@@ -5386,25 +5571,6 @@
       "found_at": "2026-12-16T12:56:17.038588+00:00"
     },
     {
-      "name": "JetBrains Marketplace",
-      "url": "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a JetBrains account, set up a vendor profile, and upload the plugin manually with the required metadata and EULA. Use JetBrains Marketplace tooling for later releases.",
-      "rules_and_risks": "The plugin must be functional and comply with Marketplace rules. Maximum upload size is 400 MB, and vendor details, tags and a EULA are required. No public write API was found; publishing is through the marketplace UI and tooling.",
-      "why_it_works": "Reaches JetBrains IDE users searching for tools inside their development workflow, with strong install intent and free listing.",
-      "evidence": [
-        "https://plugins.jetbrains.com/docs/marketplace/uploading-a-new-plugin.html"
-      ],
-      "how_searched": [
-        "Searched for official JetBrains Marketplace plugin upload requirements",
-        "Opened the Marketplace upload guide"
-      ],
-      "score": 23.3,
-      "found_at": "2026-12-18T01:07:21.948858+00:00"
-    },
-    {
       "name": "Open VSX Registry free extension publishing (ovsx CLI)",
       "url": "https://github.com/eclipse/openvsx/wiki/Publishing-Extensions",
       "kind": "directory",
@@ -5536,6 +5702,22 @@
       ],
       "score": 22.7,
       "found_at": "2026-11-10T18:18:17.482783+00:00"
+    },
+    {
+      "name": "Microsoft Edge Add-ons",
+      "url": "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account",
+      "kind": "Browser extension store",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Register manually for the Edge developer program through Partner Center using a Microsoft account or GitHub, complete verification, then submit an extension for store review through the dashboard.",
+      "rules_and_risks": "There is no registration fee, but a Microsoft account must be the primary owner of the Partner Center account. Individual and company accounts face verification, with company verification potentially taking days to weeks and involving documents or phone checks. Extensions must pass store review. No fake accounts; account verification must be manual.",
+      "why_it_works": "It is a free distribution channel in the Microsoft Edge Add-ons store, creating ongoing install and search discovery for useful extensions.",
+      "evidence": [
+        "https://learn.microsoft.com/en-us/microsoft-edge/extensions/publish/create-dev-account"
+      ],
+      "how_searched": "websearch: Microsoft Edge extension developer registration, fees and verification; webfetch official Microsoft Learn docs",
+      "score": 22.7,
+      "found_at": "2026-12-28T00:17:32.356917+00:00"
     },
     {
       "name": "Google Dataset Search structured data",
@@ -5829,25 +6011,6 @@
       "found_at": "2026-11-24T06:15:14.870808+00:00"
     },
     {
-      "name": "Instructables",
-      "url": "https://www.instructables.com/docs/publishing-an-instructable",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free account and publish an original step-by-step project using the web editor, with clear steps, photos or video, a category/channel selection and keywords.",
-      "rules_and_risks": "Projects must be original and presented step by step, with moderation and quality checks. Copyright and attribution rules apply. No official publishing API was found.",
-      "why_it_works": "A long-running DIY and education community with search traffic for how-to and project queries. Publishing is free.",
-      "evidence": [
-        "https://www.instructables.com/docs/publishing-an-instructable"
-      ],
-      "how_searched": [
-        "Searched for official Instructables publishing requirements",
-        "Opened the Instructables publishing guide"
-      ],
-      "score": 21.7,
-      "found_at": "2026-12-18T01:07:23.961865+00:00"
-    },
-    {
       "name": "Misskey federated notes via official HTTP API",
       "url": "https://misskey-hub.net/en/docs/for-developers/api/token/",
       "kind": "community",
@@ -5865,6 +6028,22 @@
       ],
       "score": 21.7,
       "found_at": "2026-12-19T18:52:02.557317+00:00"
+    },
+    {
+      "name": "Raycast Store",
+      "url": "https://developers.raycast.com/basics/publish-an-extension",
+      "kind": "Developer tool extension store",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Build a Raycast extension, run npm run build to validate it, then run npm run publish. The command authenticates with GitHub and opens a pull request in the raycast/extensions repository; after review and merge it is published automatically.",
+      "rules_and_risks": "Requires a genuine Raycast extension and a manually created GitHub account. Maintainers review pull requests and can request changes, so publication is not guaranteed. No review-fee or upload-fee is stated. This is a developer-tool store, not a general website directory.",
+      "why_it_works": "The curated Raycast Store gives useful extensions ongoing discovery among Raycast users, with GitHub-based publishing and review.",
+      "evidence": [
+        "https://developers.raycast.com/basics/publish-an-extension"
+      ],
+      "how_searched": "websearch: Raycast extension publishing process; webfetch official publish documentation",
+      "score": 21.7,
+      "found_at": "2026-12-28T00:17:32.612586+00:00"
     },
     {
       "name": "Qiita API v2 — publish developer articles programmatically",
@@ -5924,25 +6103,6 @@
       "found_at": "2026-11-27T00:46:35.640629+00:00"
     },
     {
-      "name": "Nextdoor Business Page",
-      "url": "https://business.nextdoor.com/en-us/getting-started/business-page",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free Nextdoor Business Page, complete business verification, and post locally relevant updates to nearby neighborhoods. Use the page as a hyperlocal publishing and announcement channel.",
-      "rules_and_risks": "Designed for real local businesses and neighborhood relevance; verification and local presence matter. Older materials cited a small monthly free-post limit, while the current page advertises unlimited free posts, so confirm limits in the target market. Avoid repetitive/spammy posting.",
-      "why_it_works": "Reaches verified neighbors in specific geographic areas, which is valuable for local services and community-facing sites.",
-      "evidence": [
-        "https://business.nextdoor.com/en-us/getting-started/business-page"
-      ],
-      "how_searched": [
-        "web search: Nextdoor business page free posts",
-        "opened Nextdoor official business getting-started page"
-      ],
-      "score": 21.3,
-      "found_at": "2026-12-05T18:11:10.578005+00:00"
-    },
-    {
       "name": "PodcastGuests.com",
       "url": "https://www.podcastguests.com/",
       "kind": "partnership",
@@ -5978,191 +6138,6 @@
       ],
       "score": 21.3,
       "found_at": "2026-12-19T18:52:02.676029+00:00"
-    },
-    {
-      "name": "Yandex Webmaster (free indexing for Russian-speaking search)",
-      "url": "https://webmaster.yandex.com/",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free Yandex account (manual), Add site, verify ownership, then submit an XML sitemap and use 'Add site'/indexing tools; Yandex also participates in IndexNow (already known) for instant URL pushes. Use Yandex Metrica/Business tools it links for extra surfaces.",
-      "rules_and_risks": "Account/verification cannot be automated. Yandex applies strict quality filters and regional/sanctions-related limits; low-quality or duplicated content won't rank. Most useful only if you target Russian/CIS audiences.",
-      "why_it_works": "Yandex states ~6 million sites are added and all Webmaster tools are free; it is the dominant search engine in Russia/CIS, so it opens an entire language market most Western sites ignore.",
-      "evidence": [
-        "https://webmaster.yandex.com/"
-      ],
-      "how_searched": [
-        "websearch: 'new search engines submit website free 2026'",
-        "opened https://webmaster.yandex.com/"
-      ],
-      "score": 21.0,
-      "found_at": "2026-10-10T00:17:35.568790+00:00"
-    },
-    {
-      "name": "F-Droid main repository (FOSS Android apps)",
-      "url": "https://f-droid.org/contribute/",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Make the app fully FOSS with tagged releases, add fastlane/Triple-T metadata in the source repo, fork fdroiddata on GitLab, create metadata/{appid}.yml with repo and build blocks, run fdroid lint/rewritemeta, then open a merge request; review and signing take 24-48 hours after merge.",
-      "rules_and_risks": "FOSS license and FOSS-only dependencies required; proprietary SDKs (Play Services/Firebase/Crashlytics) forbidden; manual review by maintainers; apps must provide unique value and be maintained; non-compliant apps rejected until fixed.",
-      "why_it_works": "F-Droid is a trusted, searchable open-source app store with an open inclusion process; distribution reaches users who specifically seek free-licensed apps. Evidence opened: F-Droid submission quick-start guide.",
-      "evidence": [
-        "https://f-droid.org/docs/Submitting_to_F-Droid_Quick_Start_Guide/"
-      ],
-      "how_searched": [
-        "F-Droid inclusion policy and submission guide; verified FOSS-only, tagged releases and merge-request workflow"
-      ],
-      "score": 21.0,
-      "found_at": "2026-10-16T13:02:19.866519+00:00"
-    },
-    {
-      "name": "Naver Search Advisor",
-      "url": "https://searchadvisor.naver.com/start",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Sign in with a Naver account, register your site in Search Advisor, verify ownership (HTML file/meta tag), then submit sitemaps/RSS and monitor collection and indexing. Naver's crawler auto-collects pages once the site is registered.",
-      "rules_and_risks": "Requires a Naver account and ownership verification — no automation. Only sites you own can be registered; the service reports status rather than guaranteeing rankings.",
-      "why_it_works": "Naver dominates Korean search; registering your site is the standard way to make sure Korean users can find and index your content.",
-      "evidence": [
-        "https://searchadvisor.naver.com/start"
-      ],
-      "how_searched": [
-        "websearch: Naver Search Advisor site registration 2026",
-        "webfetch: Naver Search Advisor start page"
-      ],
-      "score": 20.7,
-      "found_at": "2026-11-13T00:30:54.077440+00:00"
-    },
-    {
-      "name": "Slashdot story submission",
-      "url": "https://slashdot.org/submit",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free Slashdot account and log in at slashdot.org/submit (the page states 'You must be logged in to submit stories. You can login here. Once logged in you can still post anonymously'), then fill in the story URL, title, and the topic/disposition selections (fresh, insightful, interesting, etc.) — the site has processed 18,606,170 submissions to date. Mechanism: web form behind login; account creation needs human email verification — not autonomously automatable, and sockpuppet/automated accounts violate the moderation system.",
-      "rules_and_risks": "Submissions are community-moderated; stories that get modded down disappear from view, so only submit genuinely newsworthy, on-topic items (pure self-promotion reads as spam in that culture). Posting requires an account (though post-login you may submit anonymously). Expect slow or no pickup for anything that isn't actually news; submission volume is enormous (18.6M+).",
-      "why_it_works": "Slashdot's ('News for Nerds') front page still delivers a large, tech-native audience that comments and shares, and stories that catch ride the community's moderation system into sustained referral traffic from a 25-year-old high-authority domain.",
-      "evidence": [
-        "https://slashdot.org/submit"
-      ],
-      "how_searched": [
-        "websearch (earlier in run): 'Slashdot submissions' — free submission requiring login",
-        "webfetch slashdot.org/submit (login wall and submission form shown: 'You must be logged in to submit stories')"
-      ],
-      "score": 20.7,
-      "found_at": "2026-10-07T18:25:30.248218+00:00"
-    },
-    {
-      "name": "Indieblog.page",
-      "url": "https://indieblog.page",
-      "kind": "directory",
-      "requires_account": false,
-      "official_free_api": false,
-      "how_to_use": "Visit indieblog.page, click 'Suggest your blog'. Free listing with dofollow link to homepage. Random-blog button sends curious readers to independent blogs. Human-curated.",
-      "rules_and_risks": "Personal blogs only. No commercial sites. Must be genuine independent writing. Dofollow link on acceptance.",
-      "why_it_works": "IndieWeb-focused discovery. Random-blog feature = serendipitous traffic from readers seeking authentic writing. Part of IndieWeb ecosystem (Webmentions, microformats). Dofollow from relevant, trusted directory.",
-      "evidence": [
-        "https://www.submission.directory/category/indieweb"
-      ],
-      "how_searched": [
-        "websearch for 'open web directory independent sites submission free 2024 2025'"
-      ],
-      "score": 20.7,
-      "found_at": "2026-10-18T18:34:29.662489+00:00"
-    },
-    {
-      "name": "Lemmy",
-      "url": "https://join-lemmy.org/",
-      "kind": "community",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Pick a server from join-lemmy.org/instances, create an account, find a relevant community, and post a link plus a real discussion comment. Follow the instance and community rules; posts federate to other servers.",
-      "rules_and_risks": "Each instance has its own rules and moderators can remove posts or ban accounts. Self-promotion rules vary by community; spam or vote manipulation gets removed. Federation means a post can spread beyond the server you joined.",
-      "why_it_works": "Lemmy describes itself as a decentralized discussion platform with hundreds of interconnected servers, upvotes and threaded comments, and an open API, so a good post can reach users across the fediverse.",
-      "evidence": [
-        "https://join-lemmy.org/"
-      ],
-      "how_searched": [
-        "web search: Lemmy decentralized communities join",
-        "fetched join-lemmy.org"
-      ],
-      "score": 20.7,
-      "found_at": "2026-11-10T18:18:18.231213+00:00"
-    },
-    {
-      "name": "Internet Archive public item upload",
-      "url": "https://help.archive.org/help/first-time-using-the-internet-archive-start-here/",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Create a free account, upload a legitimate public artifact such as a document, video, audio, dataset, or software package, add metadata and a canonical website URL, and use the stable item page for discovery.",
-      "rules_and_risks": "Only upload material you can legally publish; avoid spam, malware, private data, and misleading metadata; uploads require manual account creation.",
-      "why_it_works": "The Internet Archive describes itself as a nonprofit digital library where everything is free and lists media collections including books, music, video, and research papers.",
-      "evidence": [
-        "https://help.archive.org/help/first-time-using-the-internet-archive-start-here/"
-      ],
-      "how_searched": [
-        "gap analysis against the provided ALREADY KNOWN list",
-        "websearch for free public digital-library hosting",
-        "webfetch of official Internet Archive getting-started help"
-      ],
-      "score": 20.7,
-      "found_at": "2026-11-29T18:18:03.810252+00:00"
-    },
-    {
-      "name": "Yandex Webmaster",
-      "url": "https://webmaster.yandex.com/welcome/",
-      "kind": "search",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Sign in with a Yandex ID, add your site, and verify ownership via one of the offered methods (meta tag, DNS, file). Then use Sitemap/robots tools, indexing monitor and diagnostics to get your pages into Yandex search. The whole service is free.",
-      "rules_and_risks": "You can only add sites you can verify ownership of; a Yandex ID must be created manually. Reports help diagnose problems but do not guarantee rankings.",
-      "why_it_works": "Yandex is the leading search engine in Russia; verified registration is the standard path to organic traffic from Russian-speaking users.",
-      "evidence": [
-        "https://webmaster.yandex.com/welcome/"
-      ],
-      "how_searched": [
-        "websearch: Yandex Webmaster add site free 2026",
-        "webfetch: Yandex Webmaster official page"
-      ],
-      "score": 20.3,
-      "found_at": "2026-11-13T00:30:55.033456+00:00"
-    },
-    {
-      "name": "Wikimedia Commons (free media + Wikipedia reach)",
-      "url": "https://commons.wikimedia.org/wiki/Special:UploadWizard",
-      "kind": "platform",
-      "requires_account": false,
-      "official_free_api": true,
-      "how_to_use": "Create an account (encouraged but optional), upload original photos/video/audio under a free license (CC0 or CC BY-SA) with accurate description/tags via UploadWizard or the MediaWiki API; illustrate Wikipedia articles and other reusers, keeping required attribution and license terms in the description.",
-      "rules_and_risks": "Content must be free-licensed and original; deletion if copyright unclear; uploading promotional or non-free material is reverted; account not mandatory but anonymous contributions lack attribution management.",
-      "why_it_works": "Commons hosts 170M+ files reused across Wikipedia and by educators, media and blogs, each reuse typically credits the author and profile. Evidence opened: Commons first-steps guide.",
-      "evidence": [
-        "https://commons.wikimedia.org/wiki/Commons:First_steps"
-      ],
-      "how_searched": [
-        "Wikimedia Commons contribution guide; verified upload wizard, licensing and reach claims"
-      ],
-      "score": 20.3,
-      "found_at": "2026-10-16T13:02:19.941344+00:00"
-    },
-    {
-      "name": "Glama MCP Registry",
-      "url": "https://glama.ai/mcp/servers",
-      "kind": "directory",
-      "requires_account": "yes — account for API key/claim (Sign In/Sign Up shown); server source should be public on GitHub",
-      "official_free_api": "yes — documented MCP Directory API with API key, 100 requests/second; attribution and link-back required; no fee stated on the reference page",
-      "how_to_use": "Fit: your website is an MCP server/tool for AI assistants. Publish source publicly (and to npm/PyPI if relevant), use 'Add Server'/community submission on the MCP servers page and claim the listing; the directory also uses automated discovery and manual curation from sources such as GitHub and the official MCP Registry. Use the API to query or display listings.",
-      "rules_and_risks": "The directory is huge (148,873 servers at fetch time), so visibility is competitive and quality/maintenance grades are shown. API data is licensed, not public domain: every page using it must credit Glama prominently and link each listing back without nofollow/sponsored/ugc. The API allows 100 requests/second per IP; ten consecutive rejections earn a temporary ban, and persistent 403s require support. No listing fee is stated on the fetched pages.",
-      "why_it_works": "Listing an MCP server in an AI-developer directory with usage/download signals can drive installs and site visits from developers actively looking for tools, and the official API enables further distribution.",
-      "evidence": [
-        "https://glama.ai/mcp/servers/add — Add Server view and sign-in links; search view for author:add"
-      ],
-      "how_searched": "Direct webfetch of the Glama servers page, add page, and MCP directory API reference on 2026-12-20.",
-      "score": 15.0,
-      "found_at": "2026-12-20T18:53:11.247908+00:00"
     }
   ]
 }

@@ -328,27 +328,6 @@
       "found_at": "2026-12-27T19:56:45.120337+00:00"
     },
     {
-      "name": "GTA VI Gameplay Clip Cutter (Clipjack-style)",
-      "field": "Creator tools / gaming video editing",
-      "summary": "Web app that takes a GTA VI stream or VOD and auto-cuts vertical, captioned highlight clips for Shorts, TikTok and Reels. Rebuild as an original free game-specific clipper with new code, design and name.",
-      "why_now": "GTA VI just launched and streamers are producing hours of footage; Clipjack hit #1 Product of the Day on Dec 5, 2026 with 243 upvotes and 37 comments, and had sold 6 AppSumo lifetime deals within days. General clippers miss non-verbal gameplay action, so a game-specific detector is a fresh wedge.",
-      "monetization": "Clipjack charges $29/mo for 30 clips, $49/mo for 125 clips and $99/mo unlimited; AppSumo lifetime deals run $59-$177. First 2-hour stream is free.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/daily/2026/12/5",
-        "https://clipjack.gg/llms.txt",
-        "https://appsumo.com/products/clipjack/",
-        "https://hunted.space/product/clipjack"
-      ],
-      "how_searched": [
-        "Product Hunt daily/monthly leaderboards",
-        "launch-tracking site hunted.space",
-        "product llms.txt and pricing page",
-        "AppSumo marketplace"
-      ],
-      "score": 86.0,
-      "found_at": "2026-12-06T23:34:22.539991+00:00"
-    },
-    {
       "name": "KDP Book Studio (manuscript → Amazon KDP-ready files)",
       "field": "Self-publishing / creator tools",
       "summary": "A browser studio that turns a one-line idea or an uploaded manuscript into Amazon KDP-ready assets: interior print PDF, full-wrap cover, Kindle EPUB and listing sheet, with KDP trim/bleed/gutter/spine rules checked by code.",
@@ -565,28 +544,6 @@
       ],
       "score": 85.0,
       "found_at": "2026-12-27T14:44:08.578659+00:00"
-    },
-    {
-      "name": "Universal Wishlist & Gift Registry (GoWish-style)",
-      "field": "Consumer social shopping / gifting",
-      "summary": "Free web app where people save products from any store into shareable wishlists and gift registries, friends reserve items, and the site earns affiliate commissions. Rebuild as an original free web wishlist.",
-      "why_now": "GoWish passed 20M registered users (10M US), was downloaded 2.8M times in October 2026, ranks atop the US Lifestyle App Store, and was valued above $200M in August 2026 - right as holiday gifting peaks. Its affiliate model is proven: about 65,000 affiliate partnerships, 700+ brand deals, and 194M wishes in 2024 representing EUR 10.7bn of buying intention.",
-      "monetization": "Affiliate commissions on retailer links plus brand partnerships. GoWish reported DKK 72.5M gross profit in 2025 with roughly 65,000 affiliate and 700+ direct brand relationships.",
-      "evidence": [
-        "https://press.gowish.com/go-wish-hits-20-million-registered-users-worldwide-and-surpasses-100-million-wishes-created-in-the-us-this-year",
-        "https://thenextweb.com/news/gowish-200m-valuation-funding-round",
-        "https://techcrunch.com/2025/11/07/gowishs-shopping-and-wishlist-app-is-having-its-biggest-year-yet/",
-        "https://dealroom.co/news/146552-gowish-raises-15-5m-at-201m-valuation-to-push-into-the-us/",
-        "https://www.perchpost.app/charts/us"
-      ],
-      "how_searched": [
-        "App Store top charts",
-        "company newsroom",
-        "tech/funding news coverage",
-        "marketplace affiliate-model analysis"
-      ],
-      "score": 84.0,
-      "found_at": "2026-12-06T23:34:25.912065+00:00"
     },
     {
       "name": "AI-Slop Cleanup Studio (paste draft → humanized, with change list)",
@@ -872,27 +829,6 @@
       "found_at": "2026-12-27T19:56:49.569782+00:00"
     },
     {
-      "name": "AI-Rebuild Verdict Directory (CanIVibecodeIt-style)",
-      "field": "AI tools / builder content directory",
-      "summary": "Free SEO directory that rates whether AI can replace each paid app, with prompts and a death list. Rebuild as an original free directory with new name, design and verdicts, funded by fixed sponsor slots.",
-      "why_now": "The site drew 97,247 page views in 30 days and $15,120 in sponsor revenue in November 2026, up from $0 in July, at about 95% margin. It launched into the SaaS-is-dead / vibe-coding debate and monetizes builder traffic at $1,000/month per sponsor slot.",
-      "monetization": "Ten fixed sponsor slots at $1,000/month; $15,120 in November 2026 sponsorships, about 95% margin (founder-reported).",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/a-founder-says-his-free-site-netted-him-over-twice-what-his-saas-did-h7URZ0SJ2aIh2UZ5AZ47",
-        "https://canivibecodeit.com/sponsor",
-        "https://toptrending.now/revenue-cases/originals/rob-hallam-can-i-vibecode-it-6-5k",
-        "https://agentpicklist.com/use-cases/run-a-free-site-that-rates-whether-ai-can-rebuild-each-paid-app-people-subscribe/"
-      ],
-      "how_searched": [
-        "Indie Hackers revenue stories",
-        "open startup / sponsor page",
-        "revenue-case aggregators",
-        "vibe-coding tool directories"
-      ],
-      "score": 82.0,
-      "found_at": "2026-12-06T23:34:26.714614+00:00"
-    },
-    {
       "name": "Employer-direct job finder (DirectRoles model)",
       "field": "Job search / recruiting",
       "summary": "Job board that crawls companies' own career pages and ATS postings, filters out staffing-agency reposts, and sends candidates straight to the hiring employer.",
@@ -1080,6 +1016,27 @@
       ],
       "score": 82.0,
       "found_at": "2026-12-24T03:27:48.369967+00:00"
+    },
+    {
+      "name": "Selfie face-score & glow-up plan (free web)",
+      "field": "Consumer AI / appearance",
+      "summary": "Browser tool that scores a selfie (jawline, symmetry, skin) and returns a dated improvement routine — the looksmaxxing app script without the app-store paywall.",
+      "why_now": "Maxxing is fragmenting, not fading: maxxing social mentions +372% YoY with looksmaxxing +807% across 1.29M posts (Brandwatch), and the niche now holds 115 apps with a $2.2M+/month revenue floor, 69 of them launched in the last 18 months (Appaloma).",
+      "monetization": "Weekly paywalls $3.99–$9.99/wk are the norm; UCHAD showed $59,420 verified revenue in 30 days and $694,942 all-time (TrustMRR), FaceKit ~$24,016/30d with $25,165 MRR from 6,098 subs, and the niche floor alone sums to $2.2M+/mo.",
+      "evidence": [
+        "https://www.appaloma.com/research/looksmaxxing-appearance",
+        "https://businessaidea.com/ideas/ai-face-rating-looksmaxxing",
+        "https://www.brandwatch.com/blog/maxxing/",
+        "https://tryrealo.com/indie-hacker-mrr-list"
+      ],
+      "how_searched": [
+        "niche market-research catalog (Appaloma)",
+        "payment-verified revenue teardowns (TrustMRR aggregators)",
+        "social-listening trend report (Brandwatch)",
+        "verified indie MRR leaderboard (tryrealo)"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-28T00:06:23.177546+00:00"
     },
     {
       "name": "AI chat export & knowledge portability suite",
@@ -1570,6 +1527,26 @@
       ],
       "score": 80.0,
       "found_at": "2026-12-27T14:44:09.791711+00:00"
+    },
+    {
+      "name": "Best-shot photo culling tool (bulk burst → ranked picks)",
+      "field": "Creator tools / photography",
+      "summary": "Upload thousands of burst frames (sports, weddings, kids) and get the few sharp, well-composed shots ranked and de-duplicated in one pass, in the browser.",
+      "why_now": "Demand is stated plainly by users — a photographer with 3,000 frames from one soccer game says manual review is 'very time consuming' and AI alternatives disappoint (r/sportsphotography, Dec 16–17 thread); supply-side, Aftershoot claims 100K+ and Narrative 150K+ photographers on paid culling plans.",
+      "monetization": "Flat subscriptions with no per-photo fee: Aftershoot Select $10/mo ($120/yr) up to Complete $45/mo; Narrative Lite $10/mo to Ultra $79/mo; FilterPixel from $14.99/mo; market spans 8+ vendors all priced $7–$79/mo.",
+      "evidence": [
+        "https://aftershoot.com/blog/ai-photo-culling-tool-pricing/",
+        "https://narrative.so/pricing",
+        "https://blog.evoto.ai/ai-photo-culling-software/",
+        "https://engaggit.com/blog/app-ideas-2026-12-18"
+      ],
+      "how_searched": [
+        "vendor pricing round-ups with checked rates",
+        "vendor user-count claims",
+        "Reddit demand aggregator (Engaggit daily app-idea scans)"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-28T00:06:24.958337+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -2246,27 +2223,6 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-27T14:44:14.182180+00:00"
-    },
-    {
-      "name": "Chat-Native Bill Splitter (finerd split-style)",
-      "field": "Personal finance / group payments",
-      "summary": "Free web tool that lets a group split shared costs from plain-language messages or a receipt photo, tracks who owes whom, and settles up without installing an app. Rebuild as an original free web receipt splitter.",
-      "why_now": "finerd split was #2 Product of the Day on Dec 4, 2026 with 376 upvotes and 55 comments, launched natively inside WhatsApp, Telegram and iMessage, and its receipt flow lets guests join by QR/link with no account. The stated pain is Splitwise/Tricount fatigue.",
-      "monetization": "Splitting is free; revenue comes from the broader finerd personal-finance app's paid plans (figures not disclosed). A rebuild could monetize via premium FX, payment links or affiliate.",
-      "evidence": [
-        "https://www.producthunt.com/products/finerd-split",
-        "https://finerd.ai/split",
-        "https://help.finerd.ai/debts/split-expenses-in-whatsapp",
-        "https://www.linkedin.com/posts/radomir-novkovich_today-we-launched-finerd-split-on-product-activity-7534614150631591936-87Y3"
-      ],
-      "how_searched": [
-        "Product Hunt daily leaderboard",
-        "product site",
-        "product help docs",
-        "LinkedIn launch post"
-      ],
-      "score": 76.0,
-      "found_at": "2026-12-06T23:34:27.789015+00:00"
     },
     {
       "name": "E-commerce Product AEO: get your SKUs named in ChatGPT/Google AI Mode shopping answers",
@@ -3109,25 +3065,25 @@
       "found_at": "2026-12-27T14:44:20.065036+00:00"
     },
     {
-      "name": "AI Invoice Follow-Up Chaser (readywhen-style)",
-      "field": "SMB productivity / accounts receivable",
-      "summary": "Web tool that watches a small business inbox for unpaid invoices and unanswered follow-ups, drafts polite chasers, and sends only after one-click approval. Rebuild as a narrow original free invoice-chasing tool.",
-      "why_now": "readywhen's email-assistant launch hit #2 Product of the Day on Dec 2, 2026 (286 upvotes, 28 comments) and #3 on Nov 16, built around the exact chase-the-invoice / who-is-waiting-on-me loop. Its pitch targets owners who run the business from their inbox and lose money in the gaps.",
-      "monetization": "readywhen is free on iPhone and monetizes via a SaaS subscription; a narrow rebuild could charge per seat, per chase, or a success fee on recovered invoices. Revenue not disclosed.",
+      "name": "One-screen stock & company research aggregator (free tier)",
+      "field": "Fintech / retail investing",
+      "summary": "Type a ticker or company and get filings, news, alternative data and a plain-language 'what changed' brief in one page — the top repeated Reddit wish, unbuilt as a free web tool.",
+      "why_now": "For three straight days (Dec 26–28) the most-upvoted wish in r/developersIndia builder threads is an app that does stock and company research automatically, end to end; meanwhile free EU stock data just became a thing (Show HN free MiFID II API, 334 points, Dec 21).",
+      "monetization": "Freemium subscriptions: AltIndex $15,622 MRR / $682,822 all-time at $29–$99/mo (TrustMRR/Stripe), Danelfin est. $7.5K/mo, Mad Dog Alpha $1,053.83 MRR (Stripe-verified), Setup Ai $3,364 MRR in month two.",
       "evidence": [
-        "https://www.producthunt.com/leaderboard/daily/2026/12/2",
-        "https://readywhen.ai/",
-        "https://www.hackrlife.com/p/readywhen-email-follow-up-assistant",
-        "https://www.producthunt.com/products/readywhen"
+        "https://productlist.info/requests",
+        "https://starbelo.com/use-case/altindex-ai-alternative-data-stock-scores/",
+        "https://peekly.app/apps/3c587f1a-c042-48c1-ab15-5122ddbebf88",
+        "https://bestofshowhn.com/2026/12"
       ],
       "how_searched": [
-        "Product Hunt daily leaderboard",
-        "product website",
-        "independent product review",
-        "Product Hunt product page"
+        "Reddit demand feed (productlist.info)",
+        "payment-verified startup stories (TrustMRR via Starbelo)",
+        "app revenue tracker (Peekly)",
+        "Hacker News Show HN leaderboard"
       ],
-      "score": 73.0,
-      "found_at": "2026-12-06T23:34:28.611346+00:00"
+      "score": 74.0,
+      "found_at": "2026-12-28T00:06:38.289609+00:00"
     },
     {
       "name": "Self-serve AI Agent Evaluation Harness (web)",
@@ -3966,26 +3922,6 @@
       "found_at": "2026-12-27T14:44:20.329389+00:00"
     },
     {
-      "name": "Year-in-Review Wrapped Generator (GitHub Wrapped-style)",
-      "field": "Consumer content / social sharing",
-      "summary": "Free web tool that turns public data (GitHub, music, travel photos, reading, gaming) into a shareable wrapped story and card set. Rebuild as an original free multi-source year-in-review generator.",
-      "why_now": "December is Wrapped season: 2026 Year in Code (GitHub Wrapped) was #1 Product of the Day on Dec 6, 2026 with 227 upvotes, and Where Did I Go? travel recap is on the same daily leaderboard. Users want year-in-review with no sign-in and no permissions.",
-      "monetization": "Free and no-sign-in; monetize with sponsors/ads on viral traffic (the CanIVibecodeIt precedent sold $1,000/mo sponsor slots on about 97K monthly views) or paid print/share cards. Direct revenue for this product is null.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://www.producthunt.com/products/2026-year-in-code",
-        "https://hunted.space/top-products/monthly/2026/December"
-      ],
-      "how_searched": [
-        "Product Hunt daily leaderboard",
-        "Product Hunt product page",
-        "third-party Product Hunt leaderboard tracker",
-        "sponsor-model precedent"
-      ],
-      "score": 70.0,
-      "found_at": "2026-12-06T23:34:28.757810+00:00"
-    },
-    {
       "name": "KDP print-book formatter & print-rule checker (manuscript → print-ready files)",
       "field": "Self-publishing / publishing tools",
       "summary": "Import a manuscript, typeset to Amazon KDP trim/gutter/bleed/spine rules enforced by code, export interior PDF, full-wrap cover, Kindle EPUB and listing sheet with a pre-upload rule check.",
@@ -4276,6 +4212,25 @@
       "found_at": "2026-12-26T21:06:50.580913+00:00"
     },
     {
+      "name": "Personalized AI family holiday movie studio",
+      "field": "Consumer AI / gifting",
+      "summary": "Upload family photos and a short story outline, get a 2–3 minute animated film starring the family, sold as a one-time gift.",
+      "why_now": "The reference product did $560,454 in 30 days (final hackathon board, TrustMRR-verified), with ~64% of that arriving in the last five days before the delivery deadline and 7,100+ films shipped — proof the photo-to-film gift format converts at scale, now extensible to New Year/birthday editions.",
+      "monetization": "One-time payments €39.90–€59.90 per film (site price list), no subscription; #1 of 7,904 entrants on a $962K top-100 board; second place in the same contest was $47,726.",
+      "evidence": [
+        "https://theaireceipts.com/blog/how-much-does-unser-weihnachtsfilm-make/",
+        "https://theaireceipts.com/blog/how-much-are-100k-hackathon-builders-making/",
+        "https://www.indiehackers.com/post/numbers/about-7-700-people-signed-up-for-marc-lous-hackathon-one-has-passed-100-000-in-sales-qaKzjXTddULi0oyuPlS0"
+      ],
+      "how_searched": [
+        "revenue-receipt blog with verified contest board reads",
+        "hackathon results coverage with per-product breakdowns",
+        "Indie Hackers numbers posts"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-28T00:06:39.787168+00:00"
+    },
+    {
       "name": "Financial runway & quit simulator",
       "field": "Personal finance tools",
       "summary": "Paste savings and essential expenses to get months-of-runway, scenario comparisons (quit now vs later) and a shareable plan.",
@@ -4473,26 +4428,6 @@
       "found_at": "2026-12-27T14:44:21.697673+00:00"
     },
     {
-      "name": "Screenshot-to-Mockup Studio (Ultramock-style)",
-      "field": "Design tools / marketing visuals",
-      "summary": "Free web tool that turns app or website screenshots into polished device mockups, hero images and short motion clips for launches and portfolios. Rebuild as an original free mockup generator.",
-      "why_now": "Ultramock reached 179 upvotes on Product Hunt on Dec 6, 2026 with the pitch to turn app, website and SaaS screens into polished images and motion for launches. Demand for cheap launch visuals is independently visible in Gumroad's Design category (about $13.3M estimated revenue, with mockups among top sellers).",
-      "monetization": "Design-tool model (free tier + subscription); Gumroad design assets and mockups show paid demand, e.g. a free T-shirt mockup with about 129.6K sales and a Design category estimated at $13.3M. Ultramock revenue not disclosed.",
-      "evidence": [
-        "https://www.producthunt.com/products/ultramock",
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://profitable.app/gumroad",
-        "https://insightraider.com/en/answers/what-digital-products-sell-best-on-gumroad"
-      ],
-      "how_searched": [
-        "Product Hunt product page and daily leaderboard",
-        "Gumroad bestseller tracker",
-        "Gumroad category revenue analysis"
-      ],
-      "score": 68.0,
-      "found_at": "2026-12-06T23:34:29.416776+00:00"
-    },
-    {
       "name": "MCP Server Vetting Desk: permission-risk scanner + trust directory",
       "field": "AI agent security / developer tools",
       "summary": "Submit an MCP server URL or repo, get a permission and supply-chain risk report (tool poisoning, exfil paths, typosquats, malware), plus a searchable scored directory of vetted servers.",
@@ -4663,6 +4598,25 @@
       "found_at": "2026-12-24T23:02:35.617756+00:00"
     },
     {
+      "name": "This week's viral AI-video trend personalizer",
+      "field": "Creator tools / short video",
+      "summary": "Pick the currently viral clip format, drop in one photo of you or your pet, and get your personalized version of that trend rendered for TikTok/Reels/Shorts.",
+      "why_now": "The Santa-crane-gift reel hit 8.86M plays and 436,970 likes in ~a day (Dec 5–6) and #santagift reached 35,044 videos / 329.6M views, while the 'Fell Off the Truck' clip crossed 2M plays in 24 hours and its pet variant 1.8M likes — templates rotate weekly, so a standing personalizer captures each wave.",
+      "monetization": "Credit-based rendering (template sites charge from 152 credits per run) plus one-off paid packs; comparable trend-template apps ship 1,000+ templates (AI Catch: 7.9M installs, 210K/30d).",
+      "evidence": [
+        "https://www.makeviral.ai/templates/santa-gift-ai-trend",
+        "https://www.aitechwala.com/fell-off-the-truck-ai-trend-december-2026-christmas-gift-box-viral-video-tutorial-prompt-steps/",
+        "https://seadanse.com/blog/elf-dance-trend"
+      ],
+      "how_searched": [
+        "trend-template library pages with live TikTok/Instagram counters",
+        "trend tutorial coverage with play counts",
+        "holiday trend teardowns"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-28T00:06:40.991982+00:00"
+    },
+    {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
       "field": "Video creation / creator tools",
       "summary": "Upload a raw talking-head take; AI keeps the best take, cuts silences, stumbles and flubs, and exports a clean cut with captions - aimed at educators, founders and podcasters.",
@@ -4799,29 +4753,6 @@
       ],
       "score": 67.0,
       "found_at": "2026-12-24T03:28:05.597596+00:00"
-    },
-    {
-      "name": "AI Wait-Time Sponsored Line (Chatwait-style)",
-      "field": "Adtech / browser extension",
-      "summary": "Open-source browser extension that shows one dismissible sponsored line in the empty space while ChatGPT, Claude or Gemini generate, and pays users 50% of ad revenue. Rebuild as an original free web/extension ad-split tool.",
-      "why_now": "Chatwait is a top riser on Chrome (+8.4% this week, +90 ratings) and its Reddit launch drew 391 upvotes and 221 comments. It turns the unavoidable multi-second AI wait into an ad slot, a new monetization surface as AI chat usage grows.",
-      "monetization": "Advertisers bid per qualified impression; Chatwait keeps 50% and pays users 50% in cash via Whop (minimum $10). Total revenue not disclosed.",
-      "evidence": [
-        "https://storetally.com/chrome/week",
-        "https://chatwait.com/",
-        "https://github.com/chatwait/chatwait-extension/",
-        "https://chromewebstore.google.com/detail/chatwait-get-paid-while-a/fjbgbmkdallahjigblomfalbpblojfng",
-        "https://www.reddit.com/r/SideProject/comments/1vbwy72/i_built_a_browser_extension_that_pays_you_cash/"
-      ],
-      "how_searched": [
-        "Chrome Web Store trend tracker",
-        "product site",
-        "GitHub repository",
-        "Chrome Web Store listing",
-        "Reddit community launch post"
-      ],
-      "score": 66.0,
-      "found_at": "2026-12-06T23:34:30.452573+00:00"
     },
     {
       "name": "Programmatic SEO landing-page generator from a dataset",
@@ -5109,6 +5040,25 @@
       ],
       "score": 66.0,
       "found_at": "2026-12-27T01:06:37.822546+00:00"
+    },
+    {
+      "name": "Paste-one-link bento link-in-bio builder",
+      "field": "Creator tools / web pages",
+      "summary": "Paste any profile or link list and get a polished bento-grid personal page with analytics, free to publish and host.",
+      "why_now": "own.page 2.0 took #1 on Product Hunt on Dec 14 and finished #9 of the month with 446 upvotes / 82 comments; the category underneath it is a $400M market growing 12% a year.",
+      "monetization": "Freemium tiers plus seller fees: Linktree $55.5M revenue in 2024 (Sacra), plans $8–$35/mo with 0–12% sales fees; top earner in the category $62M (Trends.vc); market size $400M in 2025.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://sacra.com/c/linktree/",
+        "https://trends.vc/opportunities/link-in-bio-tools"
+      ],
+      "how_searched": [
+        "Product Hunt monthly leaderboard and launch tracker",
+        "revenue estimation dossiers (Sacra, Trends.vc)"
+      ],
+      "score": 66.0,
+      "found_at": "2026-12-28T00:06:42.504177+00:00"
     },
     {
       "name": "Ticket resale sell-or-hold price tracker",
@@ -5509,26 +5459,6 @@
       ],
       "score": 64.0,
       "found_at": "2026-12-26T21:06:53.326372+00:00"
-    },
-    {
-      "name": "SaaS Competitor Change Monitor (Spyfolio-style)",
-      "field": "B2B SaaS / competitive intelligence",
-      "summary": "Free web tool that discovers a SaaS company's competitors and emails a 48-hour digest of pricing, plan-limit, feature and hiring changes, with public-source citations. Rebuild as an original free competitor monitor.",
-      "why_now": "Spyfolio launched Dec 6, 2026 and got 122 upvotes on Product Hunt with exactly this 48-hour email updates pitch. G2's Winter 2027 report shows agentic and AI-adjacent SaaS categories still adding products fast, so founders need cheap monitoring.",
-      "monetization": "Spyfolio is a free AI tool; a rebuild can upsell paid seats/alerts or affiliate to CI tools. Revenue not disclosed.",
-      "evidence": [
-        "https://www.producthunt.com/products/spyfolio",
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://hunted.space/top-products/monthly/2026/December",
-        "https://company.g2.com/news/g2-winter-2027-reports"
-      ],
-      "how_searched": [
-        "Product Hunt product page and leaderboard",
-        "launch tracker",
-        "G2 market reports"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-06T23:34:30.862514+00:00"
     },
     {
       "name": "Free website health suite (SSL/DNS/DMARC/uptime) with status pages",
@@ -5991,25 +5921,6 @@
       "found_at": "2026-12-27T19:56:55.567175+00:00"
     },
     {
-      "name": "B2B Request-a-Quote Builder (QT Request a Quote-style)",
-      "field": "E-commerce / B2B wholesale",
-      "summary": "Web tool that adds a request-a-quote button and hides prices/add-to-cart for B2B or wholesale catalogs, then converts accepted quotes into orders. Rebuild as an original free quote-request page builder.",
-      "why_now": "QT Request a Quote was among the fastest-rising Shopify apps in December 2026, with reviews up 30% (20 to 26) in the 30-day window ending Dec 1. B2B/wholesale quote selling is a persistent Shopify gap while 26 new SEO apps and 20 upsell apps show merchants are still adding conversion tooling.",
-      "monetization": "Shopify app subscription with paid plans for custom forms, file uploads, automatic quotes and abandoned-cart quotes; a standalone rebuild can charge a flat SaaS fee.",
-      "evidence": [
-        "https://risefinder.co/shopify-apps/monthly/2026-12",
-        "https://www.shopscan.app/shopify-apps/report/december-2026",
-        "https://risefinder.co/category/shopify-apps"
-      ],
-      "how_searched": [
-        "Shopify app-store growth tracker",
-        "Shopify app-store market report",
-        "fastest-growing app rankings"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-06T23:34:31.438687+00:00"
-    },
-    {
       "name": "Gmail read-receipt + dictation Chrome extension",
       "field": "Productivity / browser tools",
       "summary": "A lightweight extension that adds Gmail read receipts plus voice dictation and word prediction on any page or document, free at the individual level with paid team features.",
@@ -6126,6 +6037,77 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-19T08:08:18.752776+00:00"
+    },
+    {
+      "name": "Browser voice recorder + AI transcript studio",
+      "field": "Productivity / audio",
+      "summary": "Record voice memos or interviews in the browser, get speaker-labelled transcripts and searchable notes instantly, free with a pro export tier.",
+      "why_now": "Upwork's Nov 2026 data puts 'Voice Recording' first among skills growing both month-over-month and year-over-year, and 'AI-Generated Transcription' on a four-month consecutive growth streak — freelancers are being paid for exactly this workflow.",
+      "monetization": "Paid contracts on the freelance market (Voice Recording on 0.8% of 275,986 recent Upwork postings, +0.3pp; transcription demand rising) and freemium export/ASR tiers; individual product revenue not found (null).",
+      "evidence": [
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
+        "https://freelancingstats.com/reports/fastest-growing-skills-on-upwork",
+        "https://www.vollna.com/reports/upwork-freelance-market-report-2026/trends"
+      ],
+      "how_searched": [
+        "freelance marketplace hiring-insights report",
+        "job-posting share statistics (275,986-posting sample)",
+        "annual freelance market analysis"
+      ],
+      "score": 58.0,
+      "found_at": "2026-12-28T00:06:44.474638+00:00"
+    },
+    {
+      "name": "2027 journal/planner PDF generator",
+      "field": "Digital products / productivity",
+      "summary": "Answer a few questions (layout, tracking, habit pages) and download a print-ready 2027 journal or planner as a personalized PDF, free with a premium pro bundle.",
+      "why_now": "It is Dec 27 — the exact buying window: the '2027 BIG Journal Bundle' listing did 1,009 sales / $22,308 in a single 14-day window (+22.1%) and $83,498 lifetime, while planner templates drew 85 new Etsy reviews in one week.",
+      "monetization": "Digital downloads at $5–$22: the 2027 journal bundle sells at $22.11 with 1,009 units in 14 days; Etsy 'planner templates' median $9; comparable printable exemplars run $168K lifetime (ATS resume) to $446K (budget spreadsheet).",
+      "evidence": [
+        "https://ehunt.ai/best-selling-digital-downloads-on-etsy",
+        "https://podezzy.com/tools/etsy-best-sellers"
+      ],
+      "how_searched": [
+        "Etsy best-seller trackers (EtsyHunt, Podezzy)",
+        "weekly Etsy digital-download review-velocity data (Listimize)"
+      ],
+      "score": 48.7,
+      "found_at": "2026-12-28T00:06:39.086678+00:00"
+    },
+    {
+      "name": "AI reaction/hook clip generator for app ads",
+      "field": "Ad-tech / UGC",
+      "summary": "Generate or remix the first-second 'reaction face' hook clips that app marketers use in TikTok ads, packaged as a browsable, downloadable library.",
+      "why_now": "VolumeReel (the reference) took #2 in Marc Lou's hackathon with $47,726 in 30 days selling exactly this to app studios — a narrow buyer that already spends on ads, confirmed independently by Indie Hackers' named-products coverage.",
+      "monetization": "One-time purchases on a rising price ladder: $49 for first buyers stepping up to $497; ~2,500 clips in library; $47,726 collected in 30 days on a $962K top-100 board.",
+      "evidence": [
+        "https://theaireceipts.com/blog/how-much-are-100k-hackathon-builders-making/",
+        "https://www.indiehackers.com/post/numbers/about-7-700-people-signed-up-for-marc-lous-hackathon-one-has-passed-100-000-in-sales-qaKzjXTddULi0oyuPlS0"
+      ],
+      "how_searched": [
+        "hackathon revenue board breakdown",
+        "Indie Hackers numbers posts naming top products"
+      ],
+      "score": 43.3,
+      "found_at": "2026-12-28T00:06:42.723959+00:00"
+    },
+    {
+      "name": "Printable party-game generator (print-at-home)",
+      "field": "Digital products / events",
+      "summary": "Answer a few prompts (group, age, occasion) and generate a print-at-home party game pack — secret missions, icebreakers, friendly-feud rounds — as PDFs.",
+      "why_now": "'Party Games' has the highest demand-per-listing density of any Etsy digital type (157 new reviews per 100 listings/week), 'secret mission game' views rose 750% week-over-week into the holidays, and a 12-month-old printable murder-mystery game already sold ~$12K.",
+      "monetization": "$4–$12 per download at high volume: murder-mystery party game ~$12K (12-month-old shop), Thanksgiving feud ~$28K peak, Christmas I-spy game did 1,060 sales / $2,035 in 14 days (+668%).",
+      "evidence": [
+        "https://chucklemart.com/blog/best-selling-printables-etsy-november-2026/",
+        "https://caitlingoesdigital.com/best-selling-etsy-digital-products/"
+      ],
+      "how_searched": [
+        "Etsy review-velocity rankings (Listimize)",
+        "Etsy trend reports with weekly % moves (ChuckleMart)",
+        "estimated-revenue product research (ProfitTree via Caitlin)"
+      ],
+      "score": 42.0,
+      "found_at": "2026-12-28T00:06:43.147261+00:00"
     }
   ]
 }
