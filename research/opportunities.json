@@ -428,6 +428,27 @@
       "found_at": "2026-12-27T14:44:06.917306+00:00"
     },
     {
+      "name": "Keepsake Reel Studio",
+      "field": "AI personalized gifts / short-form video",
+      "summary": "An original free web studio that turns tap-to-answer story questions plus one photo per person into a free title, poster, and synopsis, then sells a custom narrated short film in original styles. Built as a year-round birthday, anniversary, wedding, and memorial gift flow rather than a Santa or slideshow clone.",
+      "why_now": "Memory Film went from $65 to $8.7k/month (+13,302% in 30 days) on Realo's Stripe feed; TrustMRR reports $9,528 last-30-day revenue and $9,592 all-time as of Dec 28, 2026; Stringers documented a 9.1x single-day jump ($68 to $620) on Dec 17 after the Christmas-gifting pivot.",
+      "monetization": "One-time $39.20-$55.92 per film after free preview (site list prices $49/$59.90/$69.90 for 40s/90s/2min, add-ons +$9-$19, action trailer from $29.90); $9,528 last-30-day revenue (TrustMRR) and $8.7k/month (Realo).",
+      "evidence": [
+        "https://tryrealo.com/s/memory-film",
+        "https://trustmrr.com/startup/memory-film",
+        "https://stringers.io/en/news/revenue-memory-film.html",
+        "https://www.memoryfilm.app/"
+      ],
+      "how_searched": [
+        "payment-verified revenue leaderboard",
+        "Stripe-verified startup marketplace",
+        "daily breakout revenue analysis",
+        "founder pricing page"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-28T06:39:44.963455+00:00"
+    },
+    {
       "name": "Tattoo stencil generator (Stencil AI model)",
       "field": "Tattoo / creative tooling",
       "summary": "Web tool that turns a client photo or sketch into a print-ready tattoo stencil (outline, shading, hatching) in under a minute, then lets artists retouch, warp to body curves and print true-to-size.",
@@ -747,6 +768,28 @@
       "found_at": "2026-12-26T03:20:24.537597+00:00"
     },
     {
+      "name": "BumperCheck Cost Lens",
+      "field": "Automotive / repair-price transparency",
+      "summary": "An original free browser tool where drivers and independent shops upload a damage photo, optionally add VIN and ZIP, and get an itemized parts-and-labor range with local shop rates plus a paid PDF/shareable estimate pack. Informational estimates only, not an insurance appraisal or binding quote.",
+      "why_now": "RisingTrends detected 'Repair Cost Estimator' at 8,100 monthly searches, 13X YoY, on Dec 18, 2026; Car Repair Estimator Repair+ is estimated at $21k/mo from 19k downloads/mo (Peekly) and $61K monthly, +17%, with 205 Facebook/Instagram ads in 30 days (AppFuel); MechanicRank grew from 91 repair cost guides and 53 Google clicks in May to 15,557 clicks in November and 13,463 in Dec 1-21.",
+      "monetization": "Free basic estimate; paid itemized PDF/report packs and shop estimate-to-invoice workflow; estimated $21k/mo (Peekly, modeled) and $61K monthly (AppFuel, modeled); comparable Autrixo charges $2.99/10 reports, $6.49/30, $18.99/100.",
+      "evidence": [
+        "https://www.risingtrends.co/trends/auto-trends-2027",
+        "https://clickflame.com/blog/mechanicrank-case-study",
+        "https://peekly.app/apps/4cc0e6b5-eaa1-4f09-acf0-192aca6523cd",
+        "https://theappfuel.com/app/6794691916",
+        "https://autrixoai.com/en"
+      ],
+      "how_searched": [
+        "search-demand radar",
+        "programmatic SEO traffic case study",
+        "app-intelligence revenue estimates",
+        "competitor pricing page"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-28T06:39:45.484208+00:00"
+    },
+    {
       "name": "Free browser habit tracker (New Year reset)",
       "field": "Consumer productivity / habits",
       "summary": "A minimalist daily habit tracker with streaks, a 30-day grid, and gentle restarts, built as a free web app.",
@@ -1037,6 +1080,25 @@
       ],
       "score": 82.0,
       "found_at": "2026-12-28T00:06:23.177546+00:00"
+    },
+    {
+      "name": "Chatfront One-Pager",
+      "field": "SMB web presence / conversational site builder",
+      "summary": "An original free web wizard that turns a plain-English business description or voice note into a one-page site, social promo video draft, logo concept, and booking link, editable by follow-up message. Uses fresh templates and a browser-first flow, not a WhatsApp-specific copy.",
+      "why_now": "Pammy.ai reached $13.5k MRR on Dec 28 (+320% 30-day provider figure, $14.8k last 30 days) on Realo; its site shows 8 live business showcases, 7 video ads, and 3 mini-apps; adjacent Realo listing Orba, an AI local-business website builder, hit $1.1k/mo with +375% 30-day growth on Dec 14.",
+      "monetization": "2 websites free, then $6.60 each (pammy.ai); $13.5k MRR via Stripe (Realo), with TrustMRR discovery card showing $15k 30-day revenue and $13k MRR.",
+      "evidence": [
+        "https://tryrealo.com/s/pammy",
+        "https://pammy.ai",
+        "https://tryrealo.com/s/orba"
+      ],
+      "how_searched": [
+        "payment-verified revenue leaderboard",
+        "founder pricing and showcase page",
+        "adjacent rising-competitor check"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-28T06:39:46.508819+00:00"
     },
     {
       "name": "AI chat export & knowledge portability suite",
@@ -1547,6 +1609,29 @@
       ],
       "score": 80.0,
       "found_at": "2026-12-28T00:06:24.958337+00:00"
+    },
+    {
+      "name": "OpenSlot Recovery Desk",
+      "field": "Healthcare operations / appointment revenue recovery",
+      "summary": "An original free browser calculator and simulator that shows a clinic what canceled slots, no-shows, and overdue patients cost per month, plus a manual waitlist-fill playbook. Any automated outreach stays opt-in and clinic-controlled; the free web tier stores no PHI.",
+      "why_now": "Recupra launched on Product Hunt Dec 22, 2026 and reports beta results of 36% of canceled slots refilled (~$2,700/mo per provider), 35% of no-shows recovered (~$700/mo per provider), 11-12 minute median fill, and ~15% manual refill baseline; its no-show page cites 1 in 5 first-time appointments as no-shows and $150B/yr drained from U.S. healthcare.",
+      "monetization": "Outcome-based pricing: $25/waitlist slot filled, $25/no-show recovered, $40/lapsed patient reactivated, $20/rebooking, $5/confirmed reminder, $3/resolved receptionist call, $5/completed intake; actual revenue: null.",
+      "evidence": [
+        "https://recupra.com/",
+        "https://recupra.com/solutions/waitlist-automation",
+        "https://recupra.com/solutions/no-show-recovery",
+        "https://launchday.news/launches/recupra/",
+        "https://aiproductshunt.com/app/recupra",
+        "https://chatgate.ai/post/recupra"
+      ],
+      "how_searched": [
+        "Product Hunt launch aggregator",
+        "vendor pricing and beta case-study pages",
+        "independent launch coverage",
+        "industry pain statistics"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-28T06:39:48.426765+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -2585,6 +2670,27 @@
       "found_at": "2026-12-27T14:44:15.573972+00:00"
     },
     {
+      "name": "CreatorBrief Approval Board",
+      "field": "Influencer marketing / SMB growth",
+      "summary": "An original free web desk that turns a product URL into a campaign brief, fit-scored public creator shortlist, budget ceiling, outreach drafts, contract checklist, and paid-partnership disclosure tracker. Avoids contact-email lookup or private profile scraping; human approves every offer and payment.",
+      "why_now": "hiCreator finished #1 on Product Hunt Dec 3, 2026 with 485 points and 381 comments (HuntMonitor) and #1 for the week of Nov 30; its own campaign funnel was 120 discovered, 32 shortlisted, 24 contacted, 9 pricing replies, 4 agreements, and it reports 50M+ creator profiles.",
+      "monetization": "Credit-based plans: Plus $59/mo (3,000 credits), Pro $199/mo (12,000 credits, 10 seats), Max $999/mo (75,000 credits, 50 seats), 25 credits per end-to-end creator, no platform fee on creator payouts; actual revenue: null.",
+      "evidence": [
+        "https://www.producthunt.com/products/hicreator",
+        "https://huntmonitor.co/launch/hicreator/",
+        "https://occcy.com/hicreator-launch-december-2026/",
+        "https://www.producthunt.com/leaderboard/weekly/2026/49"
+      ],
+      "how_searched": [
+        "Product Hunt daily and weekly leaderboards",
+        "independent launch tracker",
+        "independent launch coverage",
+        "founder campaign funnel data"
+      ],
+      "score": 76.0,
+      "found_at": "2026-12-28T06:39:48.755908+00:00"
+    },
+    {
       "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
       "field": "Personal finance / consumer fintech",
       "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
@@ -3086,6 +3192,27 @@
       "found_at": "2026-12-28T00:06:38.289609+00:00"
     },
     {
+      "name": "ExactModel Buzz Panel",
+      "field": "Ecommerce trust / shopping research",
+      "summary": "An original free web checker and lightweight browser panel that surfaces exact-model owner quotes from public Reddit, TikTok, YouTube, and Instagram discussions on any product page, sorted by topic with source links and promo labels. No sign-in, no web-history collection, no paid-to-rank placement, and negative opinions stay in.",
+      "why_now": "Shop Honestly was #1 on Product Hunt Dec 22, 2026 with 264 points and 80 comments (HuntMonitor standings cited by OpenAIMaster); its PH page shows 5.0 from 2 reviews and 1.9K followers, while Chrome Web Store shows 232 users, 4.9 from 10 ratings, updated Dec 26, 2026; Honestly found 5,121 posts across 36 products and removed 1,999 (39%) as off-topic or opinion-free in the 30 days to Dec 7.",
+      "monetization": "Consumer extension is free; company points to adjacent B2B analytics/demo-call platform; consumer revenue: null.",
+      "evidence": [
+        "https://www.producthunt.com/products/honestly",
+        "https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl",
+        "https://openaimaster.com/shop-honestly-review-2026/",
+        "https://extwise.com/extension/honestly/"
+      ],
+      "how_searched": [
+        "Product Hunt launch page",
+        "Chrome Web Store listing",
+        "independent tool review",
+        "extension analytics"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-28T06:39:50.456693+00:00"
+    },
+    {
       "name": "Self-serve AI Agent Evaluation Harness (web)",
       "field": "AI agent testing / MLOps",
       "summary": "Paste an agent endpoint or connect an MCP/tool-using agent, run scenario and adversarial test suites, get pass/fail scorecards on tool use, hallucination and policy violations.",
@@ -3473,6 +3600,25 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-27T07:33:46.268422+00:00"
+    },
+    {
+      "name": "FretDraft Tab Workbench",
+      "field": "Music education / audio-to-tab transcription",
+      "summary": "An original free no-account browser tab editor with playback, technique editing, and Guitar Pro, MIDI, PDF, MusicXML, and alphaTex export; paid tiers add AI conversion of audio, public media links, or printed-sheet photos into an editable first draft.",
+      "why_now": "Tabtify shows $5K MRR self-reported by its founder via ARRFounder, checked Dec 21, 2026 (IdeaWave); its product supports up to 15-minute audio/video files and 95 MB uploads, with Pro at 100 AI conversions/month and Max at 300 fair-use conversions.",
+      "monetization": "Free editor and all exports, up to 3 saved tabs; Pro $15/mo or $99/yr ($8.2/mo), Max $25/mo or $129/yr ($10.7/mo); $5K MRR self-reported, 0% MoM.",
+      "evidence": [
+        "https://ideawave.io/startup/tabtify",
+        "https://tabtify.com/pricing",
+        "https://tabtify.com/"
+      ],
+      "how_searched": [
+        "startup revenue directory",
+        "founder pricing page",
+        "product workflow page"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-28T06:39:51.009820+00:00"
     },
     {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
@@ -4615,6 +4761,26 @@
       ],
       "score": 68.0,
       "found_at": "2026-12-28T00:06:40.991982+00:00"
+    },
+    {
+      "name": "FightCamp Season Planner",
+      "field": "Combat sports / athlete season prep",
+      "summary": "An original free local-first web planner for fight camps with weight-class timeline, sparring and conditioning blocks, hydration/sleep checklists, and season recap; paid per-season athlete pass with optional coach-shared plans and no health-data harvesting.",
+      "why_now": "TrustMRR's Hidden Business is a #1-category combat-sports athletes app with 1,310 active subscriptions, $3,376 MRR, $6,073+ all-time revenue, and $6.8k 30-day revenue up 36% vs prior 30 days; IdeaWave independently tracks $3.4K MRR via RevenueCat on Dec 25 (-10.6% MoM from $3.7K Dec 6), while Acquisiteur records a Dec 15 price cut from $85K to $60K.",
+      "monetization": "Subscription verified via RevenueCat: $3,376 MRR / $6.8k 30-day revenue; seller reports $89,172 annual profit and 95% margin on $93,861 annual revenue; rebuild with free web planner + paid season pass.",
+      "evidence": [
+        "https://trustmrr.com/startup/hidden-business-90",
+        "https://ideawave.io/startup/hidden-business-90",
+        "https://acquisiteur.com/deal/anonymous-startup-hidden-business-90",
+        "https://trustmrr.com/acquire/under-100k"
+      ],
+      "how_searched": [
+        "verified-revenue startup marketplace",
+        "payment-verified startup directory",
+        "acquisition listing aggregator"
+      ],
+      "score": 68.0,
+      "found_at": "2026-12-28T06:39:53.186585+00:00"
     },
     {
       "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
@@ -5959,155 +6125,6 @@
       ],
       "score": 61.0,
       "found_at": "2026-12-11T21:04:31.499405+00:00"
-    },
-    {
-      "name": "Self-updating AI to-do list and chief-of-staff (Bond model)",
-      "field": "AI productivity / work assistant",
-      "summary": "A to-do list that reads email, Slack, calendar and meeting notes, builds and re-ranks your tasks, shows the source message, drafts replies and checks items off.",
-      "why_now": "Bond was #1 Product of the Day on Product Hunt on Dec 10, 2026 with 531 upvotes and is a top-10 US App Store free app; it is YC-backed and charges $49/month after a 14-day trial, showing willingness to pay for 'self-managing work.'",
-      "monetization": "$49/month for 20,000 credits, $99 and $199 tiers, custom enterprise; a card is required for the trial. Revenue is not disclosed (null).",
-      "evidence": [
-        "https://www.bondapp.io/llms.txt",
-        "https://www.producthunt.com/products/bond-12",
-        "https://hunted.space/product/bond-12"
-      ],
-      "how_searched": [
-        "official product facts file",
-        "Product Hunt launch data",
-        "launch-day review",
-        "Product Hunt tracker"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-12T11:12:58.875552+00:00"
-    },
-    {
-      "name": "Anti-Subscription Solo Invoicing Suite",
-      "field": "freelance fintech",
-      "summary": "Dead-simple free web invoicing for solo operators: create/send/track invoices and chase clients with no signup for core use, sold as a cheap one-time or flat lifetime unlock instead of monthly rent.",
-      "why_now": "49 separate Reddit requests (29 would pay) for non-subscription invoicing in the last year, 'free invoice sheets' pulls ~143K US searches/mo, and 4 of 5 top App Store pain points in a 165-review audit are pricing — subscription fatigue is peaking as indie makers ship $29–$49 lifetime alternatives.",
-      "monetization": "Free unlimited watermarked invoices; $29–$49 one-time lifetime or low flat annual fee; optional payment-processing partnerships later.",
-      "evidence": [
-        "https://grumbl.si/app-ideas",
-        "https://www.indiehackers.com/post/i-built-a-small-invoice-follow-up-app-for-solo-freelancers-looking-for-honest-feedback-not-a-victory-lap-oP4UssvBCJEqsDllev1H",
-        "https://www.indiehackers.com/post/why-im-charging-49-once-instead-of-a-subscription-for-my-desktop-app-aabcd91ddb"
-      ],
-      "how_searched": [
-        "Reddit request aggregators (Grumbl/ReachFront)",
-        "App-store review pain-point audits (MonetScope)",
-        "Indie Hackers builder threads",
-        "Google search-volume snapshots"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-18T22:57:09.016165+00:00"
-    },
-    {
-      "name": "AI ad-management agent (Adspirer model)",
-      "field": "Marketing and B2B SaaS",
-      "summary": "A web or MCP tool that connects to Google, Meta, Amazon and TikTok ad accounts so an AI assistant can audit campaigns, find wasted spend and create paused campaigns.",
-      "why_now": "Adspirer reached $54.7K MRR and 742 active subscriptions with $70.2K collected in 30 days (Stripe-verified June 2026), growing from about $1K in February 2026.",
-      "monetization": "Free 15 tool calls/month, then $49, $99 and $199 per month for 150, 600 and 3,000 calls; the whole subscription fee is revenue. Revenue data stops June 2026 because the Stripe key expired.",
-      "evidence": [
-        "https://trustmrr.com/startup/adspirer",
-        "https://aiolum.com/story/adspirer/",
-        "https://www.adspirer.com/docs/introduction"
-      ],
-      "how_searched": [
-        "TrustMRR verified-revenue listing",
-        "revenue case studies",
-        "product documentation"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-19T02:29:00.164542+00:00"
-    },
-    {
-      "name": "Conversational ad-account waste auditor (read-only)",
-      "field": "MarTech / AI agents",
-      "summary": "Chat-native tool that connects read-only to Google/Meta/TikTok ad accounts and returns a prioritized fix list - wasted search terms, creative fatigue, broken conversion tracking, competitor ads - without touching budgets.",
-      "why_now": "Adspirer, a solo-founder MCP agent doing exactly this, grew from $1K to $54.7K MRR in ~7 months (+30% MoM, 742 subscriptions) and IdeaWave re-verified $54.7K on 16 Dec 2026; it now sits in ChatGPT's app store and Claude's plugin directory, showing assistants-as-storefront is a live distribution channel this quarter.",
-      "monetization": "Per-tool-call subscriptions: $49/$99/$199 per month (150/600/3,000 calls), $70,229 collected in last 30 days at last Stripe sync, ~82% claimed margin; free tier 15 calls/month.",
-      "evidence": [
-        "https://ideawave.io/startup/adspirer",
-        "https://openai.com/business/plugins/adspirer-advertising-agents/",
-        "https://aiolum.com/story/adspirer/"
-      ],
-      "how_searched": [
-        "verified MRR leaderboards",
-        "platform plugin directories",
-        "revenue teardown profiles"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-19T08:08:18.752776+00:00"
-    },
-    {
-      "name": "Browser voice recorder + AI transcript studio",
-      "field": "Productivity / audio",
-      "summary": "Record voice memos or interviews in the browser, get speaker-labelled transcripts and searchable notes instantly, free with a pro export tier.",
-      "why_now": "Upwork's Nov 2026 data puts 'Voice Recording' first among skills growing both month-over-month and year-over-year, and 'AI-Generated Transcription' on a four-month consecutive growth streak — freelancers are being paid for exactly this workflow.",
-      "monetization": "Paid contracts on the freelance market (Voice Recording on 0.8% of 275,986 recent Upwork postings, +0.3pp; transcription demand rising) and freemium export/ASR tiers; individual product revenue not found (null).",
-      "evidence": [
-        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
-        "https://freelancingstats.com/reports/fastest-growing-skills-on-upwork",
-        "https://www.vollna.com/reports/upwork-freelance-market-report-2026/trends"
-      ],
-      "how_searched": [
-        "freelance marketplace hiring-insights report",
-        "job-posting share statistics (275,986-posting sample)",
-        "annual freelance market analysis"
-      ],
-      "score": 58.0,
-      "found_at": "2026-12-28T00:06:44.474638+00:00"
-    },
-    {
-      "name": "2027 journal/planner PDF generator",
-      "field": "Digital products / productivity",
-      "summary": "Answer a few questions (layout, tracking, habit pages) and download a print-ready 2027 journal or planner as a personalized PDF, free with a premium pro bundle.",
-      "why_now": "It is Dec 27 — the exact buying window: the '2027 BIG Journal Bundle' listing did 1,009 sales / $22,308 in a single 14-day window (+22.1%) and $83,498 lifetime, while planner templates drew 85 new Etsy reviews in one week.",
-      "monetization": "Digital downloads at $5–$22: the 2027 journal bundle sells at $22.11 with 1,009 units in 14 days; Etsy 'planner templates' median $9; comparable printable exemplars run $168K lifetime (ATS resume) to $446K (budget spreadsheet).",
-      "evidence": [
-        "https://ehunt.ai/best-selling-digital-downloads-on-etsy",
-        "https://podezzy.com/tools/etsy-best-sellers"
-      ],
-      "how_searched": [
-        "Etsy best-seller trackers (EtsyHunt, Podezzy)",
-        "weekly Etsy digital-download review-velocity data (Listimize)"
-      ],
-      "score": 48.7,
-      "found_at": "2026-12-28T00:06:39.086678+00:00"
-    },
-    {
-      "name": "AI reaction/hook clip generator for app ads",
-      "field": "Ad-tech / UGC",
-      "summary": "Generate or remix the first-second 'reaction face' hook clips that app marketers use in TikTok ads, packaged as a browsable, downloadable library.",
-      "why_now": "VolumeReel (the reference) took #2 in Marc Lou's hackathon with $47,726 in 30 days selling exactly this to app studios — a narrow buyer that already spends on ads, confirmed independently by Indie Hackers' named-products coverage.",
-      "monetization": "One-time purchases on a rising price ladder: $49 for first buyers stepping up to $497; ~2,500 clips in library; $47,726 collected in 30 days on a $962K top-100 board.",
-      "evidence": [
-        "https://theaireceipts.com/blog/how-much-are-100k-hackathon-builders-making/",
-        "https://www.indiehackers.com/post/numbers/about-7-700-people-signed-up-for-marc-lous-hackathon-one-has-passed-100-000-in-sales-qaKzjXTddULi0oyuPlS0"
-      ],
-      "how_searched": [
-        "hackathon revenue board breakdown",
-        "Indie Hackers numbers posts naming top products"
-      ],
-      "score": 43.3,
-      "found_at": "2026-12-28T00:06:42.723959+00:00"
-    },
-    {
-      "name": "Printable party-game generator (print-at-home)",
-      "field": "Digital products / events",
-      "summary": "Answer a few prompts (group, age, occasion) and generate a print-at-home party game pack — secret missions, icebreakers, friendly-feud rounds — as PDFs.",
-      "why_now": "'Party Games' has the highest demand-per-listing density of any Etsy digital type (157 new reviews per 100 listings/week), 'secret mission game' views rose 750% week-over-week into the holidays, and a 12-month-old printable murder-mystery game already sold ~$12K.",
-      "monetization": "$4–$12 per download at high volume: murder-mystery party game ~$12K (12-month-old shop), Thanksgiving feud ~$28K peak, Christmas I-spy game did 1,060 sales / $2,035 in 14 days (+668%).",
-      "evidence": [
-        "https://chucklemart.com/blog/best-selling-printables-etsy-november-2026/",
-        "https://caitlingoesdigital.com/best-selling-etsy-digital-products/"
-      ],
-      "how_searched": [
-        "Etsy review-velocity rankings (Listimize)",
-        "Etsy trend reports with weekly % moves (ChuckleMart)",
-        "estimated-revenue product research (ProfitTree via Caitlin)"
-      ],
-      "score": 42.0,
-      "found_at": "2026-12-28T00:06:43.147261+00:00"
     }
   ]
 }
