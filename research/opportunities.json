@@ -23,6 +23,26 @@
       "found_at": "2026-12-21T02:25:01.482489+00:00"
     },
     {
+      "name": "Branded Venue Ticketing & Door-Scan Web Suite",
+      "field": "Event ticketing for local clubs and festivals",
+      "summary": "A free, no-monthly-fee branded event site with checkout, guest-list links, mobile door scanning and sales analytics; charge buyers a per-order fee or sell optional club pro tools.",
+      "why_now": "Festejar made $72,500 in 30 days and $289,554 all-time by Dec 28, 2026, up 1,064% in TrustMRR's Dec 28 weekly list; ODDIG logged $58,955 in 30 days as of Dec 15; official site reports 12,000+ tickets sold and 93% scanned at the door for La Referència del Penedès.",
+      "monetization": "Buyer-paid 4% + €0.50 per order including bank fees; observed 30d revenue $72,500, all-time $289,554; MRR null because there are no subscriptions.",
+      "evidence": [
+        "https://trustmrr.com/startup/festejar",
+        "https://trustmrr.com/newsletter/this-ticketing-platform-is-doing-72k-a-month",
+        "https://oddig.com/reports/festejar-revenue-teardown",
+        "https://festejar.cat/en/discoteques/catalunya"
+      ],
+      "how_searched": [
+        "Festejar ticketing Catalonia club 72k 2026",
+        "site:trustmrr.com/startup Festejar revenue December 2026",
+        "site:oddig.com Festejar revenue teardown"
+      ],
+      "score": 92.0,
+      "found_at": "2026-12-28T17:55:10.915721+00:00"
+    },
+    {
       "name": "Chessigma-style free no-signup Stockfish game review + paid AI coach",
       "field": "Chess analysis / browser education",
       "summary": "Original free web rebuild: paste PGN or upload a game for unlimited client-side Stockfish 17.1 move-by-move review with no signup, then offer an optional paid AI coaching layer with change explanations and drills.",
@@ -103,6 +123,25 @@
       "found_at": "2026-12-27T07:33:24.848042+00:00"
     },
     {
+      "name": "Website-to-Outbound Lead Finder & Deliverability Console",
+      "field": "B2B lead generation and outbound sales",
+      "summary": "A free website-to-prospect audit and compliant outreach draft generator; paid tier adds contact verification, warmed inboxes, deliverability tests and multichannel follow-up.",
+      "why_now": "Deeplead.io had $55,636 in 30 days, $44,606 MRR, $167,465 all-time and 1,194 active subscriptions on Dec 28, 2026; The AI Receipts verified $42.4K MRR on Dec 24 and 194.8% 30-day cash growth; Shipped, Paid logged $39,563 MRR on Dec 14.",
+      "monetization": "$37/month after a 3-day trial with 2,000 monthly credits; observed 30d revenue $55,636, MRR $44,606; automated Instagram and LinkedIn DMs carry platform-rule and deliverability risk.",
+      "evidence": [
+        "https://trustmrr.com/startup/deeplead-io",
+        "https://theaireceipts.com/case-studies/deeplead/",
+        "https://shippedandpaid.dev/products/deeplead"
+      ],
+      "how_searched": [
+        "Deeplead.io TrustMRR December 2026 what it does",
+        "Deeplead $42.4k MRR AI lead gen platform December 2026",
+        "Deeplead teardown $39,563 MRR December 2026"
+      ],
+      "score": 90.0,
+      "found_at": "2026-12-28T17:55:11.621645+00:00"
+    },
+    {
       "name": "FSA Spend-Down & HSA Receipt Planner",
       "field": "Personal finance / employee benefits",
       "summary": "Free US web app that turns remaining FSA/HSA balances and plan deadlines into an action plan: eligible-category checklist, product-URL or UPC screening with clear caveats, deadline and grace-period reminders, receipt vault, and a PDF reimbursement packet. No payroll, card or bank login; users enter balances manually.",
@@ -123,6 +162,27 @@
       ],
       "score": 89.0,
       "found_at": "2026-12-21T02:25:05.161891+00:00"
+    },
+    {
+      "name": "GTA VI 100% Completion, Collectible & Route-Map Companion",
+      "field": "Game companion web tool",
+      "summary": "A free fan-made checklist, interactive map, collectible tracker, mission route planner and save-progress export for GTA VI story mode; paid lifetime cloud sync or ad-free offline pack.",
+      "why_now": "GTA VI launched Nov 19, 2026 with 32.5M pre-release units and $3.79B day-one retail sales (Take-Two); Alinea estimated 61.4M copies and $5.4B by Dec 14 (VICE); GTA VI Manual earned $3,759 in 30 days and had 111 active subscriptions on Dec 28, up 1,365% in TrustMRR's weekly list.",
+      "monetization": "$14.99 lifetime and $4.99 monthly observed; 30d revenue $3,759, all-time $4,133, 111 active subscriptions; MRR null on the startup page.",
+      "evidence": [
+        "https://trustmrr.com/startup/gta-vi-manual",
+        "https://trustmrr.com/newsletter/this-ticketing-platform-is-doing-72k-a-month",
+        "https://ir.take2games.com/node/32701",
+        "https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/",
+        "https://www.theverge.com/games/1036279/gta-vi-sales"
+      ],
+      "how_searched": [
+        "GTA VI Manual TrustMRR revenue active subscriptions December 2026",
+        "GTA VI 61.4 million copies $5.4 billion December 2026 Alinea Analytics",
+        "GTA VI 32.5 million pre-release $3.79 billion day-one November 2026"
+      ],
+      "score": 89.0,
+      "found_at": "2026-12-28T17:55:13.207814+00:00"
     },
     {
       "name": "Grocery Label Additive & Ingredient Scanner",
@@ -447,6 +507,26 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-28T06:39:44.963455+00:00"
+    },
+    {
+      "name": "Five-Day Ship-It Sprint Tracker & Cohort Platform",
+      "field": "AI-building education and accountability",
+      "summary": "A free five-day project scaffold, checklist and public sprint board; paid tier adds guided video lessons, templates, 1-on-1 feedback and a recurring community.",
+      "why_now": "5 Day Sprint logged $10,976 in 30 days on Dec 28, 2026, up 1,136% on TrustMRR's weekly list, with $3,983 MRR, 57 active subscriptions and 16,509 community members; How AI Pays reported 374% MoM on Dec 13; VibeCrowd recorded $1,087 revenue on Nov 30 and $10,777 later in December.",
+      "monetization": "Cohort tuition and ongoing membership; observed 30d revenue $10,976, MRR $3,983, all-time $259,944, 57 active subscriptions; free lessons and templates act as the front door.",
+      "evidence": [
+        "https://trustmrr.com/startup/5-day-sprint",
+        "https://trustmrr.com/newsletter/this-ticketing-platform-is-doing-72k-a-month",
+        "https://howaipays.com/cases/5-day-sprint",
+        "https://vibecrowd.ai/projects/5-day-sprint"
+      ],
+      "how_searched": [
+        "5 Day Sprint TrustMRR December 2026 what is it",
+        "5 Day Sprint $10,777 374% MoM December 2026",
+        "5 Day Sprint 16,509 community revenue history"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-28T17:55:20.663894+00:00"
     },
     {
       "name": "Tattoo stencil generator (Stencil AI model)",
@@ -790,6 +870,26 @@
       "found_at": "2026-12-28T06:39:45.484208+00:00"
     },
     {
+      "name": "Free Public-Filing Company Lookup with Paid Agent MCP/API",
+      "field": "Financial data and AI-agent data tools",
+      "summary": "A free web lookup for official exchange filings, financials, shareholding, order books and fund flows, with paid MCP/REST plans for Claude, ChatGPT, Cursor and analysts.",
+      "why_now": "DalalOS earned $1,356 in 30 days on Dec 28, 2026, up 917% on TrustMRR's weekly list, with $585 MRR and 105 active subscriptions; Stringers tracked subscriptions rising 14 to 30 and MRR $38 to $127 from Nov 23 to Dec 4; MRRTrack logged $538 verified MRR dated Dec 24 (+1,240.2%).",
+      "monetization": "Free 500 credits; Plus ₹199/month (~$2.10), Pro ₹399/month (~$4.20), company tiers ₹2,499/₹4,999; observed 30d revenue $1,356, MRR $585; no buy/sell advice.",
+      "evidence": [
+        "https://trustmrr.com/startup/dalalos",
+        "https://trustmrr.com/newsletter/this-ticketing-platform-is-doing-72k-a-month",
+        "https://stringers.io/en/news/revenue-dalalos.html",
+        "https://mrrtrack.com/saas/dalalos.in"
+      ],
+      "how_searched": [
+        "DalalOS TrustMRR December 2026",
+        "Indian stock data plugged into ChatGPT subscriptions double in two weeks",
+        "DalalOS Traffic Revenue Growth MRRTrack December 2026"
+      ],
+      "score": 84.0,
+      "found_at": "2026-12-28T17:55:22.612690+00:00"
+    },
+    {
       "name": "Free browser habit tracker (New Year reset)",
       "field": "Consumer productivity / habits",
       "summary": "A minimalist daily habit tracker with streaks, a 30-day grid, and gentle restarts, built as a free web app.",
@@ -1101,6 +1201,25 @@
       "found_at": "2026-12-28T06:39:46.508819+00:00"
     },
     {
+      "name": "Pay-What-You-Want Startup IT Request Desk",
+      "field": "Small-team IT operations",
+      "summary": "A free IT-request triage, SaaS-spend audit and onboarding checklist website that routes into a human-backed, name-your-price or per-seat managed help desk for teams under 50 staff.",
+      "why_now": "uhoh.com had $36,696 in 30 days, $46,068 MRR, $539,530 all-time and 29 active subscriptions on Dec 28, 2026; IdeaWave tracked $49.9K MRR on Dec 24 (+12% month over month); MoneyPeel estimated $51.8K MRR on Dec 18.",
+      "monetization": "Pay-what-you-want pricing slider / reported $3,000+/month starting managed-service subscription; observed 30d revenue $36,696, MRR $46,068; service-heavy rather than pure self-serve software.",
+      "evidence": [
+        "https://trustmrr.com/startup/uhoh-com",
+        "https://www.uhoh.com/pricing-slider",
+        "https://ideawave.io/startup/uhoh-com"
+      ],
+      "how_searched": [
+        "uhoh.com Pay what feels right IT help desk TrustMRR December 2026",
+        "uhoh.com revenue $46,068 MRR December 2026",
+        "uhoh.com pricing slider Only Plan"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-28T17:55:23.390709+00:00"
+    },
+    {
       "name": "AI chat export & knowledge portability suite",
       "field": "AI productivity / data portability",
       "summary": "Browser/web tool that turns ChatGPT, Claude, Gemini and other AI chats into clean PDF, Word, Markdown, Notion and Obsidian files, with local-first backup.",
@@ -1178,6 +1297,28 @@
       ],
       "score": 81.0,
       "found_at": "2026-12-27T19:56:51.527956+00:00"
+    },
+    {
+      "name": "AI Plan Limit, Credit-Burn & Reset-Expiry Watchdog",
+      "field": "AI subscription monitoring",
+      "summary": "A free public dashboard tracking 5-hour, weekly and credit limits across ChatGPT, Claude, Grok and Gemini, plus a personal reset-grant ledger with screenshot proof and expiry alerts.",
+      "why_now": "Sloane.ai logged 230 limit reports in the 7 days to Dec 28, 2026 (Grok 81, Claude 70, ChatGPT 55), with Grok reports up 161% week over week; GitHub issue anthropics/claude-code#120099 had more than 20 comments by Dec 26 over vanished unused resets; LaoZhang counted 49 detailed reports across five issues.",
+      "monetization": "Direct revenue null; no payment-verified monetization found in the opened sources.",
+      "evidence": [
+        "https://sloane.ai/limits/",
+        "https://sloane.ai/limits/grok/",
+        "https://sloane.ai/limits/claude/",
+        "https://www.notebookcheck.net/Claude-limit-resets-vanish-before-they-expire-subscribers-report.1488677.0.html",
+        "https://github.com/anthropics/claude-code/issues/120099",
+        "https://blog.laozhang.ai/en/posts/claude-limit-reset-disappeared"
+      ],
+      "how_searched": [
+        "Sloane.ai limits Claude Grok ChatGPT reports December 2026",
+        "Claude limit resets vanish before they expire subscribers report December 26 2026 Notebookcheck",
+        "anthropics/claude-code issue 120099 resets disappeared"
+      ],
+      "score": 81.0,
+      "found_at": "2026-12-28T17:55:25.477983+00:00"
     },
     {
       "name": "GitHub Wrapped / developer year-in-review generator",
@@ -1634,6 +1775,26 @@
       "found_at": "2026-12-28T06:39:48.426765+00:00"
     },
     {
+      "name": "Product-Page Social Review & Paid-Promotion Labeler",
+      "field": "E-commerce trust and shopping research",
+      "summary": "A free browser overlay that pulls exact-product conversations from Reddit, TikTok, YouTube and Instagram onto shopping pages, labels Paid/Gifted/Affiliate/Store posts and links every quote to its source.",
+      "why_now": "Shop Honestly launched Dec 22, 2026 and won Product Hunt #1 Product of the Day and #1 Product of the Week with 402 points and 92 comments; its official how-it-works page reports 5,121 posts across 36 products in the 30 days to Dec 7 and 39% removed as off-topic or opinion-free; ChatGate cites ExtWise at 118 active users and 4.9 from 8 ratings.",
+      "monetization": "Direct revenue null; makers say the extension stays free with no affiliate link revenue and are exploring opt-in shopping surveys such as a $25 Target gift card example, not yet committed.",
+      "evidence": [
+        "https://www.producthunt.com/products/honestly",
+        "https://www.producthunt.com/products/honestly/awards",
+        "https://shop.usehonestly.com/how-it-works",
+        "https://chatgate.ai/post/shop-honestly"
+      ],
+      "how_searched": [
+        "Honestly Chrome extension Product Hunt reviews sponsored AI posts December 2026",
+        "Shop Honestly Product Hunt #1 December 22 2026 402 points",
+        "Honestly how it works 5,121 posts 36 products"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-28T17:55:26.282244+00:00"
+    },
+    {
       "name": "Buying-Signal B2B Prospecting Agent",
       "field": "B2B sales / lead generation",
       "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
@@ -1792,6 +1953,28 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-27T14:44:12.285463+00:00"
+    },
+    {
+      "name": "Cross-Store Free-Game Giveaway Radar & Claim Calendar",
+      "field": "Gaming deal tracking",
+      "summary": "A free web dashboard for upcoming and live free-game giveaways across Epic, Steam, GOG, IndieGala and Prime Gaming, with rating/AI/tag filters, claim reminders and exportable claimed-library history.",
+      "why_now": "Chrome Web Store shows 100K users, 4.7K ratings and 5.0, updated Dec 26, 2026; Chrome-Stats measured +40K users and +2,465 ratings to 4,680 as of Dec 27; TechSpot (Dec 14), Tom's Hardware (Dec 12) and Windows Central (Dec 22) all covered the surge.",
+      "monetization": "Direct revenue null; free, no ads and open source GPL-3.0 per the official site; no paid tier found.",
+      "evidence": [
+        "https://chromewebstore.google.com/detail/free-game-claimer-epic-st/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://chrome-stats.com/d/mndghaafpgiinfecbbbcppppiblmjepk",
+        "https://www.techspot.com/news/114949-browser-extension-automatically-claims-free-games-steam-epic.html",
+        "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
+        "https://www.windowscentral.com/gaming/pc-gaming/free-game-claimer-extension-pc-gaming",
+        "https://svitspindler.com/free-game-claimer"
+      ],
+      "how_searched": [
+        "Free Game Claimer Chrome extension 100K users December 2026 TechSpot Tom's Hardware Windows Central",
+        "Free Game Claimer Chrome-Stats +40K users +2,465 ratings",
+        "Free Game Claimer Epic Steam GOG Prime 100,000 users"
+      ],
+      "score": 79.0,
+      "found_at": "2026-12-28T17:55:27.300070+00:00"
     },
     {
       "name": "Product-link to signed influencer-campaign builder",
@@ -2308,6 +2491,26 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-27T14:44:14.182180+00:00"
+    },
+    {
+      "name": "Product-Link to Signed Creator Campaign Workbench",
+      "field": "Influencer marketing operations",
+      "summary": "A free product-link campaign brief and creator-fit preview; paid AI agent handles discovery, outreach, follow-ups, rate negotiation, contracts and no-fee global payouts with human approval gates.",
+      "why_now": "hiCreator launched Dec 3, 2026 and won Product Hunt #1 Product of the Day and #1 Product of the Week: Product Hunt Awards shows 569 points, Hunted.Space reports 511 upvotes and 376 comments, and HuntMonitor reports 485 points and 381 comments; the PH launch offered 20% off.",
+      "monetization": "Direct revenue null; 20% Product Hunt discount and no platform fee on creator payouts were observed, but no payment-verified MRR was found.",
+      "evidence": [
+        "https://www.producthunt.com/products/hicreator",
+        "https://www.producthunt.com/products/hicreator/awards",
+        "https://www.hunted.space/product/hicreator",
+        "https://huntmonitor.co/launch/hicreator/"
+      ],
+      "how_searched": [
+        "hiCreator Product Hunt influencer campaign December 2026",
+        "hiCreator Product Hunt 569 points 376 comments awards",
+        "hiCreator HuntMonitor 485 points 381 comments"
+      ],
+      "score": 77.0,
+      "found_at": "2026-12-28T17:55:28.107796+00:00"
     },
     {
       "name": "E-commerce Product AEO: get your SKUs named in ChatGPT/Google AI Mode shopping answers",
@@ -3213,6 +3416,28 @@
       "found_at": "2026-12-28T06:39:50.456693+00:00"
     },
     {
+      "name": "Client-Call Promise to Unbilled-Hours Invoice Guard",
+      "field": "Agency and freelancer operations",
+      "summary": "A free call-promise and unbilled-work checker that turns approved commitments into owned tasks, tracked time and invoice drafts; paid workspaces add BYO-AI MCP approvals and project-wizard audits.",
+      "why_now": "Conjuro ranked #4 Product of the Day on Dec 28, 2026 with 38 comments and 141 upvotes on the Product Hunt leaderboard, 139 points on its awards page, and a confirmed Dec 28 launch on LaunchDay.News; Orlando Citizen and PRSync covered its Dec 5 launch and per-project pricing.",
+      "monetization": "Direct revenue null; first active project free, paid workspaces from $15 every 4 weeks for 2 active projects, prepaid AI/recording/transcript credits, and 33% off for 2 years in the PH launch.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/daily/2026/12/28",
+        "https://www.producthunt.com/products/conjuro",
+        "https://www.producthunt.com/products/conjuro/awards",
+        "https://launchday.news/launches/conjuro/",
+        "https://conjuro.app/",
+        "http://prsync.com/ratiodev/conjuro-launches-on-product-hunt-pricing-per-project-instead-of-per-seat-5211618/"
+      ],
+      "how_searched": [
+        "Conjuro Product Hunt client calls invoices December 2026",
+        "Conjuro per active project pricing $15 every 4 weeks",
+        "Conjuro LaunchDay.News December 28 2026"
+      ],
+      "score": 74.0,
+      "found_at": "2026-12-28T17:55:29.764990+00:00"
+    },
+    {
       "name": "Self-serve AI Agent Evaluation Harness (web)",
       "field": "AI agent testing / MLOps",
       "summary": "Paste an agent endpoint or connect an MCP/tool-using agent, run scenario and adversarial test suites, get pass/fail scorecards on tool use, hallucination and policy violations.",
@@ -3619,6 +3844,26 @@
       ],
       "score": 73.0,
       "found_at": "2026-12-28T06:39:51.009820+00:00"
+    },
+    {
+      "name": "Agentic Checkout Stress-Test & Fraud Risk Simulator",
+      "field": "E-commerce AI-agent security",
+      "summary": "A free Shopify checkout audit that simulates AI shopping agents before real transactions and flags overspending, out-of-scope purchases, prompt injections, phantom fees and price swaps.",
+      "why_now": "World Model for Agentic Commerce ranked #3 Product of the Day on Dec 28, 2026 with 19 comments and 149 upvotes; Gordon AI's Dec 10 post says its simulator covers 20 classes of agentic fraud and its risk model is trained on 52M production transactions; LaunchDay.News confirms the Dec 28 Product Hunt launch.",
+      "monetization": "Direct revenue null; no public pricing found in the opened sources.",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/daily/2026/12/28",
+        "https://launchday.news/launches/world-model-for-agentic-commerce/",
+        "https://withgordon.ai/blog/gordon-world-model",
+        "https://aiproductshunt.com/app/world-model-for-agentic-commerce"
+      ],
+      "how_searched": [
+        "World Model for Agentic Commerce Product Hunt December 28 2026 SynthCommerce",
+        "Gordon World Model 52 million production transactions 20 classes agentic fraud",
+        "World Model for Agentic Commerce LaunchDay.News December 28 2026"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-28T17:55:31.474726+00:00"
     },
     {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
@@ -5889,242 +6134,6 @@
       ],
       "score": 62.0,
       "found_at": "2026-12-18T22:57:08.298368+00:00"
-    },
-    {
-      "name": "Learn-while-you-type translation compose box (web)",
-      "field": "Language learning / productivity",
-      "summary": "Web compose area where you type in your native language and live English (or other target language) appears as you write; tap words to save them, and nightly review cards/quiz are built from what you typed.",
-      "why_now": "Keyla, a Sep-2026 keyboard app with this exact loop, is the #1 breakout app this week at $2.1K/day (up from near zero), est. $127K/mo by SpawnRadar, having grown via Spanish-language short-video ads to US Hispanics; a dozen-plus copycats launched Sep-Nov 2026 after iOS 26 made on-device translation free.",
-      "monetization": "Subscription after one-time free translation quota: Keyla Pro $9.99 US IAP; AppFuel est. $2.1K/day; estimates range $3.4K/mo (Peekly) to $127K/mo (SpawnRadar), at least $10K/mo (Stringers).",
-      "evidence": [
-        "https://theappfuel.com/breakout-apps",
-        "https://stringers.io/en/apps/ios_6790119094.html",
-        "https://www.spawnradar.com/apps/6790119094",
-        "https://peekly.app/apps/b5616b0a-342f-4425-aea6-02d733c383ad"
-      ],
-      "how_searched": [
-        "weekly breakout charts",
-        "app chart/revenue intelligence",
-        "app teardown analysis"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-19T08:08:18.245124+00:00"
-    },
-    {
-      "name": "G-MOS",
-      "field": "E-commerce / ad creative automation",
-      "summary": "Feed-driven creative editor that turns a product catalog into branded, price-aware ad images and XML image feeds for Meta, TikTok, Pinterest and ChatGPT.",
-      "why_now": "Won #1 Product of the Day on Product Hunt on Dec 16, 2026, and already sells live pricing tiers. It addresses a concrete pain: catalog ads all look the same, and hand-designing thousands of SKU images does not scale.",
-      "monetization": "SaaS at $79-$799/month per module based on exported SKU volume; $199/month bundle; 3-month minimum after a 2-week free trial. Revenue not disclosed.",
-      "evidence": [
-        "https://www.producthunt.com/products/g-mos?embed=true",
-        "https://g-mos.com/pricing",
-        "https://innoviumtechnologies.com/blog/branded-meta-catalog-ads-from-your-product-feed-with-g-mos",
-        "https://freshweights.com/launch/g-mos-self-updating-ad-creatives-from-a-product-feed/"
-      ],
-      "how_searched": [
-        "Product Hunt",
-        "vendor pricing page",
-        "independent review",
-        "launch tracker"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-19T14:25:31.043841+00:00"
-    },
-    {
-      "name": "Honest social-review overlay while shopping (Shop Honestly model)",
-      "field": "E-commerce / browser extension",
-      "summary": "Chrome extension that pulls Reddit/TikTok/YouTube/Instagram opinions onto any product page, labels paid/gifted/affiliate posts, and answers questions with quoted evidence.",
-      "why_now": "Shop Honestly was Product Hunt Launch of the Day on Dec 22, 2026 (200+ upvotes, 4.9★ store rating) — same day AI-slop and fake star ratings are peaking as a consumer complaint; Judge.me alone shows 51K+ reviews proving the trust market.",
-      "monetization": "Free extension now (survey opt-in planned); natural paid paths: brand monitoring dashboards, pro shopper tier, API; avoid affiliate conflicts.",
-      "evidence": [
-        "https://www.producthunt.com/products/honestly",
-        "https://shop.usehonestly.com/",
-        "https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl"
-      ],
-      "how_searched": [
-        "Product Hunt daily leaderboard (launch day)",
-        "Chrome Web Store listing stats",
-        "Shopify app review rankings as market proxy"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-22T22:06:09.920955+00:00"
-    },
-    {
-      "name": "Burn-after-read encrypted secret link (free web)",
-      "field": "privacy utilities",
-      "summary": "Paste a password, API key or file and get a browser-encrypted one-time link that self-destructs after a single view or a timer — no account, server never sees plaintext.",
-      "why_now": "Password Pusher alone claims 100M+ secrets shared over 15 years with paid Pro tiers, while zero-knowledge newcomer 1time.io reported ~3,500 daily users and an active December monetization thread; seven competing services are being actively compared and privacy-rated, showing the category is both proven and still moving.",
-      "monetization": "Freemium: free anonymous links → team plans, custom domains, audit logs, larger files (Password Pusher Pro model). Own revenue: null.",
-      "evidence": [
-        "https://us.pwpush.com/features",
-        "https://1dea.io/traction/monthly/2026-12",
-        "https://privacyratings.com/secret-sharing/",
-        "https://github.com/pglombardo/PasswordPusher"
-      ],
-      "how_searched": [
-        "open-source project pages",
-        "community traction/revenue boards",
-        "privacy comparison sites"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-23T17:37:36.488520+00:00"
-    },
-    {
-      "name": "Browser voice recorder + speaker-labeled AI transcript",
-      "field": "Audio productivity",
-      "summary": "Record or upload any audio in the browser; get timestamped, speaker-labeled transcripts, search and export—positioned for interviews, lectures and standups, not podcasts only.",
-      "why_now": "'Voice Recording' was the #1 Upwork skill growing both MoM and YoY (Nov 2026); AI-Generated Transcription grew 4 straight months; Fiverr transcription/AI content editing still climbing.",
-      "monetization": "Free minutes/mo then credits ($10–$20/mo typical); Upwork voice/transcription contracts median budgets $80–$150. Free tool → paid export/API.",
-      "evidence": [
-        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
-        "https://pushbuild.com/research/freelance-demand/",
-        "https://www.fiverr.com/resources/guides/business/ai-skills-in-demand",
-        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026"
-      ],
-      "how_searched": [
-        "Upwork monthly hiring insights",
-        "freelance job-post category shares",
-        "Fiverr AI skills growth guide"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-24T23:02:38.442933+00:00"
-    },
-    {
-      "name": "2027 tax-deadline & standard-deduction planner (US)",
-      "field": "Personal finance / seasonal utility",
-      "summary": "Year-end tax utility: plain-language explainer of 2027 standard-deduction changes, Dec-31 move checklist (contributions, bunching, withholding), document gather-list and refund estimator — free until you 'finalize'.",
-      "why_now": "'standard deduction changes 2027' is actively trending at 50K+ searches on Dec 25, 2026; deadline-concentrated tax tools are the fastest money this week — TAXX added +$47,889 in 30-day revenue in one week to $316,010 ahead of its Dec 31 filing deadline (and $620,710 last December).",
-      "monetization": "Free-until-finalize conversion like TAXX (fill everything, pay to lock/export); TAXX category proof: $316K/30d peak month, Jan falls to $22.6K — seasonal but large. Exact US-tool revenue null.",
-      "evidence": [
-        "https://trends.google.com/trending",
-        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
-        "https://opcreport.cn/opc-report-2026-12-19-1205/"
-      ],
-      "how_searched": [
-        "Google Trends live trending board",
-        "Indie Hackers weekly Stripe-revenue reports",
-        "verified-revenue weekly OPC report"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-25T10:52:09.818993+00:00"
-    },
-    {
-      "name": "15-day breathwork & anxiety-retrain web program",
-      "field": "Health & wellness / digital therapeutics-lite",
-      "summary": "Free web program of daily short lessons + guided breath/somatic/NSDR audio practices (15-day challenge) that retrain nervous-system patterns behind anxiety, with sleep soundscapes.",
-      "why_now": "Stateshift's RevenueCat-verified revenue stepped up from ~$1K/mo (Feb–Jul 2026) to $14–16K/30d after its rebuild, growth driven by TikTok creator partnerships around anxiety symptoms — the root-cause anxiety niche is converting right now.",
-      "monetization": "Freemium subscription (quarterly $24.99–34.99, yearly $49.99–69.99): $14,726 last 30 days, 1,118 subs, $129,683 all-time (TrustMRR/RevenueCat, Dec 7); later reads $16–18K/30d.",
-      "evidence": [
-        "https://trustmrr.com/startup/stateshift-mobile",
-        "https://shippedandpaid.com/cases/stateshift-anxiety-app-14-7k-month-claude-code-codex/",
-        "https://oddig.com/reports/stateshift-revenue-teardown"
-      ],
-      "how_searched": [
-        "payment-verified revenue pages (TrustMRR)",
-        "case-study databases (Shipped & Paid, ODDIG)",
-        "search for AI-built health app teardowns"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-25T10:52:10.989884+00:00"
-    },
-    {
-      "name": "Free Flight-Turbulence & Fear-of-Flying Web Tool",
-      "field": "Travel / aviation weather",
-      "summary": "Browser tool: enter flight number or route and date, get a minute-by-minute EDR turbulence timeline from public NOAA GFS and Aviation Weather Center pilot reports/SIGMETs, plus plain-language explanations, an offline calm checklist and a shareable smoothness score; no account or GPS required.",
-      "why_now": "A brand-new Dec 15 release hit the US App Store Travel Top Grossing chart within 11 days (#52, 8 countries), while other turbulence apps and rank trackers climb in parallel; established rivals prove sticky trip-day willingness to pay (Steady ~$3,447 MRR from 227 subs; Flying Calmly 4.8 from 835 ratings).",
-      "monetization": "Freemium forecast; observed Pro pricing $5.99/week to $39.99/year or $49.99 lifetime, plus single-flight passes; optional ads/affiliate.",
-      "evidence": [
-        "https://www.wlad.me/blog/companies/steady-fear-of-flying — RevenueCat-verified Steady — Fear of Flying: ~$3,447 MRR, 227 active subscriptions, ~$4,919 last 30 days; Pro $5.99/week, $39.99/year, $49.99 lifetime.",
-        "https://turbulence-forecast.com/turbulence-app/ — Flying Calmly 4.8 from 835 ratings, Plus $6.99/month; Turbli says over 200,000 users a month."
-      ],
-      "how_searched": [
-        "App Store new-release grossing charts",
-        "App Store listing/pricing inspection",
-        "App Store rank trackers",
-        "Indie revenue teardowns and turbulence-app comparison guides"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-26T16:32:25.613784+00:00"
-    },
-    {
-      "name": "Anti-AI-content browser filter (strip AI overviews and AI-labeled slop)",
-      "field": "browser extension / anti-AI",
-      "summary": "Original open-source extension that hides Google AI Overviews/AI Mode and filters AI-labeled videos and AI-generated posts out of feeds and search results, with toggle controls.",
-      "why_now": "Hide Google AI Overviews grew 100% in six months to 400K–900K Chrome users while reviewers beg for switches; AI Content Shield grew from an r/youtube thread ('someone needs to make a plugin that hides AI videos') as Google pushes AI Mode to ~1B users; new 'EFF AI Overview blocker' gained +233% users this week.",
-      "monetization": "Free core + Pro tier around $5–6/month (AI Content Shield charges $6/mo or $4.95/mo annual); leader is fully free — our revenue: null.",
-      "evidence": [
-        "https://stringers.io/en/ext/chrome_eoghcliblbhjimkgnfemelcpfdnmiceo.html",
-        "https://tooltivity.com/extensions/hide-google-ai-overviews",
-        "https://www.chromeextensions.org/hide-google-ai-overviews/",
-        "https://www.stackverdict.org/best-ai-tools/ai-chrome-extensions/",
-        "https://felloai.com/best-extensions-to-hide-google-ai-overview-ranked-tested/"
-      ],
-      "how_searched": [
-        "Chrome Web Store stats/review-analysis sites",
-        "Reddit demand threads via teardowns",
-        "extension comparison roundups"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-26T21:06:55.416832+00:00"
-    },
-    {
-      "name": "Local-only browser camera heart-rate and HRV wellness check",
-      "field": "Browser camera wellness / rPPG",
-      "summary": "Original free web rebuild: a 30-second front-camera rPPG pulse and breathing-rate estimate processed locally in the browser with an explicit non-medical disclaimer, weekly trend log and optional export.",
-      "why_now": "TheAppFuel lists VitalScan going from near-zero revenue to $2.9K/day and #158 US Utilities grossing with 160 ads; Stringers shows a 10k+ install, 4.3-star, 10k-download-scale wellness app with a weekly/annual paywall; AirBridge reports Easina at an estimated $315K/mo (+9.3%) and 210K downloads/mo, with +3,124.3% revenue growth over 90 days from $10K on Jul 22 to Oct 18. Harsh score for accuracy/trust risk, ad-platform sensitivity and medical-adjacent claims.",
-      "monetization": "VitalScan charges $9.99/week or $39.99/year; Easina uses $29.99/$39.99/$59.99/$79.99 annual tiers and is estimated at $315K/mo; exact VitalScan revenue is null.",
-      "evidence": [
-        "https://theappfuel.com/breakout-apps",
-        "https://stringers.io/en/apps/ios_6822606758.html",
-        "https://www.airbridge.io/en/app-revenue/easina"
-      ],
-      "how_searched": [
-        "\"VitalScan: Heart Rate Monitor\" revenue OR downloads December 2026",
-        "VitalScan \"Heart Rate Monitor\" \"$2.9K a day\" OR \"Easina\" December 2026"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-27T19:56:55.567175+00:00"
-    },
-    {
-      "name": "Gmail read-receipt + dictation Chrome extension",
-      "field": "Productivity / browser tools",
-      "summary": "A lightweight extension that adds Gmail read receipts plus voice dictation and word prediction on any page or document, free at the individual level with paid team features.",
-      "why_now": "Vmail Plus is one of the fastest-rising Chrome extensions: +12.2% users in one week and +469 ratings over 30 days at 10K+ users and a 5.0 rating, while dictation tool Mote is adding roughly 1M users — a clear current pull in the category.",
-      "monetization": "Freemium browser extension (paid team/bulk tiers); per-product revenue is not public → null.",
-      "evidence": [
-        "https://storetally.com/chrome/week",
-        "https://appgazers.com/reports/chrome-extensions/trending",
-        "https://chrome-stats.com/chrome"
-      ],
-      "how_searched": [
-        "Chrome Web Store weekly riser trackers",
-        "extension trend scoreboards",
-        "store-wide extension statistics"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-10T09:43:55.340590+00:00"
-    },
-    {
-      "name": "Free PC Game Giveaway Alert Dashboard",
-      "field": "gaming deals / utilities",
-      "summary": "Free site that aggregates 100%-off Steam/Epic/GOG/itch giveaways in one claim-ready feed with deadlines, value totals and email/Discord alerts.",
-      "why_now": "'steam free games december 11' hit Google's trending board with 20K+ searches (+1,000%) on Dec 11; Free Game Claimer was open-sourced the same day across five stores (VGTimes, Dec 11), FreeGameAlert lists 18 live giveaways worth $196, and multiple dedicated extensions (Free Games Watcher, Free Game Claimer) are actively growing in the Chrome store — demand is seasonal-peak right now.",
-      "monetization": "Display ads, email sponsorships and affiliate store links; weaker than others (revenue null for most operators) — freemium Discord/email alerts possible.",
-      "evidence": [
-        "https://trends.google.com/trending",
-        "https://vgtimes.com/gaming-news/177606-free-game-claimer-automatically-claims-giveaways-across-five-pc-stores.html",
-        "https://freegamealert.com/",
-        "https://fgw.bz/"
-      ],
-      "how_searched": [
-        "Google Trends trending board",
-        "gaming news wires",
-        "extension-store growth trackers",
-        "dedicated giveaway sites"
-      ],
-      "score": 61.0,
-      "found_at": "2026-12-11T21:04:31.499405+00:00"
     }
   ]
 }
