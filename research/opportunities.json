@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "name": "SOC 2 / ISO 27001 Readiness & Security-Questionnaire Studio",
+      "field": "B2B compliance readiness",
+      "summary": "Free browser-local control-gap checker, evidence-binder builder, and security-questionnaire answer library mapped to SOC 2, ISO 27001, and HIPAA; users export auditor-ready packets instead of getting an audit opinion from the tool.",
+      "why_now": "Comp AI booked $791,006 in 30-day cash and $12,048/mo in active subscriptions with AI compute under 2% of ACV; NeewP lists Comp AI as the leading AI App at $898.5K/30d on Dec 29; traditional year-1 SOC 2 still costs $30K-$150K and takes 3-6 months; Vanta reports crossing $300M ARR.",
+      "monetization": "Free readiness audit and templates; paid team collaboration, continuous-control monitoring, questionnaire autofill, and partner referral fees to licensed CPA firms and auditors.",
+      "evidence": [
+        "https://www.jimmydecodes.com/en/cases/comp-ai/",
+        "https://www.trycomp.ai/soc-2-cost",
+        "https://neewp.com/en/reports/verified-revenue",
+        "https://www.vanta.com/resources/vanta-crosses-300m-in-arr-as-growth-accelerates"
+      ],
+      "how_searched": [
+        "comp ai revenue 791k 30-day cash",
+        "SOC 2 cost 2026 Comp AI audit pricing",
+        "Vanta crosses $300M in ARR as growth accelerates"
+      ],
+      "score": 94.0,
+      "found_at": "2026-12-29T18:09:12.427327+00:00"
+    },
+    {
       "name": "Vibe-Code Exposure Scanner",
       "field": "AI app security / developer tools",
       "summary": "Free web scanner for public AI-built apps: fetch the page and its client-side JavaScript, identify the builder and backend (for example Supabase), check public bundles for embedded keys, and verify whether public endpoints expose data without an auth token, all read-only with no login bypass or writes. Return a plain-English risk grade, affected URLs and fix steps, then offer continuous re-scans and alerts.",
@@ -59,6 +79,26 @@
       ],
       "score": 91.0,
       "found_at": "2026-12-27T19:56:44.806504+00:00"
+    },
+    {
+      "name": "DROP Replay & Data-Broker Opt-Out Tracker",
+      "field": "Privacy automation",
+      "summary": "Free local-only California DROP status guide, 45-day replay checklist, and non-CA opt-out letter builder with no server-side storage of personal data; paid household/executive monitoring follows whether brokers re-list or miss deletion cycles.",
+      "why_now": "California DROP launched Jan 1, 2026, began broker processing Aug 1, 2026, and covers over 600 registered data brokers that must refresh every 45 days; FactMR values personal-data-removal services at $0.6B in 2026 and forecasts $11.5B by 2036; Dec 2 Reddit demand asks for confirmation-link automation across 600+ brokers.",
+      "monetization": "Free checklist and status tracker; paid family/executive monitoring, out-of-state opt-out packet generation, and reappearance alerts; no legal representation or automatic broker submission.",
+      "evidence": [
+        "https://privacy.ca.gov/drop/",
+        "https://www.factmr.com/report/personal-data-removal-services-market",
+        "https://statpit.com/personal-data-removal-industry-statistics/",
+        "https://engaggit.com/blog/app-ideas-2026-12-02"
+      ],
+      "how_searched": [
+        "California DROP over 600 registered data brokers 45 days",
+        "personal data removal services market 2026 2036 CAGR",
+        "data broker opt-out autopilot Reddit December 2026"
+      ],
+      "score": 91.0,
+      "found_at": "2026-12-29T18:09:14.356509+00:00"
     },
     {
       "name": "Daily rare-answer trivia game (Krillion model)",
@@ -140,6 +180,25 @@
       ],
       "score": 90.0,
       "found_at": "2026-12-28T17:55:11.621645+00:00"
+    },
+    {
+      "name": "Lab-Report Cash-Price & Retest-Savings Planner",
+      "field": "Healthcare price transparency",
+      "summary": "Free browser-local PDF parser for Quest, Labcorp, and hospital lab reports that separates reference-range flags from non-diagnostic cash-price comparisons and shows why retesting at wholesale-priced labs can be cheaper.",
+      "why_now": "Mito Upload Your Existing Labs was #2 on Product Hunt on Dec 29 with 154 votes and a Prori profile updated the same day showing $9/month plus per-test pricing and 108 upvotes; WhatsLabscost shows CBC at $2.55 wholesale vs $394 hospital outpatient list price, and 27 common tests averaging 54x wholesale cash or 90x list; Reportsense was #3 on Uneed with 50 votes.",
+      "monetization": "Free local report parsing and price comparison; paid clinic price audits, retest-plan exports, and lab-marketplace referral fees; explicitly non-diagnostic and zero server upload of medical PDFs.",
+      "evidence": [
+        "https://prori.ai/products/mito-upload-your-existing-labs--9e390e01-e869-447c-b87e-e3b33ba46642",
+        "https://whatlabscost.com/",
+        "https://launchamp.eu/radar"
+      ],
+      "how_searched": [
+        "Mito Upload Your Existing Labs $9 month retest plan",
+        "CBC $2.55 wholesale $394 hospital lab price 27 tests",
+        "Product Hunt Mito Reportsense lab report December 29 2026"
+      ],
+      "score": 90.0,
+      "found_at": "2026-12-29T18:09:15.927419+00:00"
     },
     {
       "name": "FSA Spend-Down & HSA Receipt Planner",
@@ -527,6 +586,26 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-28T17:55:20.663894+00:00"
+    },
+    {
+      "name": "Evidence-Graded Fragrance Note & Dupe Comparator",
+      "field": "Beauty research",
+      "summary": "Free source-linked perfume wiki that cites the evidence behind every note pyramid, concentration, price-per-ml, and dupe claim, then shows long-tail alternatives and batch/retailer differences without inventing notes.",
+      "why_now": "Fragrantica drew 45.27M visits and ranked #2 in Beauty and Cosmetics in Nov 2026; Perfume Dupe reached 33,100 monthly searches (+169%), Afnan Perfumes 110,000 (+207%), Cherry Perfume 60,500 (+117%), and Hair Perfume 110,000 (+153%) by Dec 4; ScentAI reports 57.3M monthly US searches across 45,070 keywords and 179,140 dupe searches; Dec 23 demand complains that most note pyramids are made up.",
+      "monetization": "Free evidence ledger, dupe matrix, and price-per-ml calculator; affiliate sample/discovery links and paid brand verification or claim-audit listings.",
+      "evidence": [
+        "https://www.semrush.com/website/fragrantica.com/competitors/",
+        "https://getscentai.com/trends/2026-fragrance-search-trends/",
+        "https://explodingtopics.com/ecommerce-topics",
+        "https://engaggit.com/blog/app-ideas-2026-12-23"
+      ],
+      "how_searched": [
+        "Fragrantica alternatives 45.27M visits perfume dupe trend 2026",
+        "perfume search trends 57.3M monthly US searches",
+        "fragrance note pyramid evidence Reddit December 2026"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-29T18:09:20.623754+00:00"
     },
     {
       "name": "Tattoo stencil generator (Stencil AI model)",
@@ -1239,6 +1318,26 @@
       ],
       "score": 82.0,
       "found_at": "2026-12-29T02:05:14.625018+00:00"
+    },
+    {
+      "name": "Product-Page Opinion Provenance Overlay",
+      "field": "Ecommerce trust",
+      "summary": "Free browser extension or web URL report that groups real Reddit, TikTok, YouTube, and Instagram opinions by topic, links every quote to its source, and flags paid, sponsored, or AI-generated content without pay-to-rank placement.",
+      "why_now": "Shop Honestly launched Dec 22, 2026 and became #1 Product of the Day and #1 Product of the Week on Product Hunt; its how-it-works page was updated Dec 28; Chrome Web Store shows 4.9/5 from 10 ratings and 269 users; independent directories confirm the Dec 28 feature set and account requirement for chat.",
+      "monetization": "Free shopper-side evidence overlay; paid merchant-side review-integrity dashboard, disclosure audit, and retailer API; keep rankings independent of brand payments.",
+      "evidence": [
+        "https://shop.usehonestly.com/how-it-works",
+        "https://chromewebstore.google.com/detail/honestly/mjnniilmpkfkkeadhkcdakibbpmpaehl",
+        "https://chatgate.ai/post/shop-honestly",
+        "https://ai-best-search.com/en/products/shop-honestly"
+      ],
+      "how_searched": [
+        "Shop Honestly Chrome extension launch 2026",
+        "Shop Honestly #1 Product of the Day Product of the Week",
+        "online review credibility fake AI sponsored 2026"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-29T18:09:21.877056+00:00"
     },
     {
       "name": "AI chat export & knowledge portability suite",
@@ -6011,104 +6110,6 @@
       ],
       "score": 63.0,
       "found_at": "2026-12-24T23:02:37.422717+00:00"
-    },
-    {
-      "name": "Friends-only mini-game hangout web app (Frenzy model)",
-      "field": "Social apps / party games",
-      "summary": "Invite-only space for close friends — shared photo scrapbooks, quizzes, hangman and solo/multiplayer 'packs', no followers, no algorithm, no strangers; rebuilt as a free web hangout with shareable game nights.",
-      "why_now": "Frenzy hit #1 US App Store free chart Dec 8, 2026 (from outside top-25 a week earlier): ~1.2M downloads, DAU 20K→300K in weeks, +12% day-over-day, ~1.07M US downloads in first half of December, $0 marketing via forced invite chains.",
-      "monetization": "Original: no ads, revenue null. Web rebuild could freemium cosmetics/extra packs; comparable AI party game Imposter AI proves $20.6K MRR in the same social-games niche.",
-      "evidence": [
-        "https://www.businessinsider.com/meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends-2026-12",
-        "https://forbesmiddleeast.com/innovation/technology/social-media-platform-frenzy-which-promises-no-ads-or-algorithm-tops-app-store",
-        "https://asoworld.com/en/blog/frenzy-friends-only-app-store-growth-aso-case-study/"
-      ],
-      "how_searched": [
-        "app-store chart news coverage",
-        "Sensor Tower-derived ASO case study",
-        "business press on viral apps"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-25T10:52:06.593523+00:00"
-    },
-    {
-      "name": "Personal food-recall & contamination alert watcher",
-      "field": "Consumer safety / alerts",
-      "summary": "Watchlist-based recall notifier: follow brands/pantry items, get alerted when FDA/USDA issue recalls (allergen, metal, lead), with UPC/lot matching and plain-language 'throw it out' guidance.",
-      "why_now": "'walmart food product recalls' rose +1,300% WoW (week of Dec 19) and 'bread recall aluminum contamination' hit 200K+ searches as Flowers Foods recalled 36 products (Dave's Killer Bread, Nature's Own, Great Value) in 12 states; 13 new recall notices in the last 7 days alone.",
-      "monetization": "Free core + premium watchlists/push alerts or brand-side monitoring; category proof: B2B FDA-alert service Heedful tracks 766 actions/180 days, multiple active consumer trackers — direct consumer monetization mostly null so far.",
-      "evidence": [
-        "https://newsinshop.com/tools/trends/",
-        "https://abcnews.com/GMA/Food/daves-killer-bread-brands-recalled-aluminum-concerns/story?id=138949333",
-        "https://food-recall.ai/"
-      ],
-      "how_searched": [
-        "Google Trends weekly rising-search tables",
-        "news coverage of live recalls",
-        "existing recall-feed product sites"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-25T10:52:08.298242+00:00"
-    },
-    {
-      "name": "Private Friends-Only Photo Scrapbook (Web)",
-      "field": "Social / private photo sharing",
-      "summary": "Invite-gated web scrapbook for a small friend group to share private photos, build shared albums and care for a virtual pet together, with no public feed.",
-      "why_now": "AppInsider shows frenzy ranked #2 in US All Apps Free on 25 Dec 2026, 4.8 stars (35k ratings), released 12 Dec 2025, first seen 27 Sep 2026, passed 100k downloads/day and hit #1 on 8 Dec, with downloads up 2.6x on 6 Dec and ratings pace +108% on 11 Dec; ASO World estimated ~1.07M US iPhone downloads in the first half of Dec.",
-      "monetization": "Direct revenue null, no IAP/subscriptions recorded (MWM); StoreRanks estimates ~640K downloads/mo; virality-first acquisition.",
-      "evidence": [
-        "https://appinsider.io/app/frenzy-friends-only-6753807741",
-        "https://asoworld.com/en/blog/frenzy-friends-only-app-store-growth-aso-case-study/",
-        "https://rankrapp.com/charts/us/iphone-top-free/"
-      ],
-      "how_searched": [
-        "App Store charts",
-        "app intelligence",
-        "ASO case study",
-        "app-trends analysis"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-25T17:55:44.897996+00:00"
-    },
-    {
-      "name": "Pantry-to-recall matcher with live FDA/USDA alerts",
-      "field": "food safety",
-      "summary": "Free web tool where households log pantry items (brand, product, lot/UPC) and get matched alerts when openFDA/USDA recalls hit what they own, with plain guidance on what to do.",
-      "why_now": "'bread recall aluminum contamination' hit 200K+ searches at Google's +1,000% growth ceiling in the week to Dec 20; 494 active recalls are live (FDA 373/USDA 84) while a wave of new tools (Recall Radar, Foods Recall, Tallow, PantryLink) races to own the category — openFDA data is free.",
-      "monetization": "Free alerts; premium SMS/push alerts, multi-household sync and grocery-affiliate links; incumbents are mostly free, so revenue likely from affiliates/SMS tier (null).",
-      "evidence": [
-        "https://www.trendcanopy.com/news/what-america-searched-doomsday-week",
-        "https://recallradar.org/",
-        "https://foodsrecall.com/",
-        "https://pantrylink.app/blog/site-updates/pantrylink-now-monitors-fda-recalls-and-alerts-you-automatically",
-        "https://tallow.app/recalls"
-      ],
-      "how_searched": [
-        "Google Trends weekly roundup analysis",
-        "new free tools shipping in the niche",
-        "official openFDA data feeds"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-26T21:06:54.440461+00:00"
-    },
-    {
-      "name": "Invite-only close-friends circle (frenzy model, web)",
-      "field": "Social",
-      "summary": "A minimal web app for one small circle: photo/voice notes, shared quizzes and a daily 'pack' ritual, joined only by invite link — no feed, no ads, no public followers.",
-      "why_now": "frenzy held #1 on the US top-free iPhone chart for 12 straight days (Dec 9–20) with ~4.4M downloads in 30 days and is still #1 on Dec 28; Meta's Muse sat below it — the anti-feed, friends-only format is the biggest consumer social breakout of the month.",
-      "monetization": "Not yet observed — frenzy is free with no IAP detected (null); category monetizes via cosmetics/boosts",
-      "evidence": [
-        "https://pblcty.com/frenzy-app-iphone-no-1-us/",
-        "https://www.apptrendkit.com/app-store-report/2026-12-13",
-        "https://appsium.io/charts/us"
-      ],
-      "how_searched": [
-        "App-store chart archives",
-        "Weekly ranking reports",
-        "Third-party download estimates"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-29T02:05:39.391566+00:00"
     }
   ]
 }
