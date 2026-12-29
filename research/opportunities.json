@@ -1220,6 +1220,27 @@
       "found_at": "2026-12-28T17:55:23.390709+00:00"
     },
     {
+      "name": "Persona social-life simulator (Status model, web)",
+      "field": "Consumer social gaming",
+      "summary": "A free web app where you create a fictional persona, join fandoms, post into an AI-populated feed and watch AI characters become your followers — a browser version of the 'sims but social media' format.",
+      "why_now": "Status went from ~$1M to a claimed $45M annualized revenue in 11 months with 10M users (founder, Dec 17), iOS est. $1.7M/mo and Android est. $4.8M/mo, 23K installs/day, and it re-entered the US top-free chart (#39) with $9.4M est. App Store spend in 30 days — the format is peaking right now.",
+      "monetization": "In-app purchases $0.99–$199.99 plus ads; Status est. $1.7M/mo (iOS) and $4.8M/mo (Android), founder-claimed $45M annualized run-rate",
+      "evidence": [
+        "https://peekly.app/apps/389c6db0-0932-4c11-9fee-0373282f97f5",
+        "https://rankingtower.com/app/link.socialai.app",
+        "https://www.apptrendkit.com/app-store-report/2026-12-13",
+        "https://linkedin.com/in/fainur"
+      ],
+      "how_searched": [
+        "App-store chart trackers",
+        "Revenue-estimate trackers",
+        "Founder public posts",
+        "Weekly app ranking reports"
+      ],
+      "score": 82.0,
+      "found_at": "2026-12-29T02:05:14.625018+00:00"
+    },
+    {
       "name": "AI chat export & knowledge portability suite",
       "field": "AI productivity / data portability",
       "summary": "Browser/web tool that turns ChatGPT, Claude, Gemini and other AI chats into clean PDF, Word, Markdown, Notion and Obsidian files, with local-first backup.",
@@ -1793,6 +1814,28 @@
       ],
       "score": 80.0,
       "found_at": "2026-12-28T17:55:26.282244+00:00"
+    },
+    {
+      "name": "AI agent regression-test & eval harness (free web)",
+      "field": "AI developer tools",
+      "summary": "Paste an agent workflow or prompt chain, generate test cases from real past failures, and re-run them on every model/prompt change with a pass/fail dashboard — a lightweight hosted eval studio for small teams.",
+      "why_now": "Seven eval startups raised $400M+ in 2026 (Arena $150M, Braintrust $80M, Patronus $50M…), Patronus revenue up 15x in a year, Mercor at $20B valuation / $3B run-rate, yet LangChain's survey says 30% of agent builders don't evaluate at all and only 52% test against a fixed case set; Product Hunt's Dec 2026 board is full of agent-testing launches (Rook #11 at 431 upvotes, Evals by Agnost).",
+      "monetization": "Hosted runs, team seats and CI integrations (paid tiers are the standard model in this category; specific pricing for a rebuild is unknown — null)",
+      "evidence": [
+        "https://siliconangle.com/2026/06/25/patronus-ai-grabs-50m-funding-stress-test-ai-agents-simulated-environments/",
+        "https://saasfeeds.com/en/news/mercor-raises-750m-at-20b-valuation-as-it-pushes-ai-evals-into-enterprises-85667",
+        "https://www.inngest.com/blog/ai-in-production-report-2026",
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://www.linkedin.com/posts/afsal-marattil_seven-ai-eval-startups-raised-over-400-million-activity-7529143436294131712-zDEE"
+      ],
+      "how_searched": [
+        "Launch-site leaderboards",
+        "Funding/news searches",
+        "Engineering survey reports",
+        "Social professional posts"
+      ],
+      "score": 80.0,
+      "found_at": "2026-12-29T02:05:16.797687+00:00"
     },
     {
       "name": "Buying-Signal B2B Prospecting Agent",
@@ -2513,29 +2556,25 @@
       "found_at": "2026-12-28T17:55:28.107796+00:00"
     },
     {
-      "name": "E-commerce Product AEO: get your SKUs named in ChatGPT/Google AI Mode shopping answers",
-      "field": "AI search visibility / e-commerce SEO",
-      "summary": "Per-product monitoring of whether AI assistants recommend a store's products when shoppers ask what to buy, with page audits, fixes and before/after verification.",
-      "why_now": "Answer Engine Optimization is exploding: Exploding Topics lists 'Answer Engine Optimization' at 99x+ growth (Dec 1, 2026), 'ai overviews' searches +137% YoY (Next Big Pulse), and AEOsome launched on Product Hunt W49 while publishing a 30,855-question four-engine shopping study (Oct 2026). Category revenue is verified: Peec AI ARR went $10M→$15M in 3 months (Ramp data, Oct 2026), AEO Engine holds ~$193K MRR from 62 clients, Rank Prompt grew 101x to $54,580/mo in 11 months.",
-      "monetization": "SaaS subscriptions priced per catalog: AEOsome Free/$39/$99/$249/$499 per month; Rank Prompt ~$195 ARPU across 217 subs; AEO Engine retainers $1,597-$2,997/mo; Peec ~$15M ARR.",
+      "name": "AI dropshipping store-page builder (free build, pay to publish)",
+      "field": "E-commerce tools",
+      "summary": "Paste a product link and get a complete branded storefront: copy, images, pricing, sections and ad creatives, generated free and unlocked on publish — original code, no Shopify lock-in.",
+      "why_now": "The Whop 'dropshipping AI store builder' category did $164K gross in 30 days to Dec 27, +146% month-over-month; Dropmagic passed $117K MRR at $79/mo; the top 22 AI-dropshipping YouTube videos drew 14.6M views with 15 of 22 linking to a store builder; 'ai dropshipping builder' terms are Google breakout this week.",
+      "monetization": "$79/mo publish tier (Dropmagic benchmark); Whop category avg order $37 across 3,891 customers in 30 days",
       "evidence": [
-        "https://aeosome.com/",
-        "https://aeosome.com/pricing",
-        "https://www.producthunt.com/products/aeosome",
-        "https://oddig.com/signals/ai-seo-aeo-tools",
-        "https://finance.yahoo.com/technology/ai/articles/peec-ai-named-fastest-growing-163300344.html",
-        "https://www.jimmydecodes.com/en/cases/rank-prompt/",
-        "https://explodingtopics.com/blog/trending-topics"
+        "https://whop.com/trends/products/dropshipping_ai_store_builder/",
+        "https://aiside.day/en/reports/dropmagic-ai",
+        "https://adplico.com/en/blog/ai-dropshipping-youtube-videos",
+        "https://nextbig.io/trending-now"
       ],
       "how_searched": [
-        "revenue trackers (TrustMRR/ODDIG teardowns)",
-        "search-trend tools (Exploding Topics, Next Big Pulse)",
-        "launch site (Product Hunt)",
-        "vendor pricing pages",
-        "funding/press (GlobeNewswire via Yahoo)"
+        "Marketplace revenue dashboards",
+        "SaaS revenue reports",
+        "YouTube affiliate-link audits",
+        "Search-trend breakout lists"
       ],
-      "score": 76.0,
-      "found_at": "2026-12-07T22:06:38.208688+00:00"
+      "score": 77.0,
+      "found_at": "2026-12-29T02:05:18.797428+00:00"
     },
     {
       "name": "Chat-native no-install bill splitting (AI receipt parser in group chat)",
@@ -2894,26 +2933,23 @@
       "found_at": "2026-12-28T06:39:48.755908+00:00"
     },
     {
-      "name": "Subscription Auditor: email-receipt scanner that finds and kills forgotten subscriptions",
-      "field": "Personal finance / consumer fintech",
-      "summary": "Connect an email mailbox (not a bank), parse receipt and renewal emails, list every recurring charge with cancel paths, reminders and savings ledger.",
-      "why_now": "Rocket Money's audited 2025 revenue hit $390M (+31% YoY) with 4.583M paying subscribers, and the subscription-cleanup segment is forecast $1.44B (2025) → $6.21B (2034) at 16.9% CAGR; Reddit threads this year still surface users paying for exactly this ('AI that cancels your forgotten subscriptions'), complaining average spend $219/mo vs $86 perceived.",
-      "monetization": "Freemium premium tiers like Rocket Money's $2.99-$11.99/mo (49% of recent reviews mention price); market's bill-and-subscription-management slice growing fastest at 10.7%/yr.",
+      "name": "Free tax-refund estimator & filing-season checklist",
+      "field": "Fintech / consumer tax",
+      "summary": "A no-signup web tool that estimates your refund from a few inputs, lists the documents you'll need, tracks deadlines and flags credits — with a paid AI-assisted finalize step.",
+      "why_now": "'Tax refund estimator' searches are +102% YoY at ~49,500/month out of season and 'free tax software' +438%; Luxembourg's TAXX added $47,889 in one week to $316,010 MRR in December (its December alone last year was $620,710) proving deadline-driven tax tools print money right now, weeks before the US season opens in late January.",
+      "monetization": "Pay-at-finalize model proven by TAXX ($316,010 30-day revenue; $620,710 in Dec 2025 alone); US DIY filing market served by a $5.38–5.45B-revenue TurboTax",
       "evidence": [
-        "https://dataintelo.com/report/budgeting-app-market",
-        "https://growthmarketreports.com/report/subscription-clean-up-app-market",
-        "https://trends.vc/opportunities/subscription-management-apps",
-        "https://www.reddit.com/r/alphaandbetausers/comments/1tmhhw9/im_building_an_ai_that_cancels_your_forgotten/",
-        "https://appto.store/apps/rocket-money"
+        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "https://www.risingtrends.co/trends/taxation-trends-2027",
+        "https://finance.yahoo.com/technology/ai/articles/intuit-expands-ai-powered-turbotax-131300844.html"
       ],
       "how_searched": [
-        "market-research reports with filings (Rocket 10-K)",
-        "open-startup/revenue aggregators (Trends.vc)",
-        "communities (Reddit demand threads)",
-        "app-store revenue estimates (Appto)"
+        "Indie revenue dashboards",
+        "Search-volume trend databases",
+        "Public company filings/earnings coverage"
       ],
-      "score": 75.0,
-      "found_at": "2026-12-07T22:06:39.877194+00:00"
+      "score": 76.0,
+      "found_at": "2026-12-29T02:05:19.288550+00:00"
     },
     {
       "name": "Agentic social-media scheduler (Postiz model)",
@@ -3084,28 +3120,6 @@
       ],
       "score": 75.0,
       "found_at": "2026-12-27T14:44:18.233467+00:00"
-    },
-    {
-      "name": "Privacy-first PDF table / bank-statement to Excel converter",
-      "field": "Document conversion / bookkeeping tools",
-      "summary": "Upload a PDF (invoices, bank statements, reports), extract tables to XLSX/CSV with layout preserved, processed locally or deleted after conversion, with per-bank/per-format parsers.",
-      "why_now": "Demand is huge and persistent: ~2.1M global monthly searches for 'pdf to excel' (US ~350K/yr, +33% YoY per KWS Trends), 'pdf to Excel conversion' work on Fiverr is a 551,363-listing category, and Excel-cleaning/PDF-to-Excel gig searches rose +210%/+153% (Fiverr 2026 index). Money proof: solo-built BankStatementConverter clears $16K/mo baseline and $38-40K/mo tax season at >95% margin despite free ChatGPT.",
-      "monetization": "Usage-tier subscriptions: $30/$60/$99 per month page plans (BankStatementConverter), freemium caps, API upsell; AcquirRadar estimates incumbent ~$40K/mo.",
-      "evidence": [
-        "https://www.jimmydecodes.com/en/cases/bankstatementconverter/",
-        "https://www.kwstrends.com/zh/keywords/us/pdf-to-excel",
-        "https://pushbuild.com/research/freelance-demand/",
-        "https://www.acquiradar.com/opportunities/ff57a953-1485-4ed8-812d-51d0c58c5a00",
-        "https://incbook.com/en-US/9-ai-services-small-businesses-are-buying-fastest-right-now/"
-      ],
-      "how_searched": [
-        "keyword/search-volume tools (KWS Trends)",
-        "freelance marketplaces (Upwork/Fiverr aggregates)",
-        "indie teardowns (Jimmy Decodes)",
-        "opportunity-intelligence sites (AcquirRadar)"
-      ],
-      "score": 74.0,
-      "found_at": "2026-12-07T22:06:42.251406+00:00"
     },
     {
       "name": "Marketplace listing image + A+ content set generator",
@@ -3438,26 +3452,26 @@
       "found_at": "2026-12-28T17:55:29.764990+00:00"
     },
     {
-      "name": "Self-serve AI Agent Evaluation Harness (web)",
-      "field": "AI agent testing / MLOps",
-      "summary": "Paste an agent endpoint or connect an MCP/tool-using agent, run scenario and adversarial test suites, get pass/fail scorecards on tool use, hallucination and policy violations.",
-      "why_now": "Two agent-testing launches hit Product Hunt in one week (Rook for Agent Assurance #2 Dec 3 with 407 pts; PandaProbe #4 Dec 6), while capital floods the category: Patronus AI $50M Series B with revenue up 15x in a year, Arena $200M Series B at $3.1B on ~$100M ARR run-rate, Judgment Labs $32M, Galtea $3.2M + self-serve tier; EU AI Act validation duties add compliance pull.",
-      "monetization": "Enterprise eval SaaS (Arena $100M ARR run-rate June 2026; Galtea free trial → enterprise tiers); a lighter free web harness can upsell CI runs and compliance exports.",
+      "name": "Film-look photo studio (web)",
+      "field": "Photo editing",
+      "summary": "Upload a photo and get authentic film-stock and Y2K-digicam simulations — grain, date stamps, flash bloom, lens softness — with exportable presets, free tier plus pro film packs.",
+      "why_now": "Dazz Cam hit #1 free Photo & Video in India (Nov 8), SNOW's 101cam is #4 in Korea with 100K+ installs two months after launch, GlassCamera went viral over Christmas to #46 within hours, (Not Boring) Camera saw downloads up 19x in a week, and 'digicam' searches are at a ten-year high — the retro-camera wave is at its December peak.",
+      "monetization": "Category standard is free download + subscription (Curio/Prequel/101cam all use it); specific revenue for these apps not found — null",
       "evidence": [
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://huntmonitor.co/month/2026-12/",
-        "https://techcrunch.com/2026/06/25/patronus-ai-lands-50m-to-build-digital-worlds-that-stress-test-ai-agents/",
-        "https://www.tmcnet.com/insight/arena-secures-200-million-as-ai-evaluation-expands-to-agent-behavior-mv0i1cnd",
-        "https://thenextweb.com/news/galtea-3-2m-ai-evaluation-platform"
+        "https://www.buzzincontent.com/news/from-diwali-photo-dumps-to-editing-tutorials-dazz-cam-rides-indias-retro-camera-wave-12802543",
+        "https://appinsider.io/app/101cam-film-digital-camera-6781998623",
+        "https://www.arageek.com/en/glasscamera-free-iphone-app-that-mimics-classic-film-cameras-goes-viral-over-christmas",
+        "https://theappfuel.com/breakout-apps/2026-w49",
+        "https://www.digitalcameraworld.com/cameras/compact-cameras/i-wrote-off-the-digicam-as-a-temporary-trend-but-three-years-later-crappy-cameras-have-only-become-more-popular"
       ],
       "how_searched": [
-        "launch site (Product Hunt daily/monthly)",
-        "news (TechCrunch, BusinessWire, TNW)",
-        "funding trackers",
-        "category landscape reports"
+        "App-store breakout trackers",
+        "Industry press",
+        "Search-trend reports",
+        "Weekly app download reports"
       ],
-      "score": 73.0,
-      "found_at": "2026-12-07T22:06:58.788277+00:00"
+      "score": 74.0,
+      "found_at": "2026-12-29T02:05:20.743344+00:00"
     },
     {
       "name": "Verified bank direct-deposit bonus tracker with expiry alerts",
@@ -3866,6 +3880,26 @@
       "found_at": "2026-12-28T17:55:31.474726+00:00"
     },
     {
+      "name": "Nano-influencer campaign builder from a product link",
+      "field": "Creator marketing",
+      "summary": "Paste a product URL: the tool finds matching nano/micro creators, estimates fit and engagement, drafts the outreach message and tracks replies — an original free web workflow for small brands.",
+      "why_now": "hiCreator (product link → signed influencer campaign) finished #4 on Product Hunt's December board with 569 upvotes and 377 comments; US influencer spend is forecast +15.7% in 2026 to ~$12.17B, with nano/micro creators taking 45.5% of spending and 87% of surveyed marketers raising budgets.",
+      "monetization": "Platform subscriptions are the category norm; US influencer spend ~$12B/yr (EMARKETER) with nano deals mostly under $500 — no single-tool revenue figure found, null",
+      "evidence": [
+        "https://www.producthunt.com/leaderboard/monthly/2026/12",
+        "https://www.launchpact.io/product-hunt-launches/december-2026",
+        "https://www.emarketer.com/content/faq-on-influencer-marketing--what-how-brands-use",
+        "https://influencermarketinghub.com/influencer-marketing-benchmark-report/"
+      ],
+      "how_searched": [
+        "Launch-site leaderboards",
+        "Marketing research reports",
+        "Survey benchmark reports"
+      ],
+      "score": 73.0,
+      "found_at": "2026-12-29T02:05:21.428201+00:00"
+    },
+    {
       "name": "Shopify on-page SEO + image/page-speed optimizer",
       "field": "E-commerce tooling",
       "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
@@ -4026,29 +4060,6 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-24T03:28:00.100331+00:00"
-    },
-    {
-      "name": "Chat-native group expense splitter (no app install for friends)",
-      "field": "Social fintech / bill splitting",
-      "summary": "Add a bot to WhatsApp/Telegram/iMessage or open a link, type 'I paid $300 for Airbnb', AI records, splits (by person, item or receipt photo) and nudges settle-up - no Splitwise account needed.",
-      "why_now": "Product Hunt #4-5 launch 'finerd split' (Dec 4, 368 pts, 380 comments) shows the chat-native angle landing now; 'split pay' searches +300% in a year (Next Big Pulse #14); category fundamentals are huge - Splitwise 50M+ registered users, tricount users split EUR 16.4B in 2024, bill-splitting app market $1.8B in 2025 growing 11%/yr.",
-      "monetization": "Freemium Pro tiers (Splitwise Pro $3.99/mo; last known Splitwise ARR ~$25M; app-store grossing ~$270-320K per 30d), ads and settlement fees elsewhere in the market.",
-      "evidence": [
-        "https://www.producthunt.com/products/finerd-split",
-        "https://nextbig.io/pulse/rankings",
-        "https://dataintelo.com/report/bill-splitting-apps-market",
-        "https://evenround.com/blog/every-expense-splitter-compared-2026",
-        "https://startupfounderstories.com/stories/jon-bittner-splitwise-expense-splitting"
-      ],
-      "how_searched": [
-        "launch site (Product Hunt)",
-        "search-trend tools (Next Big Pulse)",
-        "market-size reports",
-        "app-store revenue estimators (Outearn)",
-        "comparison reviews (EvenRound)"
-      ],
-      "score": 71.0,
-      "found_at": "2026-12-07T22:06:59.832723+00:00"
     },
     {
       "name": "In-store clearance & penny-deal finder (free web layer)",
@@ -4311,28 +4322,6 @@
       ],
       "score": 71.0,
       "found_at": "2026-12-27T14:44:20.329389+00:00"
-    },
-    {
-      "name": "KDP print-book formatter & print-rule checker (manuscript → print-ready files)",
-      "field": "Self-publishing / publishing tools",
-      "summary": "Import a manuscript, typeset to Amazon KDP trim/gutter/bleed/spine rules enforced by code, export interior PDF, full-wrap cover, Kindle EPUB and listing sheet with a pre-upload rule check.",
-      "why_now": "kdpbook.io (launched Sep 26, 2026) already shows $13,446 revenue/30d and $8,658 MRR across 287 subs, with +134.2% 30-day revenue growth on FindProMax - independent TrustMRR, ChartMRR and BizPeel readings agree; self-publishing demand keeps rising as KDP AI-disclosure rules make compliant file generation valuable.",
-      "monetization": "Credit freemium then $25/$49/$99 per month plans; ~$16 per 32-page picture book at Starter rates; 1 credit ≈ $0.01.",
-      "evidence": [
-        "https://trustmrr.com/startup/kdpbook",
-        "https://findpromax.com/en/rankings/growth",
-        "https://kdpbook.io/",
-        "https://chartmrr.com/startup/kdpbook",
-        "https://agentmoneylist.com/e/kdpbook/"
-      ],
-      "how_searched": [
-        "verified-revenue trackers (TrustMRR, ChartMRR)",
-        "growth rankings (FindProMax)",
-        "product site/pricing pages",
-        "curated stack directories (Agent Money List)"
-      ],
-      "score": 70.0,
-      "found_at": "2026-12-07T22:07:01.616084+00:00"
     },
     {
       "name": "LinkedIn AI outreach & follow-up prospecting agent",
@@ -4622,6 +4611,25 @@
       "found_at": "2026-12-28T00:06:39.787168+00:00"
     },
     {
+      "name": "Antique & collectible photo identifier with maker's marks",
+      "field": "Antiques / resale",
+      "summary": "Point a photo at any vintage object and get identity, maker, era, mark decoding and a value range checked against sold comps — a free web version of the antique-ID app wave.",
+      "why_now": "AntiqSnap entered the US top-free chart at #71 on Dec 28 (4.7★, 31,600+ ratings, 1M+ Play installs), Curio holds 4.8★ from ~18,000 ratings, and category comparison guides published Dec 6 show at least five funded rivals all freemium — demand is proven and the apps are still young.",
+      "monetization": "Free scans + subscription/in-app purchases (the standard model across Curio, AntiqSnap, Zophi, Relic); revenue figures not published — null",
+      "evidence": [
+        "https://appsium.io/charts/us",
+        "https://summationworks.com/blog/best-antique-identifier-apps",
+        "https://www.valueidentifier.app/blog/worthpoint-vs-curio"
+      ],
+      "how_searched": [
+        "Daily App Store chart snapshots",
+        "App comparison/review guides",
+        "Competitor product pages"
+      ],
+      "score": 70.0,
+      "found_at": "2026-12-29T02:05:23.215049+00:00"
+    },
+    {
       "name": "Financial runway & quit simulator",
       "field": "Personal finance tools",
       "summary": "Paste savings and essential expenses to get months-of-runway, scenario comparisons (quit now vs later) and a shareable plan.",
@@ -4819,28 +4827,23 @@
       "found_at": "2026-12-27T14:44:21.697673+00:00"
     },
     {
-      "name": "MCP Server Vetting Desk: permission-risk scanner + trust directory",
-      "field": "AI agent security / developer tools",
-      "summary": "Submit an MCP server URL or repo, get a permission and supply-chain risk report (tool poisoning, exfil paths, typosquats, malware), plus a searchable scored directory of vetted servers.",
-      "why_now": "'mcp server' broke onto Next Big's weekly rising list (week of Dec 7, 2026 - busiest week since 2023) and 'awesome mcp servers' was a >50x Google breakout; research scanned 69,104 MCP servers finding 12,522 real vulnerabilities plus three confirmed trojans, and directories are already monetizing traffic (MCP Market ~1.6M visits/mo with $29 expedited listings).",
-      "monetization": "Paid listing/boost fees ($29-$49 one-time submissions, Glama $49/mo boost) plus enterprise CI scanning subscriptions; directory ad/featured slots.",
+      "name": "All-in hotel price comparator (fees, holds, cancel date)",
+      "field": "Travel / consumer savings",
+      "summary": "Search a stay and see ONE true total — mandatory fees, taxes, card-hold amount and release time, plus free-cancellation deadline — from a single paste or search, free web tool.",
+      "why_now": "The r/PromptEngineering 'one true total for hotels' thread drew 478 upvotes via the Dec 7 demand digest; NYC's junk-fee ban (effective Feb 21, 2026, hold-disclosure clause extended to Jan 22, 2027) and the FTC total-price rule keep drip pricing in the news — hotels and OTAs are being forced to disclose exactly what this tool computes.",
+      "monetization": "Affiliate/CPC on bookings (standard for hotel meta-search); no revenue figure found for a rebuild — null",
       "evidence": [
-        "https://nextbig.io/weekly/2026-12-07",
-        "https://github.com/punkpeye/awesome-mcp-servers",
-        "https://agentlaun.ch/directories/mcp-registries/",
-        "https://pickaplugin.com/guides/where-to-submit-mcp-server",
-        "https://www.politesi.polimi.it/bitstream/10589/260118/8/How__In_secure_Are_MCP_Servers__A_Large_Scale_Security_Analysis_of_the_MCP_Ecosystem.pdf",
-        "https://arxiv.org/html/2604.01905v2",
-        "https://www.synscribe.com/agentic-discovery/ai-agent-registries-and-directories"
+        "https://engaggit.com/blog/app-ideas-2026-12-07",
+        "https://www.nyc.gov/site/dca/news/007-26/mamdani-administration-bans-hotel-hidden-fees-unexpected-credit-card-holds",
+        "https://www.travelweekly.com/Travel-News/Hotel-News/New-York-City-cracks-down-hotel-junk-fees"
       ],
       "how_searched": [
-        "search-trend tools (Next Big weekly)",
-        "code-hosting popularity (GitHub stars)",
-        "directory traffic comparisons",
-        "academic security papers (arXiv/polisensi)"
+        "Reddit demand digests",
+        "Municipal regulator press releases",
+        "Trade news"
       ],
-      "score": 68.0,
-      "found_at": "2026-12-07T22:07:04.449197+00:00"
+      "score": 69.0,
+      "found_at": "2026-12-29T02:05:25.343966+00:00"
     },
     {
       "name": "TikTok Shop Product and Creator Research Desk",
@@ -5166,23 +5169,23 @@
       "found_at": "2026-12-24T03:28:05.597596+00:00"
     },
     {
-      "name": "Programmatic SEO landing-page generator from a dataset",
-      "field": "SEO / marketing tools",
-      "summary": "Upload a structured dataset (locations, use-cases, comparisons), generate thousands of unique optimized landing pages with templates, internal linking and indexation controls.",
-      "why_now": "Distribb posted the fastest 30-day growth in the verified AI-SEO pool above $25K (+60.5% to ~$27K/30d, 201 subs), independently confirmed at +59% on Realo; 'ai seo' searches +61% YoY (Next Big Pulse) while 71% of verified indie AI-SEO revenue now comes from AI-search visibility work.",
-      "monetization": "SaaS subscriptions: Distribb ~$118 ARPU across 201 active subs at ~$27K/30d; agency tiers.",
+      "name": "Subscription cancel-route finder + refund dispute drafter",
+      "field": "Consumer fintech",
+      "summary": "A free directory of direct cancellation URLs per service plus generated refund/chargeback dispute letters, with last-verified dates — no bank login, no account.",
+      "why_now": "'Show HN: Open list of 51 direct cancellation links and refund dispute scripts' got 157 points on Dec 20; QuitSub sells $19 scans on the same pain; the 2026 Subscription Friction Index (Sept) shows 95.6% of 203 services auto-renew by default and 33% need 5+ steps to cancel, while the FTC click-to-cancel rule remains vacated.",
+      "monetization": "One-time paid report/scan model proven by QuitSub ($19 per scan); affiliate saves — no revenue figure for the HN project, null",
       "evidence": [
-        "https://oddig.com/signals/ai-seo-aeo-tools",
-        "https://tryrealo.com/fastest-growing-startups",
-        "https://nextbig.io/pulse/rankings"
+        "https://bestofshowhn.com/2026/12",
+        "https://www.quitsub.com/",
+        "https://unsubscribetool.com/guides/subscription-friction-index-2026/"
       ],
       "how_searched": [
-        "category revenue pools (ODDIG/TrustMRR)",
-        "startup growth radars (Realo)",
-        "search-trend tools (Next Big Pulse)"
+        "Hacker News launch rankings",
+        "Consumer-tool product pages",
+        "Industry friction research"
       ],
-      "score": 66.0,
-      "found_at": "2026-12-07T22:07:05.666662+00:00"
+      "score": 67.0,
+      "found_at": "2026-12-29T02:05:36.095917+00:00"
     },
     {
       "name": "AI agent regression-testing & assurance suite",
@@ -5472,28 +5475,6 @@
       "found_at": "2026-12-28T00:06:42.504177+00:00"
     },
     {
-      "name": "Ticket resale sell-or-hold price tracker",
-      "field": "Live events / secondary ticketing",
-      "summary": "Import tickets you hold, see live market value vs your cost, get SELL/HOLD calls with reasons, break-even alerts and resale P&L across marketplaces.",
-      "why_now": "TixSight launched on Product Hunt Dec 6, 2026 and a whole tool cohort is active (Eventory, Ticker with 631,507 completed-sale records, SeatData, NeedATicket hourly indexes); FTC all-in pricing rules and volatile post-2025 resale curves make timing tools necessary - median resale prices swing 2-3x by window.",
-      "monetization": "Paid subscriptions with real price points: TixSight Core $99/Pro $199/Broker $349 per month; Eventory Monitors EUR 138-960/mo and seats EUR 27-68/mo.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://tixsight.com/terms",
-        "https://eventory.ai/for/ticket-brokers",
-        "https://findticker.com/ticket-broker-pricing-tool",
-        "https://needaticket.net/data"
-      ],
-      "how_searched": [
-        "launch site (Product Hunt)",
-        "vendor pricing/terms pages",
-        "market-data products (Ticker, NeedATicket)",
-        "industry news/pricing-rule explainers"
-      ],
-      "score": 65.0,
-      "found_at": "2026-12-07T22:07:07.498438+00:00"
-    },
-    {
       "name": "AI adaptive survey & interview builder",
       "field": "Market research / SaaS",
       "summary": "An AI-native survey builder that drafts the whole questionnaire from an objective, asks adaptive follow-up questions when open answers are vague (text or voice) and auto-codes answers into themes with sentiment.",
@@ -5707,6 +5688,24 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-25T10:52:05.700701+00:00"
+    },
+    {
+      "name": "Style-locked game asset generator (sprites & low-poly)",
+      "field": "Game development tools",
+      "summary": "Upload reference art or a style description, generate dimension-consistent sprites/3D models locked to that style with idle/attack frames and GLB/OBJ export, free with paid export packs.",
+      "why_now": "Two Dec 6–8 r/aigamedev threads (100 and 22 upvotes) show builders begging for a subscription that keeps sprites style-consistent because paid per-credit tools don't; the digital-asset market is proven — Gumroad's Roblox Starter Rigs has 314K sales and brush sets clear $1M+.",
+      "monetization": "Asset packs and export credits; Gumroad comparables: $40 pack × 31,682 sales ≈ $1.3M (Armorsmith), Roblox rigs $314K — no single-tool figure for this idea, null",
+      "evidence": [
+        "https://engaggit.com/blog/app-ideas-2026-12-09",
+        "https://profitable.app/gumroad",
+        "https://insightraider.com/en/answers/what-digital-products-sell-best-on-gumroad"
+      ],
+      "how_searched": [
+        "Reddit demand digests",
+        "Digital marketplace best-seller trackers"
+      ],
+      "score": 65.0,
+      "found_at": "2026-12-29T02:05:38.308762+00:00"
     },
     {
       "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
@@ -6093,47 +6092,23 @@
       "found_at": "2026-12-26T21:06:54.440461+00:00"
     },
     {
-      "name": "Product-link → signed influencer campaign runner",
-      "field": "Creator marketing / influencer SaaS",
-      "summary": "Paste a product URL, AI drafts the brief, discovers matching creators, generates personalized outreach, contracts and payment tracking in one workflow.",
-      "why_now": "hiCreator took Product Hunt's December 2026 #1 (Dec 3, 485 pts, 532 comments) - the biggest launch of the month - promising 'one brief, AI sources and signs creators'; Fiverr's 2026 index shows AI UGC ad searches +265% and video & animation AI demand +278%, with creator-led growth the default playbook for DTC brands.",
-      "monetization": "Credit-based pay-per-action pricing (hiCreator charges per match run/email lookup, free tier start); category platforms price at agency scale - revenue for hiCreator itself is null (not publicly verified).",
+      "name": "Invite-only close-friends circle (frenzy model, web)",
+      "field": "Social",
+      "summary": "A minimal web app for one small circle: photo/voice notes, shared quizzes and a daily 'pack' ritual, joined only by invite link — no feed, no ads, no public followers.",
+      "why_now": "frenzy held #1 on the US top-free iPhone chart for 12 straight days (Dec 9–20) with ~4.4M downloads in 30 days and is still #1 on Dec 28; Meta's Muse sat below it — the anti-feed, friends-only format is the biggest consumer social breakout of the month.",
+      "monetization": "Not yet observed — frenzy is free with no IAP detected (null); category monetizes via cosmetics/boosts",
       "evidence": [
-        "https://huntmonitor.co/month/2026-12/",
-        "https://www.producthunt.com/leaderboard/monthly/2026/12",
-        "https://hicreator.ai",
-        "https://www.fiverr.com/news/business-trends-index-ai-2026",
-        "https://ventureaix.com/p/gigs-of-the-week-3-ai-services-small-businesses-pay-for-right-now"
+        "https://pblcty.com/frenzy-app-iphone-no-1-us/",
+        "https://www.apptrendkit.com/app-store-report/2026-12-13",
+        "https://appsium.io/charts/us"
       ],
       "how_searched": [
-        "launch site (Product Hunt monthly/daily)",
-        "product site (full fetch)",
-        "marketplace demand indices (Fiverr)",
-        "gig-economy roundups"
+        "App-store chart archives",
+        "Weekly ranking reports",
+        "Third-party download estimates"
       ],
-      "score": 62.0,
-      "found_at": "2026-12-07T22:07:08.615139+00:00"
-    },
-    {
-      "name": "Browser 3D Device Mockup & Launch Visual Studio",
-      "field": "design / go-to-market visuals",
-      "summary": "Turn a screenshot or screen recording into premium 3D device mockups and short animated launch videos in the browser — no Blender/Figma 3D skills needed.",
-      "why_now": "Ultramock's V3 hit #2 Product of the Day on Dec 6, 2026 (317 upvotes) as shipping AI/SaaS products weekly became normal; its Stripe-verified revenue sits at $2,710/30d with 286 active subs on a $10–20/mo plan, showing indie devs will pay for launch visuals.",
-      "monetization": "Freemium: free watermarked 720p exports (5 images + 1 video/week); Pro $20/mo or $120/yr for 4K, no watermark, transparent video, MCP control.",
-      "evidence": [
-        "https://www.producthunt.com/products/ultramock",
-        "https://vibecrowd.ai/projects/ultramock",
-        "https://www.ultramock.io/",
-        "https://hunted.space/product/ultramock"
-      ],
-      "how_searched": [
-        "Product Hunt launch leaderboards",
-        "payment-verified revenue trackers (VibeCrowd/DealMRR)",
-        "vendor pricing pages",
-        "launch review roundups"
-      ],
-      "score": 62.0,
-      "found_at": "2026-12-18T22:57:08.298368+00:00"
+      "score": 63.0,
+      "found_at": "2026-12-29T02:05:39.391566+00:00"
     }
   ]
 }
