@@ -101,6 +101,26 @@
       "found_at": "2026-12-29T18:09:14.356509+00:00"
     },
     {
+      "name": "Prompt-Steered Audio Polish and Free Stem Splitter",
+      "field": "AI audio tools / creator utilities",
+      "summary": "An original free web tool for no-signup audio previews, stem/vocal separation, and prompt-guided polish with a paid clean export. Rebuild the workflow around a different audio job and interface rather than copying any existing product.",
+      "why_now": "TrustMRR verified SoundBoost.ai at $43,006 MRR, 3,279 active subscriptions, $83,487 in the last 30 days, and $502,207 all-time on Dec 30, 2026; Shipped & Paid logged $39,390 MRR, 18.75% MRR growth in 30 days, and 43.49% revenue growth on Dec 14; The AI Receipts reported $43.0k MRR on Dec 30.",
+      "monetization": "Free no-account preview and stem tool as the front door; paid unlimited clean exports at $16/month or $48/year, Plus at $24/month or $72/year, and separate music-video credits at $29-$59/month in the comparable product.",
+      "evidence": [
+        "https://trustmrr.com/startup/soundboost-ai-formerly-diktatorial",
+        "https://shippedandpaid.dev/products/soundboost",
+        "https://theaireceipts.com/case-studies/soundboost/"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "indie teardown newsletter",
+        "case-study/news coverage",
+        "search engines"
+      ],
+      "score": 91.0,
+      "found_at": "2026-12-30T15:19:33.138089+00:00"
+    },
+    {
       "name": "Daily rare-answer trivia game (Krillion model)",
       "field": "Consumer games / social web",
       "summary": "A free browser game with a handful of daily prompts where you score points for correct but uncommon answers, then compare results with friends. It turns a 3-minute habit into a shareable social ritual.",
@@ -427,6 +447,27 @@
       "how_searched": "Web search plus app-store analytics and AppFuel breakout scans; compared Searvia, AppInsider, App Store, AppMarketSpy, and AppFuel charts; cross-checked growth, ratings, ranking, and competitor monetization; chose a no-account-access design to avoid regulatory scope.",
       "score": 88.0,
       "found_at": "2026-12-26T03:20:20.741274+00:00"
+    },
+    {
+      "name": "Browser Career-Skill Drill Vault",
+      "field": "Education / interactive drills",
+      "summary": "An original no-fluff free browser drill library for one high-stakes workplace or certification skill, with instant answer checking and paid completion certificates or subscriptions. Rebuild the drill content, UI, and skill niche from scratch.",
+      "why_now": "Excel Exercises was reported at a little over $30,000 in 4 weeks and $30,000-$35,000/month with about 2,500 paying subscribers and 50,000 visitors; Codédex was verified at $77,293 MRR, 6,170 active subscriptions, $1,645,295 all-time, and about 1,000,000 users on Dec 30, 2026.",
+      "monetization": "Free starter drills plus paid annual, monthly, or lifetime access; comparable products charge $59.99/year or $19.99/month with a $199 lifetime tier, and Codédex uses $9.99/month Club plus a $399 lifetime option.",
+      "evidence": [
+        "https://hackthisbusiness.beehiiv.com/p/the-boring-excel-site-30k-in-four-weeks",
+        "https://www.wlad.me/blog/companies/excel-exercises",
+        "https://www.starterstory.com/stories/i-make-30k-month-from-the-most-boring-website-on-the-internet",
+        "https://trustmrr.com/startup/codedex"
+      ],
+      "how_searched": [
+        "indie newsletter",
+        "founder interview case study",
+        "revenue/open-startup directory",
+        "search engines"
+      ],
+      "score": 88.0,
+      "found_at": "2026-12-30T15:19:34.477569+00:00"
     },
     {
       "name": "PlugKit-style hosted MCP/REST bridge for AI-agent social publishing",
@@ -1441,27 +1482,6 @@
       "found_at": "2026-12-28T17:55:25.477983+00:00"
     },
     {
-      "name": "GitHub Wrapped / developer year-in-review generator",
-      "field": "Developer social / seasonal viral web tools",
-      "summary": "Turn a GitHub username into a Spotify-Wrapped-style story of commits, streaks, languages and a shareable card; free, no login, built as an original web experience.",
-      "why_now": "December peak: Product Hunt's '2026 Year in Code' hit 300 points on Dec 6, 2026; git-wrapped.com reported 74K wraps and 42K card downloads in the first three days (Dec 2-4) with day-2 7x day-1 growth, and multiple fresh competitors (gitshine, gitwrapped.site, devwrapped.dev) launched the same week.",
-      "monetization": "Sponsor slots inside the story/cards (3 of 4 sold on day one per the maker's DEV post), optional premium themes/README embeds, affiliate placements; traffic is massive but window is ~2-4 weeks per year.",
-      "evidence": [
-        "https://dev.to/gabrielpineda/like-spotify-wrapped-but-for-github-450m",
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://git-wrapped.com/",
-        "https://hunted.space/top-products/monthly/2026/December"
-      ],
-      "how_searched": [
-        "Product Hunt daily/monthly leaderboard",
-        "launch aggregator (huntmonitor)",
-        "maker write-up on DEV Community",
-        "direct site visit"
-      ],
-      "score": 80.0,
-      "found_at": "2026-12-09T05:57:46.357918+00:00"
-    },
-    {
       "name": "Cross-platform AI video dubbing & translation studio",
       "field": "Video / creator tools",
       "summary": "A web tool that translates and voice-dubs a video, lets you edit the script and clone the voice, then exports platform-ready versions for Shorts, Reels and TikTok — the fine control and off-platform export that YouTube's built-in dubbing does not allow.",
@@ -2119,26 +2139,6 @@
       "found_at": "2026-12-28T17:55:27.300070+00:00"
     },
     {
-      "name": "Product-link to signed influencer-campaign builder",
-      "field": "Creator economy / influencer marketing",
-      "summary": "Paste a product URL and get a scoped influencer brief, matched creator shortlist and a signable campaign one-pager in minutes instead of agency weeks.",
-      "why_now": "hiCreator was Product Hunt's #1 launch of December 2026 (485-533 upvotes, 382 comments on Dec 3); the influencer-marketing platform market is estimated at $45.2B in 2026 (Grand View) and 89% of brands/agencies plan to raise creator spend in the next 12 months (Kolsquare 2026-27 study), with average annual creator investment at $4.8M, +33% YoY (CreatorIQ).",
-      "monetization": "SaaS subscription per campaign seat, pay-per-campaign generation, marketplace take-rate on sealed deals; the platform market alone is double-digit CAGR through 2033.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/monthly/2026/12",
-        "https://huntmonitor.co/month/2026-12/",
-        "https://www.grandviewresearch.com/industry-analysis/influencer-marketing-platform-market",
-        "https://www.creatoriq.com/hubfs/2026-27%20State%20of%20Creator%20Marketing/CreatorIQ-State-of-Creator-Marketing-2026-2027_Report.pdf"
-      ],
-      "how_searched": [
-        "Product Hunt monthly leaderboard",
-        "launch tracker (huntmonitor)",
-        "market-research reports (Grand View, CreatorIQ, Kolsquare)"
-      ],
-      "score": 78.0,
-      "found_at": "2026-12-09T05:57:47.121359+00:00"
-    },
-    {
       "name": "Unified social-media posting API for AI agents (PostPeer)",
       "field": "Developer tools / social-media automation API",
       "summary": "An API and dashboard that lets apps or AI agents publish, schedule, analyze, reply to comments, and handle messages across multiple social platforms through one integration (includes MCP/agent-skill positioning).",
@@ -2674,25 +2674,6 @@
       ],
       "score": 77.0,
       "found_at": "2026-12-29T02:05:18.797428+00:00"
-    },
-    {
-      "name": "Chat-native no-install bill splitting (AI receipt parser in group chat)",
-      "field": "Personal finance / social utility",
-      "summary": "Split group expenses by typing 'I paid $300 for Airbnb' or dropping a receipt photo in WhatsApp/Telegram/iMessage or a shared link - no app install or account for friends, with payback links.",
-      "why_now": "finerd split launched Dec 4, 2026 as Product Hunt #4 (375 points, 55 comments); simultaneously Reddit is flooded with Splitwise rage - r/enshittification 'Splitwise has been enshittified' (Oct 15, 2026, 9 comments), r/androidapps threads on new daily free caps (Jan 2026) and 'fed up with splitting group bills' workflows (r/SideProject, Jun 2026).",
-      "monetization": "Free core with premium groups/analytics, payment-partner referral on settle-up, pro plan for trips/roommates; Splitwise's paywall backlash shows willingness to switch to free-with-optional-paid.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/daily/2026/12/4",
-        "https://www.reddit.com/r/enshittification/comments/1x6jgw4/splitwise_has_been_enshittified_can_anyone/",
-        "https://www.reddit.com/r/androidapps/comments/1qb249l/discussion_are_bill_splitting_apps_with_daily/",
-        "https://www.reddit.com/r/SideProject/comments/1tvia1x/is_anyone_else_completely_fed_up_with_how/"
-      ],
-      "how_searched": [
-        "Product Hunt daily leaderboard",
-        "Reddit pain-point threads across 4 subreddits"
-      ],
-      "score": 76.0,
-      "found_at": "2026-12-09T05:57:47.446842+00:00"
     },
     {
       "name": "Zero-install live face-swap & camera-effects studio in the browser",
@@ -3573,46 +3554,6 @@
       "found_at": "2026-12-29T02:05:20.743344+00:00"
     },
     {
-      "name": "Verified bank direct-deposit bonus tracker with expiry alerts",
-      "field": "Consumer fintech / rewards",
-      "summary": "Live comparison of US checking/savings signup bonuses (requirements, fees, clawback rules, end dates) with eligibility filter, deadline alerts and a payout checklist.",
-      "why_now": "Offers are unusually rich right now - Chase up to $900 (ends Jan 27, 2027), Wells Fargo $500, BMO $600 (ends Dec 15) - and NerdWallet, Bankrate, Doctor of Credit and BonusBoard all refreshed lists in the last 10 days; a Show HN 'Free Bank Money - how I earned $8300 opening US bank accounts' plus a bonus-comparison launch ranked in HN's top five on Dec 7, 2026.",
-      "monetization": "Bank affiliate/CPA on funded accounts (standard in this niche), email list sponsorships, premium alert tiers; niche incumbents monetize exactly this way.",
-      "evidence": [
-        "https://bestofshowhn.com/2026/12",
-        "https://www.nerdwallet.com/banking/best-bank-bonuses-and-promotions",
-        "https://www.doctorofcredit.com/best-bank-account-bonuses/",
-        "https://getbonusboard.com/bank-checking-bonuses/"
-      ],
-      "how_searched": [
-        "Show HN ranking aggregators (bestofshowhn, dailylaunch)",
-        "bank-affiliate editorial sites updated daily/weekly"
-      ],
-      "score": 73.0,
-      "found_at": "2026-12-09T05:57:48.247148+00:00"
-    },
-    {
-      "name": "AI photo-to-resale listing generator (eBay/Depop/Vinted)",
-      "field": "Recommerce / reseller tools",
-      "summary": "Snap a thrift find, get comps from sold listings, priced shipping, title/condition draft and one-tap listing export for eBay, Depop or Vinted.",
-      "why_now": "ListAgent (photos to eBay listings) shows $1,966 Stripe-verified MRR / 79 subs on TrustMRR as of Dec 6, 2026; eBay's 2026 Recommerce Report (Oct 7) shows 47% of consumers buy secondhand monthly (up from 35% in 2025) and 70% call it important to household budgets; Vinted sits at #5 and Depop #25 on the US free-app chart Dec 8, and ABC News (Dec 4) reports Americans selling belongings to fund Christmas.",
-      "monetization": "Freemium listing credits, subscription for high-volume sellers, shipping-label and sourcing affiliates; Underpriced's data shows resellers already pay for scanners (median $6 tag -> $20 sale, 89% profitable after fees).",
-      "evidence": [
-        "https://webhunter.io/en/blog/daily-launches-2026-12-06",
-        "https://www.ebayinc.com/stories/news/ebay-recommerce-report-secondhand-shopping-rises-worldwide-as-consumers-seek-value-and-stretch-budgets/",
-        "https://abcnews.com/GMA/Family/americans-selling-items-pay-christmas-presents/story?id=138664766",
-        "https://appmarketspy.com/top/free"
-      ],
-      "how_searched": [
-        "verified-revenue launch tracker (TrustMRR via Webhunter)",
-        "official marketplace research report",
-        "US App Store top-free chart",
-        "holiday news cycle"
-      ],
-      "score": 73.0,
-      "found_at": "2026-12-09T05:57:52.755433+00:00"
-    },
-    {
       "name": "SMB Finance Agent (cash, covenant & variance alerts)",
       "field": "fintech / accounting automation",
       "summary": "Free web agent that connects to bank feeds and a simple ledger, then proactively flags low cash, past-due invoices and budget variances with a drafted next action you approve.",
@@ -4161,27 +4102,6 @@
       "found_at": "2026-12-24T03:28:00.100331+00:00"
     },
     {
-      "name": "In-store clearance & penny-deal finder (free web layer)",
-      "field": "Retail deal-hunting / reselling",
-      "summary": "ZIP-based map of in-store clearance markdowns, penny-item leads and price-glitch alerts across Home Depot/Lowe's/dollar stores, with barcode check and eBay comp hints.",
-      "why_now": "PennyLoot hit $4,569 last-30-days revenue and 172 active subscriptions (Stripe-verified, founded Oct 20, 2026) in under two months; paid rivals charge $14.99-$47/mo (Penny, Spotted, Scavenger, Deal Soldier), and r/HomeDepot threads (Jun-Nov 2026) show shoppers and associates both complaining the official clearance tools are broken while third-party penny hunters win.",
-      "monetization": "Subscription tiers ($15-$45/mo proven by competitors), Whop billing, affiliate links on deals; verified MRR exists at tiny scale already.",
-      "evidence": [
-        "https://webhunter.io/en/blog/daily-launches-2026-12-06",
-        "https://www.spottedflips.com/blog/best-home-depot-clearance-apps",
-        "https://pennydeals.app/",
-        "https://www.reddit.com/r/HomeDepot/comments/1ue2arc/clearance_app_for_first_phones/"
-      ],
-      "how_searched": [
-        "Stripe-verified launch tracker",
-        "competitive review roundups",
-        "Reddit community threads",
-        "competitor pricing pages"
-      ],
-      "score": 71.0,
-      "found_at": "2026-12-09T05:57:54.404814+00:00"
-    },
-    {
       "name": "EU PPWR packaging compliance checker & DoC generator",
       "field": "Regulatory compliance / e-commerce",
       "summary": "A free tool for small sellers shipping physical goods into the EU that runs the PPWR role decision-tree, generates a declaration of conformity and builds an EPR registration and packaging-labelling checklist.",
@@ -4421,25 +4341,6 @@
       ],
       "score": 71.0,
       "found_at": "2026-12-27T14:44:20.329389+00:00"
-    },
-    {
-      "name": "LinkedIn AI outreach & follow-up prospecting agent",
-      "field": "B2B sales / lead generation",
-      "summary": "Connect LinkedIn, describe an ICP, and an agent finds prospects, drafts profile-personalized messages, handles replies and books meetings with human approval mode.",
-      "why_now": "MimikFlow reached $11,913 MRR from 84 Stripe-verified subscriptions (TrustMRR/Indie Hackers, Dec 5, 2026) growing from ~$1.9K in April to $16.7K monthly volume in November; LinkedIn outreach remains a distinct channel from the known X/DM tools, and Upwork still shows lead generation on 6.5% of jobs.",
-      "monetization": "Tiered subscriptions (MimikFlow prices EUR49/97/167), per-seat agency plans; verified MRR curve shows real SMB willingness to pay.",
-      "evidence": [
-        "https://aipaidme.com/stories/mimikflow-ai-linkedin-prospecting-mo-alani-11k-mrr/",
-        "https://shippedandpaid.com/vibe-coding-success-stories/",
-        "https://www.upsight.fyi/blog/upwork-skills-in-demand-2026"
-      ],
-      "how_searched": [
-        "Stripe-verified revenue story (AI Paid Me / TrustMRR)",
-        "vibe-coded success-story database",
-        "Upwork skill-demand dataset"
-      ],
-      "score": 70.0,
-      "found_at": "2026-12-09T05:57:55.308463+00:00"
     },
     {
       "name": "Free Ad-Supported Personal AI Assistant",
@@ -5130,24 +5031,6 @@
       "found_at": "2026-12-28T06:39:53.186585+00:00"
     },
     {
-      "name": "Talking-head video cleanup (best-take keeper, pause/flub remover)",
-      "field": "Video creation / creator tools",
-      "summary": "Upload a raw talking-head take; AI keeps the best take, cuts silences, stumbles and flubs, and exports a clean cut with captions - aimed at educators, founders and podcasters.",
-      "why_now": "ByeCut (founded Oct 2026) already shows $1,192 Stripe-verified MRR from 39 subs two months in (TrustMRR, Dec 6); video editing is the #1 most-posted Upwork skill (9.9% of 69K jobs) and AI video generation/editing demand grew +329% YoY (Upwork In-Demand Skills 2026), with AI video ads searches +265% on Fiverr.",
-      "monetization": "In-app subscription (ByeCut model), credit packs for exports, API for course/YouTube teams; low price point plus huge freelance demand for the same outcome.",
-      "evidence": [
-        "https://webhunter.io/en/blog/daily-launches-2026-12-06",
-        "https://www.upsight.fyi/blog/upwork-skills-in-demand-2026",
-        "https://www.upwork.com/research/in-demand-skills-2026"
-      ],
-      "how_searched": [
-        "Stripe-verified micro-SaaS tracker",
-        "freelance marketplace skill datasets (Upwork research, Upsight)"
-      ],
-      "score": 67.0,
-      "found_at": "2026-12-09T05:57:56.621705+00:00"
-    },
-    {
       "name": "Real-time retail restock / in-stock alert tool",
       "field": "Consumer shopping / alerts",
       "summary": "A tool that watches store pickup inventory for a specific product variant (e.g., an exact iPhone model, color and storage near you) and alerts the moment it appears, free for checks and paid for multiple alerts.",
@@ -5285,24 +5168,6 @@
       ],
       "score": 67.0,
       "found_at": "2026-12-29T02:05:36.095917+00:00"
-    },
-    {
-      "name": "AI agent regression-testing & assurance suite",
-      "field": "AI quality / agent infrastructure",
-      "summary": "Record or script multi-step agent workflows, replay them across models/tools, and get pass/fail assertions plus regression diffs before agents touch production systems.",
-      "why_now": "Product Hunt's #2 launch of December is Rook 'Test your AI agents across workflows, tools and actions' (407-429 points, Dec 3), with Evals by Agnost AI and PandaProbe also in the month's top 10; Exploding Topics shows AI Observability search growth +9,300% and AI Guardrails +8,400% over five years.",
-      "monetization": "Free tier for local runs, paid cloud replay/CI seats and team dashboards; adjacent LLM-observability products already convert developer budgets.",
-      "evidence": [
-        "https://huntmonitor.co/month/2026-12/",
-        "https://www.producthunt.com/leaderboard/daily/2026/12/6",
-        "https://explodingtopics.com/blog/trending-topics"
-      ],
-      "how_searched": [
-        "Product Hunt monthly/daily leaderboards",
-        "Exploding Topics growth rankings"
-      ],
-      "score": 66.0,
-      "found_at": "2026-12-09T05:57:57.144776+00:00"
     },
     {
       "name": "Team email-signature generator and admin (SyncSignature model)",
@@ -5807,26 +5672,6 @@
       "found_at": "2026-12-29T02:05:38.308762+00:00"
     },
     {
-      "name": "Browser file-conversion suite (PDF/DOCX/Excel, no upload)",
-      "field": "Utilities / document tools",
-      "summary": "85+ in-browser converters (PDF to Excel/DOCX, Markdown to PDF, image cleanup) that process files locally with no account and no server upload.",
-      "why_now": "Show HN pushed Weavon (Pandoc-class converter, 351 points, Dec 4) and FileForge '85 file tools that run in the browser' into HN's December top rankings; on Fiverr 'pdf' is the single largest search with 551,363 listings and PDF-to-Excel conversion demand grew +153% in Fiverr's 2026 index - i.e., people still pay humans for these conversions.",
-      "monetization": "Free with fair-use limits, Pro for batch/large files, API for teams; classic high-intent SEO utility monetized via subscription or ads.",
-      "evidence": [
-        "https://news.ycombinator.com/item?id=50762625",
-        "https://trendoday.com/hacker-news/show/2026/12/05",
-        "https://pushbuild.com/research/freelance-demand/",
-        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026"
-      ],
-      "how_searched": [
-        "Show HN daily rankings",
-        "Fiverr public listing counts",
-        "Fiverr Business Trends Index coverage"
-      ],
-      "score": 64.0,
-      "found_at": "2026-12-09T05:58:00.131091+00:00"
-    },
-    {
       "name": "Clearance & Penny-Deal Store Finder",
       "field": "retail arbitrage / deal hunting",
       "summary": "Free web tool that maps a ZIP code to nearby store clearance, markdown and penny deals with expiry alerts, built for in-store bargain hunters.",
@@ -6110,6 +5955,154 @@
       ],
       "score": 63.0,
       "found_at": "2026-12-24T23:02:37.422717+00:00"
+    },
+    {
+      "name": "No-Backend Form Endpoint and Spam-Safe Inbox",
+      "field": "Developer tools / web forms",
+      "summary": "An original free HTML form endpoint and lightweight inbox for static sites, with spam filtering and paid submission volume. Rebuild the API, dashboard, and copy around a distinct developer workflow.",
+      "why_now": "LaunchVault tracked Web3Forms rising from $10,232 MRR in March 2026 to $44,757 MRR on Nov 17, 2026 with $47,879 October revenue and $377,409 all-time; MRRTrack independently showed $44,757 verified MRR, +5.6%, and 345,094 estimated November visits.",
+      "monetization": "Free tier of 250 submissions/month with paid volume upgrades; the comparable product has 3,249 active subscriptions at $44,757 MRR.",
+      "evidence": [
+        "https://www.launchvault.ca/blog/web3forms/",
+        "https://mrrtrack.com/saas/web3forms.com"
+      ],
+      "how_searched": [
+        "indie growth blog",
+        "traffic/revenue directory",
+        "revenue/open-startup directory",
+        "search engines"
+      ],
+      "score": 57.3,
+      "found_at": "2026-12-30T15:19:35.002300+00:00"
+    },
+    {
+      "name": "Trial-Abuse Card-Auth Gate",
+      "field": "B2B SaaS / Stripe conversion",
+      "summary": "An original free SaaS trial-fraud checker and paid card-authorization gate that blocks disposable signups before they consume onboarding or compute. Rebuild it as a distinct Stripe-adjacent widget and audit dashboard.",
+      "why_now": "DealMRR showed 1Capture at $240.4K MRR, $347,212 revenue in the last 30 days, $3,126,963 all-time, 626 active subscriptions, 33.9% 30-day growth, and 13.0% MRR growth in 30 days; the official 1Capture site showed a live demo with 11,240 visitors, 729 free trials, and weekly trial-to-paid conversion rising from 20% to 50%.",
+      "monetization": "Comparable product starts at $19/month under $10K MRR; DealMRR listed a 40.0% profit margin, 5,784 customers, and B2B Stripe billing.",
+      "evidence": [
+        "https://dealmrr.com/startups/voicedrop",
+        "https://www.1capture.io/"
+      ],
+      "how_searched": [
+        "official product page",
+        "SaaS deal directory",
+        "revenue/open-startup directory",
+        "search engines"
+      ],
+      "score": 56.0,
+      "found_at": "2026-12-30T15:19:35.528806+00:00"
+    },
+    {
+      "name": "Reverse Image Search Web Workbench",
+      "field": "Image utilities / search",
+      "summary": "An original free web workbench for three daily reverse-image checks, saved visual matches, and paid unlimited searches or batch history. Rebuild with permitted APIs or user-approved sources rather than scraping forbidden engines.",
+      "why_now": "TrustMRR verified LensAI at $41,886 MRR, 1,443 active subscriptions, and $295,338 all-time on Dec 30, 2026 via App Store API key; Realo Radar tracked $41.9k MRR on Dec 30, up 24% from $33.7k on Dec 1, ranking #1 of 42 mobile apps.",
+      "monetization": "Free 3 searches/day, then $4.99/week, $12.99/month, $39.99/year, or $59.99 lifetime in the comparable app; it is listed for sale at $858K.",
+      "evidence": [
+        "https://trustmrr.com/startup/lensai-reverse-image-search",
+        "https://tryrealo.com/s/lensai-reverse-image-search"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "revenue-growth tracker",
+        "app-store-derived metrics",
+        "search engines"
+      ],
+      "score": 54.7,
+      "found_at": "2026-12-30T15:19:36.431107+00:00"
+    },
+    {
+      "name": "Company-Specific Interview Prep Generator",
+      "field": "Career prep / AI research",
+      "summary": "An original free web tool that turns a public job posting or company site into role-specific questions, talking points, and study notes. Rebuild the research prompts, templates, and study flows from scratch.",
+      "why_now": "TrustMRR verified Dataford at $32,777 MRR, 1,815 active subscriptions, $35,647 in the last 30 days, $302,942 all-time, and about 50,000 users on Dec 30, 2026; Shipped & Paid independently listed $301,071 all-time.",
+      "monetization": "Comparable pricing is $29/month or $89/year; TrustMRR shows verified Stripe revenue of $32,777 MRR.",
+      "evidence": [
+        "https://trustmrr.com/startup/dataford-inc",
+        "https://shippedandpaid.dev/issues/2"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "indie teardown issue",
+        "search engines"
+      ],
+      "score": 53.3,
+      "found_at": "2026-12-30T15:19:36.829626+00:00"
+    },
+    {
+      "name": "Release and Rollback Watchdog for AI-Coded Sites",
+      "field": "Developer tools / deployment safety",
+      "summary": "An original free pre-deploy diff and safe-rollback checklist for small web apps, with paid watchdog alerts and one-click restore hooks. Rebuild it for browser-first or AI-generated sites instead of copying a Capacitor-specific product.",
+      "why_now": "TrustMRR verified Capgo at $34,818 MRR, 1,220 active subscriptions, $657,228 all-time, and about 7,800 users on Dec 30, 2026; Shipped & Paid independently listed $34,852 MRR.",
+      "monetization": "A 14-day free trial in the comparable product, with paid team release, channel, and rollback subscriptions producing $34,818 MRR.",
+      "evidence": [
+        "https://trustmrr.com/startup/capgo",
+        "https://shippedandpaid.dev/issues/2"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "indie teardown issue",
+        "search engines"
+      ],
+      "score": 52.7,
+      "found_at": "2026-12-30T15:19:37.187863+00:00"
+    },
+    {
+      "name": "Revenue-First Mini Analytics for Tiny Sites",
+      "field": "Analytics / indie web tools",
+      "summary": "An original free privacy-light analytics page tag that ties visits to Stripe or Paddle revenue by landing page. Rebuild the dashboard and attribution model for solo sites without copying the existing brand.",
+      "why_now": "TrustMRR verified DataFast at $24,587 MRR, 1,139 active subscriptions, $375,356 all-time, and about 28,922 users on Dec 30, 2026; Shipped & Paid independently listed $25,211 MRR.",
+      "monetization": "Starts at $9/month in the comparable product and produces $24,587 verified MRR from 1,139 subscriptions.",
+      "evidence": [
+        "https://trustmrr.com/startup/datafast",
+        "https://shippedandpaid.dev/issues/2"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "indie teardown issue",
+        "search engines"
+      ],
+      "score": 51.3,
+      "found_at": "2026-12-30T15:19:37.641743+00:00"
+    },
+    {
+      "name": "Real-Time Pickup Stock Alert Watchlist",
+      "field": "Retail utilities / consumer alerts",
+      "summary": "An original free checker and paid alert watchlist for hard-to-find products at nearby pickup locations. Rebuild around a permitted public inventory feed or manual user checks, not private scraping.",
+      "why_now": "TrustMRR showed Store Stock Checker at $29,335 MRR, 3,806 active subscriptions, $37,782 all-time, and about 17,000 users; MRR Wars reported +74.5% 30-day revenue growth, +100.99% 30-day MRR growth, 99% listed profit margin, and 2,734 visitors in 30 days.",
+      "monetization": "Free checking plus $5, $10, and $20/month alert tiers in the comparable product; listed for sale at $135K, though its Stripe API key expired and revenue last synced Nov 27, 2026.",
+      "evidence": [
+        "https://trustmrr.com/startup/store-stock-checker",
+        "https://mrrwars.com/startup/store-stock-checker"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "startup stats aggregator",
+        "search engines"
+      ],
+      "score": 49.3,
+      "found_at": "2026-12-30T15:19:38.537166+00:00"
+    },
+    {
+      "name": "Web Video Form Coach for One Sport",
+      "field": "AI fitness / video analysis",
+      "summary": "An original browser uploader that analyzes one athletic movement, timestamps likely form errors, and returns a scored checklist and drill suggestions. Rebuild for a specific web-friendly skill and avoid medical or injury claims.",
+      "why_now": "TrustMRR verified Brawler at $34,148 MRR, 7,046 active subscriptions, $287,313 all-time, and 4.8/5 from 4,483 ratings on Dec 30, 2026; Shipped & Paid independently listed $32,492 MRR.",
+      "monetization": "Mobile in-app subscriptions from $5.99/month and yearly from $29.99 in the comparable product; TrustMRR reports RevenueCat-verified revenue and a $200K for-sale listing.",
+      "evidence": [
+        "https://trustmrr.com/startup/brawler",
+        "https://shippedandpaid.dev/issues/2"
+      ],
+      "how_searched": [
+        "revenue/open-startup directory",
+        "indie teardown issue",
+        "app-store-derived metrics",
+        "search engines"
+      ],
+      "score": 47.3,
+      "found_at": "2026-12-30T15:19:38.955259+00:00"
     }
   ]
 }
