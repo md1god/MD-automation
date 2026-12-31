@@ -1,16 +1,16 @@
 {
-  "agents_per_minute": 3.96034375783818,
-  "already_completed_for_goal": 72,
+  "agents_per_minute": 3.937214551944984,
+  "already_completed_for_goal": 77,
   "budget_exhausted": 0,
   "cancelled": 0,
-  "completed_for_goal": 77,
+  "completed_for_goal": 82,
   "completed_this_run": 5,
-  "elapsed_ms": 75751,
+  "elapsed_ms": 76196,
   "errors": 0,
   "goal": "Independently analyze the active scientific research goal; return a claim, the evidence needed, risks, and a next action. Do not claim evidence without exact sources.",
-  "max_agent_duration_ms": 75747,
+  "max_agent_duration_ms": 76192,
   "max_retries": 0,
-  "mean_agent_duration_ms": 60701,
+  "mean_agent_duration_ms": 49929,
   "models": [
     "openrouter/nvidia/nemotron-3.5-lightning:free"
   ],
@@ -19,9 +19,9 @@
   "ok": 5,
   "parallelism": 5,
   "queue_bounded": true,
-  "remaining_for_goal": 22,
+  "remaining_for_goal": 17,
   "requested_agents": 5,
   "scheduled_agents": 5,
-  "timestamp_unix": 1798628205,
+  "timestamp_unix": 1798715763,
   "total_registered_agents": 99
 }
