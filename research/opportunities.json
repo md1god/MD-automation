@@ -63,6 +63,25 @@
       "found_at": "2026-12-28T17:55:10.915721+00:00"
     },
     {
+      "name": "ProofRoom",
+      "field": "B2B document security / deal rooms",
+      "summary": "Free tracked document-sharing links with page-by-page analytics, built as an original open-source-friendly alternative to DocSend-style data rooms; paid tiers add custom branding, watermarks, access controls, and multi-file rooms.",
+      "why_now": "Papermark hit $5M ARR in December 2026, up from $3M four months earlier; ARR Club reports +179% growth and notes it took 18 months to reach the first $1M but only months per additional million. Secure document analytics is one of the clearest paid B2B wedges right now.",
+      "monetization": "Freemium subscriptions: free tracked links; Pro from €24/user/mo billed annually (€29 monthly), Business from €59/user/mo annual, and Data Rooms from €99/user/mo annual, based on Papermark's public pricing. Upsell custom domains, watermark/NDA controls, and team seats.",
+      "evidence": [
+        "https://www.arr.club/signal/papermark-hit-5m-arr-four-months-after-3m",
+        "https://www.papermark.com/news/papermark-reaches-5m-arr",
+        "https://www.papermark.com/pricing?view=datarooms"
+      ],
+      "how_searched": [
+        "ARR Club milestone report",
+        "Papermark official revenue announcement and pricing page",
+        "Indie Hackers product and revenue coverage"
+      ],
+      "score": 92.0,
+      "found_at": "2026-12-31T19:01:37.318486+00:00"
+    },
+    {
       "name": "Chessigma-style free no-signup Stockfish game review + paid AI coach",
       "field": "Chess analysis / browser education",
       "summary": "Original free web rebuild: paste PGN or upload a game for unlimited client-side Stockfish 17.1 move-by-move review with no signup, then offer an optional paid AI coaching layer with change explanations and drills.",
@@ -219,6 +238,25 @@
       ],
       "score": 90.0,
       "found_at": "2026-12-29T18:09:15.927419+00:00"
+    },
+    {
+      "name": "Dupeless",
+      "field": "Consumer storage / duplicate photo cleanup",
+      "summary": "Free web app that scans folders selected in a desktop browser or cloud drive for duplicate and similar photos, screenshots, and large files, with review-before-delete and paid batch cleanup.",
+      "why_now": "CleanX is ranked #1 in Tools on AppBrain, with 9.7M lifetime downloads, 3.3M in the last 30 days, 4.4 stars from 300K+ Play reviews, and #1 Tools rankings in Germany, Austria, and Switzerland. RankingTower models about $2.7M/month in revenue, showing storage-cleanup pain converts at scale.",
+      "monetization": "Free scan and previews; paid batch cleanup, compression, or credit packs, plus optional ads. CleanX uses a paid subscription, and Play Store reviews cite a $7.99/week trial-to-paid, signaling willingness to pay and room for a more transparent, lower-friction price.",
+      "evidence": [
+        "https://rankingtower.com/app/com.xstudios.cleanx",
+        "https://www.appbrain.com/app/clean-up-phone-storage-cleanx/com.xstudios.cleanx",
+        "https://play.google.com/store/apps/details?id=com.xstudios.cleanx&hl=en_US"
+      ],
+      "how_searched": [
+        "Google Play listing and reviews",
+        "AppBrain install history and rankings",
+        "RankingTower revenue and rating estimates"
+      ],
+      "score": 90.0,
+      "found_at": "2026-12-31T19:01:38.179643+00:00"
     },
     {
       "name": "FSA Spend-Down & HSA Receipt Planner",
@@ -488,28 +526,6 @@
       "found_at": "2026-12-27T19:56:45.120337+00:00"
     },
     {
-      "name": "KDP Book Studio (manuscript → Amazon KDP-ready files)",
-      "field": "Self-publishing / creator tools",
-      "summary": "A browser studio that turns a one-line idea or an uploaded manuscript into Amazon KDP-ready assets: interior print PDF, full-wrap cover, Kindle EPUB and listing sheet, with KDP trim/bleed/gutter/spine rules checked by code.",
-      "why_now": "Solo-built in Paris and launched Sept 2026; Stripe-verified MRR ~$9,699 across 326 subscriptions, up +49.3% in one week, with ~$15.4K 30-day revenue and ~$21.5K all-time by Dec 10; it ranks #15 on an indie MRR list with +152%. Growth is recent, verified and the wedge (formatting + cover-size calculators) is a natural free web tool.",
-      "monetization": "Credit subscriptions at $25 / $49 / $99 per month (2,500–12,000 credits/month) plus yearly billing; credits ≈ $0.01; 326 active subscriptions and ~$4.9K–$9.8K MRR depending on snapshot (TrustMRR/ChartMRR/BizPeel).",
-      "evidence": [
-        "https://trustmrr.com/startup/kdpbook",
-        "https://chartmrr.com/startup/kdpbook",
-        "https://bizpeel.com/project/kdpbook",
-        "https://grow8.app/cases/kdpbook-io",
-        "https://tryrealo.com/indie-hacker-mrr-list"
-      ],
-      "how_searched": [
-        "payment-verified revenue leaderboards (TrustMRR mirrors)",
-        "founder case study",
-        "indie MRR ranking",
-        "growth/revenue aggregators"
-      ],
-      "score": 86.0,
-      "found_at": "2026-12-10T09:43:41.684713+00:00"
-    },
-    {
       "name": "Privacy-first local utility suite (JellyKit model)",
       "field": "Browser utilities / productivity",
       "summary": "A single site bundling hundreds of small file, image, PDF, data and developer tools that all run locally in the browser with no upload, sign-up or install.",
@@ -647,6 +663,25 @@
       ],
       "score": 86.0,
       "found_at": "2026-12-29T18:09:20.623754+00:00"
+    },
+    {
+      "name": "SellerLens",
+      "field": "E-commerce market research / Amazon analytics",
+      "summary": "Free Amazon niche finder and profit calculator for fees, tariffs, competition, and demand; paid tiers unlock historical sales, keyword, and ad intelligence.",
+      "why_now": "SmartScout shows $526K/month in Stripe-verified revenue for its latest 30 days, was at $540K in November 2026, and its 30-day revenue reading rose by $19,758 between Dec 8 and Dec 14, per Indie Hackers. Plans run $49-$299/month, or $29-$239 annual, for Amazon market, keyword, and competitor data.",
+      "monetization": "Free wedge calculator for FBA fees, tariffs, demand, and competition; paid tiers for historical sales and keyword data: Basic $49/mo, Essentials $119/mo, Business $299/mo (annual $29/$99/$239), plus enterprise and API access.",
+      "evidence": [
+        "https://www.indiehackers.com/product/smartscout",
+        "https://www.smartscout.com/pricing",
+        "https://www.indiehackers.com/post/numbers/three-products-made-up-87-of-the-revenue-gain-across-346-indie-businesses-yR8Yprpk848vDNHTNcl1"
+      ],
+      "how_searched": [
+        "Indie Hackers Stripe-verified product directory",
+        "SmartScout official pricing page",
+        "Indie Hackers weekly revenue-gain report"
+      ],
+      "score": 86.0,
+      "found_at": "2026-12-31T19:01:39.249398+00:00"
     },
     {
       "name": "Tattoo stencil generator (Stencil AI model)",
@@ -1092,6 +1127,25 @@
       "found_at": "2026-12-27T19:56:49.569782+00:00"
     },
     {
+      "name": "DomicileIQ",
+      "field": "Expat tax / state residency planning",
+      "summary": "Free calculator and checklist that estimates state income-tax savings, residency risk, travel-day limits, and document requirements for Americans moving abroad or changing state; paid review and referrals monetize high-intent users.",
+      "why_now": "Savvy Nomad had $347K/month in Stripe-verified revenue in its latest 30 days, $320K in November 2026, and was the seventh-biggest dollar gain among 367 indie products with +$10,529 in 30-day revenue between Dec 8 and Dec 14. It charges $60-$265/month for U.S. domicile and mailbox services.",
+      "monetization": "Savvy charges $60-$265/month for done-for-you domicile services; a free calculator can take referral or affiliate fees from mailbox and registered-agent providers, plus paid document review and premium tracking.",
+      "evidence": [
+        "https://www.indiehackers.com/product/savvy-nomad",
+        "https://savvynomad.io/pricing",
+        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3"
+      ],
+      "how_searched": [
+        "Indie Hackers Stripe-verified product page",
+        "Savvy Nomad official pricing",
+        "Indie Hackers weekly revenue-gain report"
+      ],
+      "score": 83.0,
+      "found_at": "2026-12-31T19:01:40.123708+00:00"
+    },
+    {
       "name": "Employer-direct job finder (DirectRoles model)",
       "field": "Job search / recruiting",
       "summary": "Job board that crawls companies' own career pages and ATS postings, filters out staffing-agency reposts, and sends candidates straight to the hiring employer.",
@@ -1480,28 +1534,6 @@
       ],
       "score": 81.0,
       "found_at": "2026-12-28T17:55:25.477983+00:00"
-    },
-    {
-      "name": "Cross-platform AI video dubbing & translation studio",
-      "field": "Video / creator tools",
-      "summary": "A web tool that translates and voice-dubs a video, lets you edit the script and clone the voice, then exports platform-ready versions for Shorts, Reels and TikTok — the fine control and off-platform export that YouTube's built-in dubbing does not allow.",
-      "why_now": "YouTube opened auto-dubbing to all creators (27 languages) and reports >6M daily viewers of dubbed content; 'auto dubbing' searches are up ~11,900% in two years, and the AutoDub extension reached 60K+ users with 355 ratings within weeks. The market analysis explicitly names editable dubs and cross-platform export as the gap.",
-      "monetization": "Global AI video-dubbing market ~$444M in 2026 at ~20% CAGR; incumbents (ElevenLabs, HeyGen) sell subscription/usage plans, while extension players run freemium. Revenue for the small tools is not published → null.",
-      "evidence": [
-        "https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/",
-        "https://deepforgehub.com/video-dubbing-market-analysis-2026/",
-        "https://www.risingtrends.co/blog/auto-dubbing-explained",
-        "https://extwatch.com/collections/rising-fastest",
-        "https://appgazers.com/reports/chrome-extensions/trending"
-      ],
-      "how_searched": [
-        "official platform blog/news",
-        "market-size analysis",
-        "search-trend database",
-        "browser-extension momentum trackers"
-      ],
-      "score": 80.0,
-      "found_at": "2026-12-10T09:43:42.630539+00:00"
     },
     {
       "name": "Sound-by-sound AI pronunciation coach (web)",
@@ -2137,46 +2169,6 @@
       ],
       "score": 79.0,
       "found_at": "2026-12-28T17:55:27.300070+00:00"
-    },
-    {
-      "name": "Unified social-media posting API for AI agents (PostPeer)",
-      "field": "Developer tools / social-media automation API",
-      "summary": "An API and dashboard that lets apps or AI agents publish, schedule, analyze, reply to comments, and handle messages across multiple social platforms through one integration (includes MCP/agent-skill positioning).",
-      "why_now": "Agentic workflows need 'post everywhere' infrastructure now. TrustMRR (Polar-verified, last updated 2026-12-09) shows $8,242 MRR, 203 active subscriptions, $43,647 all-time revenue, founded April 2026. WhyItEarns’ AI developer tools revenue table (as of 2026-12-09) lists PostPeer at $8,014/mo and 197 paying subs.",
-      "monetization": "Credit-based SaaS/API: free start (20 free credits) then paid usage/subscriptions (TrustMRR shows active subscriptions/MRR; exact plan amounts not fully shown on fetched pages). Verified revenue: $8,242 MRR / $43,647 all-time (TrustMRR, 2026-12-09).",
-      "evidence": [
-        "https://postpeer.dev",
-        "https://trustmrr.com/startup/postpeer",
-        "https://whyitearns.com/answers/ai-developer-tools-revenue"
-      ],
-      "how_searched": [
-        "verified-revenue dev-tool roundup (WhyItEarns)",
-        "payment-verified startup profile (TrustMRR)",
-        "direct product site review"
-      ],
-      "score": 78.0,
-      "found_at": "2026-12-09T21:03:05.312570+00:00"
-    },
-    {
-      "name": "Free ATS resume grader & job-tailoring tool",
-      "field": "Careers / HR tech",
-      "summary": "Paste a job post and resume to get an ATS pass/fail grade, keyword-gap fixes and an ATS-safe rewritten version, free at the grader level with paid exports or human review.",
-      "why_now": "Rezi is Stripe-verified at roughly $198K–$243K per month from ~9.5K paying subscriptions (4.5M claimed users); smaller ATS tools are surging on the same leaderboard (AyeHigh +620%, ATSPrep +136%, 'ats resume builder' +500%), and Q1 is the peak job-search season.",
-      "monetization": "Proven paid category: Rezi charges $29/mo Pro, $149 lifetime and enterprise, ~$24 ARPU, ~$2.9M last-12-months; a free grader can upsell rewrites/exports or B2B career-site seats.",
-      "evidence": [
-        "https://webhunter.io/en/stories/rezi",
-        "https://www.jimmydecodes.com/en/cases/rezi/",
-        "https://oddig.com/reports/rezi-revenue-teardown",
-        "https://findpromax.com/en/rankings/growth"
-      ],
-      "how_searched": [
-        "verified-revenue teardowns",
-        "payment-verified MRR trackers",
-        "growth leaderboard",
-        "marketplace demand (Etsy resume templates)"
-      ],
-      "score": 78.0,
-      "found_at": "2026-12-10T09:43:44.851865+00:00"
     },
     {
       "name": "AI-built bento-grid link-in-bio page",
@@ -3940,25 +3932,6 @@
       "found_at": "2026-12-29T02:05:21.428201+00:00"
     },
     {
-      "name": "Shopify on-page SEO + image/page-speed optimizer",
-      "field": "E-commerce tooling",
-      "summary": "A free Shopify auditor that bulk-compresses and converts images to WebP/AVIF, flags missing alt/meta, detects slow apps and generates optimized titles and descriptions, then upsells ongoing optimization.",
-      "why_now": "The fastest-growing Shopify apps are SEO/image/speed tools: Smart SEO AI & Image Optimizer ~21.4K installs (+2.1M% 90-day), Booster Page Speed ~28K installs and Tiny SEO ~11.4K; weekly install-gain charts show the same merchants arriving now.",
-      "monetization": "Shopify app subscriptions (freemium then roughly $10–$30/mo per store); these apps monetize on installs, but per-app revenue is not disclosed → null.",
-      "evidence": [
-        "https://www.storecensus.com/stats/fastest-growing-shopify-apps",
-        "https://risefinder.co/category/shopify-apps",
-        "https://shoplist.co/shopify-apps/rankings"
-      ],
-      "how_searched": [
-        "Shopify App Store analytics trackers",
-        "90-day install-growth rankings",
-        "weekly install-gain charts"
-      ],
-      "score": 72.0,
-      "found_at": "2026-12-10T09:43:45.464787+00:00"
-    },
-    {
       "name": "AI chat export and archive tool (AI Exporter model)",
       "field": "AI productivity / browser extension",
       "summary": "A tool that saves conversations from ChatGPT, Claude and Gemini as PDF, Markdown and other formats so users can archive, share or search them later.",
@@ -4100,29 +4073,6 @@
       ],
       "score": 72.0,
       "found_at": "2026-12-24T03:28:00.100331+00:00"
-    },
-    {
-      "name": "EU PPWR packaging compliance checker & DoC generator",
-      "field": "Regulatory compliance / e-commerce",
-      "summary": "A free tool for small sellers shipping physical goods into the EU that runs the PPWR role decision-tree, generates a declaration of conformity and builds an EPR registration and packaging-labelling checklist.",
-      "why_now": "The Packaging & Packaging Waste Regulation became applicable on 12 Aug 2026; the Commission published a small-business factsheet in Nov 2026 and on 7 Dec 2026 provisionally agreed to suspend the authorised-representative rule for producers under one tonne — sellers are actively confused right now.",
-      "monetization": "No verified revenue yet (early category); adjacent EU compliance tools are paid SaaS, so monetization would be a paid document vault and multi-country filing. Numbers unknown → null.",
-      "evidence": [
-        "https://eur-lex.europa.eu/EN/legal-content/summary/packaging-and-packaging-waste-from-2026.html",
-        "https://environment.ec.europa.eu/document/download/8858b72f-abc3-4020-bbbf-08867bfb5141_en",
-        "https://www.packaginginsights.com/news/eu-ppwr-epr-exemption-small-businesses.html",
-        "https://eupackguide.eu/en/ppwr-checklist-small-business.html",
-        "https://painpointdaily.com/best/saas-ideas/"
-      ],
-      "how_searched": [
-        "official EU legislation summaries",
-        "European Commission factsheets",
-        "trade/regulatory news",
-        "compliance checklist sites",
-        "community pain-point aggregator"
-      ],
-      "score": 71.0,
-      "found_at": "2026-12-10T09:43:47.487882+00:00"
     },
     {
       "name": "Agent teammates layer for Slack / Teams",
@@ -5031,26 +4981,6 @@
       "found_at": "2026-12-28T06:39:53.186585+00:00"
     },
     {
-      "name": "Real-time retail restock / in-stock alert tool",
-      "field": "Consumer shopping / alerts",
-      "summary": "A tool that watches store pickup inventory for a specific product variant (e.g., an exact iPhone model, color and storage near you) and alerts the moment it appears, free for checks and paid for multiple alerts.",
-      "why_now": "Store Stock Checker launched 23 Oct 2026 and hit a claimed ~$31K MRR with ~4,076 subscriptions within about five weeks, demonstrating extreme launch-window demand; it is now decaying (~−18% in a week), confirming the pattern is event-driven and repeatable for new drops.",
-      "monetization": "Tiered monthly alert plans at $5 / $10 / $20, ~$7.7 average revenue per sub, ~$29K MRR at peak, one-person, high-margin; revenue now falling (MRR ~$29.3K, 30-day cash ~$7K–$24K across snapshots).",
-      "evidence": [
-        "https://oddig.com/reports/store-stock-checker-revenue-teardown",
-        "https://www.mrrcase.com/case/store-stock-checker/",
-        "https://bizpeel.com/project/store-stock-checker",
-        "https://chartmrr.com/startup/store-stock-checker"
-      ],
-      "how_searched": [
-        "payment-verified revenue teardowns",
-        "MRR trackers",
-        "public acquisition listings"
-      ],
-      "score": 67.0,
-      "found_at": "2026-12-10T09:43:51.405473+00:00"
-    },
-    {
       "name": "Voice-agent quality & interruption benchmarking",
       "field": "Voice AI testing",
       "summary": "Web workbench that scores voice agents on latency, barge-in, emotional intelligence and task completion across scripted scenarios.",
@@ -5439,26 +5369,6 @@
       "found_at": "2026-12-28T00:06:42.504177+00:00"
     },
     {
-      "name": "AI adaptive survey & interview builder",
-      "field": "Market research / SaaS",
-      "summary": "An AI-native survey builder that drafts the whole questionnaire from an objective, asks adaptive follow-up questions when open answers are vague (text or voice) and auto-codes answers into themes with sentiment.",
-      "why_now": "SmartInterview grew +2,856% in 30 days to ~$4K MRR and now has reviews/pricing on G2, Capterra and GetApp at $79–$149/mo with a free 50-respondent tier — a clear demand signal for qualitative depth at survey scale, and a free tier makes it rebuildable as a web tool.",
-      "monetization": "$79/mo Pro (300 respondents) and $149/mo Ultimate (500), free first 50 respondents, respondent/credit pricing; small but fast-growing verified revenue.",
-      "evidence": [
-        "https://www.g2.com/products/smartinterview/reviews",
-        "https://www.capterra.com/p/10149918/SmartInterview/pricing/",
-        "https://www.getapp.com/all-software/a/smartinterview/",
-        "https://findpromax.com/en/rankings/growth"
-      ],
-      "how_searched": [
-        "SaaS review sites",
-        "pricing databases",
-        "growth leaderboard"
-      ],
-      "score": 65.0,
-      "found_at": "2026-12-10T09:43:51.891652+00:00"
-    },
-    {
       "name": "Bank Statement & Receipt → Spreadsheet Converter",
       "field": "finance utilities / SME bookkeeping",
       "summary": "Browser tool that converts PDF bank statements, invoices and receipts into clean Excel/CSV with category mapping for accountants and small businesses.",
@@ -5815,28 +5725,6 @@
       "found_at": "2026-12-26T21:06:53.326372+00:00"
     },
     {
-      "name": "Free website health suite (SSL/DNS/DMARC/uptime) with status pages",
-      "field": "DevOps / site reliability",
-      "summary": "A set of free one-off checkers (SSL expiry and chain, DNS blacklist, SPF/DKIM/DMARC, uptime, WHOIS/domain age) that funnels users into branded status pages and continuous monitoring.",
-      "why_now": "StatusPage.me publishes a live revenue dashboard (203+ teams, 247+ status pages) and is growing ~+464% on 30-day revenue, while domain-expiry monitor KIT.domains is up ~+461%; the free checkers are its documented acquisition wedge.",
-      "monetization": "Status-page/monitoring plans from $7 to $99/mo with a free tier; StatusPage.me ~$531 30-day revenue and KIT.domains ~$438 (payment-verified rankers).",
-      "evidence": [
-        "https://statuspage.me/open",
-        "https://statuspage.me/pricing",
-        "https://statuspage.me/tools",
-        "https://findpromax.com/en/rankings/growth",
-        "https://w3techs.com/technologies/subcat_report/statuspage"
-      ],
-      "how_searched": [
-        "open-startup revenue dashboard",
-        "pricing page",
-        "growth leaderboard",
-        "technology market report"
-      ],
-      "score": 63.0,
-      "found_at": "2026-12-10T09:43:54.849101+00:00"
-    },
-    {
       "name": "Private friend-group scrapbook and pet app (frenzy model)",
       "field": "Social / consumer web",
       "summary": "An invite-only social space for close friends to share photos, build a shared digital scrapbook, raise virtual pets, do daily check-ins and play small 'packs' of games, with no public follower counts or algorithm.",
@@ -5957,6 +5845,24 @@
       "found_at": "2026-12-24T23:02:37.422717+00:00"
     },
     {
+      "name": "StackBase",
+      "field": "No-code databases / internal tools",
+      "summary": "No-code workspace where teams connect a database and generate tables, forms, automations, dashboards, and simple internal apps from one schema.",
+      "why_now": "Tape passed $50,000 in 30-day revenue for the first time after making only $6,582 in all of 2023, according to Indie Hackers. It turns connected databases into team apps; official pricing is free, Plus $9/member/mo, and Premium $24/member/mo.",
+      "monetization": "Free workspace; paid seats at $9/member/mo for Plus and $24/member/mo for Premium, with expansion revenue from automations, permissions, and integrations.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/a-notion-rival-that-made-6-582-in-all-of-2023-just-passed-50-000-in-30-days-for-the-first-time-qpckVnyRFyiUVxFTp2hd",
+        "https://get.tapeapp.com/pricing/"
+      ],
+      "how_searched": [
+        "Indie Hackers revenue interview",
+        "Official Tape pricing page",
+        "Compared pricing and positioning with no-code workspace competitors"
+      ],
+      "score": 58.7,
+      "found_at": "2026-12-31T19:01:38.715377+00:00"
+    },
+    {
       "name": "No-Backend Form Endpoint and Spam-Safe Inbox",
       "field": "Developer tools / web forms",
       "summary": "An original free HTML form endpoint and lightweight inbox for static sites, with spam filtering and paid submission volume. Rebuild the API, dashboard, and copy around a distinct developer workflow.",
@@ -5974,6 +5880,24 @@
       ],
       "score": 57.3,
       "found_at": "2026-12-30T15:19:35.002300+00:00"
+    },
+    {
+      "name": "TriageMail",
+      "field": "AI email productivity / inbox triage",
+      "summary": "Free web inbox copilot that labels and routes mail, drafts replies in the user's voice, blocks cold email, and bulk-unsubscribes; paid plans add more accounts, hosted automation, and team sharing.",
+      "why_now": "Inbox Zero is founder-reported at about $25K/month in total revenue from a couple hundred small customers plus contracts above $10K/month, per ProvenStartups. Its official site says 25K+ professionals use it and charges $20-$25/user/month for Starter.",
+      "monetization": "Free self-hosted/open-source core; hosted Starter $25/user/mo monthly or $20 annual; founder-reported team/enterprise contracts above $10K/month; upsell more accounts, team controls, and hosted automation.",
+      "evidence": [
+        "https://www.getinboxzero.com/",
+        "https://provenstartups.com/projects/inbox-zero-open-source-email-assistant"
+      ],
+      "how_searched": [
+        "Official Inbox Zero site and pricing",
+        "ProvenStartups founder-reported revenue database",
+        "Checked open-source/self-host positioning"
+      ],
+      "score": 56.7,
+      "found_at": "2026-12-31T19:01:39.636682+00:00"
     },
     {
       "name": "Trial-Abuse Card-Auth Gate",
@@ -6012,6 +5936,42 @@
       ],
       "score": 54.7,
       "found_at": "2026-12-30T15:19:36.431107+00:00"
+    },
+    {
+      "name": "FinalizeFlow",
+      "field": "Tax filing / pay-at-the-end workflow",
+      "summary": "Free-to-complete, pay-to-finalize tax return or government-form workflow: users see a full refund or liability estimate before paying, then pay only when ready to submit.",
+      "why_now": "TAXX's 30-day revenue jumped by $47,889 to $316,010 in mid-December, after making $620,710 last December and then collapsing to $22,605 in January, per Indie Hackers. Its 2025 Luxembourg filing deadline is Dec 31, making this the exact peak week for a free-to-complete, pay-to-finalize model.",
+      "monetization": "Free refund/liability simulation; Standard €69, Plus €119, and Premium €199, paid only on finalization. The sharp January drop means this is seasonal cash flow rather than recurring SaaS.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
+        "https://www.taxx.lu/en/pricing"
+      ],
+      "how_searched": [
+        "Indie Hackers weekly revenue report",
+        "TAXX official pricing and deadline page",
+        "Seasonality comparison in the Indie Hackers article"
+      ],
+      "score": 54.7,
+      "found_at": "2026-12-31T19:01:40.569444+00:00"
+    },
+    {
+      "name": "AgentDock",
+      "field": "AI agents / hosted compute",
+      "summary": "Open-source control panel for always-on AI agents that each get a computer, memory, routines, and approval rules, reachable from Slack, WhatsApp, or Telegram; free self-host with paid cloud sandboxes.",
+      "why_now": "Rakazo went from $120 MRR on Oct 28 to $10,041 on Dec 22, roughly $120K ARR in under two months, and its GitHub repo passed 10,000 stars by mid-December; hosted plans run $15-$199/month.",
+      "monetization": "Free Apache-2.0 self-host; Rakazo Cloud at $15-$199/mo with an included bot-computer allowance, plus model usage passed through at provider prices or credits. Always-on sandbox time is the paid scarce resource.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/in-just-55-days-an-open-source-app-for-ai-agents-went-from-120-to-10-041-in-mrr-jWn478rhwsYwL0k5gpVk",
+        "https://www.arr.club/signal/rakazo-broke-120k-arr-six-weeks-after-1k-mrr"
+      ],
+      "how_searched": [
+        "Indie Hackers MRR update",
+        "ARR Club milestone report",
+        "Founder interview via third-party blog"
+      ],
+      "score": 54.0,
+      "found_at": "2026-12-31T19:01:40.727999+00:00"
     },
     {
       "name": "Company-Specific Interview Prep Generator",
@@ -6066,6 +6026,24 @@
       ],
       "score": 51.3,
       "found_at": "2026-12-30T15:19:37.641743+00:00"
+    },
+    {
+      "name": "SendNear",
+      "field": "File transfer / consumer utility",
+      "summary": "No-login browser file transfer: sender drops files, shares a QR code or link, and the receiver downloads directly over encrypted WebRTC; paid tier adds large files, longer expiry, passwords, and relay fallback.",
+      "why_now": "ShareKaro has 200M lifetime downloads and 12M installs in the last 30 days, 4.21 stars from 383K ratings, and top-10 overall free rankings in Iran plus top-20 in Russia. AppRadar's Google Play Tools category shows 401,143 installs/day and about $120K/month in modeled revenue.",
+      "monetization": "Ad-supported free transfers; paid tier for large files, extended expiry, passwords, and managed relay. ShareKaro is free and contains ads, while AppRadar models about $120K/month in revenue.",
+      "evidence": [
+        "https://www.appbrain.com/app/sharekaro-file-share-transfer/com.sharekaro.app",
+        "https://appradar.dev/categories/google-play/tools-apps/"
+      ],
+      "how_searched": [
+        "AppBrain install and ranking history",
+        "AppRadar Google Play Tools category data",
+        "Reviewed the Google Play listing description and ad model"
+      ],
+      "score": 50.7,
+      "found_at": "2026-12-31T19:01:41.012335+00:00"
     },
     {
       "name": "Real-Time Pickup Stock Alert Watchlist",
