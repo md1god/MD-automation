@@ -3024,6 +3024,28 @@
       "found_at": "2026-12-29T02:05:19.288550+00:00"
     },
     {
+      "name": "Bring-your-own-key voice dictation studio (free web)",
+      "field": "Productivity / voice AI",
+      "summary": "Browser-based dictation that turns speech into cleaned, formatted text using the user's own AI API key (or a free tier), with saved-name spelling memory and voice-edit of selected text.",
+      "why_now": "Dictation is the hottest voice category right now: Wispr Flow tripled to a $2B valuation on a $280M Series B (Aug 2026), Voice Cursor took Product Hunt #1 of the day on Nov 29 (375 pts), and Upwork's Nov 2026 hiring data shows 'Voice Recording' as the #1 skill growing both month-over-month and year-over-year with 'AI-Generated Transcription' on a 4-month growth streak; Reddit wish threads explicitly ask for a voice-to-text tool that accepts your own API keys.",
+      "monetization": "Category leaders already charge: Wispr/Stream rivals at ~$18-23/mo seats, Superwhisper $8.49/mo (seven-figure revenue), Voice Cursor Pro $19.99/mo with 2,000 free words/week; a free BYOK web version can upsell managed/local-model minutes (exact revenue: null).",
+      "evidence": [
+        "https://www.reuters.com/technology/wispr-flow-valued-2-billion-latest-funding-round-2026-08-17/",
+        "https://www.producthunt.com/products/voice-cursor",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026",
+        "https://productlist.info/requests",
+        "https://www.theglobeandmail.com/business/article-toronto-ai-startup-superwhisper-dictation-app/"
+      ],
+      "how_searched": [
+        "funding/news search",
+        "launch-site leaderboard",
+        "freelance-job trend report",
+        "community demand digest"
+      ],
+      "score": 76.0,
+      "found_at": "2027-01-01T17:37:09.852118+00:00"
+    },
+    {
       "name": "Agentic social-media scheduler (Postiz model)",
       "field": "Social media management / SaaS",
       "summary": "An open-source, self-hostable scheduler that plans and publishes to 30+ networks and exposes an MCP/API so AI agents can schedule on the user's behalf.",
@@ -3544,6 +3566,28 @@
       ],
       "score": 74.0,
       "found_at": "2026-12-29T02:05:20.743344+00:00"
+    },
+    {
+      "name": "AI code-review doom-loop triage console",
+      "field": "Developer tools",
+      "summary": "Paste a pull-request diff plus the bot review comments and get a triaged list: real bugs vs stylistic noise vs already-fixed items, with a suggested reply/fix plan per finding.",
+      "why_now": "Review is now the bottleneck of software: CodeRabbit went from $10M to $100M ARR in ~1 year with 3M+ PRs/week and 20,000+ customers, while engineering data shows high-AI teams' PRs are 154% larger and take 91% longer to review, 52.8% of bot-reviewed PRs get zero human follow-up, and practitioners publicly document the 'doom loop' of fix-push-re-review token burn.",
+      "monetization": "Paid tiers for private repos/team dashboards; CodeRabbit's model proves willingness to pay (about $100M ARR at 10x growth), free public-repo reviews pass 1M/month showing a free-entry funnel.",
+      "evidence": [
+        "https://www.saasworthy.com/blog/fastest-growing-saas-companies-2026",
+        "https://host0.ai/blog/ai-code-review-agents-2026",
+        "https://blog.pragmaticengineer.com/the-pulse-new-trend-concern-about-massive-increase-in-code-review-load/",
+        "https://withmartian.com/post/measuring-the-software-factorys-inspection-line",
+        "https://www.linkedin.com/posts/paulbakaus_we-added-code-review-bots-to-our-prs-they-activity-7427449664792207360-lb1n"
+      ],
+      "how_searched": [
+        "SaaS ARR ranking roundup",
+        "engineering-leader trend report",
+        "independent benchmark study",
+        "practitioner complaint post"
+      ],
+      "score": 74.0,
+      "found_at": "2027-01-01T17:37:11.680920+00:00"
     },
     {
       "name": "SMB Finance Agent (cash, covenant & variance alerts)",
@@ -4580,6 +4624,27 @@
       "found_at": "2026-12-29T02:05:23.215049+00:00"
     },
     {
+      "name": "Micro-drama script-to-episode studio",
+      "field": "Entertainment / creator tools",
+      "summary": "Web studio that turns a premise into a serialized micro-drama package: episode beats, 60-90s shot list, dialogue, hook thumbnail and subtitle variants, exportable for shoot or AI render.",
+      "why_now": "Micro-drama is the fastest-scaling paid content format: dedicated apps outside China earned ~$4.87B in 2026 (MPA), global microdrama revenue hit $20B (+24% YoY), ReelShort alone is on a $1.05B revenue year (+34%), and DataEye/Yicai estimate AI-generated dramas could account for ~$7B of the overseas market — yet supply of episodes lags demand.",
+      "monetization": "Freemium episode credits (per-script export packs), subscription for teams/studios; comparable consumer apps already pull $300K-$1M/month in app revenue (TopShort $300K/mo, Hushee $350K/mo).",
+      "evidence": [
+        "https://www.screendaily.com/news/microdrama-revenues-hit-20bn-in-2026-but-profits-remain-elusive-outside-china/5222807.article",
+        "https://deadline.com/2026/08/microdrama-reelshort-revenue-profit-1237027492/",
+        "https://www.chinadaily.com.cn/a/202612/28/WS6b3240d2e4b03ebf851a4cf2.html",
+        "https://sensortower.com/blog/state-of-short-drama-apps-2026-report",
+        "https://www.vibecodeapp.com/discover/rising"
+      ],
+      "how_searched": [
+        "industry research/news search",
+        "app-revenue tracker",
+        "store revenue leaderboard"
+      ],
+      "score": 70.0,
+      "found_at": "2027-01-01T17:37:16.528616+00:00"
+    },
+    {
       "name": "Financial runway & quit simulator",
       "field": "Personal finance tools",
       "summary": "Paste savings and essential expenses to get months-of-runway, scenario comparisons (quit now vs later) and a shareable plan.",
@@ -5369,6 +5434,28 @@
       "found_at": "2026-12-28T00:06:42.504177+00:00"
     },
     {
+      "name": "Product-feed to ad-creative factory (free tier)",
+      "field": "Marketing / e-commerce",
+      "summary": "Paste a product URL or CSV feed and get a batch of ready-to-edit static/video ad variants (hooks, layouts, CTAs) sized for Meta/TikTok, with a simple performance feedback loop.",
+      "why_now": "AI ad creative is where the money and the pain are: Cuttable grew revenue 20x in a year and raised a $20M Series A (Oct 2026) after analysis showing a brand needs ~42 ads to find one winner and the median ad lives 15 days; Genus AI generates ~1M product ads/day and drove $500M+ in brand revenue in 2025; Melius hit $1M ARR two months out of stealth; Product Hunt's G-MOS (self-updating creatives from feed) scored 394 points in December and Upwork logged 3 straight months of 'AI Ad Creation' contract growth.",
+      "monetization": "Credits per generated set, subscription for autosync; adjacent tools price at $199-$999/mo (Marpipe) while agency-grade rivals take platform fees — free web tier funnels to paid exports (own revenue: null).",
+      "evidence": [
+        "https://www.arr.club/signal/cuttable-grew-revenue-20x-in-a-year-and-raised-20m-series-a",
+        "https://startuply.vc/article/genus-ai-s-engine-now-generates-a-million-product-ads-every-day-158xuw",
+        "https://www.polaris7.io/signals/ex-ramp-engineers-raise-20m-for-ai-ad-platform-melius",
+        "https://www.producthunt.com/leaderboard/weekly/2026/51",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-october-2026"
+      ],
+      "how_searched": [
+        "startup revenue/funding signal tracker",
+        "launch leaderboard",
+        "freelance hiring trend report",
+        "investor deck leak"
+      ],
+      "score": 66.0,
+      "found_at": "2027-01-01T17:37:17.597264+00:00"
+    },
+    {
       "name": "Bank Statement & Receipt → Spreadsheet Converter",
       "field": "finance utilities / SME bookkeeping",
       "summary": "Browser tool that converts PDF bank statements, invoices and receipts into clean Excel/CSV with category mapping for accountants and small businesses.",
@@ -5580,6 +5667,27 @@
       ],
       "score": 65.0,
       "found_at": "2026-12-29T02:05:38.308762+00:00"
+    },
+    {
+      "name": "Printable ticket & party-game kit generator",
+      "field": "Consumer printables",
+      "summary": "Free web editor that builds party/game-night tickets, surprise-gift vouchers and printable game sheets (trivia, feuds, guess-how-many) as PDFs, with premium design packs.",
+      "why_now": "Etsy demand is spiking right now: 'printable ticket' drew 251K weekly views (+124%) with ~37,778 estimated sales/30d, 'editable ticket' 171K views (+129%), and a concert-ticket template did 734 units in 14 days (+272.6% growth); Listimize shows party games as the densest-demand digital type (157 new reviews per 100 listings/week), and 5,000+ party-ticket items already sell on Etsy — buyers pay $1.50-$10 per file they could generate themselves.",
+      "monetization": "Free generator with watermark/PDF export, paid theme bundles ($4-$10 each, matching Etsy prices) or subscription; single Etsy shops show 52K-337K lifetime sales of this exact product type.",
+      "evidence": [
+        "https://emarketinsight.com/reports/trending-on-etsy",
+        "https://podezzy.com/tools/etsy-best-sellers",
+        "https://listimize.io/en/best-selling-digital-products-on-etsy",
+        "https://www.etsy.com/market/party_game_tickets"
+      ],
+      "how_searched": [
+        "marketplace trend tracker",
+        "best-seller sales estimator",
+        "keyword/favorites tracker",
+        "marketplace category page"
+      ],
+      "score": 65.0,
+      "found_at": "2027-01-01T17:37:19.562027+00:00"
     },
     {
       "name": "Clearance & Penny-Deal Store Finder",
@@ -5845,6 +5953,45 @@
       "found_at": "2026-12-24T23:02:37.422717+00:00"
     },
     {
+      "name": "Niche trend-video radar",
+      "field": "Marketing / content research",
+      "summary": "Free web tool that ranks the videos gaining velocity right now in a chosen niche across TikTok/Reels/Shorts (velocity, age, format, hook type), with credits for agent/API pulls.",
+      "why_now": "Virlo hit $40,075 MRR in December (2x its viral-era level) with 666 new trials in 12 days after unifying web/API/agent credits, and AutoClip (long video to shorts) sits at $30-50K MRR with ▲▲ 30-day growth; Upwork shows social-media marketing at ~221 new jobs/day while 'Photography' and 'Videography' decline — buyers are paying for what is spiking, not for production.",
+      "monetization": "Credits/subscription (Virlo: 6,000 credits/$49 mo, pay-as-you-go $0.01/credit) plus API access for agents; Virlo's own numbers show the model works at $40K+ MRR.",
+      "evidence": [
+        "https://www.indiehackers.com/post/numbers/a-tiktok-tracker-hits-40k-mrr-twice-what-it-had-when-it-went-viral-18-months-ago-NJSZHAzzucpCWyBn79xB",
+        "https://ideawave.io/startups/verified",
+        "https://www.upwork.com/research/upwork-monthly-hiring-insights-november-2026"
+      ],
+      "how_searched": [
+        "verified-revenue startup leaderboard",
+        "indie revenue case study",
+        "freelance job-volume tracker"
+      ],
+      "score": 62.0,
+      "found_at": "2027-01-01T17:37:20.121466+00:00"
+    },
+    {
+      "name": "Live gold/silver price + scrap-jewelry value calculator",
+      "field": "Finance / utilities",
+      "summary": "Free web dashboard with live spot gold/silver prices, karat/weight scrap-value calculator, chart history and price alerts, aimed at both investors and people selling old jewelry.",
+      "why_now": "'Gold rate today' was the #1 trending search globally in Google's 2026 Year in Search and 'Silver price today' #6; the incumbent goldprice.org took 24.2M visits in November (+37% MoM, global rank 5,473 → 3,720) and smaller calculators are climbing fast (goldvaluecalc.com +37.5% MoM, cashforgoldcalculator.com +38.7%), so search demand and traffic are both up right now.",
+      "monetization": "Display/affiliate revenue from bullion dealers and comparison partners (goldprice.org shows $10M-$15M estimated annual revenue per Similarweb); alerts/premium charts optional.",
+      "evidence": [
+        "https://trends.withgoogle.com/year-in-search/2026/",
+        "https://searchengineland.com/google-top-trending-searches-2026-503854",
+        "https://www.similarweb.com/website/goldprice.org/",
+        "https://www.similarweb.com/website/goldvaluecalc.com/"
+      ],
+      "how_searched": [
+        "search-trend tool",
+        "traffic/rank estimator",
+        "year-in-search report"
+      ],
+      "score": 61.0,
+      "found_at": "2027-01-01T17:37:20.660794+00:00"
+    },
+    {
       "name": "StackBase",
       "field": "No-code databases / internal tools",
       "summary": "No-code workspace where teams connect a database and generate tables, forms, automations, dashboards, and simple internal apps from one schema.",
@@ -5880,6 +6027,26 @@
       ],
       "score": 57.3,
       "found_at": "2026-12-30T15:19:35.002300+00:00"
+    },
+    {
+      "name": "One-page retail investor company brief",
+      "field": "Finance / research",
+      "summary": "Free web tool that ingests a company's filings, news and price data and returns a plain-language one-pager (what the business does, risks, recent changes, valuation context) instead of a raw document dump.",
+      "why_now": "Reddit's standing demand threads keep naming automated company/stock research as the top 'I wish there was an app' ask (r/developersIndia, repeated Dec 1-31), a 9,300-post analysis finds finance tools carry the highest willingness to pay of any wish category, and Hacker News rewarded a free EU stock-price API with 334 points on Dec 21 — data supply is newly free while the summarization layer people ask for is not.",
+      "monetization": "Free one-pager with paid watchlists/alerts/API exports (own revenue: null); adjacent finance research tools monetize via subscription and data licensing.",
+      "evidence": [
+        "https://productlist.info/requests",
+        "https://productlist.info/daily/2026-12-01",
+        "https://bestofshowhn.com/2026/12",
+        "https://productlist.info/daily/2026-12-09"
+      ],
+      "how_searched": [
+        "community demand digest",
+        "large-scale wish-post analysis",
+        "launch-site points ranking"
+      ],
+      "score": 57.0,
+      "found_at": "2027-01-01T17:37:22.078460+00:00"
     },
     {
       "name": "TriageMail",
@@ -5936,151 +6103,6 @@
       ],
       "score": 54.7,
       "found_at": "2026-12-30T15:19:36.431107+00:00"
-    },
-    {
-      "name": "FinalizeFlow",
-      "field": "Tax filing / pay-at-the-end workflow",
-      "summary": "Free-to-complete, pay-to-finalize tax return or government-form workflow: users see a full refund or liability estimate before paying, then pay only when ready to submit.",
-      "why_now": "TAXX's 30-day revenue jumped by $47,889 to $316,010 in mid-December, after making $620,710 last December and then collapsing to $22,605 in January, per Indie Hackers. Its 2025 Luxembourg filing deadline is Dec 31, making this the exact peak week for a free-to-complete, pay-to-finalize model.",
-      "monetization": "Free refund/liability simulation; Standard €69, Plus €119, and Premium €199, paid only on finalization. The sharp January drop means this is seasonal cash flow rather than recurring SaaS.",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/seven-indie-products-gained-134k-in-30-day-revenue-across-all-367-the-gain-was-just-10k-hhErkKf8SJe1IGgCuRN3",
-        "https://www.taxx.lu/en/pricing"
-      ],
-      "how_searched": [
-        "Indie Hackers weekly revenue report",
-        "TAXX official pricing and deadline page",
-        "Seasonality comparison in the Indie Hackers article"
-      ],
-      "score": 54.7,
-      "found_at": "2026-12-31T19:01:40.569444+00:00"
-    },
-    {
-      "name": "AgentDock",
-      "field": "AI agents / hosted compute",
-      "summary": "Open-source control panel for always-on AI agents that each get a computer, memory, routines, and approval rules, reachable from Slack, WhatsApp, or Telegram; free self-host with paid cloud sandboxes.",
-      "why_now": "Rakazo went from $120 MRR on Oct 28 to $10,041 on Dec 22, roughly $120K ARR in under two months, and its GitHub repo passed 10,000 stars by mid-December; hosted plans run $15-$199/month.",
-      "monetization": "Free Apache-2.0 self-host; Rakazo Cloud at $15-$199/mo with an included bot-computer allowance, plus model usage passed through at provider prices or credits. Always-on sandbox time is the paid scarce resource.",
-      "evidence": [
-        "https://www.indiehackers.com/post/numbers/in-just-55-days-an-open-source-app-for-ai-agents-went-from-120-to-10-041-in-mrr-jWn478rhwsYwL0k5gpVk",
-        "https://www.arr.club/signal/rakazo-broke-120k-arr-six-weeks-after-1k-mrr"
-      ],
-      "how_searched": [
-        "Indie Hackers MRR update",
-        "ARR Club milestone report",
-        "Founder interview via third-party blog"
-      ],
-      "score": 54.0,
-      "found_at": "2026-12-31T19:01:40.727999+00:00"
-    },
-    {
-      "name": "Company-Specific Interview Prep Generator",
-      "field": "Career prep / AI research",
-      "summary": "An original free web tool that turns a public job posting or company site into role-specific questions, talking points, and study notes. Rebuild the research prompts, templates, and study flows from scratch.",
-      "why_now": "TrustMRR verified Dataford at $32,777 MRR, 1,815 active subscriptions, $35,647 in the last 30 days, $302,942 all-time, and about 50,000 users on Dec 30, 2026; Shipped & Paid independently listed $301,071 all-time.",
-      "monetization": "Comparable pricing is $29/month or $89/year; TrustMRR shows verified Stripe revenue of $32,777 MRR.",
-      "evidence": [
-        "https://trustmrr.com/startup/dataford-inc",
-        "https://shippedandpaid.dev/issues/2"
-      ],
-      "how_searched": [
-        "revenue/open-startup directory",
-        "indie teardown issue",
-        "search engines"
-      ],
-      "score": 53.3,
-      "found_at": "2026-12-30T15:19:36.829626+00:00"
-    },
-    {
-      "name": "Release and Rollback Watchdog for AI-Coded Sites",
-      "field": "Developer tools / deployment safety",
-      "summary": "An original free pre-deploy diff and safe-rollback checklist for small web apps, with paid watchdog alerts and one-click restore hooks. Rebuild it for browser-first or AI-generated sites instead of copying a Capacitor-specific product.",
-      "why_now": "TrustMRR verified Capgo at $34,818 MRR, 1,220 active subscriptions, $657,228 all-time, and about 7,800 users on Dec 30, 2026; Shipped & Paid independently listed $34,852 MRR.",
-      "monetization": "A 14-day free trial in the comparable product, with paid team release, channel, and rollback subscriptions producing $34,818 MRR.",
-      "evidence": [
-        "https://trustmrr.com/startup/capgo",
-        "https://shippedandpaid.dev/issues/2"
-      ],
-      "how_searched": [
-        "revenue/open-startup directory",
-        "indie teardown issue",
-        "search engines"
-      ],
-      "score": 52.7,
-      "found_at": "2026-12-30T15:19:37.187863+00:00"
-    },
-    {
-      "name": "Revenue-First Mini Analytics for Tiny Sites",
-      "field": "Analytics / indie web tools",
-      "summary": "An original free privacy-light analytics page tag that ties visits to Stripe or Paddle revenue by landing page. Rebuild the dashboard and attribution model for solo sites without copying the existing brand.",
-      "why_now": "TrustMRR verified DataFast at $24,587 MRR, 1,139 active subscriptions, $375,356 all-time, and about 28,922 users on Dec 30, 2026; Shipped & Paid independently listed $25,211 MRR.",
-      "monetization": "Starts at $9/month in the comparable product and produces $24,587 verified MRR from 1,139 subscriptions.",
-      "evidence": [
-        "https://trustmrr.com/startup/datafast",
-        "https://shippedandpaid.dev/issues/2"
-      ],
-      "how_searched": [
-        "revenue/open-startup directory",
-        "indie teardown issue",
-        "search engines"
-      ],
-      "score": 51.3,
-      "found_at": "2026-12-30T15:19:37.641743+00:00"
-    },
-    {
-      "name": "SendNear",
-      "field": "File transfer / consumer utility",
-      "summary": "No-login browser file transfer: sender drops files, shares a QR code or link, and the receiver downloads directly over encrypted WebRTC; paid tier adds large files, longer expiry, passwords, and relay fallback.",
-      "why_now": "ShareKaro has 200M lifetime downloads and 12M installs in the last 30 days, 4.21 stars from 383K ratings, and top-10 overall free rankings in Iran plus top-20 in Russia. AppRadar's Google Play Tools category shows 401,143 installs/day and about $120K/month in modeled revenue.",
-      "monetization": "Ad-supported free transfers; paid tier for large files, extended expiry, passwords, and managed relay. ShareKaro is free and contains ads, while AppRadar models about $120K/month in revenue.",
-      "evidence": [
-        "https://www.appbrain.com/app/sharekaro-file-share-transfer/com.sharekaro.app",
-        "https://appradar.dev/categories/google-play/tools-apps/"
-      ],
-      "how_searched": [
-        "AppBrain install and ranking history",
-        "AppRadar Google Play Tools category data",
-        "Reviewed the Google Play listing description and ad model"
-      ],
-      "score": 50.7,
-      "found_at": "2026-12-31T19:01:41.012335+00:00"
-    },
-    {
-      "name": "Real-Time Pickup Stock Alert Watchlist",
-      "field": "Retail utilities / consumer alerts",
-      "summary": "An original free checker and paid alert watchlist for hard-to-find products at nearby pickup locations. Rebuild around a permitted public inventory feed or manual user checks, not private scraping.",
-      "why_now": "TrustMRR showed Store Stock Checker at $29,335 MRR, 3,806 active subscriptions, $37,782 all-time, and about 17,000 users; MRR Wars reported +74.5% 30-day revenue growth, +100.99% 30-day MRR growth, 99% listed profit margin, and 2,734 visitors in 30 days.",
-      "monetization": "Free checking plus $5, $10, and $20/month alert tiers in the comparable product; listed for sale at $135K, though its Stripe API key expired and revenue last synced Nov 27, 2026.",
-      "evidence": [
-        "https://trustmrr.com/startup/store-stock-checker",
-        "https://mrrwars.com/startup/store-stock-checker"
-      ],
-      "how_searched": [
-        "revenue/open-startup directory",
-        "startup stats aggregator",
-        "search engines"
-      ],
-      "score": 49.3,
-      "found_at": "2026-12-30T15:19:38.537166+00:00"
-    },
-    {
-      "name": "Web Video Form Coach for One Sport",
-      "field": "AI fitness / video analysis",
-      "summary": "An original browser uploader that analyzes one athletic movement, timestamps likely form errors, and returns a scored checklist and drill suggestions. Rebuild for a specific web-friendly skill and avoid medical or injury claims.",
-      "why_now": "TrustMRR verified Brawler at $34,148 MRR, 7,046 active subscriptions, $287,313 all-time, and 4.8/5 from 4,483 ratings on Dec 30, 2026; Shipped & Paid independently listed $32,492 MRR.",
-      "monetization": "Mobile in-app subscriptions from $5.99/month and yearly from $29.99 in the comparable product; TrustMRR reports RevenueCat-verified revenue and a $200K for-sale listing.",
-      "evidence": [
-        "https://trustmrr.com/startup/brawler",
-        "https://shippedandpaid.dev/issues/2"
-      ],
-      "how_searched": [
-        "revenue/open-startup directory",
-        "indie teardown issue",
-        "app-store-derived metrics",
-        "search engines"
-      ],
-      "score": 47.3,
-      "found_at": "2026-12-30T15:19:38.955259+00:00"
     }
   ]
 }
