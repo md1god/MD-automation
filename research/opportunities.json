@@ -302,28 +302,6 @@
       "found_at": "2026-12-28T17:55:13.207814+00:00"
     },
     {
-      "name": "Grocery Label Additive & Ingredient Scanner",
-      "field": "consumer health / food transparency",
-      "summary": "Free web tool where shoppers paste a barcode or ingredient list and instantly get a plain-language score plus red-flag additive explanations and cleaner alternatives.",
-      "why_now": "Exposr (same idea as an app) hit #6 on the US App Store Health chart on Dec 4 after an 80-rank jump, with $104K revenue on 80K downloads in November alone (MWM) and 50M+ monthly short-video views driving installs; AppSprint still shows ~$8K/mo and #30 US Health on Dec 11, while 'cereal recall 2026' entered Google's top-25 trends on Dec 11 — food-ingredient fear is peaking right now.",
-      "monetization": "Subscription freemium: Exposr charges $4.99/wk to $49.99/yr and crossed $104K in Nov 2026 (MWM) / ~$61K per AppFuel / ~$480K/mo worldwide per AppStoreTracker; a free web version can monetize premium deep-scans, affiliate grocery links and ads.",
-      "evidence": [
-        "https://mwm.ai/articles/app-trends/exposr-leaps-to-number-six-on-app-store-in-december-2026-amid-viral-food-scares",
-        "https://www.appstoretracker.com/app/exposr-food-product-scanner-6752903766",
-        "https://appsprint.app/apps/6752903766",
-        "https://cbn.com/news/health/food-scanning-app-delivers-health-score-reveal-what-youre-really-eating",
-        "https://trends.google.com/trending"
-      ],
-      "how_searched": [
-        "app-store chart trackers",
-        "app revenue estimators",
-        "news (TV outlet coverage)",
-        "Google Trends trending-now board"
-      ],
-      "score": 88.0,
-      "found_at": "2026-12-11T21:04:10.624650+00:00"
-    },
-    {
       "name": "Notes-to-study-sheet quiz generator (free web)",
       "field": "Education / AI study tools",
       "summary": "Upload a PDF, lecture slides, or a photo of notes and get a structured study sheet, quizzes, flashcards and audio summaries in the browser.",
@@ -684,6 +662,29 @@
       "found_at": "2026-12-31T19:01:39.249398+00:00"
     },
     {
+      "name": "AI YouTube Thumbnail Generator + CTR Scorecard (web)",
+      "field": "Creator tools / YouTube growth SaaS",
+      "summary": "A web tool where creators paste a video title or upload a frame/face and get multiple click-optimized thumbnail variants, with simple CTR/style scoring and editable exports. Original build would focus on fast generation, face consistency, and before-publish thumbnail scoring.",
+      "why_now": "Creator demand is large and measurable: MicroGaps cites Keyword Planner volumes of 40,000+/mo for \"YouTube thumbnail maker\", 22,000+/mo for \"best YouTube thumbnail\", 8,100+/mo for \"YouTube thumbnail A/B test\" (Jan 2027 page). Growth proof: Aleric Heck reported ThumbnailCreator grew MRR 246% month-over-month and was profitable while spending $1,000/day on ads (Jan 14, 2026). Market tailwind: Market.us estimates AI thumbnail generation at $908M in 2025, growing at 27.4% CAGR to 2035.",
+      "monetization": "Subscription/credits. Evidence: ThumbnailCreator had $47,321 MRR, 1,273 active subscriptions, and $471,636 all-time Stripe-verified revenue (Aug 31, 2026). ThumbnailTest reached $16-20K MRR and sold for six figures (reported by MicroGaps/Starter Story).",
+      "evidence": [
+        "https://ponicorn.com/startups/thumbnailcreator-com",
+        "https://aleric.medium.com/ai-generated-youtube-thumbnails-with-thumbnailcreator-com-c82982b911d1",
+        "https://www.microgaps.com/gaps/2026-02-01-ai-thumbnail-ab-testing",
+        "https://market.us/report/ai-thumbnail-generation-market",
+        "https://pikzels.com/"
+      ],
+      "how_searched": [
+        "web search for creator-tool revenue/MRR",
+        "verified startup revenue databases (Ponicorn/TrustMRR source)",
+        "founder growth post on Medium",
+        "market-size report",
+        "product pricing page review"
+      ],
+      "score": 86.0,
+      "found_at": "2027-01-01T23:43:10.538038+00:00"
+    },
+    {
       "name": "Tattoo stencil generator (Stencil AI model)",
       "field": "Tattoo / creative tooling",
       "summary": "Web tool that turns a client photo or sketch into a print-ready tattoo stencil (outline, shading, hatching) in under a minute, then lets artists retouch, warp to body curves and print true-to-size.",
@@ -800,49 +801,6 @@
       ],
       "score": 85.0,
       "found_at": "2026-12-27T14:44:08.578659+00:00"
-    },
-    {
-      "name": "AI-Slop Cleanup Studio (paste draft → humanized, with change list)",
-      "field": "writing / content QA",
-      "summary": "Web app that strips AI writing tells from any draft while preserving facts and voice, printing an accept/reject change list and a detect-only 'is this slop?' mode.",
-      "why_now": "Three freelance platforms reported explosion in cleanup demand: Freelancer.com AI-fix listings +87% to 10,760 (Aug 2025–Jun 2026), Upwork AI-remediation gigs +70% YoY, Fiverr 'AI cleanup' searches up 20x since 2023; open-source anti-slop skills hit 12.5K–63K GitHub stars, Show HN 'GUI for polishing coding-agent text' got 238 points (Dec 1), and Product Hunt launched both Draftmux-adjacent tools and 'Ink: Remove AI slop from text' (130 upvotes, Dec 10).",
-      "monetization": "Freemium SaaS ($10–20/mo for teams/batch/API) plus usage credits; the underlying paid-gig market already burns 10K+ freelance jobs a quarter on cleanup alone.",
-      "evidence": [
-        "https://www.searchenginejournal.com/ai-slop-cleanup-job-listings-report/588235/",
-        "https://www.feedough.com/best-anti-ai-slop-claude-skills/",
-        "https://bestofshowhn.com/2026/12",
-        "https://www.producthunt.com/leaderboard/daily/2026/12/10"
-      ],
-      "how_searched": [
-        "freelance-marketplace demand reports",
-        "GitHub star traction roundups",
-        "Hacker News Show HN rankings",
-        "Product Hunt daily leaderboard"
-      ],
-      "score": 84.0,
-      "found_at": "2026-12-11T21:04:11.407195+00:00"
-    },
-    {
-      "name": "AI Astrology & Tarot Reading Web App",
-      "field": "entertainment / spiritual wellness",
-      "summary": "Free web app generating personalized birth charts, daily horoscopes and AI tarot/coffee-ground readings, upsold into subscriptions and one-off deep reports.",
-      "why_now": "The astrology-app market is projected at $5.69B in 2026 (+20.2% YoY); a verified TrustMRR astrology app ('Project A') shows $68.4K MRR / $106.9K per 30 days and is listed for sale at $5M; Astrotalk's FY26 profit jumped 10x to ₹222cr on ₹1,823cr revenue (+55%); Whop's astrology-and-tarot-apps category grew +5,215% to $1.01M in the last 30 days; Midjourney acquired Co-Star in July 2026.",
-      "monetization": "Subscriptions ($5–12/mo), per-reading credits and paid deep reports; verified peers: $68K MRR (Project A), CHANI ~$832K/30d, Astrotalk ₹1,657cr consultation revenue.",
-      "evidence": [
-        "https://www.researchandmarkets.com/reports/6090017/astrology-app-market-report",
-        "https://chartmrr.com/startup/project-a",
-        "https://entrackr.com/fintrackr/astrotalks-profit-jumps-10x-to-rs-222-cr-in-fy26-overseas-biz-grows-26x-12761666",
-        "https://digitalsellerguide.com/whop-industry-data/",
-        "https://apar.tv/astrologie-machine-a-millions-astrotalk-co-star/"
-      ],
-      "how_searched": [
-        "market-research report indexes",
-        "verified-MRR marketplace listings",
-        "funding/profit news",
-        "Whop Trends category dashboard"
-      ],
-      "score": 84.0,
-      "found_at": "2026-12-11T21:04:15.199856+00:00"
     },
     {
       "name": "Reddit buying-intent thread finder + compliant reply drafter (Bazzly model)",
@@ -1989,27 +1947,6 @@
       "found_at": "2026-12-29T02:05:16.797687+00:00"
     },
     {
-      "name": "Buying-Signal B2B Prospecting Agent",
-      "field": "B2B sales / lead generation",
-      "summary": "Free-tier web tool that learns your ICP, watches public buying signals (hiring, site visits, expansions) and drafts personalized email/LinkedIn outreach with reply tracking.",
-      "why_now": "Paris startup Gojiberry hit $5M ARR in 12 months with 4,000+ customers and raised $4M (Dec 9); ListMiner took $13,291 in 30 days on TrustMRR (Dec 8); Whop's lead-generation services category is its #1 services industry at $20.35M/30d, +21.4%; smaller peers (Prospect Loop $3.6K/mo, Bavlio $5.9K/mo) are also live-verified this month.",
-      "monetization": "Credit-based subscriptions (verified peers: $5M ARR, $13K/mo, $3.6–5.9K/mo) plus pay-per-verified-contact.",
-      "evidence": [
-        "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue/",
-        "https://webhunter.io/en/blog/daily-launches-2026-12-08",
-        "https://digitalsellerguide.com/whop-industry-data/",
-        "https://webhunter.io/en/launches"
-      ],
-      "how_searched": [
-        "funding news",
-        "payment-provider-verified revenue boards",
-        "Whop Trends industry dashboard",
-        "daily launch trackers"
-      ],
-      "score": 79.0,
-      "found_at": "2026-12-11T21:04:17.643217+00:00"
-    },
-    {
       "name": "Personalized AI Santa video generator",
       "field": "Seasonal consumer AI video",
       "summary": "Web tool where parents upload a room photo and child details and get an HD, lip-synced Santa video in minutes (name, deed, wish).",
@@ -2401,26 +2338,23 @@
       "found_at": "2026-12-27T19:56:52.967336+00:00"
     },
     {
-      "name": "Agent Eval & Replay Workbench",
-      "field": "AI developer tools",
-      "summary": "Self-serve web workbench where teams upload agent transcripts/tool-traces, run LLM-judge scorecards, diff regressions between runs and export audit-ready evidence.",
-      "why_now": "Product Hunt's week of Dec 7 put 'Evals by Agnost AI' at #2 (365–370 votes) and monthly #4 'Rook for Agent Assurance' (433 votes), alongside Trigger.dev agent observability; agent-observability funding hit $664M YTD across 18 deals vs $252M last year (median round $18M), Braintrust raised $80M at $800M valuation, and a Dec 10, 2026 market report sizes agent evaluation at $150M in 2026 growing 45.9% CAGR to $990M by 2031.",
-      "monetization": "SaaS tiers by seats/traces (enterprise peers raised $50–80M rounds; free sandbox tier to hook indie agent builders).",
+      "name": "AI UGC Ad Creative Studio for E-commerce (script-to-video variants)",
+      "field": "E-commerce marketing / AI video ads",
+      "summary": "A web app that turns a product URL or brief into UGC-style ad scripts, hooks, shot lists, captions, and short video creative variants for TikTok/Reels/Meta ads. A rebuildable free version can start with script/angle generation and lightweight video assembly before full avatar generation.",
+      "why_now": "Demand is active and buyer-led: ProvenRadar logged recent Product Hunt relaunches (AdsTurbo Dec 22, 2026; Creatify Max Nov 17, 2026) and reviewer-confirmed requests such as a small business needing 4-5 decent video ads/month on a minimal budget. The category has many competing products (30 listed by ProvenRadar), indicating real buyer pull.",
+      "monetization": "Monthly subscription + credits. Verified examples (TrustMRR, Dec 31, 2026): Promptwise $63,589 MRR (1,929 subs), Speel.co $60,855 MRR, Vid.AI $50,720 MRR, GoMotion AI $50,599 MRR, AutoClip $33,256 MRR; the 8 ranked AI UGC/video businesses combined $287,805 MRR.",
       "evidence": [
-        "https://www.producthunt.com/leaderboard/monthly/2026/12",
-        "https://huntmonitor.co/week/2026-w50/",
-        "https://newmarketpitch.com/blogs/news/ai-agent-observability-funding-trends",
-        "https://botmemo.com/ai-observability-llmops-funding-map",
-        "https://www.marketresearch.com/Knowledge-Sourcing-Intelligence-LLP-v4221/AI-Agent-Evaluation-Size-Share-46775953/"
+        "https://theaireceipts.com/ai-ugc-video-businesses/",
+        "https://provenradar.com/niche/ai-ugc-video-ad-generation",
+        "https://aigrowhub.com/articles/fast-growing-ai-products-trustmrr-december-2026"
       ],
       "how_searched": [
-        "Product Hunt leaderboards",
-        "VC funding trackers",
-        "market-research release feeds",
-        "Hacker News launch aggregators"
+        "verified-revenue niche roundup (TrustMRR-derived)",
+        "niche radar with buyer requests and launch signals",
+        "independent AI product revenue/growth analysis"
       ],
-      "score": 77.0,
-      "found_at": "2026-12-11T21:04:18.832540+00:00"
+      "score": 78.0,
+      "found_at": "2027-01-01T23:43:15.845901+00:00"
     },
     {
       "name": "Scarcity / launch stock alert engine (drops, consoles, sneakers, limited goods)",
@@ -3590,25 +3524,6 @@
       "found_at": "2027-01-01T17:37:11.680920+00:00"
     },
     {
-      "name": "SMB Finance Agent (cash, covenant & variance alerts)",
-      "field": "fintech / accounting automation",
-      "summary": "Free web agent that connects to bank feeds and a simple ledger, then proactively flags low cash, past-due invoices and budget variances with a drafted next action you approve.",
-      "why_now": "Concourse launched its 'build proactive finance agents in plain English' platform to Product Hunt on Dec 8 (323 votes, #8 of the week) claiming 1,000+ agents deployed at Fortune 500s; meanwhile Rogo passed $100M ARR (6x since January) on $400M raise at $3.75B (Reuters, Dec 10) proving finance-agent budgets are real, and Whop's tax-strategy/finance niches keep growing.",
-      "monetization": "Freemium SaaS $29–99/mo per entity; verified analogues: Rogo $100M ARR, Concourse enterprise seats, OfinTech Desk accounting workspace (173 PH votes).",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/weekly/2026/50",
-        "https://dealroom.co/news/180843-rogo-raises-400m-series-e-at-3-75b-as-ai-revenue-tops-100m/",
-        "https://www.investing.com/news/stock-market-news/rogo-hits-375-billion-valuation-on-strong-demand-from-wall-street-banks-5079069"
-      ],
-      "how_searched": [
-        "Product Hunt weekly leaderboard",
-        "startup funding news wires",
-        "verified-revenue launch digests"
-      ],
-      "score": 73.0,
-      "found_at": "2026-12-11T21:04:20.645232+00:00"
-    },
-    {
       "name": "SoldComps",
       "field": "Resale pricing",
       "summary": "A sold-comps and profit calculator for resellers who need fast pricing decisions before buying inventory.",
@@ -4335,26 +4250,6 @@
       ],
       "score": 71.0,
       "found_at": "2026-12-27T14:44:20.329389+00:00"
-    },
-    {
-      "name": "Free Ad-Supported Personal AI Assistant",
-      "field": "consumer productivity AI",
-      "summary": "Unlimited hosted personal assistant in the browser that books, shops, schedules and runs routines across email/calendar/tasks, funded by non-intrusive ads instead of a subscription.",
-      "why_now": "Freebuff's 'Buffy' took Product Hunt's week of Dec 7 at #1 (406–550 votes, 142 comments) explicitly marketing 'completely free and unlimited, powered by ads'; Muse from Meta holds #1 on both US app charts for 27+ days (25.6M downloads, +1.77M in one day), proving mass appetite for free AI assistants — while paid agent workspaces (Viktor: $50M ARR, 80K teams) show the underlying willingness to delegate tasks.",
-      "monetization": "Advertising/sponsored actions, affiliate take-rate on bookings and purchases, optional premium ad-free tier.",
-      "evidence": [
-        "https://www.producthunt.com/leaderboard/weekly/2026/50",
-        "https://hunted.space/stats",
-        "https://appcurves.com/charts/us",
-        "https://appstoretrends.xyz/charts"
-      ],
-      "how_searched": [
-        "Product Hunt weekly leaderboard",
-        "app-store download chart trackers",
-        "app ranking dashboards"
-      ],
-      "score": 70.0,
-      "found_at": "2026-12-11T21:04:21.981001+00:00"
     },
     {
       "name": "Wearable recovery & sleep dashboard (Livity model)",
@@ -5456,25 +5351,6 @@
       "found_at": "2027-01-01T17:37:17.597264+00:00"
     },
     {
-      "name": "Bank Statement & Receipt → Spreadsheet Converter",
-      "field": "finance utilities / SME bookkeeping",
-      "summary": "Browser tool that converts PDF bank statements, invoices and receipts into clean Excel/CSV with category mapping for accountants and small businesses.",
-      "why_now": "BankConv (PDF statements → Excel/accounting formats) holds verified $1,164/30d on TrustMRR; Fiverr's own 2026 trends show PDF-to-Excel conversion searches +153% and Excel-data cleaning +210%, while 'pdf' is the single largest Fiverr search with 551,363 listings — conversion work is still one of the biggest freelance demand pools.",
-      "monetization": "Pay-per-file credits or $9–19/mo unlimited (verified analogue: $1,164/mo and a $25K asking price for BankConv); accountant-tier plans.",
-      "evidence": [
-        "https://webhunter.io/en/blog/daily-launches-2026-12-02",
-        "https://tivxo.org/articles/fastest-growing-freelance-skills-2026",
-        "https://pushbuild.com/research/freelance-demand/"
-      ],
-      "how_searched": [
-        "verified-revenue launch digests",
-        "freelance-platform trend reports",
-        "marketplace listing counts"
-      ],
-      "score": 65.0,
-      "found_at": "2026-12-11T21:04:28.031901+00:00"
-    },
-    {
       "name": "Bento link-in-bio builder from one pasted URL",
       "field": "Creator web presence",
       "summary": "Paste any link and AI generates a polished bento-style personal page with sections, links and media — no manual layout.",
@@ -5688,25 +5564,6 @@
       ],
       "score": 65.0,
       "found_at": "2027-01-01T17:37:19.562027+00:00"
-    },
-    {
-      "name": "Clearance & Penny-Deal Store Finder",
-      "field": "retail arbitrage / deal hunting",
-      "summary": "Free web tool that maps a ZIP code to nearby store clearance, markdown and penny deals with expiry alerts, built for in-store bargain hunters.",
-      "why_now": "PennyLoot (founded Oct 20, 2026) reached $4,569/30d with 172 active subscriptions on Whop in six weeks; Whop's retail-arbitrage ecosystem is deep (Hidden Clearances Pro 3,437 reviews, Divine Pro 4,134 reviews) and Whop's retail-arbitrage training category grossed $1.85M in 30 days — the audience is already paying for this information.",
-      "monetization": "Membership ($19–75/mo; verified PennyLoot $3,582 MRR) plus affiliate/store partnership deals.",
-      "evidence": [
-        "https://webhunter.io/en/blog/daily-launches-2026-12-06",
-        "https://membertape.com/",
-        "https://digitalsellerguide.com/whop-industry-data/"
-      ],
-      "how_searched": [
-        "verified-revenue launch boards",
-        "Whop marketplace review trackers",
-        "Whop Trends industry dashboard"
-      ],
-      "score": 64.0,
-      "found_at": "2026-12-11T21:04:29.366786+00:00"
     },
     {
       "name": "Freelance job scanner with voice-matched proposal drafting (GigRadar model)",
@@ -5992,6 +5849,27 @@
       "found_at": "2027-01-01T17:37:20.660794+00:00"
     },
     {
+      "name": "UGC Creator Portfolio + Deal Kit Builder (free web)",
+      "field": "Creator economy / freelancer workflow tools",
+      "summary": "A free web app for UGC creators to publish a mobile portfolio with video embeds, rate packages, case-study blocks, and a brand inquiry form, plus lightweight tools for rates, briefs, contracts, and invoices. The wedge is a single shareable link that helps creators look hire-ready.",
+      "why_now": "The market is actively being built out with new creator-focused products: CreatorsKit launched December 2025 and claims 2,000+ creator portfolios / 25M follower reach (TrustMRR listing). Createafy is in open beta offering a portfolio page plus 8 connected creator tools (rate calc, brief unpacker, script helper, invoice, etc.). Tool-comparison content from ReelPilot/CollabKit shows ongoing competition around portfolio + rate/package workflows.",
+      "monetization": "Freemium SaaS (free portfolio, paid pro/analytics/templates). Evidence: CreatorsKit shows $163 MRR, 17 active subscriptions, $9,708 all-time revenue (LemonSqueezy-verified, last updated Jan 1, 2027) with Pro $9/month promo and Lifetime $69. AppRank estimates Slay: UGC Portfolio Maker at ~$1.0K monthly revenue / 1.0K downloads (iOS, Aug 2026 estimate).",
+      "evidence": [
+        "https://trustmrr.com/startup/creatorskit",
+        "https://www.createafy.com/",
+        "https://reelpilot.co/blog/ugc-creator-tools-guide/",
+        "https://apprank.io/slay-ugc-portfolio-maker-4211"
+      ],
+      "how_searched": [
+        "verified startup revenue lookup (TrustMRR)",
+        "live product site review",
+        "creator-tool comparison blogs",
+        "app revenue/download estimator"
+      ],
+      "score": 61.0,
+      "found_at": "2027-01-01T23:43:21.155049+00:00"
+    },
+    {
       "name": "StackBase",
       "field": "No-code databases / internal tools",
       "summary": "No-code workspace where teams connect a database and generate tables, forms, automations, dashboards, and simple internal apps from one schema.",
@@ -6103,6 +5981,42 @@
       ],
       "score": 54.7,
       "found_at": "2026-12-30T15:19:36.431107+00:00"
+    },
+    {
+      "name": "Song-to-Gear Guitar Tone Recipe Web App",
+      "field": "Music practice / musician utility app",
+      "summary": "A web app where guitarists pick a song and enter their own guitar/amp/pedals, then get practical knob settings and tone presets to approximate the target sound. It solves the 'famous rig vs my bedroom gear' mismatch with a simple translator-style interface.",
+      "why_now": "The pain is acute enough to drive viral adoption: ToneAdapt's founder reported a TikTok demo video passing 1M views and driving thousands of users in a weekend (MRR Story case, May 2026). The product reached 100,000+ registered users and #1 in the guitar niche on the App Store (MRR Story).",
+      "monetization": "Freemium subscription + lifetime plan. Evidence: ToneAdapt reported about $25,000/month total revenue, with 70% subscriptions ($6.99/week, $14.99/month, $59.99/year), 20% lifetime access, and 10% consulting (MRR Story, May 2026). Starter Story also shows ~$11,500 Stripe web + ~$14,000 mobile app over the prior 4 weeks and 397 active mobile subscribers.",
+      "evidence": [
+        "https://www.mrrstory.com/stories/how-one-tiktok-video-brought-100000-users",
+        "https://www.starterstory.com/stories/i-turned-my-hobby-into-a-25k-month-app"
+      ],
+      "how_searched": [
+        "web search for viral TikTok-to-revenue app case studies",
+        "founder revenue interview on Starter Story",
+        "MRR case-study site review"
+      ],
+      "score": 48.0,
+      "found_at": "2027-01-01T23:43:17.547887+00:00"
+    },
+    {
+      "name": "Voice-Capture LinkedIn Post Writer (interview-to-post web tool)",
+      "field": "B2B creator/content marketing SaaS",
+      "summary": "A web tool that interviews a founder or expert with short prompts, captures their phrasing/examples, and drafts LinkedIn posts in their own voice. The MVP can be a guided interview + draft editor + reusable voice profile, without needing full social scheduling.",
+      "why_now": "LinkedIn personal-brand tooling is already monetizing strongly and still spawning new focused products. Superframeworks (re-checked Dec 17, 2026) shows Supergrow at $79,479 MRR (Stripe data last updated Feb 28, 2026) in the same LinkedIn/content category. A newer narrow entrant, Alchie ('interviews users and turns their ideas into LinkedIn posts in their own voice'), reached $6,439 in the last 30 days and $6,296 MRR with $79,604 all-time Stripe-verified revenue (Dec 28, 2026).",
+      "monetization": "Monthly SaaS subscription. Evidence: Alchie $6,296 MRR / $6,439 last 30 days / $79,604 all-time (Stripe-verified via TrustMRR, reported Dec 28, 2026). Adjacent category proof: Supergrow $79,479 MRR and POST BRIDGE $51,158 MRR (Superframeworks, Dec 17, 2026).",
+      "evidence": [
+        "https://shippedandpaid.beehiiv.com/p/draft-ai-at-12-5k-and-alchie-at-6-4k-in-30-days-verified-plus-7-more-ai-built-apps",
+        "https://superframeworks.com/articles/best-micro-saas-ideas-solopreneurs"
+      ],
+      "how_searched": [
+        "verified-revenue newsletter scan for recent small SaaS",
+        "micro-SaaS revenue leaderboard/article cross-check",
+        "category comparison against adjacent LinkedIn tools"
+      ],
+      "score": 45.3,
+      "found_at": "2027-01-01T23:43:18.285356+00:00"
     }
   ]
 }
