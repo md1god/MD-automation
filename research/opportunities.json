@@ -5964,6 +5964,24 @@
       "found_at": "2026-12-30T15:19:35.528806+00:00"
     },
     {
+      "name": "B2B people/company enrichment API for AI agents (MoltSets model)",
+      "field": "B2B data / AI-agent infrastructure",
+      "summary": "A flat-plan web API and lookup tool that returns emails, mobile numbers, and company data for AI agents, CRMs, and outbound workflows.",
+      "why_now": "RunsBy.ai's public-ledger reading (cited by LumexForge) showed MRR rising from $50,051 (2026-10-16) to $105,586 (2026-11-25) on MoltSets' public Baremetrics dashboard, ~2x in 40 days; LumexForge's 2026-11-27 live check saw $105,726 MRR.",
+      "monetization": "Flat monthly plans with metered mobile numbers (live pricing observed 2026-11-27: free tier, then $27/$97/$397 per month; MRR run-rate ~$105.7K on public dashboard).",
+      "evidence": [
+        "https://aisidehustles.lumexforge.com/blog/moltsets-doubled-mrr-in-40-days",
+        "https://shippedandpaid.com/"
+      ],
+      "how_searched": [
+        "AI-built apps making money databases",
+        "public MRR dashboard / open startup trackers",
+        "indie maker revenue news sites"
+      ],
+      "score": 56.0,
+      "found_at": "2027-01-02T06:17:58.785241+00:00"
+    },
+    {
       "name": "Reverse Image Search Web Workbench",
       "field": "Image utilities / search",
       "summary": "An original free web workbench for three daily reverse-image checks, saved visual matches, and paid unlimited searches or batch history. Rebuild with permitted APIs or user-approved sources rather than scraping forbidden engines.",
@@ -5981,6 +5999,60 @@
       ],
       "score": 54.7,
       "found_at": "2026-12-30T15:19:36.431107+00:00"
+    },
+    {
+      "name": "Script-to-short-video generator web app (Laper model)",
+      "field": "AI video creation / creator tools",
+      "summary": "A web app that turns a script or prompt into short-form marketing/social videos with templates, captions, and exports.",
+      "why_now": "BizGut's TrustMRR-synced Stripe-verified data shows $48,945 MRR and 1,518 active subscriptions (synced 2026-11-25), $53,464 revenue in October 2026, and $239,374 all-time revenue since Dec 2025.",
+      "monetization": "Subscription SaaS (Stripe-verified MRR $48,945; exact plan prices not shown on the page: null).",
+      "evidence": [
+        "https://bizgut.com/founders/chunxiang/laper/",
+        "https://makergain.com/en/"
+      ],
+      "how_searched": [
+        "maker revenue leaderboards",
+        "TrustMRR-synced founder revenue pages",
+        "AI consumer app revenue case lists"
+      ],
+      "score": 54.7,
+      "found_at": "2027-01-02T06:17:59.299468+00:00"
+    },
+    {
+      "name": "Dialect-first heritage language learning web app (Silq model)",
+      "field": "Edtech / language learning",
+      "summary": "A web/mobile language course focused on heritage and diaspora dialects, letting learners pick a specific dialect (e.g., Afghan Dari vs Iranian Farsi) before lessons.",
+      "why_now": "WebHunter (2027-01-02, TrustMRR synced 2027-01-01) reports Silq at $28,341 last-30-days revenue (Stripe+RevenueCat-verified), up 24.5% vs prior period, with 1,507 active subscriptions; founded 2026-03-15.",
+      "monetization": "Mobile/web subscription (1,507 active subscriptions; $28,341 last 30 days verified).",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2027-01-02",
+        "https://shippedandpaid.com/"
+      ],
+      "how_searched": [
+        "verified revenue micro-SaaS/app databases",
+        "recent small-team launches with Stripe/RevenueCat proof",
+        "cross-checking MakerGain/Shipped & Paid style sources"
+      ],
+      "score": 52.7,
+      "found_at": "2027-01-02T06:18:01.591084+00:00"
+    },
+    {
+      "name": "Gemini Notebook/NotebookLM export & organizer web tool (Kortex model)",
+      "field": "Browser productivity / AI note tools",
+      "summary": "A web tool that exports, imports, searches, and organizes Gemini Notebook/NotebookLM content (notes, sources, audio) into reusable formats and folders.",
+      "why_now": "WebHunter (2027-01-02, TrustMRR synced 2027-01-01) reports Kortex at $7,765 last-30-days revenue (Dodo Payments-verified, down 12.1% prior period), $248,601 all-time, 100K Chrome Web Store users; demand rides the Gemini Notebook user base gap.",
+      "monetization": "Subscription (last 30 days $7,765 verified; all-time $248,601; listed for sale at $50,000 asking price).",
+      "evidence": [
+        "https://webhunter.io/en/blog/daily-launches-2027-01-02",
+        "https://trends.google.com/trends/explore?q=ChatGPT"
+      ],
+      "how_searched": [
+        "new indie product launches with verified revenue",
+        "Chrome extension/productivity gap opportunities",
+        "Google Trends AI tool interest check"
+      ],
+      "score": 49.3,
+      "found_at": "2027-01-02T06:18:00.404157+00:00"
     },
     {
       "name": "Song-to-Gear Guitar Tone Recipe Web App",

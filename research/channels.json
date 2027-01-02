@@ -2894,26 +2894,6 @@
       "found_at": "2026-11-24T06:15:12.170468+00:00"
     },
     {
-      "name": "NewsBreak Creator Program",
-      "url": "https://creators.newsbreak.com/",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Apply to join the NewsBreak Creator Program, then publish original local or niche news content according to its creator guidelines for distribution in the NewsBreak app. The publisher program is a separate application.",
-      "rules_and_risks": "Acceptance depends on program approval and content standards. Republishing scraped or low-quality content risks rejection or removal. The page states there is currently no platform fee for creators, but confirm current terms before relying on them. No public publishing API was found.",
-      "why_it_works": "NewsBreak is a local-news distribution app, and its creator program can place original content in front of an existing consumer audience without building an app.",
-      "evidence": [
-        "https://creators.newsbreak.com/",
-        "https://publishers.newsbreak.com"
-      ],
-      "how_searched": [
-        "Searched for the official NewsBreak creator and publisher programs",
-        "Fetched NewsBreak creator and publisher pages"
-      ],
-      "score": 52.0,
-      "found_at": "2026-12-18T01:07:15.502128+00:00"
-    },
-    {
       "name": "Luma Discover",
       "url": "https://luma.com/discover",
       "kind": "Event discovery platform",
@@ -2970,23 +2950,6 @@
       ],
       "score": 51.3,
       "found_at": "2026-12-18T01:07:20.683432+00:00"
-    },
-    {
-      "name": "Qiita API v2",
-      "url": "https://qiita.com/api/v2/docs",
-      "kind": "Japanese developer community API",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a Qiita account manually, generate an access token with write_qiita, and publish using POST /api/v2/items with a title, Markdown body and tags. The token can also manage updates and comments through the API.",
-      "rules_and_risks": "Authenticated requests are limited to 1,000 per hour, and unauthenticated requests to 60 per hour per IP. Protect write tokens because they post as your account. Community rules reject contribution farming and low-value posts; publish genuinely reusable engineering content and avoid automated cross-posting or spam. Account creation must be manual.",
-      "why_it_works": "Qiita is a focused Japanese engineering community with strong technical search visibility, and its official write API makes consistent publishing practical.",
-      "evidence": [
-        "https://qiita.com/api/v2/docs",
-        "https://help.qiita.com/ja/articles/qiita-community-guideline"
-      ],
-      "how_searched": "websearch: Qiita API v2 write endpoint, rate limits and community guidelines; webfetch official API docs",
-      "score": 51.3,
-      "found_at": "2026-12-28T00:17:27.498973+00:00"
     },
     {
       "name": "Apple Business (formerly Business Connect)",
@@ -4281,6 +4244,26 @@
       "found_at": "2026-11-24T06:15:23.350836+00:00"
     },
     {
+      "name": "Search My Site blog listing",
+      "url": "https://searchmysite.net/admin/add/",
+      "kind": "search",
+      "requires_account": true,
+      "official_free_api": false,
+      "how_to_use": "Add the site through Add Site, choose Free Trial or Full, and verify domain ownership via a root file or TXT record. Select 'Include in public search' only if it is a personal website; after the one-month Free Trial expires, it reverts to a free Basic listing if a moderator confirms eligibility. A site login manages it.",
+      "rules_and_risks": "Public search accepts only human-authored personal websites; commercial/non-personal sites can use the search tool but not public search. Free Basic: 50-page indexing limit, 28-day reindex, no API, must remain personal. Free Trial: 250 pages, 30 days. Full: GBP 12/year, 500 pages, 7-day reindex, API, management. Proof of ownership required; robots.txt respected; moderator may exclude sites.",
+      "why_it_works": "Free path into an independent blog/small-web search index; useful for personal blogs, digital gardens, and portfolios with very low competition, though the audience is tiny compared with mainstream search.",
+      "evidence": [
+        "https://searchmysite.net/pages/documentation/",
+        "https://searchmysite.net/admin/add/",
+        "https://searchmysite.net/admin/manage/"
+      ],
+      "how_searched": [
+        "Web search for blog search engine submission; opened the documentation, Add Site, and Manage Site pages."
+      ],
+      "score": 35.0,
+      "found_at": "2027-01-02T06:36:44.956002+00:00"
+    },
+    {
       "name": "Micro.blog Discover",
       "url": "https://micro.blog/discover",
       "kind": "community",
@@ -4565,6 +4548,24 @@
       "found_at": "2026-11-29T18:17:53.920041+00:00"
     },
     {
+      "name": "Bridgy Fed web bridge",
+      "url": "https://fed.brid.gy/docs",
+      "kind": "tactic",
+      "requires_account": false,
+      "official_free_api": true,
+      "how_to_use": "Expose an RSS/Atom feed discoverable from your home page (or microformats2 plus Webmention), connect the site at https://fed.brid.gy/web-site, then tell users to follow @yourdomain.com@yourdomain.com in the fediverse or yourdomain.com.web.brid.gy on Bluesky. Optionally verify the domain to replace the web.brid.gy suffix on the Bluesky handle.",
+      "rules_and_risks": "Bridges only fully public profiles, posts, and interactions; private/unlisted/DMs are excluded. The first follower triggers feed discovery; polling is periodic, and sending any Webmention switches the site from feed polling to Webmention-only. Mastodon may show only title plus link for longer articles. Bridging is rate-limited to one activity every 5 seconds per user. Delivery depends on followers on each fediverse instance; Bridgy Fed does not moderate remote networks. Sites serving their own WebFinger are unsupported.",
+      "why_it_works": "Turns an existing blog into followable fediverse and Bluesky identities without creating a new social account. It is a free, open-source bridge that can add distribution and inbound interaction from decentralized networks while keeping the domain as the identity.",
+      "evidence": [
+        "https://fed.brid.gy/docs"
+      ],
+      "how_searched": [
+        "Web search for official bridge docs; opened the Bridgy Fed docs and read the web setup, profile, discovery, limits, and API sections."
+      ],
+      "score": 28.7,
+      "found_at": "2027-01-02T06:36:40.780129+00:00"
+    },
+    {
       "name": "Gumroad Discover",
       "url": "https://discover.gumroad.com/",
       "kind": "directory",
@@ -4713,6 +4714,24 @@
       ],
       "score": 27.3,
       "found_at": "2026-12-19T18:51:53.913840+00:00"
+    },
+    {
+      "name": "WordPress ActivityPub plugin",
+      "url": "https://wordpress.org/plugins/activitypub/",
+      "kind": "platform",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "On a self-hosted WordPress site that allows plugins, install and activate the free ActivityPub plugin from Automattic. Enable the blog and author profiles, then share the resulting @domain@domain address so users on Mastodon, Pleroma/Akkoma, Friendica, Hubzilla, Pixelfed, Socialhome, or Misskey can follow the site.",
+      "rules_and_risks": "Requires a WordPress site where you can install plugins (not free WordPress.com). New posts are not delivered to instances with no followers. Content is public and subject to remote instance moderation. Maintain WordPress security, cron, and plugin updates. Do not expect built-in traffic analytics or guaranteed reach.",
+      "why_it_works": "Official free Automattic plugin makes the website itself a native fediverse account, fitting existing WordPress publishing workflows without a separate hosted account.",
+      "evidence": [
+        "https://wordpress.org/plugins/activitypub/"
+      ],
+      "how_searched": [
+        "Web search for the official WordPress fediverse plugin; opened the WordPress.org plugin page and checked supported networks and setup behavior."
+      ],
+      "score": 27.3,
+      "found_at": "2027-01-02T06:36:41.081698+00:00"
     },
     {
       "name": "SSRN free working-paper submission",
@@ -4992,6 +5011,24 @@
       "how_searched": "websearch: SmartNews publisher application and SmartFormat RSS requirements; webfetch official publisher page",
       "score": 25.3,
       "found_at": "2026-12-28T00:17:27.594649+00:00"
+    },
+    {
+      "name": "Google Web Stories",
+      "url": "https://developers.google.com/search/docs/appearance/enable-web-stories",
+      "kind": "search",
+      "requires_account": false,
+      "official_free_api": false,
+      "how_to_use": "Create visual stories as AMP-valid Web Stories under your own domain using a story editor or AMP. Add required metadata (publisher, publisher-logo-src, poster-portrait-src, title), a self-referencing canonical, link stories from your site/sitemap, and verify AMP and indexing with Search Console tools.",
+      "rules_and_risks": "Must be valid AMP, correctly canonicalized, indexable, and compliant with Google's Web Story content policies. Single results can appear in Google Search in all regions/languages where Search is available; Discover cards are available wherever Discover is, but most likely to appear in the United States, India, and Brazil. Discover placement is not guaranteed; avoid thin or misleading story content.",
+      "why_it_works": "Free official format eligible for Google Search and Discover as a single visual card, creating a mobile discovery surface distinct from ordinary SEO pages and text content.",
+      "evidence": [
+        "https://developers.google.com/search/docs/appearance/enable-web-stories"
+      ],
+      "how_searched": [
+        "Web search for official Web Stories eligibility docs; opened the Google Search Central guide and checked availability, metadata, and indexing requirements."
+      ],
+      "score": 25.3,
+      "found_at": "2027-01-02T06:36:41.765330+00:00"
     },
     {
       "name": "Fanvaiy",
@@ -5763,6 +5800,24 @@
       "found_at": "2026-12-28T00:17:32.356917+00:00"
     },
     {
+      "name": "WordPress.com REST API",
+      "url": "https://developer.wordpress.com/docs/api/getting-started/",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a WordPress.com account and site, then obtain an OAuth2 access token (or exchange an Application Password for a token). Publish via POST /wp/v2/sites/{site_id}/posts with an Authorization: Bearer token; use the API to automate or cross-post content to the hosted site.",
+      "rules_and_risks": "Creating, editing, or deleting content requires authentication and the right permissions. Use OAuth2 for third-party apps and Application Passwords only server-side; never expose credentials in client code. Follow Automattic's API guidelines and WordPress.com terms. Free-plan features and limits can change; avoid low-value cross-posting.",
+      "why_it_works": "Official free REST API supports automated publishing and updates on a mature hosted platform, making it a practical secondary site or mirroring endpoint for content distribution.",
+      "evidence": [
+        "https://developer.wordpress.com/docs/api/getting-started/"
+      ],
+      "how_searched": [
+        "Web search for official WordPress.com REST API docs; opened the getting-started page and checked authentication, site IDs, and post-creation examples."
+      ],
+      "score": 22.7,
+      "found_at": "2027-01-02T06:36:41.822342+00:00"
+    },
+    {
       "name": "Google Dataset Search structured data",
       "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
       "kind": "search",
@@ -5818,6 +5873,24 @@
       ],
       "score": 22.3,
       "found_at": "2026-12-19T18:52:02.481804+00:00"
+    },
+    {
+      "name": "Qiita API v2",
+      "url": "https://qiita.com/api/v2/docs",
+      "kind": "platform",
+      "requires_account": true,
+      "official_free_api": true,
+      "how_to_use": "Create a Qiita account, generate an access token with write_qiita at qiita.com/settings/applications, and send Authorization: Bearer <token>. Publish with POST /api/v2/items using title, Markdown body, and tags; update with PATCH /api/v2/items/:item_id.",
+      "rules_and_risks": "Authenticated rate limit is 1,000 requests/hour; unauthenticated is 60 requests/hour per IP. Non-GET requests need a token; OAuth 2.0 is also supported. Treat tokens as secrets, respect Qiita's terms and community norms, and avoid low-quality translated or promotional posts. The audience is primarily Japanese developers.",
+      "why_it_works": "Official free API removes manual friction for publishing and updating technical articles in a high-intent Japanese developer community; strong for developer tools and technical tutorials.",
+      "evidence": [
+        "https://qiita.com/api/v2/docs"
+      ],
+      "how_searched": [
+        "Web search for official Qiita API v2 docs; opened the docs and checked rate limits, authentication, and create/update endpoints."
+      ],
+      "score": 22.0,
+      "found_at": "2027-01-02T06:36:43.091567+00:00"
     },
     {
       "name": "Spotify for Creators (free podcast hosting + Spotify discovery)",
@@ -6071,79 +6144,6 @@
       ],
       "score": 21.7,
       "found_at": "2026-12-19T18:52:02.557317+00:00"
-    },
-    {
-      "name": "Raycast Store",
-      "url": "https://developers.raycast.com/basics/publish-an-extension",
-      "kind": "Developer tool extension store",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "Build a Raycast extension, run npm run build to validate it, then run npm run publish. The command authenticates with GitHub and opens a pull request in the raycast/extensions repository; after review and merge it is published automatically.",
-      "rules_and_risks": "Requires a genuine Raycast extension and a manually created GitHub account. Maintainers review pull requests and can request changes, so publication is not guaranteed. No review-fee or upload-fee is stated. This is a developer-tool store, not a general website directory.",
-      "why_it_works": "The curated Raycast Store gives useful extensions ongoing discovery among Raycast users, with GitHub-based publishing and review.",
-      "evidence": [
-        "https://developers.raycast.com/basics/publish-an-extension"
-      ],
-      "how_searched": "websearch: Raycast extension publishing process; webfetch official publish documentation",
-      "score": 21.7,
-      "found_at": "2026-12-28T00:17:32.612586+00:00"
-    },
-    {
-      "name": "Qiita API v2 — publish developer articles programmatically",
-      "url": "https://qiita.com/api/v2/docs",
-      "kind": "platform",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Create a Qiita account, generate an access token (OAuth 2.0 flow or the /settings/applications page) with the write_qiita scope, then publish with POST /api/v2/items (JSON body: title, body in Markdown, tags, private flag). Rate limits from the official docs: 1000 authenticated requests per hour, and 60 unauthenticated requests per hour per IP. All endpoints require TLS. You can also post via the normal web editor. Mechanism: official free API; account + token generation is a human sign-up step — the token cannot be issued without a human logging in, but publishing itself is scriptable.",
-      "rules_and_risks": "Rate limit 1000/hour authenticated — plenty for human-scale publishing, but bulk cross-posting identical articles looks like spam and Qiita moderates content quality. Articles must be genuinely useful technical write-ups; duplicated/syndicated content and promotional posts erode standing. The API is free but tokens carry your account's identity — never expose the token (it grants read_qiita/write_qiita on your account).",
-      "why_it_works": "Qiita is a high-traffic developer article platform where well-tagged tutorials surface in site search and Google for programming questions; having an official API means one integration lets you keep a technical blog mirrored to a developer audience that actively searches for how-to content.",
-      "evidence": [
-        "https://qiita.com/api/v2/docs"
-      ],
-      "how_searched": [
-        "websearch (earlier in run): 'Qiita API v2' — confirmed free POST /api/v2/items publishing",
-        "webfetch qiita.com/api/v2/docs (auth scopes, rate limits, item creation endpoint)"
-      ],
-      "score": 21.3,
-      "found_at": "2026-10-07T18:25:27.071354+00:00"
-    },
-    {
-      "name": "DevHunt (developer-tool launch board)",
-      "url": "https://devhunt.org/",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": false,
-      "how_to_use": "If your site/product targets developers, log in (GitHub/X/Google), submit it to the week's launch board with logo, tags, category and description, then answer comments and rally genuine voters during the weekly voting window. Free submission; a permanent tool page and category listing remain after.",
-      "rules_and_risks": "Fits dev/engineering tools best (non-dev products get listed outside the vote). Voting is community-driven; buying/begging votes or sockpuppets breaks rules. Account cannot be auto-created. A weak description buries you.",
-      "why_it_works": "The site reports 507,991 unique visitors since launch, 24.3M impressions, 7,075 tools launched and ~41k developers, with winners getting tens of thousands of views; it is a lower-competition alternative to Product Hunt for dev tools.",
-      "evidence": [
-        "https://devhunt.org/"
-      ],
-      "how_searched": [
-        "websearch: 'free startup launch directories 2026'",
-        "opened https://devhunt.org/ and read its live stats/rules"
-      ],
-      "score": 21.3,
-      "found_at": "2026-10-10T00:17:34.701671+00:00"
-    },
-    {
-      "name": "Open VSX registry (Eclipse Foundation)",
-      "url": "https://github.com/eclipse-openvsx/openvsx/wiki/Publishing-Extensions",
-      "kind": "directory",
-      "requires_account": true,
-      "official_free_api": true,
-      "how_to_use": "Register an eclipse.org account with the exact GitHub username, log in to open-vsx.org with GitHub, sign the Publisher Agreement, generate an access token, run npx ovsx create-namespace <name> -p <token>, then npx ovsx publish -p <token> (or use the documented GitHub Action) and check the extension page metadata.",
-      "rules_and_risks": "Accounts and Publisher Agreement are manual; namespace creation does not grant ownership/verified badge until claimed; automated secret detection, blocklist and typosquatting/namespace-similarity scans can reject; token shown once; useful only if you ship a VS Code-compatible extension.",
-      "why_it_works": "Open VSX is the default extension registry for VSCodium/Gitpod-style editors and is now managed by the Eclipse Foundation; listing is free and gives a searchable page with your README links to the project site.",
-      "evidence": [
-        "https://github.com/eclipse-openvsx/openvsx/wiki/Publishing-Extensions"
-      ],
-      "how_searched": [
-        "websearch: Open VSX registry publish extension official documentation ovsx npm",
-        "webfetch: opened official wiki (edited 26 Feb 2026)"
-      ],
-      "score": 21.3,
-      "found_at": "2026-11-27T00:46:35.640629+00:00"
     }
   ]
 }
